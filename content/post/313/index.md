@@ -7,7 +7,7 @@ categories:
 episode: 313
 podcast: pointer313.mp3
 type: episode
-artwork: default.jpg
+artwork: pp313.png
 duration: 00:42:19
 ---
 
