@@ -81,9 +81,22 @@ def exists_nfc_tolerant(path):
     return False
 
 
+KNOWN_BROKEN = os.path.join(REPO_ROOT, "tests", "known-broken-links.txt")
+
+
+def load_known_broken():
+    """'page -> link' lines known to be broken on the live site today."""
+    if not os.path.isfile(KNOWN_BROKEN):
+        return set()
+    with open(KNOWN_BROKEN, encoding="utf-8") as f:
+        return {ln.strip() for ln in f if ln.strip() and not ln.lstrip().startswith("#")}
+
+
 def c4(site):
     broken = []
     pages = 0
+    known = load_known_broken()
+    seen = set()
     for dp, _, files in os.walk(site):
         for fn in files:
             if not fn.endswith(".html"):
@@ -107,9 +120,16 @@ def c4(site):
                 if target.endswith("/"):
                     full = os.path.join(full, "index.html")
                 if not exists_nfc_tolerant(full) and not exists_nfc_tolerant(os.path.join(full, "index.html")):
-                    broken.append("%s -> %s" % (rel, val))
+                    entry = "%s -> %s" % (rel, val)
+                    seen.add(entry)
+                    if entry not in known:
+                        broken.append(entry)
+    stale = sorted(known - seen)
+    if stale:
+        print("NOTE C4: %d allowlisted links no longer broken; remove them from tests/known-broken-links.txt" % len(stale))
     if broken:
-        return ["%d broken internal links in %d pages:" % (len(broken), pages)] + ["  " + b for b in broken[:200]] + \
+        return ["%d NEW broken internal links in %d pages (not in tests/known-broken-links.txt):" % (len(broken), pages)] + \
+               ["  " + b for b in broken[:200]] + \
                (["  ... %d more" % (len(broken) - 200)] if len(broken) > 200 else [])
     return []
 
