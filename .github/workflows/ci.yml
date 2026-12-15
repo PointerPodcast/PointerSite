@@ -24,6 +24,8 @@ jobs:
           rm -f records
           mkdir records
           while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
+      - name: Clear old build output (public/ is tracked in git on master)
+        run: rm -rf public
       - name: Build site
         run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
       - name: Check site
