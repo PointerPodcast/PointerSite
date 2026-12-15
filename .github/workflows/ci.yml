@@ -19,7 +19,12 @@ jobs:
         with:
           hugo-version: "0.164.0"
           extended: true
+      - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
+        run: |
+          rm -f records
+          mkdir records
+          while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
       - name: Build site
-        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache --logLevel debug
+        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
       - name: Check site
         run: python3 scripts/check_site.py public
