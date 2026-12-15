@@ -20,6 +20,6 @@ jobs:
           hugo-version: "0.164.0"
           extended: true
       - name: Build site
-        run: hugo --source . --destination public --quiet --cacheDir /tmp/hugo-cache
+        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache --logLevel debug
       - name: Check site
         run: python3 scripts/check_site.py public
