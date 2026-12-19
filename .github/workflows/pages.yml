@@ -1,0 +1,79 @@
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.164.0"
+          extended: true
+      - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
+        run: |
+          rm -f records
+          mkdir records
+          while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
+      - name: Clear old build output (public/ is tracked in git on master)
+        run: rm -rf public
+      - name: Build site
+        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
+      - name: Check site
+        run: python3 scripts/check_site.py public
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check live site
+        run: |
+          fail=0
+          check() {
+            url="$1"; needle="$2"
+            for i in $(seq 1 10); do
+              code=$(curl -s -o /tmp/body -w '%{http_code}' "$url" || true)
+              if [ "$code" = "200" ] && { [ -z "$needle" ] || grep -q "$needle" /tmp/body; }; then
+                echo "OK $url"
+                return 0
+              fi
+              echo "attempt $i/10: $url -> $code"
+              [ "$i" -lt 10 ] && sleep 30
+            done
+            echo "FAILED $url"
+            return 1
+          }
+          check https://pointerpodcast.it/ "" || fail=1
+          check https://pointerpodcast.it/index.xml "<item>" || fail=1
+          check https://pointerpodcast.it/post_old/2/ "" || fail=1
+          check https://pointerpodcast.it/p/pointer288-non-toccate-il-coccodrillo/ "" || fail=1
+          exit $fail
