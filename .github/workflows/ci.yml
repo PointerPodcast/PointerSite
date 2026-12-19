@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  site-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.164.0"
+          extended: true
+      - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
+        run: |
+          rm -f records
+          mkdir records
+          while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
+      - name: Clear old build output (public/ is tracked in git on master)
+        run: rm -rf public
+      - name: Build site
+        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
+      - name: Check site
+        run: python3 scripts/check_site.py public
