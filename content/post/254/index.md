@@ -43,4 +43,4 @@ Gli ascoltatori del PointerPodcast possono usufruire di uno sconto del 30% sul b
 -   [YouTube](https://www.youtube.com/@pointerpodcast)
 -   [Instagram](https://www.instagram.com/pointerpodcast/)
 -   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](info@pointerpodcast.it)
+-   [Mail](mailto:info@pointerpodcast.it)

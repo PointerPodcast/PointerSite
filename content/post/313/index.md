@@ -15,7 +15,7 @@ duration: 00:42:19
 
 # Note Puntata
 
-- [THE P VERSUS NP PROBLEM][https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf]
+- [THE P VERSUS NP PROBLEM](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
 
 # Supporta il PointerPodcast
 
@@ -42,4 +42,4 @@ duration: 00:42:19
 -   [YouTube](https://www.youtube.com/@pointerpodcast)
 -   [Instagram](https://www.instagram.com/pointerpodcast/)
 -   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](info@pointerpodcast.it)
+-   [Mail](mailto:info@pointerpodcast.it)

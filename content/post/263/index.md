@@ -35,4 +35,4 @@ duration: 01:10:47
 -   [YouTube](https://www.youtube.com/@pointerpodcast)
 -   [Instagram](https://www.instagram.com/pointerpodcast/)
 -   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](info@pointerpodcast.it)
+-   [Mail](mailto:info@pointerpodcast.it)

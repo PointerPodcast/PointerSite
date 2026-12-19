@@ -4,7 +4,6 @@ description: "Questa settimana vi sareste aspettati la puntata 300 e invece ecco
 date: 2026-07-12
 categories:
     - Podcast
-episode: 299-bis
 podcast: pointer299_bis.mp3
 type: episode
 artwork: pp299_bis.png
@@ -39,4 +38,4 @@ duration: 00:49:45
 -   [YouTube](https://www.youtube.com/@pointerpodcast)
 -   [Instagram](https://www.instagram.com/pointerpodcast/)
 -   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](info@pointerpodcast.it)
+-   [Mail](mailto:info@pointerpodcast.it)

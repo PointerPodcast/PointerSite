@@ -34,7 +34,7 @@ Avete idea del livello di adrenalina dopo ogni intervista? Credeteci, la soddisf
 
 Inoltre, nonostante il periodo complicato che stiamo vivendo, non abbiamo rinunciato alla possibilità di partecipare ad eventi in presenza, nello specifico “Open Source Day 2021” a Firenze e “ Xmas DevFest” a Torino”.
 
-E non è tutto: come i nostri ascoltatori già sanno, abbiamo lanciato una nuova chat, aperta a tutti, la PointerChat, se non siete ancora iscritti vi lasciamo il link per unirvi: [chat.pointerpodcast.it](chat.pointerpodcast.it).
+E non è tutto: come i nostri ascoltatori già sanno, abbiamo lanciato una nuova chat, aperta a tutti, la PointerChat, se non siete ancora iscritti vi lasciamo il link per unirvi: [t.me/pointerpodcastgruppo](https://t.me/pointerpodcastgruppo).
 
 ![](stats_4.png "Title")
 

@@ -22,7 +22,7 @@ duration: 00:56:11
 
 ## Note della puntata 
 
-- [Github Copilot]()
+- [Github Copilot](https://github.com/features/copilot)
 - [The next big thing? Quantum computing’s potential impact on chemicals ](https://www.mckinsey.com/industries/chemicals/our-insights/the-next-big-thing-quantum-computings-potential-impact-on-chemicals)
 - [London Mainnet Announcement](https://blog.ethereum.org/2021/07/15/london-mainnet-announcement/)
 - [Quantum computing market to reach $1 trillion by 2035](https://www.consultancy.uk/news/24361/quantum-computing-market-to-reach-1-trillion-by-2035)
@@ -39,6 +39,6 @@ I nostri contatti:
 - [Instagram](https://www.instagram.com/pointerpodcast/)
 - [Facebook](https://www.facebook.com/pointerPodcast/)
 - [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](info@pointerpodcast.it)
+- [Mail](mailto:info@pointerpodcast.it)
 - [Twitch](https://www.twitch.tv/pointerpodcast)
 

@@ -36,5 +36,5 @@ duration: 01:04:21
 -   [Instagram](https://www.instagram.com/pointerpodcast/)
 -   [Facebook](https://www.facebook.com/pointerPodcast/)
 -   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](info@pointerpodcast.it)
+-   [Mail](mailto:info@pointerpodcast.it)
 -   [Twitch](https://www.twitch.tv/pointerpodcast)
