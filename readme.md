@@ -108,4 +108,4 @@ Notare che il "nomecognome" e "nome_cognome.jpg" sono gli stessi che abbiamo def
 ## Come caricare il file .mp3 della puntata
 
 - Il file .mp3 della puntata va inserito nella cartella /static/records.
-- Prima (o dopo) aver fatto il push su github e aver pubblicato il nuovo episodio eseguite lo script "./sync.sh" che non è su Github.
+- Dopo aver fatto il push su GitHub, il sito viene pubblicato da GitHub Pages dalla cartella /docs del branch master. Lo script "sync.sh" non esiste più.
