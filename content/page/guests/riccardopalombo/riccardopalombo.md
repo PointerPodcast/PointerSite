@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/riccardopalombo
 github: https://github.com/RiccardoPP
 instagram: https://www.instagram.com/riccardopalombo/
-site: https://pressappoco.it/
+website: https://pressappoco.it/
 layout: "guestPage"
 image: riccardo_palombo.jpg
 bio: "Riccardo è un content creator, anche se preferisce definirsi un informatico, gestisce svariati podcast, ha un canale YouTube e scrive pagine su Pressappoco.it"

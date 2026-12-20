@@ -5,7 +5,7 @@ type: guests
 slug: guests/antoniopitasi
 linkedin: https://linkedin.com/in/pitasi
 github: "https://github.com/pitasi"
-site: https://anto.pt/
+website: https://anto.pt/
 layout: "guestPage"
 image: antonio_pitasi.jpg
 bio: "Highly motivated and fast learner. Always seeking for new challenges and striving for quality outcomes."

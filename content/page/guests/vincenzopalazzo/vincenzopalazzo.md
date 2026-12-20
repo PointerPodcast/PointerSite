@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/palazzovincenzo
 github: https://github.com/vincenzopalazzo
 instagram:
-site:
+website:
 layout: "guestPage"
 image: vincenzo_palazzo.jpg
 bio: "Side Projects developer, in the free time Master Student in Computer Science."

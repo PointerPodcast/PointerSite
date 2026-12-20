@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/andreamadotto
 github: https://github.com/andreamad8
 instagram: 
-site: https://andreamad8.github.io/
+website: https://andreamad8.github.io/
 layout: "guestPage"
 image: andrea_madotto.jpg
 bio: "PhD in Electronics and Computer Engineering (ECE) working on Natural Language Processing and Dialogue Systems"

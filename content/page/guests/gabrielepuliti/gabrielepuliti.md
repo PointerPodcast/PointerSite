@@ -1,13 +1,15 @@
 ---
 title: Gabriele Puliti
 type: guests
-slug: guests/gabielepuliti
+slug: guests/gabrielepuliti
+aliases:
+    - /guests/gabielepuliti/
 linkedin: https://www.linkedin.com/in/%F0%9F%90%A7gabriele-puliti-b62915a9/
 medium: 
 twitter: 
 github: https://github.com/Wabri
 instagram: 
-site: https://wabri.github.io/
+website: https://wabri.github.io/
 layout: "guestPage"
 image: gabriele_puliti.jpg
 bio: "Co-Founder Schrödinger Hat"

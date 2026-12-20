@@ -7,7 +7,7 @@ medium:
 twitter: 
 github: 
 instagram: https://www.instagram.com/pizzakeyboards/
-site: https://keyboards.pizza/
+website: https://keyboards.pizza/
 layout: "guestPage"
 image: pizza_keyboards.jpg
 bio: "Premium Keyboards Manufacturer, based in Italy 🇮🇹 🍕"

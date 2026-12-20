@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/fedefaggin?s=21
 github: 
 instagram: 
-site: 
+website: 
 layout: "guestPage"
 image: federico_faggin.jpg
 bio: "President at Federico and Elvia Faggin Foundation"

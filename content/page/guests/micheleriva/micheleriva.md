@@ -7,7 +7,7 @@ medium: https://micheleriva.medium.com/
 twitter: https://twitter.com/michelerivacode
 github: https://github.com/micheleriva
 instagram: https://www.instagram.com/mitch_sleva/
-site: https://www.micheleriva.it/
+website: https://www.micheleriva.it/
 layout: "guestPage"
 image: michele_riva.jpg
 bio: "Google GDE, Senior Software Architect, Author of Real-World Next.js"

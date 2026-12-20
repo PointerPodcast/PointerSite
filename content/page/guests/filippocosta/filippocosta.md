@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/neysofu?lang=en
 github: https://github.com/neysofu
 instagram: 
-site: https://neysofu.me/
+website: https://neysofu.me/
 layout: "guestPage"
 image: filippo_costa.jpg
 bio: "Rust hacker @teamspacemesh, @unipisa/ I dabble with fintech, FIX, web, and compilers / Preachy vegan voluntaryist "

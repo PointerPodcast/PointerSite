@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/edosco
 github: 
 instagram: 
-site: 
+website: 
 layout: "guestPage"
 image: edoardo_scognamiglio.jpg
 bio: "Co-founder Hacking Creativity"

@@ -7,7 +7,7 @@ linkedin: https://www.linkedin.com/in/mauro-murru-bb7b3a25/
 twitter: https://twitter.com/brainrepo
 github: https://github.com/brainrepo
 instagram: https://www.instagram.com/brainrepo/
-site: https://brainrepo.dev/
+website: https://brainrepo.dev/
 layout: "guestPage"
 image: mauro_murru.jpg
 bio: "(☕, 🌍) => 💻  Digital nomad. Developer. Entrepreneur. Between Lyon ad Budoni"

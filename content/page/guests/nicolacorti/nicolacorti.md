@@ -5,7 +5,7 @@ type: guests
 slug: guests/nicolacorti
 linkedin: https://linkedin.com/in/cortinico
 github: "https://github.com/cortinico"
-sito: https://ncorti.com/
+website: https://ncorti.com/
 layout: "guestPage"
 image: nicola_corti.jpg
 bio: "Kotlin Google Developer Expert | Android Infrastructure @ Spotify | International Speaker"

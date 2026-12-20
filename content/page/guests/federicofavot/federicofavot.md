@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/federicofavot
 github: 
 instagram: 
-site: https://www.federicofavot.com/
+website: https://www.federicofavot.com/
 layout: "guestPage"
 image: federico_favot.jpg
 bio: "Co-founder Hacking Creativity"
