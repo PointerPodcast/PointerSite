@@ -6,7 +6,7 @@ slug: guests/federicoterzi
 linkedin: https://www.linkedin.com/in/federico-terzi/
 twitter: https://twitter.com/terzi_federico
 github: https://github.com/federico-terzi/
-site: https://federicoterzi.com/
+website: https://federicoterzi.com/
 layout: "guestPage"
 image: federico_terzi.jpg
 bio: "Software Engineer based in Bologna (Italy). Creator of espanso.org"

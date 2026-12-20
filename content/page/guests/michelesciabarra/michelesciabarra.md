@@ -5,7 +5,7 @@ type: guests
 slug: guests/michelesciabarrà
 linkedin: https://linkedin.com/in/msciab
 github: https://github.com/sciabarracom
-sito: https://sciabarra.com/
+website: https://sciabarra.com/
 layout: "guestPage"
 image: michele_sciabarra.jpg
 bio: "Associazione NoiOpen - Nimbella Europe"

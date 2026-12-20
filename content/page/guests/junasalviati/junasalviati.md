@@ -7,7 +7,7 @@ medium: https://1littleendian.medium.com/
 twitter: https://twitter.com/1littleendian?lang=en
 github: https://github.com/antigones
 instagram: 
-site: 
+website: 
 layout: 'guestPage'
 image: juna_salviati.jpg
 bio: 'Fullstack Developer Consultant, GDG Rome Co-Leader, WTM Ambassador, Microsoft MVP'

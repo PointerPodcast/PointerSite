@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/kasuken
 github: https://github.com/kasuken
 instagram: https://www.instagram.com/kasuken/
-site: https://www.emanuelebartolesi.com/
+website: https://www.emanuelebartolesi.com/
 layout: "guestPage"
 image: emanuele_bartolesi.jpg
 bio: "Microsoft 365 Architect & Early Stage Startups CTO"

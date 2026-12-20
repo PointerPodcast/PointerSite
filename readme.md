@@ -72,7 +72,7 @@ type: guests
 slug: guests/nomecognome
 linkedin: 
 github: 
-site: 
+website: 
 layout: "guestPage"
 image: nome_cognome.jpg
 bio: ""
@@ -92,6 +92,8 @@ episodes:
     "img": "nome_cognome.jpg"
 }
 ```
+
+Per partire da un modello vuoto si può copiare il file `archetypes/guests.md` in `/content/page/guests/nomecognome/nomecognome.md` (oppure usare `hugo new --kind guests page/guests/nomecognome/nomecognome.md`) e compilare i campi. Il link al sito web dell'ospite va nel campo `website`. Il modello va incluso nella PR dell'episodio, insieme al file json in /data/guests/. Lo script `add_guest.py` non esiste più.
 
 ## Come aggiungere l'elenco degli ospiti all'episodio
 

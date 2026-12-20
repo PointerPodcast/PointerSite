@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/francescosciuti
 github: https://github.com/fsciuti
 instagram: 
-site: https://devmy.it/
+website: https://devmy.it/
 layout: "guestPage"
 image: francesco_sciuti.jpg
 bio: "CEO@Devmy, Google Developer Expert (GDE), Microsoft MVP, Google Certified Developer, Projects Manager, Software Engineer, Speaker/Evangelist/Trainer"

@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/0xVaccaro
 github: https://github.com/lvaccaro
 instagram: 
-site: https://lvaccaro.github.io/
+website: https://lvaccaro.github.io/
 layout: "guestPage"
 image: luca_vaccaro.jpg
 bio: "Software Engineer @ Blockstream"

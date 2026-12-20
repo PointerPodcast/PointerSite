@@ -5,7 +5,7 @@ type: guests
 slug: guests/emanueltesoriello
 linkedin: https://www.linkedin.com/in/emanuel-tesoriello-developer/
 github: "https://github.com/emanueltesoriello"
-site: https://www.emanueltesoriellodeveloper.com/
+website: https://www.emanueltesoriellodeveloper.com/
 layout: "guestPage"
 image: emanuel_tesoriello.jpg
 bio: "DevGenius Co-Founder & CTO - Flutter Lover"

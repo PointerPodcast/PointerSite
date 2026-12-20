@@ -4,7 +4,7 @@ type: guests
 # URL
 slug: guests/giacomocerquone
 linkedin: https://www.linkedin.com/in/giacomocerquone/
-site: https://www.giacomocerquone.com/
+website: https://www.giacomocerquone.com/
 github: "https://github.com/giacomocerquone/"
 layout: "guestPage"
 image: giacomo_cerquone.jpg

@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/thejoin95
 github: https://github.com/TheJoin95
 instagram: 
-site: https://www.mikilombardi.com/
+website: https://www.mikilombardi.com/
 layout: "guestPage"
 image: miki_lombardi.jpg
 bio: "Co-Founder Schrödinger Hat"

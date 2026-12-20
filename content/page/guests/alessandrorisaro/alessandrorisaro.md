@@ -7,7 +7,7 @@ medium:
 twitter:
 github: https://github.com/AlessandroRisaro
 instagram:
-site:
+website:
 layout: "guestPage"
 image: alessandro_risaro.jpg
 bio: "Co-founder DataPizza"

@@ -7,7 +7,7 @@ medium:
 twitter: 
 github: 
 instagram: 
-site: 
+website: 
 layout: "guestPage"
 image: raffaele_mauro.jpg
 bio: "Partner @ Primo Space / Deep Tech Venture Capital & CPO @ Primo Ventures"

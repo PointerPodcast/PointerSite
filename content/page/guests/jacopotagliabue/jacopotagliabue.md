@@ -7,7 +7,7 @@ medium:
 twitter: https://twitter.com/jacopotagliabue
 github: https://github.com/jacopotagliabue
 instagram: 
-site: http://www.jacopotagliabue.it/
+website: http://www.jacopotagliabue.it/
 layout: "guestPage"
 image: jacopo_tagliabue.jpg
 bio: "Director of A.I. at Coveo"

@@ -4,7 +4,7 @@ type: guests
 # URL
 slug: guests/vincenzodinicola
 linkedin: https://www.linkedin.com/in/dinicola/
-sito: https://vincenzo.me/
+website: https://vincenzo.me/
 twitter: "https://twitter.com/vincenzo"
 layout: "guestPage"
 image: vincenzo_dinicola.jpg

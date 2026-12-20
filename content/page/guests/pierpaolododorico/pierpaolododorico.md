@@ -7,7 +7,7 @@ medium:
 twitter: 
 github: https://github.com/pierpaolododorico
 instagram: 
-site: 
+website: 
 layout: "guestPage"
 image: pierpaolo_dodorico.jpg
 bio: "Co-founder DataPizza"
