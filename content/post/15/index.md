@@ -8,7 +8,7 @@ categories:
 episode: 15
 podcast: Pointer15.mp3
 type: episode
-guests: [{"michelesciabarrà": "michele_sciabarra.jpg"}]
+guests: [{"michelesciabarra": "michele_sciabarra.jpg"}]
 artwork: default.jpg
 duration: 00:39:26
 ---

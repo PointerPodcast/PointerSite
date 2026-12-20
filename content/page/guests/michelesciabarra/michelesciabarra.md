@@ -2,7 +2,9 @@
 title: Michele Sciabarrà
 type: guests
 # URL
-slug: guests/michelesciabarrà
+slug: guests/michelesciabarra
+aliases:
+    - /guests/michelesciabarrà/
 linkedin: https://linkedin.com/in/msciab
 github: https://github.com/sciabarracom
 website: https://sciabarra.com/
