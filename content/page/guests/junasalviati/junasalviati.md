@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: 'guestPage'
 image: juna_salviati.jpg
-bio: 'Fullstack Developer Consultant, GDG Rome Co-Leader, WTM Ambassador, Microsoft MVP'
+bio: "Solutions Architect"
 episodes:
     'Pointer[70]: Programmare attraversando labirinti - con Juna Salviati': '/p/pointer70-programmare-attraversando-labirinti-con-juna-salviati/'
 ---

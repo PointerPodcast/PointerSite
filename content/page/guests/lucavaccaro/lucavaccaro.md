@@ -10,7 +10,7 @@ instagram:
 website: https://lvaccaro.github.io/
 layout: "guestPage"
 image: luca_vaccaro.jpg
-bio: "Software Engineer @ Blockstream"
+bio: "Software engineer @ Blockstream"
 episodes:
     "Pointer[88]: Bitcoin vs All con Luca Vaccaro": "/p/pointer88-bitcoin-vs-all-con-luca-vaccaro/"
 ---

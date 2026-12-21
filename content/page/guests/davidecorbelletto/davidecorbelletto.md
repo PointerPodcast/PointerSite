@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: davide_corbelletto.jpg
-bio: ""
+bio: "Distinguished Quantum Specialist & Team Leader @ Intesa Sanpaolo"
 episodes:
     "Pointer[160]: Sfidare la natura - con Davide Corbelletto": "https://pointerpodcast.it/p/pointer160-sfidare-la-natura-con-davide-corbelletto/"
 ---

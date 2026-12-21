@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: andrea_saltarello.jpg
-bio: ""
+bio: "CEO @ Improove"
 episodes:
     "Pointer[97]: Mille ne pensa e milleuno ne fa - con Andrea Saltarello": "https://pointerpodcast.it/p/pointer97-mille-ne-pensa-e-milleuno-ne-fa-con-andrea-saltarello/"
 ---

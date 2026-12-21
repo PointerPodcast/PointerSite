@@ -7,7 +7,7 @@ linkedin: https://www.linkedin.com/in/colombod/
 github: https://github.com/colombod
 layout: "guestPage"
 image: diego_colombo.jpg
-bio: "Senior Software Engineer@Microsoft"
+bio: "Principal Software Engineer, Office of the CTO @ Microsoft"
 episodes: 
     "Pointer[52]- Elba, Unipi e Microsoft con Diego Colombo": "/p/pointer52-elba-unipi-e-microsoft-con-diego-colombo/"
 ---

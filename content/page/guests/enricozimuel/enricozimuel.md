@@ -10,7 +10,7 @@ instagram:
 website: https://www.zimuel.it/
 layout: "guestPage"
 image: enrico_zimuel.jpg
-bio: "Software developer since 1996; adjunct professor at University of Turin."
+bio: "CTO at GraceX"
 episodes:
     "Pointer[124]: Dal Texas Instruments Ti99/4a alla Silicon Valley - con Enrico Zimuel": "https://pointerpodcast.it/p/pointer124-dal-texas-instruments-ti99/4a-alla-silicon-valley-con-enrico-zimuel/"
 ---

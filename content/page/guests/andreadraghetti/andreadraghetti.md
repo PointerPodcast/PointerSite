@@ -9,7 +9,7 @@ github: "https://github.com/drego85"
 website: "https://www.andreadraghetti.it/"
 layout: "guestPage"
 image: andrea_draghetti.jpg
-bio: " IT Security Consultant"
+bio: "IT Security Consultant"
 episodes: 
     'pointer[32]: Gli "artisti" del phishing con Andrea Draghetti': "/p/pointer32-gli-artisti-del-phishing-con-andrea-draghetti/"
 ---

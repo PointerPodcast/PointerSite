@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: carlo_tursi.jpg
-bio: ""
+bio: "Managing director of UrbanV"
 episodes:
     "Pointer[228]: Un network di taxi volanti": "https://pointerpodcast.it/p/pointer228-un-network-di-taxi-volanti/"
 ---

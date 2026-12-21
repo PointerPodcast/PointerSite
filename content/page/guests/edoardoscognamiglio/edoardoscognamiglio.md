@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: edoardo_scognamiglio.jpg
-bio: "Co-founder Hacking Creativity"
+bio: "Co-founder of Hacking Creativity"
 episodes:
     "Pointer[79]: Gli hacker creativi - con Federico Favot ed Edoardo Scognamiglio": "https://pointerpodcast.it/p/pointer79-gli-hacker-creativi-con-federico-favot-ed-edoardo-scognamiglio/"
 ---

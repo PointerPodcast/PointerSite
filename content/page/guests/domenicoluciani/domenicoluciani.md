@@ -10,7 +10,7 @@ instagram:
 website: https://domenicoluciani.com/
 layout: "guestPage"
 image: domenico_luciani.jpg
-bio: "Software engineer; writes a personal tech blog about software development."
+bio: "Software Craftsman @ Deel"
 episodes:
     "Pointer[185]: Extreme Programming e Buildpacks - con Domenico Luciani (Tanzu Labs)": "https://pointerpodcast.it/p/pointer185-extreme-programming-e-buildpacks-con-domenico-luciani-tanzu-labs/"
 ---

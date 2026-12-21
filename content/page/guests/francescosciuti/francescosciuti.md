@@ -10,7 +10,7 @@ instagram:
 website: https://devmy.it/
 layout: "guestPage"
 image: francesco_sciuti.jpg
-bio: "CEO@Devmy, Google Developer Expert (GDE), Microsoft MVP, Google Certified Developer, Projects Manager, Software Engineer, Speaker/Evangelist/Trainer"
+bio: "CEO of Devmy; Google Developer Expert; Microsoft MVP"
 episodes:
     "Pointer[78]: Batman parla Italiano - con Francesco Sciuti": "https://pointerpodcast.it/p/pointer78-batman-parla-italiano-con-francesco-sciuti/"
 ---

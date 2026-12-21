@@ -10,7 +10,7 @@ instagram:
 website:
 layout: "guestPage"
 image: alessandro_risaro.jpg
-bio: "Co-founder DataPizza"
+bio: "Co-founder of Datapizza"
 episodes:
   "Pointer[75]: Prendo una DataPizza": "https://pointerpodcast.it/p/pointer75-prendo-una-datapizza/"
 ---

@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: gabriele_mazzini.jpg
-bio: ""
+bio: "Team leader for the AI Act"
 episodes:
     "Pointer[202]: Il padre dell'AI Act - con Gabriele Mazzini": "https://pointerpodcast.it/p/pointer202-il-padre-dellai-act-con-gabriele-mazzini/"
 ---

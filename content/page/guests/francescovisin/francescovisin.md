@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: francesco_visin.jpg
-bio: ""
+bio: "Staff Research Scientist at Google DeepMind"
 episodes:
     "Pointer[190]: Organizzare una Summer School - con Francesco Visin (Google Deepmind)": "https://pointerpodcast.it/p/pointer190-organizzare-una-summer-school-con-francesco-visin-google-deepmind/"
 ---

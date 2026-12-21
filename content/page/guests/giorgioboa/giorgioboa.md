@@ -9,7 +9,7 @@ github: https://github.com/gioboa
 website: https://gioboa.github.io/
 layout: "guestPage"
 image: giorgio_boa.jpg
-bio: "Admin di ItalianCoders"
+bio: "Google Developer Expert"
 episodes: 
     "pointer[45]: Quattro chiacchiere con ItalianCoders": "/p/pointer45-quattro-chiacchiere-con-italiancoders/"
 ---

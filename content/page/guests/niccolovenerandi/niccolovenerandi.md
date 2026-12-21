@@ -10,7 +10,7 @@ instagram:
 website: https://nicco.love
 layout: "guestPage"
 image: niccolo_venerandi.jpg
-bio: "KDE Plasma developer, working in Qt, QML, C++ and Python."
+bio: "KDE Plasma developer"
 episodes:
     "Pointer[111]: Un Veggero contributo a KDE - con Niccolò Venerandi": "https://pointerpodcast.it/p/pointer111-un-veggero-contributo-a-kde-con-niccol%C3%B2-venerandi/"
 ---

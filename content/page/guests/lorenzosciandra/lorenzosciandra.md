@@ -10,7 +10,7 @@ instagram:
 website: https://kelset.dev
 layout: "guestPage"
 image: lorenzo_sciandra.jpg
-bio: "Staff engineer at Shopify; former React Native community maintainer."
+bio: "Staff engineer at Shopify"
 episodes:
     "Pointer[122]: React Native in Microsoft - Con Lorenzo Sciandra": "https://pointerpodcast.it/p/pointer122-react-native-in-microsoft-con-lorenzo-sciandra/"
     "Pointer[161]: Open source e big tech: sostegno o controllo? - con Luca Palmieri, Vincenzo Palazzo e Lorenzo Sciandra": "https://pointerpodcast.it/p/pointer161-open-source-e-big-tech-sostegno-o-controllo-con-luca-palmieri-vincenzo-palazzo-e-lorenzo-sciandra/"

@@ -10,7 +10,7 @@ instagram:
 website: https://ieni.dev
 layout: "guestPage"
 image: marco_ieni.jpg
-bio: "Rust Infrastructure Team; automates Rust releases with release-plz."
+bio: "Rust infrastructure team"
 episodes:
     "Pointer[128]: Prisma, the next generation ORM - con Marco Ieni": "https://pointerpodcast.it/p/pointer128-prisma-the-next-generation-orm-con-marco-ieni/"
 ---

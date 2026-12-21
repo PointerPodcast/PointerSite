@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: antonio_scandurra.jpg
-bio: ""
+bio: "Co-fondatore di Zed Industries"
 episodes:
     "Pointer[139]: Zed, l'editor di testo collaborativo - con Antonio Scandurra": "https://pointerpodcast.it/p/pointer139-zed-leditor-di-testo-collaborativo-con-antonio-scandurra/"
 ---

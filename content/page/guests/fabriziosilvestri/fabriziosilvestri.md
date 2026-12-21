@@ -10,7 +10,7 @@ instagram:
 website: https://fabsilvestri.github.io/
 layout: "guestPage"
 image: fabrizio_silvestri.jpg
-bio: "Full Professor of Artificial Intelligence at Sapienza University of Rome."
+bio: "Full professor of artificial intelligence @ Sapienza University of Rome"
 episodes:
     "Pointer[201]: Non un semplice accademico - con il Prof. Fabrizio Silvestri": "https://pointerpodcast.it/p/pointer201-non-un-semplice-accademico-con-il-prof.-fabrizio-silvestri/"
 ---

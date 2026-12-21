@@ -10,7 +10,7 @@ instagram:
 website: 
 layout: "guestPage"
 image: alberto_massidda.jpg
-bio: "Works in SRE and ML by day, per his GitHub profile."
+bio: "SRE at Nvidia"
 episodes:
     "Pointer[103]: Un linuxettaro - con Alberto Massidda": "https://pointerpodcast.it/p/pointer103-un-linuxettaro-con-alberto-massidda/"
 ---

@@ -8,7 +8,7 @@ github: "https://github.com/emanueltesoriello"
 website: https://www.emanueltesoriellodeveloper.com/
 layout: "guestPage"
 image: emanuel_tesoriello.jpg
-bio: "DevGenius Co-Founder & CTO - Flutter Lover"
+bio: "Co-founder and CEO of CodeValhalla"
 episodes: 
     "pointer[45]: Quattro chiacchiere con ItalianCoders": "/p/pointer45-quattro-chiacchiere-con-italiancoders/"
     "pointer[27]: Un'overview su Flutter con Emanuel Tesoriello": "/p/pointer27-unoverview-su-flutter-con-emanuel-tesoriello/"

@@ -10,7 +10,7 @@ instagram: https://www.instagram.com/mitch_sleva/
 website: https://www.micheleriva.it/
 layout: "guestPage"
 image: michele_riva.jpg
-bio: "Google GDE, Senior Software Architect, Author of Real-World Next.js"
+bio: "Engineering @ Sprig"
 episodes:
   "Pointer[77]: Le mille facce di un programmatore - con Michele Riva": "https://pointerpodcast.it/p/pointer77-le-mille-facce-di-un-programmatore-con-michele-riva/"
 ---

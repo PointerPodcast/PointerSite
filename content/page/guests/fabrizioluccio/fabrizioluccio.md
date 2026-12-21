@@ -10,7 +10,7 @@ instagram:
 website: https://pages.di.unipi.it/luccio/
 layout: "guestPage"
 image: fabrizio_luccio.jpg
-bio: "Emeritus Professor of Computer Science at the University of Pisa."
+bio: "Professore Emerito di Informatica @ Università di Pisa"
 episodes:
     "Pointer[222]: L'informatica dai suoi albori - con il Prof. Fabrizio Luccio": "https://pointerpodcast.it/p/pointer222-linformatica-dai-suoi-albori-con-il-prof.-fabrizio-luccio/"
 ---

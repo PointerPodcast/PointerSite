@@ -10,7 +10,7 @@ instagram:
 website: https://mgaido91.github.io/
 layout: "guestPage"
 image: marco_gaido.jpg
-bio: "Researcher on speech translation at Fondazione Bruno Kessler, Trento."
+bio: "Researcher on speech translation at Fondazione Bruno Kessler"
 episodes:
     "Pointer[314]: Speech e Byte LLM - con Marco Gaido (MT - FBK)": "https://pointerpodcast.it/p/pointer314-speech-e-byte-llm-con-marco-gaido-mt-fbk/"
 ---
