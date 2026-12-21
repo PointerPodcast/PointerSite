@@ -7,6 +7,7 @@ categories:
 episode: 228
 podcast: pointer228.mp3
 type: episode
+guests: [{"carlotursi": "carlo_tursi.jpg"}]
 artwork: pp228.jpeg
 duration: 00:48:56
 ---
