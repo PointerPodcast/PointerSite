@@ -11,7 +11,7 @@ github: https://github.com/Wabri
 instagram: 
 website: https://wabri.github.io/
 layout: "guestPage"
-image: gabriele_puliti.jpg
+image: guest_images/gabriele_puliti.jpg
 bio: "QE automation engineer at SUSE; president of Schrödinger Hat"
 episodes:
     "Pointer[74]: I gattini di Schrödinger Hat": "https://pointerpodcast.it/p/pointer74-i-gattini-di-schr%C3%B6dinger-hat/"

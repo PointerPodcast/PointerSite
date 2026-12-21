@@ -12,9 +12,9 @@
     <div id="container">
 
         {{ $image := "" }}
-        {{ if .Params.image }}{{ $image = resources.Get (print "guest_images/" .Params.image) }}{{ end }}
+        {{ if .Params.image }}{{ $image = .Params.image | relURL }}{{ end }}
         {{ if $image }}
-        <img src="{{ $image.Permalink }}" alt="{{ .Title }}" class="avatar"/>
+        <img src="{{ $image }}" alt="{{ .Title }}" class="avatar"/>
         {{ end }}
         <div class="table">
             <h1 class="article-title titleDescription">

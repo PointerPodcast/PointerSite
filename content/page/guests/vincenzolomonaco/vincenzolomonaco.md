@@ -9,7 +9,7 @@ github: https://github.com/vlomonaco
 instagram: https://www.instagram.com/vincenzo_lomonaco/
 website: https://www.vincenzolomonaco.com/
 layout: "guestPage"
-image: vincenzo_lomonaco.jpg
+image: guest_images/vincenzo_lomonaco.jpg
 bio: "Associate professor at LUISS"
 episodes:
     "Pointer[99]: Continual Learning - con Vincenzo Lomonaco": "https://pointerpodcast.it/p/pointer99-continual-learning-con-vincenzo-lomonaco/"

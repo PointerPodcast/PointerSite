@@ -9,7 +9,7 @@ github:
 instagram: 
 website: https://pages.di.unipi.it/ferragina/
 layout: "guestPage"
-image: paolo_ferragina.jpg
+image: guest_images/paolo_ferragina.jpg
 bio: "Full professor at Sant'Anna School of Advanced Studies"
 episodes:
     "Pointer[179]: La magia degli algoritmi - con il Prof. Paolo Ferragina": "https://pointerpodcast.it/p/pointer179-la-magia-degli-algoritmi-con-il-prof.-paolo-ferragina/"

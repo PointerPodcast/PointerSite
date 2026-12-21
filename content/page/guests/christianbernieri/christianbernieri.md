@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: christian_bernieri.jpg
+image: guest_images/christian_bernieri.jpg
 bio: "A fucking good DPO"
 episodes:
     "Pointer[159]: A f*cking good DPO - con Christian Bernieri": "https://pointerpodcast.it/p/pointer159-a-fcking-good-dpo-con-christian-bernieri/"

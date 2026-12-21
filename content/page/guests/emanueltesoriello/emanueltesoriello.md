@@ -7,7 +7,7 @@ linkedin: https://www.linkedin.com/in/emanuel-tesoriello-developer/
 github: "https://github.com/emanueltesoriello"
 website: https://www.emanueltesoriellodeveloper.com/
 layout: "guestPage"
-image: emanuel_tesoriello.jpg
+image: guest_images/emanuel_tesoriello.jpg
 bio: "Co-founder and CEO of CodeValhalla"
 episodes: 
     "pointer[45]: Quattro chiacchiere con ItalianCoders": "/p/pointer45-quattro-chiacchiere-con-italiancoders/"

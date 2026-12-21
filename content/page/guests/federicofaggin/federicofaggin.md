@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: federico_faggin.jpg
+image: guest_images/federico_faggin.jpg
 bio: "President of the Federico and Elvia Faggin Foundation"
 episodes:
     "Pointer[71]: L'uomo che ha inventato il presente - con Federico Faggin": "/p/pointer71-luomo-che-ha-inventato-il-presente-con-federico-faggin/"

@@ -8,7 +8,7 @@ twitter: https://twitter.com/terzi_federico
 github: https://github.com/federico-terzi/
 website: https://federicoterzi.com/
 layout: "guestPage"
-image: federico_terzi.jpg
+image: guest_images/federico_terzi.jpg
 bio: "Founder @ Borumi.com - Creator of Espanso.org"
 episodes: 
     "pointer[46]: Espanso, Rust e Open Source con Federico Terzi": "/p/pointer46-espanso-rust-e-open-source-con-federico-terzi/"

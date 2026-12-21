@@ -9,7 +9,7 @@ github: https://github.com/kasuken
 instagram: https://www.instagram.com/kasuken/
 website: https://www.emanuelebartolesi.com/
 layout: "guestPage"
-image: emanuele_bartolesi.jpg
+image: guest_images/emanuele_bartolesi.jpg
 bio: "Microsoft 365 architect"
 episodes:
     "Pointer[73]: Un MVP su Twitch - con Emanuele Bartolesi": "/p/pointer73-un-mvp-su-twitch-con-emanuele-bartolesi/"

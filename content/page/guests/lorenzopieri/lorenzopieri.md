@@ -9,7 +9,7 @@ github: https://github.com/404answernotfound
 instagram: 
 website: https://404answernotfound.eu
 layout: "guestPage"
-image: lorenzo_pieri.jpg
+image: guest_images/lorenzo_pieri.jpg
 bio: "Engineering Manager @ Birdie"
 episodes:
     "Pointer[136]: Licenze Open Source e vita da nomade digitale - con Lorenzo Pieri": "https://pointerpodcast.it/p/pointer136-licenze-open-source-e-vita-da-nomade-digitale-con-lorenzo-pieri/"

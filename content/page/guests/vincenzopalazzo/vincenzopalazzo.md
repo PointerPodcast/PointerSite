@@ -9,7 +9,7 @@ github: https://github.com/vincenzopalazzo
 instagram:
 website:
 layout: "guestPage"
-image: vincenzo_palazzo.jpg
+image: guest_images/vincenzo_palazzo.jpg
 bio: "Lead Software Engineer"
 episodes:
   "Pointer[69]: Cosa hanno in comune la Blockchain, Marte e l'Arizona? Vincenzo Palazzo!": "/p/pointer69-cosa-hanno-in-comune-la-blockchain-marte-e-larizona-vincenzo-palazzo/"

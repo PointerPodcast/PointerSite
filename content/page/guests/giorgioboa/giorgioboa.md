@@ -8,7 +8,7 @@ twitter: "https://twitter.com/giorgio_boa"
 github: https://github.com/gioboa
 website: https://gioboa.github.io/
 layout: "guestPage"
-image: giorgio_boa.jpg
+image: guest_images/giorgio_boa.jpg
 bio: "Google Developer Expert"
 episodes: 
     "pointer[45]: Quattro chiacchiere con ItalianCoders": "/p/pointer45-quattro-chiacchiere-con-italiancoders/"

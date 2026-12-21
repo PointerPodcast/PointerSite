@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: francesca_lazzeri.jpg
+image: guest_images/francesca_lazzeri.jpg
 bio: "Data science and AI leader at Microsoft"
 episodes:
     "Pointer[134]: Principal Data Scientist Manager in Microsoft - con Francesca Lazzeri": "https://pointerpodcast.it/p/pointer134-principal-data-scientist-manager-in-microsoft-con-francesca-lazzeri/"

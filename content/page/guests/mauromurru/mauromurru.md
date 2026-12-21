@@ -9,7 +9,7 @@ github: https://github.com/brainrepo
 instagram: https://www.instagram.com/brainrepo/
 website: https://brainrepo.dev/
 layout: "guestPage"
-image: mauro_murru.jpg
+image: guest_images/mauro_murru.jpg
 bio: "(☕, 🌍) => 💻  Digital nomad. Developer. Entrepreneur. Between Lyon ad Budoni"
 episodes: 
     "pointer[31]: Due ore con GitBar": "/p/pointer31-due-ore-con-gitbar/"

@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: giacomo_melani.jpg
+image: guest_images/giacomo_melani.jpg
 bio: "Researcher at CNR-ICCOM"
 episodes:
     "Pointer[147]: Yeah Science - con Giacomo Melani": "https://pointerpodcast.it/p/pointer147-yeah-science-con-giacomo-melani/"

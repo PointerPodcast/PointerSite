@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: andrea_saltarello.jpg
+image: guest_images/andrea_saltarello.jpg
 bio: "CEO @ Improove"
 episodes:
     "Pointer[97]: Mille ne pensa e milleuno ne fa - con Andrea Saltarello": "https://pointerpodcast.it/p/pointer97-mille-ne-pensa-e-milleuno-ne-fa-con-andrea-saltarello/"

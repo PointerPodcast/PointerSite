@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: stefano_ottaviani.jpg
+image: guest_images/stefano_ottaviani.jpg
 bio: "Software Engineer, co-fondatore di Accessibility Days"
 episodes:
     "Pointer[98]: È ora di parlare di accessibilità - con Sauro Cesaretti e Stefano Ottaviani": "https://pointerpodcast.it/p/pointer98-%C3%A8-ora-di-parlare-di-accessibilit%C3%A0-con-sauro-cesaretti-e-stefano-ottaviani/"
