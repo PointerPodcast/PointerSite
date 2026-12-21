@@ -8,119 +8,136 @@
         {{ end }}
     </header>
     {{ end }}
-    <span>
-          
-    </span>
-
-
 
     <div id="container">
 
         {{ $image := "" }}
         {{ if .Params.image }}{{ $image = .Params.image | relURL }}{{ end }}
         {{ if $image }}
-        <img src="{{ $image }}" align="left" class="avatar"/>
-        {{end}}
+        <img src="{{ $image }}" alt="{{ .Title }}" class="avatar"/>
+        {{ end }}
         <div class="table">
-                <h1 class="article-title titleDescription">
+            <h1 class="article-title titleDescription">
                 <a href="{{ .RelPermalink }}">
                     {{- .Title -}}
                 </a>
-                </h1>
-                
-                <div style="padding-bottom: 20px; padding-top: 10px;">
-                    
-                    {{ if .Params.website }}
-                    {{ $image := resources.Get "social_icons/website.svg" }}
-                    <a href="{{ .Params.website }}">
-                        <img href="http://google.com" src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+            </h1>
 
-                    {{ if .Params.twitter }}
-                    {{ $image := resources.Get "social_icons/twitter.svg" }}
-                    <a href="{{ .Params.twitter }}">
-                        <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+            {{ if or .Params.website .Params.twitter .Params.github .Params.linkedin .Params.medium .Params.instagram .Params.youtube }}
+            <div style="padding-bottom: 20px; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center;">
 
-                    {{ if .Params.github }}
-                    {{ $image := resources.Get "social_icons/github.svg" }}
-                    <a href="{{ .Params.github }}">
-                        <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+                {{ if .Params.website }}
+                {{ $image := resources.Get "social_icons/website.svg" }}
+                <a href="{{ .Params.website }}">
+                    <img src="{{ $image.Permalink }}" alt="Website" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
 
-                    {{ if .Params.linkedin }}
-                    {{ $image := resources.Get "social_icons/linkedin.svg" }}
-                    <a href="{{ .Params.linkedin }}">
-                        <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+                {{ if .Params.twitter }}
+                {{ $image := resources.Get "social_icons/twitter.svg" }}
+                <a href="{{ .Params.twitter }}">
+                    <img src="{{ $image.Permalink }}" alt="Twitter" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
 
-                    {{ if .Params.medium }}
-                    {{ $image := resources.Get "social_icons/medium.svg" }}
-                    <a href="{{ .Params.medium }}">
-                        <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+                {{ if .Params.github }}
+                {{ $image := resources.Get "social_icons/github.svg" }}
+                <a href="{{ .Params.github }}">
+                    <img src="{{ $image.Permalink }}" alt="GitHub" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
 
-                    {{ if .Params.instagram }}
-                    {{ $image := resources.Get "social_icons/instagram.svg" }}
-                    <a href="{{ .Params.instagram }}">
-                        <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
+                {{ if .Params.linkedin }}
+                {{ $image := resources.Get "social_icons/linkedin.svg" }}
+                <a href="{{ .Params.linkedin }}">
+                    <img src="{{ $image.Permalink }}" alt="LinkedIn" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
 
-                    {{ if .Params.youtube }}
-                    {{ $image := resources.Get "social_icons/youtube.svg" }}
-                    <a href="{{ .Params.youtube }}">
-                    <img src="{{ $image.Permalink }}" style="width: 30px; height: 30px; margin-right:4px;">
-                    </a>
-                    {{ end }}
-                </div>
-                
-                <a class="titleDescription">{{ .Params.Bio }}</a>
+                {{ if .Params.medium }}
+                {{ $image := resources.Get "social_icons/medium.svg" }}
+                <a href="{{ .Params.medium }}">
+                    <img src="{{ $image.Permalink }}" alt="Medium" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
+
+                {{ if .Params.instagram }}
+                {{ $image := resources.Get "social_icons/instagram.svg" }}
+                <a href="{{ .Params.instagram }}">
+                    <img src="{{ $image.Permalink }}" alt="Instagram" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
+
+                {{ if .Params.youtube }}
+                {{ $image := resources.Get "social_icons/youtube.svg" }}
+                <a href="{{ .Params.youtube }}">
+                    <img src="{{ $image.Permalink }}" alt="YouTube" style="width: 30px; height: 30px; margin-right:4px;">
+                </a>
+                {{ end }}
+            </div>
+            {{ end }}
+
+            {{ with .Params.bio }}
+            <p class="titleDescription">{{ . }}</p>
+            {{ end }}
         </div>
     </div>
     <style>
-        .table {
-            display: table;
-            padding-left: 10px;
+        .article-details #container {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            flex-wrap: wrap;
         }
 
-        .avatar {
+        .article-details .table {
+            flex: 1 1 200px;
+            min-width: 0;
+        }
+
+        .article-details,
+        .article-details h3,
+        .article-details li {
+            color: #eceff1;
+        }
+
+        .article-details p.titleDescription {
+            color: #b0bec5;
+        }
+
+        .article-details img.avatar {
             border-radius: 50%;
-        }
-
-        
-        img {
-            display: inline;
             width: 150px;
             height: 150px;
+            object-fit: cover;
+            flex-shrink: 0;
         }
-      
-        
     </style>
-    
-    <div >
-        <h3>{{ .Title }} è stato ospite nei seguenti episodi:</h3>
+
+    {{ with .Params.episodes }}
+    <div>
+        <h3>{{ $.Title }} è stato ospite nei seguenti episodi:</h3>
         <ul>
-        {{ if .Params.episodes }}
-            {{ range $key, $value := $.Params.episodes }}
-                <li> <a href="{{ $value }}">{{ $key }}</a></li>
+            {{ range $key, $value := . }}
+                {{ $title := $key }}
+                {{ with findRESubmatch `(?i)pointer(\d+)` $value 1 }}
+                    {{ $epStr := index (index . 0) 1 | strings.TrimLeft "0" }}
+                    {{ $epNum := 0 }}
+                    {{ if $epStr }}{{ $epNum = int $epStr }}{{ end }}
+                    {{ with where $.Site.RegularPages "Params.episode" $epNum }}
+                        {{ $title = (index . 0).Title }}
+                    {{ end }}
+                {{ end }}
+                {{ $title = replace $title "pointer[" "Pointer[" }}
+                <li> <a href="{{ $value }}">{{ $title }}</a></li>
             {{ end }}
-        {{ end }}
-    </ul>
+        </ul>
     </div>
+    {{ end }}
 
     {{ with .Params.description }}
     <h3 class="article-subtitle">
         {{ . }}
     </h3>
     {{ end }}
-
-    
-
-
 </div>
