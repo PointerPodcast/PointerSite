@@ -9,8 +9,8 @@ github: https://github.com/andreamad8
 instagram: 
 website: https://andreamad8.github.io/
 layout: "guestPage"
-image: andrea_madotto.jpg
-bio: "PhD in Electronics and Computer Engineering (ECE) working on Natural Language Processing and Dialogue Systems"
+image: guest_images/andrea_madotto.jpg
+bio: "Member of Technical Staff at Thinking Machines Lab."
 episodes:
     "Pointer[76]: Made in Italy ad Hong Kong - con Andrea Madotto": "https://pointerpodcast.it/p/pointer76-made-in-italy-ad-hong-kong-con-andrea-madotto/"
 ---

@@ -9,8 +9,9 @@ github: https://github.com/vincenzopalazzo
 instagram:
 website:
 layout: "guestPage"
-image: vincenzo_palazzo.jpg
-bio: "Side Projects developer, in the free time Master Student in Computer Science."
+image: guest_images/vincenzo_palazzo.jpg
+bio: "Lead Software Engineer"
 episodes:
   "Pointer[69]: Cosa hanno in comune la Blockchain, Marte e l'Arizona? Vincenzo Palazzo!": "/p/pointer69-cosa-hanno-in-comune-la-blockchain-marte-e-larizona-vincenzo-palazzo/"
+  "Pointer[161]: Open source e big tech: sostegno o controllo? - con Luca Palmieri, Vincenzo Palazzo e Lorenzo Sciandra": "https://pointerpodcast.it/p/pointer161-open-source-e-big-tech-sostegno-o-controllo-con-luca-palmieri-vincenzo-palazzo-e-lorenzo-sciandra/"
 ---

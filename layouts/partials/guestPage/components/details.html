@@ -16,10 +16,10 @@
 
     <div id="container">
 
-        {{ $path := (print "guest_images/" .Params.image) }}
-        {{ $image := resources.Get $path}}
+        {{ $image := "" }}
+        {{ if .Params.image }}{{ $image = .Params.image | relURL }}{{ end }}
         {{ if $image }}
-        <img src="{{ $image.Permalink }}" align="left" class="avatar"/>
+        <img src="{{ $image }}" align="left" class="avatar"/>
         {{end}}
         <div class="table">
                 <h1 class="article-title titleDescription">

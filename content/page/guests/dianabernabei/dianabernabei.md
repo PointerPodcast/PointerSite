@@ -9,8 +9,8 @@ github: "https://github.com/dianaberna/"
 instagram: "https://www.instagram.com/_dianacodes/"
 website: https://www.dianabernabei.com/
 layout: "guestPage"
-image: diana_bernabei.jpg
-bio: "Front-end Developer Freelance & WTM Ambassador"
+image: guest_images/diana_bernabei.jpg
+bio: "Co-Founder & CEO @ ariaLab"
 episodes: 
     "pointer[41]: WTM, Community ed UI con Diana Bernabei": "/p/pointer41-wtm-community-ed-ui-con-diana-bernabei/"
 ---

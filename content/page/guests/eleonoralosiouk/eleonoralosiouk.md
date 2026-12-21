@@ -1,0 +1,16 @@
+---
+title: Eleonora Losiouk
+type: guests
+slug: guests/eleonoralosiouk
+linkedin: 
+medium: 
+twitter: 
+github: 
+instagram: 
+website: https://elosiouk.github.io/
+layout: "guestPage"
+image: guest_images/eleonora_losiouk.jpg
+bio: "Associate professor, University of Padova"
+episodes:
+    "Pointer[196]: Fare ricerca in Cybersecurity - con Eleonora Losiouk": "https://pointerpodcast.it/p/pointer196-fare-ricerca-in-cybersecurity-con-eleonora-losiouk/"
+---

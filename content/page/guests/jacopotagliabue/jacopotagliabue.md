@@ -9,8 +9,8 @@ github: https://github.com/jacopotagliabue
 instagram: 
 website: http://www.jacopotagliabue.it/
 layout: "guestPage"
-image: jacopo_tagliabue.jpg
-bio: "Director of A.I. at Coveo"
+image: guest_images/jacopo_tagliabue.jpg
+bio: "Founder of Bauplan"
 episodes:
     "Pointer[68]: Startup in USA e MLOps con Jacopo Tagliabue": "/p/pointer68-startup-in-usa-e-mlops-con-jacopo-tagliabue/"
 ---

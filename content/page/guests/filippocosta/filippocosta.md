@@ -9,8 +9,8 @@ github: https://github.com/neysofu
 instagram: 
 website: https://neysofu.me/
 layout: "guestPage"
-image: filippo_costa.jpg
-bio: "Rust hacker @teamspacemesh, @unipisa/ I dabble with fintech, FIX, web, and compilers / Preachy vegan voluntaryist "
+image: guest_images/filippo_costa.jpg
+bio: "Software Engineer at Infinite Worlds"
 episodes:
     "Pointer[67]: 🦀 Granchi informatici con Filippo Costa": "/p/pointer67-granchi-informatici-con-filippo-costa/"
 ---

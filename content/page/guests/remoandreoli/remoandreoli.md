@@ -5,8 +5,8 @@ type: guests
 slug: guests/remoandreoli
 linkedin: https://www.linkedin.com/in/remoandreoli/
 layout: "guestPage"
-image: remo_andreoli.jpg
-bio: "Research Fellow @ Scuola Superiore Sant'Anna. Community Manager @ SuperheroesValley"
+image: guest_images/remo_andreoli.jpg
+bio: "Software Engineer @ AWS"
 episodes: 
     "Pointer[53]: Ricerca & MongoDB con Remo Andreoli": "/p/pointer53-ricerca-mongodb-con-remo-andreoli/"
 ---

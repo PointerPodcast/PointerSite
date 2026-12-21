@@ -9,8 +9,8 @@ github: https://github.com/w4nderlust
 instagram:
 website: https://w4nderlu.st/
 layout: "guestPage"
-image: piero_molino.jpg
-bio: "Co-Founder at Stealth Startup, previously Staff Research Scientist at Stanford University, co-founder and Senior Research Scientist at Uber AI. Author of Ludwig.ai"
+image: guest_images/piero_molino.jpg
+bio: "Co-founder @ Predibase, Studio Atelico"
 episodes:
   "Pointer[87]: Piacere, Ludwig - con Piero Molino": "/p/pointer87-piacere-ludwig-con-piero-molino/"
 ---
