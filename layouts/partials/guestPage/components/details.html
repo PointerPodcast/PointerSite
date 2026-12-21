@@ -16,8 +16,8 @@
 
     <div id="container">
 
-        {{ $path := (print "guest_images/" .Params.image) }}
-        {{ $image := resources.Get $path}}
+        {{ $image := "" }}
+        {{ if .Params.image }}{{ $image = resources.Get (print "guest_images/" .Params.image) }}{{ end }}
         {{ if $image }}
         <img src="{{ $image.Permalink }}" align="left" class="avatar"/>
         {{end}}

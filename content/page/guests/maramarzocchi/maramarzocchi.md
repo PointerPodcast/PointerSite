@@ -1,0 +1,16 @@
+---
+title: Mara Marzocchi
+type: guests
+slug: guests/maramarzocchi
+linkedin: 
+medium: 
+twitter: 
+github: 
+instagram: 
+website: 
+layout: "guestPage"
+image: mara_marzocchi.jpg
+bio: ""
+episodes:
+    "Pointer[109]: Hello, Codemotion - con Mara Marzocchi": "https://pointerpodcast.it/p/pointer109-hello-codemotion-con-mara-marzocchi/"
+---

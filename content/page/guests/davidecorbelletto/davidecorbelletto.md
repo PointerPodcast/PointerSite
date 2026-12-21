@@ -1,0 +1,16 @@
+---
+title: Davide Corbelletto
+type: guests
+slug: guests/davidecorbelletto
+linkedin: 
+medium: 
+twitter: 
+github: 
+instagram: 
+website: 
+layout: "guestPage"
+image: davide_corbelletto.jpg
+bio: ""
+episodes:
+    "Pointer[160]: Sfidare la natura - con Davide Corbelletto": "https://pointerpodcast.it/p/pointer160-sfidare-la-natura-con-davide-corbelletto/"
+---
