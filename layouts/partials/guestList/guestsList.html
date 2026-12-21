@@ -1,19 +1,69 @@
-<div style="background-color: lightblue;">
+<div class="guest-card">
+    <style>
+        .main-article {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 24px;
+            padding: 24px;
+        }
+
+        .guest-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .guest-card a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .guest-card figure {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .guest-card-avatar {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .guest-card-placeholder {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            background: #ddd;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .guest-card figcaption {
+            text-align: center;
+        }
+    </style>
     {{ $image := "" }}
     {{ if .img }}{{ $image = resources.Get (print "guest_images/" .img) }}{{ end }}
-    {{ if $image}}
     <a href="/guests/{{ .url }}">
-    <figure  style="float: left">
-        <img src="{{ $image.Permalink }}" style="border-radius: 50%; width: 150px; height: 150px;">
-        <figcaption style="text-align: center">{{ .Name }}</figcaption>
-    </figure>
+        <figure>
+            {{ if $image }}
+            <img class="guest-card-avatar" src="{{ $image.Permalink }}" alt="{{ .Name }}">
+            {{ else }}
+            <div class="guest-card-placeholder">senza foto</div>
+            {{ end }}
+            <figcaption>{{ .Name }}</figcaption>
+        </figure>
     </a>
-    {{ else }}
-    <a href="/guests/{{ .url }}">
-    <figure  style="float: left">
-        <div style="border-radius: 50%; width: 150px; height: 150px; background: #ddd; color: #666; display: flex; align-items: center; justify-content: center; font-size: 12px;">senza foto</div>
-        <figcaption style="text-align: center">{{ .Name }}</figcaption>
-    </figure>
-    </a>
-    {{ end }}
 </div>
