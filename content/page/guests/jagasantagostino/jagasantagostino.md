@@ -9,7 +9,7 @@ github: https://github.com/kandros
 instagram: https://www.instagram.com/jagasantagostino/
 website: https://jagasantagostino.com/
 layout: "guestPage"
-image: jaga_santagostino.jpg
+image: guest_images/jaga_santagostino.jpg
 bio: "Freelance software developer"
 episodes: 
     "pointer[48]: Lavoro.dev con Jaga Santagostino": "/p/pointer48-lavoro.dev-con-jaga-santagostino/"

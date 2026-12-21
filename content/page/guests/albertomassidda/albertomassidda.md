@@ -9,7 +9,7 @@ github: https://github.com/aijanai
 instagram: 
 website: 
 layout: "guestPage"
-image: alberto_massidda.jpg
+image: guest_images/alberto_massidda.jpg
 bio: "SRE at Nvidia"
 episodes:
     "Pointer[103]: Un linuxettaro - con Alberto Massidda": "https://pointerpodcast.it/p/pointer103-un-linuxettaro-con-alberto-massidda/"

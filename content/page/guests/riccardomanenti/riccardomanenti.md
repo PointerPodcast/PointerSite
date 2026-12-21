@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: riccardo_manenti.jpg
+image: guest_images/riccardo_manenti.jpg
 bio: "Lead Quantum Engineer at Rigetti Computing"
 episodes:
     "Pointer[115]: Questo è un Quantum Computer - con Riccardo Manenti": "https://pointerpodcast.it/p/pointer115-questo-%C3%A8-un-quantum-computer-con-riccardo-manenti/"

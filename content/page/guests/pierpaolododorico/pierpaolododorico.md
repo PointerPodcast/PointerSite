@@ -9,7 +9,7 @@ github: https://github.com/pierpaolododorico
 instagram: 
 website: 
 layout: "guestPage"
-image: pierpaolo_dodorico.jpg
+image: guest_images/pierpaolo_dodorico.jpg
 bio: "Co-founder DataPizza"
 episodes:
     "Pointer[75]: Prendo una DataPizza": "https://pointerpodcast.it/p/pointer75-prendo-una-datapizza/"

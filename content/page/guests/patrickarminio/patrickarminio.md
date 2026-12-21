@@ -9,7 +9,7 @@ github: https://github.com/patrick91
 instagram: 
 website: https://patrick.wtf/
 layout: "guestPage"
-image: patrick_arminio.jpg
+image: guest_images/patrick_arminio.jpg
 bio: "Creator of Strawberry GraphQL"
 episodes:
     "Pointer[141]: Strawberry 🍓, GraphQL e PyCon 🐍 - con Patrick Arminio": "https://pointerpodcast.it/p/pointer141-strawberry-graphql-e-pycon-con-patrick-arminio/"

@@ -9,7 +9,7 @@ github: https://github.com/kelset
 instagram: 
 website: https://kelset.dev
 layout: "guestPage"
-image: lorenzo_sciandra.jpg
+image: guest_images/lorenzo_sciandra.jpg
 bio: "Staff engineer at Shopify"
 episodes:
     "Pointer[122]: React Native in Microsoft - Con Lorenzo Sciandra": "https://pointerpodcast.it/p/pointer122-react-native-in-microsoft-con-lorenzo-sciandra/"

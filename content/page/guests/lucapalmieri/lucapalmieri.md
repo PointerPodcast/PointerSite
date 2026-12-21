@@ -9,7 +9,7 @@ github: https://github.com/LukeMathWalker
 instagram: 
 website: https://lpalmieri.com
 layout: "guestPage"
-image: luca_palmieri.jpg
+image: guest_images/luca_palmieri.jpg
 bio: "Author of Zero To Production In Rust"
 episodes:
     "Pointer[118]: Da zero a Rust 🦀 - con Luca Palmieri": "https://pointerpodcast.it/p/pointer118-da-zero-a-rust-con-luca-palmieri/"

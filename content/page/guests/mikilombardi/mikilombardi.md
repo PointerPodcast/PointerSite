@@ -9,7 +9,7 @@ github: https://github.com/TheJoin95
 instagram: 
 website: https://www.mikilombardi.com/
 layout: "guestPage"
-image: miki_lombardi.jpg
+image: guest_images/miki_lombardi.jpg
 bio: "Software engineer at Adobe, Co-founder of Schrödinger Hat"
 episodes:
     "Pointer[74]: I gattini di Schrödinger Hat": "https://pointerpodcast.it/p/pointer74-i-gattini-di-schr%C3%B6dinger-hat/"

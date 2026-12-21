@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: luca_baggi.jpg
+image: guest_images/luca_baggi.jpg
 bio: "Machine learning engineer at Agile Lab"
 episodes:
     "Pointer[221]: Hai qualche minuto per parlare di rice? - con Dario Salvati e Luca Baggi": "https://pointerpodcast.it/p/pointer221-hai-qualche-minuto-per-parlare-di-rice-con-dario-salvati-e-luca-baggi/"

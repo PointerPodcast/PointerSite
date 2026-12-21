@@ -9,7 +9,7 @@ github:
 instagram: 
 website: 
 layout: "guestPage"
-image: andrea_ferrero.jpg
+image: guest_images/andrea_ferrero.jpg
 bio: "CEO at Young Platform"
 episodes:
     "Pointer[104]: Young Platform - con Andrea Ferrero": "https://pointerpodcast.it/p/pointer104-young-platform-con-andrea-ferrero/"

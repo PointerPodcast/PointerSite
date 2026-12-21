@@ -9,7 +9,7 @@ github: https://github.com/empijei
 instagram: 
 website: https://empijei.science/
 layout: "guestPage"
-image: roberto_clapis.jpg
+image: guest_images/roberto_clapis.jpg
 bio: "Site Reliability Engineer"
 episodes:
     "Pointer[110]: GOto Google - con Roberto Clapis": "https://pointerpodcast.it/p/pointer110-goto-google-con-roberto-clapis/"

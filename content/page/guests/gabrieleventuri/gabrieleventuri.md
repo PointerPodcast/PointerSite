@@ -9,7 +9,7 @@ github: https://github.com/gventuri
 instagram: 
 website: 
 layout: "guestPage"
-image: gabriele_venturi.jpg
+image: guest_images/gabriele_venturi.jpg
 bio: "Founder @ PandasAI"
 episodes:
     "Pointer[156]: Pandas AI - con Gabriele Venturi": "https://pointerpodcast.it/p/pointer156-pandas-ai-con-gabriele-venturi/"
