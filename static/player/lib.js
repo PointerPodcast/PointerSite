@@ -80,7 +80,27 @@
     return found;
   }
 
-  const lib = { RATES, format, parseDuration, readStore, fold, buildIndex, findMatches, lineAt };
+  /* The page a link leads to, if it can be shown without leaving this document; null otherwise. */
+  function pageURL(href, base) {
+    if (!href || href.startsWith('#')) return null;
+    let url, here;
+    try { here = new URL(base); url = new URL(href, here); } catch (e) { return null; }
+    if (!/^https?:$/.test(url.protocol) || url.origin !== here.origin) return null;
+    const extension = url.pathname.match(/\.([a-z0-9]{1,5})$/i);
+    if (extension && extension[1].toLowerCase() !== 'html') return null; // feeds, images, files
+    if (url.hash && url.pathname === here.pathname && url.search === here.search) return null;
+    return url;
+  }
+
+  /* The same for a click: modified clicks, new tabs and downloads stay with the browser. */
+  function clickURL(click, link, base) {
+    if (click.defaultPrevented || click.button !== 0 ||
+      click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return null;
+    if (link.download || (link.target && link.target !== '_self')) return null;
+    return pageURL(link.href, base);
+  }
+
+  const lib = { RATES, format, parseDuration, readStore, fold, buildIndex, findMatches, lineAt, pageURL, clickURL };
   if (typeof module === 'object' && module.exports) module.exports = lib;
   else window.PPLib = lib;
 })();

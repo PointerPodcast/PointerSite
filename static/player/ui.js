@@ -1,13 +1,20 @@
-/* Binds the engine to the page: the episode card and its transcript, the full-screen player, the keyboard. */
+/* Binds the engine to the page: the episode card and its transcript, the mini bar and its panel,
+   the full-screen player, the keyboard. */
 (function () {
   'use strict';
   const root = document.documentElement;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
 
+  const mini = $('.pp-mini');
+  const panel = $('.pp-panel');
   const overlay = $('.pp-overlay');
+  const sheet = window.matchMedia('(max-width: 812px)'); // the panel is a bottom sheet
 
   let views = [];          // live transcript views
+  let panelView = null;
+  let cardVisible = false; // is the current episode's own player on screen?
+  let observer = null;
   let overlayEp = null;
   let overlayReturn = null;
   const dragging = new WeakSet();
@@ -17,7 +24,14 @@
     duration: el.dataset.duration, transcript: el.dataset.transcript || null
   });
 
-  const scopeEp = scope => scope.dataset.ppScope === 'overlay' ? overlayEp : epFrom(scope);
+  function scopeEp(scope) {
+    switch (scope.dataset.ppScope) {
+      case 'mini':
+      case 'panel': return PP.state.current;
+      case 'overlay': return overlayEp;
+      default: return epFrom(scope);
+    }
+  }
 
   const pageCard = () => $('.main .pp-card[data-pp-scope="card"]');
 
@@ -68,22 +82,63 @@
     $$('[data-pp="title"]', scope).forEach(a => { a.textContent = ep.title; a.setAttribute('href', ep.url); });
   }
 
+  /* The mini bar stands in for the current episode's player when that is out of sight. */
+  function renderMini() {
+    const ep = PP.state.current;
+    if (ep) {
+      renderMeta(mini, ep);
+      $('[data-pp="txbtn"]', mini).hidden = !ep.transcript;
+    }
+    const show = !!ep && overlay.hidden && (!panel.hidden || !cardVisible);
+    if (mini.hidden !== show) return;
+    mini.hidden = !show;
+    root.classList.toggle('pp-mini-on', show);
+    if (show) place();
+  }
+
   function render() {
+    renderMini();
     $$('[data-pp-scope]').forEach(scope => { if (!scope.hidden && !scope.closest('[hidden]')) renderScope(scope); });
     views = views.filter(v => v.el.isConnected);
     views.forEach(v => { if (!v.el.closest('[hidden]')) v.update(); });
   }
 
+  /* Watch the current episode's own card, to know when the mini bar is needed. */
+  function watchCard() {
+    if (observer) observer.disconnect();
+    observer = null;
+    const card = pageCard();
+    const target = card && PP.isCurrent(epFrom(card)) ? $('.pp-buttons', card) : null;
+    if (!target) { cardVisible = false; return; }
+    const box = target.getBoundingClientRect();
+    cardVisible = box.bottom > 0 && box.top < window.innerHeight;
+    observer = new IntersectionObserver(entries => {
+      const visible = entries[entries.length - 1].isIntersecting;
+      if (visible !== cardVisible) { cardVisible = visible; render(); }
+    }, { threshold: 0.2 });
+    observer.observe(target);
+  }
+
+  /* The bar starts where the left sidebar ends, so it never covers it. */
+  function place() {
+    const sidebar = $('.left-sidebar');
+    const left = !sheet.matches && sidebar && sidebar.offsetWidth ? Math.round(sidebar.getBoundingClientRect().right) : 0;
+    root.style.setProperty('--pp-left', left + 'px');
+    if (!mini.hidden) root.style.setProperty('--pp-mini-h', mini.offsetHeight + 'px');
+  }
+
   /* ---------- Back button ---------- */
 
-  /* While an overlay is open it owns one history entry, so that Back closes it and stays on the page. */
+  /* While the full-screen player or the bottom sheet is open it owns one history entry,
+     so that Back closes it and stays on the page. */
   let layerPushed = false;
   let releasing = null;
 
-  const layerOpen = () => !overlay.hidden;
+  const layerOpen = () => !overlay.hidden || (sheet.matches && !panel.hidden);
 
   function pushLayer() {
     if (layerPushed) return;
+    history.scrollRestoration = 'manual'; // Back must not move the page under the layer
     history.pushState(Object.assign({}, history.state, { ppLayer: true }), '');
     layerPushed = true;
   }
@@ -109,7 +164,8 @@
       releasing = null;
     } else if (layerPushed) {
       layerPushed = false;
-      closeOverlay();
+      if (overlay.hidden) closePanel();
+      else closeOverlay();
     } else if (history.state && history.state.ppLayer) {
       history.back(); // "Forward" onto an overlay that is closed
     }
@@ -125,7 +181,8 @@
 
   /* On short screens the open transcript runs past the bottom edge: scroll just enough, keeping the controls on screen. */
   function reveal(host, card) {
-    const by = Math.min(host.getBoundingClientRect().bottom - window.innerHeight + 8,
+    const floor = window.innerHeight - (mini.hidden ? 0 : mini.offsetHeight) - 8;
+    const by = Math.min(host.getBoundingClientRect().bottom - floor,
       $('.pp-seekrow', card).getBoundingClientRect().top - 8);
     const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (by > 0) window.scrollBy({ top: by, behavior: smooth ? 'smooth' : 'auto' });
@@ -148,6 +205,33 @@
     if (open) reveal(host, card);
   }
 
+  /* ---------- transcript panel above the mini bar ---------- */
+
+  function openPanel() {
+    const ep = PP.state.current;
+    if (!ep || !ep.transcript) return;
+    panel.hidden = false;
+    if (sheet.matches) pushLayer();
+    $('[data-pp="txbtn"]', mini).setAttribute('aria-expanded', 'true');
+    render();
+    place();
+    panelView = createView($('.pp-panel__body', panel), ep);
+    render();
+  }
+
+  function closePanel() {
+    if (panel.hidden) return;
+    const hadFocus = panel.contains(document.activeElement);
+    panel.hidden = true;
+    destroyView(panelView);
+    panelView = null;
+    const button = $('[data-pp="txbtn"]', mini);
+    button.setAttribute('aria-expanded', 'false');
+    releaseSoon();
+    render();
+    if (hadFocus && !mini.hidden) button.focus({ preventScroll: true });
+  }
+
   /* ---------- full screen player ---------- */
 
   const overlayViews = () => views.filter(v => overlay.contains(v.el));
@@ -162,6 +246,7 @@
 
   function openOverlay(ep) {
     if (!ep) return;
+    closePanel();
     overlayEp = ep;
     overlayReturn = document.activeElement;
     overlayViews().forEach(destroyView);
@@ -186,6 +271,7 @@
     $('.main-container').inert = false;
     if (overlayReturn && overlayReturn.isConnected) overlayReturn.focus({ preventScroll: true });
     releaseSoon();
+    watchCard();
     render();
   }
 
@@ -203,16 +289,20 @@
     if (!button) return;
     const scope = button.closest('[data-pp-scope]');
     const ep = scope ? scopeEp(scope) : null;
-    if (e.detail && button.closest('.pp-buttons')) button.blur(); // keeps Space = play/pause
+    if (e.detail && button.closest('.pp-buttons, .pp-mini__buttons')) button.blur(); // keeps Space = play/pause
     switch (button.dataset.ppAction) {
       case 'toggle': PP.toggle(ep); break;
       case 'back': PP.skip(ep, -15); break;
       case 'fwd': PP.skip(ep, 30); break;
+      case 'stop': closePanel(); PP.stop(); break;
       case 'drawer': toggleDrawer(button, scope); break;
       case 'overlay': openOverlay(ep); break;
       case 'overlay-close': closeOverlay(); break;
       case 'tab-player': setTab('player'); break;
       case 'tab-tx': setTab('tx'); break;
+      case 'mini-tx': if (panel.hidden) openPanel(); else closePanel(); break;
+      case 'panel-close': closePanel(); break;
+      case 'open-player': openOverlay(PP.state.current); break;
     }
   });
 
@@ -237,7 +327,11 @@
 
   document.addEventListener('keydown', e => {
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
-    if (e.key === 'Escape') { closeOverlay(); return; }
+    if (e.key === 'Escape') {
+      if (overlay.hidden) closePanel();
+      else closeOverlay();
+      return;
+    }
     if (![' ', 'ArrowLeft', 'ArrowRight'].includes(e.key)) return;
     /* Outside the full-screen player these keys scroll the page until something has been played. */
     if (overlay.hidden && !PP.state.started) return;
@@ -257,12 +351,35 @@
 
   PP.on(type => {
     if (type === 'load' || type === 'stop') {
+      if (panelView && (!PP.state.current || panelView.ep.url !== PP.state.current.url)) closePanel();
       views.forEach(v => { v.line = null; if (v.lines) v.lines.forEach(n => n.classList.remove('is-now')); });
+      watchCard();
     }
     render();
   });
 
-  const card = pageCard();
-  if (card) PP.refresh(epFrom(card));
-  render();
+  /* The page content was just replaced by the in-site navigation. */
+  function showPage() {
+    views = views.filter(v => v.el.isConnected);
+    const card = pageCard();
+    if (card) PP.refresh(epFrom(card));
+    watchCard();
+    place();
+    render();
+  }
+
+  window.addEventListener('resize', place);
+  if ('ResizeObserver' in window) new ResizeObserver(place).observe(mini);
+
+  window.PPUI = {
+    /* Before leaving a page: close what is in the way. Resolves when the history entry is gone. */
+    closeLayers() {
+      closeOverlay();
+      if (sheet.matches) closePanel();
+      return releaseLayer();
+    },
+    showPage
+  };
+
+  showPage();
 })();

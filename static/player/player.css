@@ -1,8 +1,10 @@
 /* Podcast player. Colours come from the theme variables. */
-:root { --pp-accent: #eb277a; --pp-accent-soft: rgba(235, 39, 122, .13); --pp-line: rgba(128, 128, 128, .28); }
+:root { --pp-accent: #eb277a; --pp-accent-soft: rgba(235, 39, 122, .13); --pp-line: rgba(128, 128, 128, .28); --pp-left: 0px; --pp-mini-h: 0px; }
 
 #pp-dock [hidden], .pp-details [hidden] { display: none !important; }
+html.pp-mini-on body { padding-bottom: var(--pp-mini-h); }
 html.pp-noscroll { overflow: hidden; }
+html.pp-loading main.main { opacity: .55; }
 .pp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- buttons, seek bar ---------- */
@@ -90,6 +92,38 @@ html.pp-noscroll { overflow: hidden; }
 .pp-tx mark.is-on { background: var(--pp-accent); color: #fff; }
 .pp-tx__back { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); background: var(--pp-accent); border-color: var(--pp-accent); color: #fff; font-weight: 700; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
 
+/* ---------- mini bar ---------- */
+.pp-mini {
+  position: fixed; z-index: 900; left: var(--pp-left); right: 0; bottom: 0;
+  display: grid; grid-template-columns: 52px minmax(0, 1fr) auto auto auto; grid-template-areas: "art info buttons actions close" "seek seek seek seek seek";
+  align-items: center; column-gap: 14px; row-gap: 4px; padding: 10px 16px 8px;
+  border-top: 3px solid var(--pp-accent); background: var(--card-background); box-shadow: 0 -8px 24px rgba(0, 0, 0, .14);
+}
+.pp-mini .pp-mini__art { grid-area: art; display: block; width: 52px; height: 52px; border-radius: 6px; object-fit: cover; }
+.pp-mini__info { grid-area: info; min-width: 0; }
+.pp-mini__title { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 1.5rem; font-weight: 700; color: var(--card-text-color-main); }
+.pp-mini__sub { font-size: 1.2rem; color: var(--card-text-color-secondary); }
+.pp-mini__buttons { grid-area: buttons; display: flex; align-items: center; gap: 8px; }
+.pp-mini .pp-play { width: 46px; height: 46px; min-height: 46px; }
+.pp-mini__actions { grid-area: actions; display: flex; gap: 8px; }
+.pp-mini__close { grid-area: close; }
+.pp-mini__seek { grid-area: seek; }
+.pp-mini .pp-skip { width: 40px; height: 44px; min-height: 44px; }
+.pp-mini .pp-skip__icon { width: 34px; height: 34px; }
+
+/* ---------- transcript panel rising from the mini bar ---------- */
+.pp-panel {
+  position: fixed; z-index: 899; right: 12px; bottom: calc(var(--pp-mini-h) + 8px);
+  display: flex; flex-direction: column; width: min(580px, calc(100% - var(--pp-left) - 24px)); height: min(520px, calc(100vh - var(--pp-mini-h) - 48px));
+  padding: 12px 14px 14px; border: 1px solid var(--pp-line); border-radius: 14px; background: var(--card-background); box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+  animation: pp-rise .22s ease-out;
+}
+@keyframes pp-rise { from { transform: translateY(24px); opacity: 0; } }
+.pp-panel__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 1.6rem; color: var(--card-text-color-main); }
+.pp-panel__body { display: flex; flex: 1; flex-direction: column; min-height: 0; }
+.pp-panel .pp-tx { flex: 1; }
+.pp-panel .pp-tx__scroll { flex: 1; min-height: 0; }
+
 /* ---------- full screen player ---------- */
 .pp-overlay { position: fixed; z-index: 1000; inset: 0; display: flex; flex-direction: column; background: var(--body-background); color: var(--card-text-color-main); }
 .pp-overlay__head { display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding: 12px 20px; }
@@ -112,11 +146,24 @@ html.pp-noscroll { overflow: hidden; }
 .pp-overlay.has-no-tx .pp-overlay__body { grid-template-columns: minmax(0, 560px); justify-content: center; }
 
 /* ---------- narrower windows ---------- */
+@media (max-width: 1150px) {
+  .pp-mini { grid-template-columns: 44px minmax(0, 1fr) auto auto; grid-template-areas: "art info info close" "seek seek seek seek" "buttons buttons actions actions"; column-gap: 8px; padding: 8px 12px; }
+  .pp-mini .pp-mini__art { width: 44px; height: 44px; }
+  .pp-mini__actions { justify-content: flex-end; }
+}
+
 @media (max-width: 812px) {
   .pp-card__head { gap: 14px; }
   .pp-card:not(.pp-card--list) .pp-card__art { flex-basis: 84px; max-width: 84px; }
   .pp-buttons { column-gap: 8px; }
   .pp-badges img { height: 32px; max-width: 120px; }
+  .pp-mini .pp-btn { padding: 0 9px; font-size: 1.2rem; }
+  .pp-mini .pp-play, .pp-mini .pp-skip { padding: 0; }
+  .pp-mini__buttons, .pp-mini__actions { gap: 5px; }
+  .pp-mini .pp-icon { padding: 0; }
+  /* bottom sheet: full width, sitting on the mini bar */
+  .pp-panel { left: 0; right: 0; bottom: var(--pp-mini-h); width: auto; height: 72vh; height: min(72dvh, calc(100dvh - var(--pp-mini-h) - 12px)); padding: 10px 14px 12px; border-width: 1px 0 0; border-radius: 18px 18px 0 0; box-shadow: 0 -10px 36px rgba(0, 0, 0, .3); }
+  .pp-panel .pp-icon { width: 44px; min-height: 44px; }
   .pp-overlay__head { padding: 10px 14px; }
   .pp-overlay__tabs { display: inline-flex; }
   .pp-overlay__body { display: flex; flex-direction: column; gap: 10px; padding: 0 14px 14px; }
@@ -135,5 +182,5 @@ html.pp-noscroll { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .is-loading .pp-play { animation: none; }
+  .pp-panel, .is-loading .pp-play { animation: none; }
 }

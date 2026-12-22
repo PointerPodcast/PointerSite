@@ -254,6 +254,23 @@ def c8(site):
     return probs[:20]
 
 
+def c9(site):
+    """Every page carries the mini player and can be swapped by the in-site navigation."""
+    probs = []
+    for rel, html in full_pages(site):
+        missing = [name for name, pattern in (
+            ("mini player", r'class="?pp-mini[\s">]'),
+            ("transcript panel", r'id="?pp-panel[\s">]'),
+            ("router script", r'<script[^>]+src="?[^"\s>]*/player/router\.js'),
+            ("content column", r'<main[^>]+class="?main[\s">]'),
+        ) if not re.search(pattern, html)]
+        if len(re.findall(r'class="[^"]*\bmain-container\b', html)) != 1:
+            missing.append("one .main-container")
+        if missing:
+            probs.append(f"{rel}: missing {', '.join(missing)}")
+    return probs
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -272,6 +289,7 @@ def main():
     results.append(report("C6 episode transcripts", c6(site)))
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
+    results.append(report("C9 mini player and navigation", c9(site)))
     return 0 if all(results) else 1
 
 
