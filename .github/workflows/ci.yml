@@ -19,6 +19,8 @@ jobs:
         with:
           hugo-version: "0.164.0"
           extended: true
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
         run: |
           rm -f records
