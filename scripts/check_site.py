@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Checks on a built Hugo site. Usage: python3 scripts/check_site.py <built-site-dir>"""
+import glob
+import json
 import os
 import re
 import sys
@@ -145,6 +147,43 @@ def c5(site):
     return []
 
 
+def c6(site):
+    """Episode transcripts: all published, well formed, and only loaded on demand."""
+    sources = glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "transcript.json"))
+    if not sources:
+        return ["no content/post/*/transcript.json in the repository"]
+    # Recursive: a title with a slash in it gives a nested episode URL.
+    published = sorted(glob.glob(os.path.join(site, "p", "**", "transcript.json"), recursive=True))
+    probs = []
+    if len(published) != len(sources):
+        probs.append("%d transcripts in content/ but %d published" % (len(sources), len(published)))
+    listings = {}
+    for name in ("index.xml", os.path.join("search", "index.json")):
+        path = os.path.join(site, name)
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as f:
+                listings[name] = f.read()
+    for path in published:
+        rel = os.path.relpath(path, site)
+        try:
+            with open(path, encoding="utf-8") as f:
+                lines = json.load(f)
+            ok = bool(lines) and all(
+                isinstance(t, (int, float)) and isinstance(text, str) and text and "SPEAKER_" not in text
+                for t, text in lines)
+            ok = ok and all(a[0] <= b[0] for a, b in zip(lines, lines[1:]))
+        except (ValueError, TypeError):
+            ok = False
+        if not ok:
+            probs.append("%s: not a [[start, text], ...] list in time order" % rel)
+            continue
+        longest = max((text for _, text in lines), key=len)
+        if len(longest) >= 60:
+            probs += ["%s: text also found in %s" % (rel, name)
+                      for name, listing in listings.items() if longest in listing]
+    return probs[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -160,6 +199,7 @@ def main():
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
+    results.append(report("C6 episode transcripts", c6(site)))
     return 0 if all(results) else 1
 
 
