@@ -1,0 +1,92 @@
+/* Podcast player. Colours come from the theme variables. */
+:root { --pp-accent: #eb277a; --pp-accent-soft: rgba(235, 39, 122, .13); --pp-line: rgba(128, 128, 128, .28); }
+
+#pp-dock [hidden], .pp-details [hidden] { display: none !important; }
+html.pp-noscroll { overflow: hidden; }
+.pp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- buttons, seek bar ---------- */
+.pp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em; flex-shrink: 0;
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--pp-line); border-radius: 999px;
+  background: transparent; color: var(--card-text-color-main);
+  font: inherit; font-size: 1.4rem; line-height: 1; white-space: nowrap; cursor: pointer;
+}
+.pp-btn:hover:not(:disabled) { border-color: var(--pp-accent); }
+.pp-btn:disabled { opacity: .35; cursor: default; }
+.pp-btn:focus-visible { outline: 2px solid var(--pp-accent); outline-offset: 2px; }
+.pp-solid { background: var(--pp-accent); border-color: var(--pp-accent); color: #fff; font-weight: 700; }
+.pp-icon { width: 36px; min-height: 36px; padding: 0; }
+
+.pp-play { width: 52px; height: 52px; padding: 0; border: 0; background: var(--pp-accent); }
+.pp-play::before { content: ""; width: 18px; height: 18px; margin-left: 3px; background: #fff; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.is-playing .pp-play::before { margin-left: 0; clip-path: polygon(8% 0, 38% 0, 38% 100%, 8% 100%, 8% 0, 62% 0, 92% 0, 92% 100%, 62% 100%, 62% 0); }
+.is-loading .pp-play { animation: pp-pulse 1s ease-in-out infinite; }
+@keyframes pp-pulse { 50% { opacity: .55; } }
+
+.pp-seekrow { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.pp-time { font-size: 1.3rem; font-variant-numeric: tabular-nums; color: var(--card-text-color-secondary); min-width: 4.2ch; text-align: center; }
+.pp-seek { --p: 0%; flex: 1; min-width: 0; height: 22px; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.pp-seek::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: linear-gradient(to right, var(--pp-accent) var(--p), var(--pp-line) var(--p)); }
+.pp-seek::-webkit-slider-thumb { -webkit-appearance: none; width: 15px; height: 15px; margin-top: -5px; border: 0; border-radius: 50%; background: var(--pp-accent); }
+.pp-seek::-moz-range-track { height: 5px; border-radius: 3px; background: var(--pp-line); }
+.pp-seek::-moz-range-progress { height: 5px; border-radius: 3px; background: var(--pp-accent); }
+.pp-seek::-moz-range-thumb { width: 15px; height: 15px; border: 0; border-radius: 50%; background: var(--pp-accent); }
+
+.pp-controls { margin-top: 14px; }
+/* Skip back / play / skip forward are centred; the speed menu sits at the right end. */
+.pp-buttons { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto minmax(0, 1fr); align-items: center; column-gap: 14px; margin-top: 8px; }
+.pp-buttons [data-pp-action="back"] { grid-column: 2; }
+.pp-buttons .pp-rate { grid-column: 5; justify-self: end; }
+.pp-skip { width: 48px; height: 48px; min-height: 48px; padding: 0; border: 0; border-radius: 50%; }
+@media (hover: hover) { .pp-skip:hover:not(:disabled) { color: var(--pp-accent); } }
+.pp-skip__icon { display: block; width: 40px; height: 40px; overflow: visible; }
+.pp-skip__icon text { font-size: 12.5px; font-weight: 700; font-family: var(--base-font-family, sans-serif); letter-spacing: -.02em; }
+.pp-rate select { min-height: 40px; padding: 0 8px; border: 1px solid var(--pp-line); border-radius: 999px; background: var(--card-background); color: var(--card-text-color-main); font: inherit; font-size: 1.4rem; cursor: pointer; }
+.pp-error { margin: 8px 0 0; font-size: 1.3rem; color: var(--pp-accent); }
+.pp-other { margin: 12px 0 -4px; font-size: 1.3rem; line-height: 1.5; color: var(--card-text-color-secondary); }
+
+/* ---------- card on episode pages and lists ---------- */
+.pp-card__head { display: flex; gap: 20px; align-items: flex-start; }
+.pp-card__art { flex: 0 0 26%; max-width: 160px; }
+.pp-card__art img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.pp-card__meta { flex: 1; min-width: 0; }
+.pp-card__meta .article-title { margin-top: 0; }
+.pp-card__meta .article-subtitle { margin-top: 10px; font-size: 1.6rem; }
+.pp-card__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.pp-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.pp-badges img { display: block; height: 40px; width: auto; max-width: 160px; }
+.pp-card__desc { margin: 18px 0 0; font-size: 1.6rem; }
+
+/* list pages: the card without a player */
+.pp-card--list .pp-card__art { flex-basis: 30%; max-width: none; }
+
+/* ---------- full screen player ---------- */
+.pp-overlay { position: fixed; z-index: 1000; inset: 0; display: flex; flex-direction: column; background: var(--body-background); color: var(--card-text-color-main); }
+.pp-overlay__head { display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding: 12px 20px; }
+.pp-overlay__body { display: grid; flex: 1; grid-template-columns: minmax(0, 560px); justify-content: center; grid-template-rows: minmax(0, 1fr); gap: 32px; width: 100%; max-width: 1240px; min-height: 0; margin: 0 auto; padding: 0 28px 28px; }
+.pp-overlay__player { display: flex; flex-direction: column; align-items: center; justify-content: safe center; min-width: 0; min-height: 0; overflow-y: auto; text-align: center; }
+.pp-overlay .pp-overlay__art { display: block; flex-shrink: 0; width: min(100%, 340px, 40vh); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, .22); }
+.pp-overlay__title { margin-top: 18px; font-size: 2.2rem; font-weight: 700; line-height: 1.35; color: var(--card-text-color-main); }
+.pp-overlay .pp-controls { flex-shrink: 0; width: 100%; max-width: 440px; }
+.pp-overlay .pp-buttons { margin-top: 14px; column-gap: 18px; }
+.pp-overlay .pp-play { width: 72px; height: 72px; }
+.pp-overlay .pp-play::before { width: 24px; height: 24px; }
+.pp-overlay .pp-skip { width: 56px; height: 56px; }
+.pp-overlay .pp-skip__icon { width: 48px; height: 48px; }
+
+/* ---------- narrower windows ---------- */
+@media (max-width: 812px) {
+  .pp-card__head { gap: 14px; }
+  .pp-card:not(.pp-card--list) .pp-card__art { flex-basis: 84px; max-width: 84px; }
+  .pp-buttons { column-gap: 8px; }
+  .pp-badges img { height: 32px; max-width: 120px; }
+  .pp-overlay__head { padding: 10px 14px; }
+  .pp-overlay__body { display: flex; flex-direction: column; gap: 10px; padding: 0 14px 14px; }
+  .pp-overlay__player { flex: 1; justify-content: safe center; }
+  .pp-overlay .pp-buttons { column-gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-loading .pp-play { animation: none; }
+}

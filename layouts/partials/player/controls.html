@@ -1,0 +1,21 @@
+<div class="pp-controls">
+  <div class="pp-seekrow">
+    <span class="pp-time" data-pp="cur">0:00</span>
+    <input type="range" class="pp-seek" data-pp="seek" min="0" max="1" step="1" value="0" aria-label="Posizione nell'episodio">
+    <span class="pp-time" data-pp="dur">0:00</span>
+  </div>
+  <div class="pp-buttons">
+    <button type="button" class="pp-btn pp-skip" data-pp-action="back" aria-label="Indietro di 15 secondi" title="Indietro di 15 secondi">{{ partial "player/skip.html" "back" }}</button>
+    <button type="button" class="pp-btn pp-play" data-pp-action="toggle" aria-label="Riproduci"></button>
+    <button type="button" class="pp-btn pp-skip" data-pp-action="fwd" aria-label="Avanti di 30 secondi" title="Avanti di 30 secondi">{{ partial "player/skip.html" "fwd" }}</button>
+    <label class="pp-rate"><span class="pp-sr">Velocità di riproduzione</span>
+      <select data-pp="rate">
+        <option value="1">1×</option>
+        <option value="1.25">1,25×</option>
+        <option value="1.5">1,5×</option>
+        <option value="2">2×</option>
+      </select>
+    </label>
+  </div>
+  <p class="pp-error" data-pp="error" role="alert" hidden>Non riesco a caricare l'audio. Controlla la connessione e riprova.</p>
+</div>

@@ -184,6 +184,53 @@ def c6(site):
     return probs[:20]
 
 
+def full_pages(site):
+    """(relative path, html) of every page built from the layouts.
+
+    Files copied as they are from static/ and redirect stubs (no <body>) are left out.
+    """
+    for path in glob.glob(os.path.join(site, "**", "*.html"), recursive=True):
+        if os.path.isfile(os.path.join(REPO_ROOT, "static", os.path.relpath(path, site))):
+            continue
+        with open(path, encoding="utf-8", errors="replace") as f:
+            html = f.read()
+        if "<body" in html:
+            yield os.path.relpath(path, site), html
+
+
+def episode_count():
+    """Posts that have an mp3."""
+    count = 0
+    for path in glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "index.md")):
+        with open(path, encoding="utf-8") as f:
+            parts = f.read().split("---")
+        if len(parts) > 2 and re.search(r"^podcast:[ \t]*\S", parts[1], re.M):
+            count += 1
+    return count
+
+
+def c7(site):
+    """A player on each episode post and nowhere else; analytics on every page."""
+    probs = []
+    cards = 0
+    for rel, html in full_pages(site):
+        if 'data-pp-scope="card"' in html:
+            cards += 1
+            if html.count('data-pp-scope="card"') != 1 or not rel.startswith("p" + os.sep):
+                probs.append("%s: player card outside a single episode post" % rel)
+        if "js-player" in html or "/js/plyr.js" in html:
+            probs.append("%s: old Plyr player still present" % rel)
+        if html.count("<audio") != html.count('<audio id="pp-audio"'):
+            probs.append("%s: extra <audio> element" % rel)
+        if html.count('id="pp-audio"') != 1:
+            probs.append("%s: expected one shared player" % rel)
+        if html.count("plausible.js") != 1:
+            probs.append("%s: expected the analytics script once" % rel)
+    if cards != episode_count():
+        probs.insert(0, "%d posts have an mp3 but %d pages have a player" % (episode_count(), cards))
+    return probs[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -200,6 +247,7 @@ def main():
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
     results.append(report("C6 episode transcripts", c6(site)))
+    results.append(report("C7 episode player", c7(site)))
     return 0 if all(results) else 1
 
 
