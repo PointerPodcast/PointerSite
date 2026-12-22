@@ -1,8 +1,9 @@
 {{ if .Params.podcast }}
+{{- $tx := .Resources.GetMatch "transcript.json" -}}
 {{- $art := "/images/logo_puntata.png" -}}
 {{- with .Params.artwork }}{{ $art = printf "/artworks/%s" . }}{{ end -}}
 <div class="article-details pp-details">
-  <div class="pp-card" data-pp-scope="card" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}">
+  <div class="pp-card" data-pp-scope="card" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}"{{ if $tx }} data-transcript="{{ .RelPermalink }}transcript.json"{{ end }}>
     <div class="pp-card__head">
       <a href="{{ .RelPermalink }}" class="pp-card__art"><img src="{{ $art | relURL }}" alt=""></a>
       <div class="pp-card__meta">
@@ -22,8 +23,15 @@
     {{ partial "player/controls.html" . }}
 
     <div class="pp-card__actions">
+      {{ if $tx }}
+      <button type="button" class="pp-btn pp-pill" data-pp-action="drawer" aria-expanded="false" aria-controls="pp-drawer">Trascrizione <span class="pp-chevron" aria-hidden="true">▾</span></button>
+      {{ end }}
       <button type="button" class="pp-btn pp-pill pp-solid" data-pp-action="overlay">Apri player <span aria-hidden="true">⤢</span></button>
     </div>
+
+    {{ if $tx }}
+    <div class="pp-drawer" id="pp-drawer" hidden></div>
+    {{ end }}
 
     {{ with .Params.description }}
     <h3 class="article-subtitle pp-card__desc">{{ . }}</h3>

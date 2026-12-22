@@ -29,7 +29,58 @@
     return { current: valid ? current : null, positions, rate: RATES.includes(saved.rate) ? saved.rate : 1 };
   }
 
-  const lib = { RATES, format, parseDuration, readStore };
+  /* Lower case, without accents or curly apostrophes: what a search compares. */
+  const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[’‘]/g, "'").toLowerCase();
+
+  /* One folded string for the whole episode, with a map back to (line, character),
+     so a phrase that runs across two lines is still found. */
+  function buildIndex(segments) {
+    let text = '';
+    const seg = [], from = [], to = [];
+    segments.forEach((s, i) => {
+      if (i) { text += ' '; seg.push(-1); from.push(0); to.push(0); }
+      let offset = 0;
+      for (const ch of s.text) {
+        const f = fold(ch);
+        if (!f && offset) to[to.length - 1] = offset + ch.length; // an accent stays with its letter
+        for (let k = 0; k < f.length; k++) { seg.push(i); from.push(offset); to.push(offset + ch.length); }
+        text += f;
+        offset += ch.length;
+      }
+    });
+    return { text, seg, from, to };
+  }
+
+  /* Each match is a list of {line, from, to}: more than one entry when it spans lines. */
+  function findMatches(index, query) {
+    const needle = fold(query).replace(/\s+/g, ' ').trim();
+    const matches = [];
+    if (!needle) return matches;
+    for (let at = index.text.indexOf(needle); at !== -1; at = index.text.indexOf(needle, at + needle.length)) {
+      const parts = [];
+      let part = null;
+      for (let k = at; k < at + needle.length; k++) {
+        const line = index.seg[k];
+        if (line < 0) { part = null; continue; }
+        if (!part) parts.push(part = { line, from: index.from[k], to: index.to[k] });
+        else part.to = index.to[k];
+      }
+      matches.push(parts);
+    }
+    return matches;
+  }
+
+  /* Index of the last line that has started at time t; -1 before the first one. */
+  function lineAt(segments, t) {
+    let lo = 0, hi = segments.length - 1, found = -1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (segments[mid].start <= t + 0.05) { found = mid; lo = mid + 1; } else hi = mid - 1;
+    }
+    return found;
+  }
+
+  const lib = { RATES, format, parseDuration, readStore, fold, buildIndex, findMatches, lineAt };
   if (typeof module === 'object' && module.exports) module.exports = lib;
   else window.PPLib = lib;
 })();

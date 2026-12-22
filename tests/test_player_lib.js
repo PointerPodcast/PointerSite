@@ -33,3 +33,41 @@ test('readStore ignores a missing or damaged state', () => {
     lib.readStore(JSON.stringify({ current: { url: 5 }, positions: { a: 'x', b: -1 }, rate: 7 })),
     empty);
 });
+
+const lines = (...texts) => texts.map((text, i) => ({ start: i * 5, text }));
+const find = (segments, query) => lib.findMatches(lib.buildIndex(segments), query);
+
+test('fold ignores case, accents and curly apostrophes', () => {
+  assert.strictEqual(lib.fold('Perché l’IA È così'), "perche l'ia e cosi");
+});
+
+test('search ignores accents and case, and returns positions in the original text', () => {
+  assert.deepStrictEqual(find(lines('Ecco perché no', 'PERCHE sì'), 'perche'), [
+    [{ line: 0, from: 5, to: 11 }],
+    [{ line: 1, from: 0, to: 6 }]
+  ]);
+});
+
+test('search finds a phrase that runs across two lines', () => {
+  assert.deepStrictEqual(find(lines('ciao a', 'tutti voi'), '  a   tutti '), [
+    [{ line: 0, from: 5, to: 6 }, { line: 1, from: 0, to: 5 }]
+  ]);
+});
+
+test('search keeps a separate accent mark with its letter', () => {
+  assert.deepStrictEqual(find(lines('cafe\u0301 ok'), 'cafe'), [[{ line: 0, from: 0, to: 5 }]]);
+});
+
+test('an empty search, or one that is not there, finds nothing', () => {
+  assert.deepStrictEqual(find(lines('ciao'), '   '), []);
+  assert.deepStrictEqual(find(lines('ciao'), 'xyz'), []);
+});
+
+test('lineAt returns the line being spoken', () => {
+  const segments = [{ start: 1 }, { start: 5 }, { start: 9 }];
+  assert.strictEqual(lib.lineAt(segments, 0), -1);
+  assert.strictEqual(lib.lineAt(segments, 1), 0);
+  assert.strictEqual(lib.lineAt(segments, 4.9), 0);
+  assert.strictEqual(lib.lineAt(segments, 4.96), 1); // seeking can land just before
+  assert.strictEqual(lib.lineAt(segments, 100), 2);
+});

@@ -2,8 +2,12 @@
 <div id="pp-dock">
   <audio id="pp-audio" preload="none"></audio>
 
-  <div class="pp-overlay" data-pp-scope="overlay" role="dialog" aria-modal="true" aria-label="Player a schermo intero" hidden>
+  <div class="pp-overlay" data-pp-scope="overlay" data-tab="player" role="dialog" aria-modal="true" aria-label="Player a schermo intero" hidden>
     <header class="pp-overlay__head">
+      <div class="pp-overlay__tabs" role="group" aria-label="Vista">
+        <button type="button" data-pp-action="tab-player" aria-pressed="true">Player</button>
+        <button type="button" data-pp-action="tab-tx" aria-pressed="false">Trascrizione</button>
+      </div>
       <button type="button" class="pp-btn pp-pill" data-pp-action="overlay-close">Chiudi ✕</button>
     </header>
     <div class="pp-overlay__body">
@@ -13,9 +17,11 @@
         <p class="pp-other" data-pp="other" hidden></p>
         {{ partial "player/controls.html" . }}
       </section>
+      <section class="pp-overlay__tx"></section>
     </div>
   </div>
 </div>
 <script src="/player/lib.js" defer></script>
 <script src="/player/player.js" defer></script>
+<script src="/player/transcript.js" defer></script>
 <script src="/player/ui.js" defer></script>

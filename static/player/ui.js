@@ -1,4 +1,4 @@
-/* Binds the engine to the page: the episode card, the full-screen player and the keyboard. */
+/* Binds the engine to the page: the episode card and its transcript, the full-screen player, the keyboard. */
 (function () {
   'use strict';
   const root = document.documentElement;
@@ -7,18 +7,33 @@
 
   const overlay = $('.pp-overlay');
 
+  let views = [];          // live transcript views
   let overlayEp = null;
   let overlayReturn = null;
   const dragging = new WeakSet();
 
   const epFrom = el => ({
     url: el.dataset.url, src: el.dataset.src, title: el.dataset.title, art: el.dataset.art,
-    duration: el.dataset.duration
+    duration: el.dataset.duration, transcript: el.dataset.transcript || null
   });
 
   const scopeEp = scope => scope.dataset.ppScope === 'overlay' ? overlayEp : epFrom(scope);
 
   const pageCard = () => $('.main .pp-card[data-pp-scope="card"]');
+
+  function createView(host, ep) {
+    const view = new PPTranscript(host, ep);
+    views.push(view);
+    return view;
+  }
+
+  function destroyView(view) {
+    view.el.remove();
+    views = views.filter(v => v !== view);
+  }
+
+  /* Bring a view that was hidden back to where it should be. */
+  const recentre = view => requestAnimationFrame(() => view.query ? view.showMatch(false) : view.jump(false));
 
   /* ---------- rendering ---------- */
 
@@ -55,6 +70,8 @@
 
   function render() {
     $$('[data-pp-scope]').forEach(scope => { if (!scope.hidden && !scope.closest('[hidden]')) renderScope(scope); });
+    views = views.filter(v => v.el.isConnected);
+    views.forEach(v => { if (!v.el.closest('[hidden]')) v.update(); });
   }
 
   /* ---------- Back button ---------- */
@@ -104,17 +121,58 @@
     history.replaceState(state, '');
   }
 
+  /* ---------- transcript in the episode card ---------- */
+
+  /* On short screens the open transcript runs past the bottom edge: scroll just enough, keeping the controls on screen. */
+  function reveal(host, card) {
+    const by = Math.min(host.getBoundingClientRect().bottom - window.innerHeight + 8,
+      $('.pp-seekrow', card).getBoundingClientRect().top - 8);
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (by > 0) window.scrollBy({ top: by, behavior: smooth ? 'smooth' : 'auto' });
+  }
+
+  function toggleDrawer(button, card) {
+    const host = $('.pp-drawer', card);
+    const open = host.hidden;
+    host.hidden = !open;
+    button.setAttribute('aria-expanded', String(open));
+    if (open) {
+      const view = views.find(v => v.el.parentElement === host);
+      if (view) {
+        view.following = true;
+        view.update();
+        recentre(view);
+      } else createView(host, epFrom(card));
+    }
+    render();
+    if (open) reveal(host, card);
+  }
+
   /* ---------- full screen player ---------- */
+
+  const overlayViews = () => views.filter(v => overlay.contains(v.el));
+
+  /* The tabs only show on narrow screens; wide ones have player and transcript side by side. */
+  function setTab(tab) {
+    overlay.dataset.tab = tab;
+    $('[data-pp-action="tab-player"]', overlay).setAttribute('aria-pressed', String(tab === 'player'));
+    $('[data-pp-action="tab-tx"]', overlay).setAttribute('aria-pressed', String(tab === 'tx'));
+    if (tab === 'tx') overlayViews().forEach(recentre);
+  }
 
   function openOverlay(ep) {
     if (!ep) return;
     overlayEp = ep;
     overlayReturn = document.activeElement;
+    overlayViews().forEach(destroyView);
+    overlay.classList.toggle('has-no-tx', !ep.transcript);
     overlay.hidden = false;
     pushLayer();
     root.classList.add('pp-noscroll');
     $('.main-container').inert = true;
     renderMeta(overlay, ep);
+    setTab('player');
+    if (ep.transcript) createView($('.pp-overlay__tx', overlay), ep);
     render();
     $('[data-pp-action="overlay-close"]', overlay).focus({ preventScroll: true });
   }
@@ -122,6 +180,7 @@
   function closeOverlay() {
     if (overlay.hidden) return;
     overlay.hidden = true;
+    overlayViews().forEach(destroyView);
     overlayEp = null;
     root.classList.remove('pp-noscroll');
     $('.main-container').inert = false;
@@ -149,8 +208,11 @@
       case 'toggle': PP.toggle(ep); break;
       case 'back': PP.skip(ep, -15); break;
       case 'fwd': PP.skip(ep, 30); break;
+      case 'drawer': toggleDrawer(button, scope); break;
       case 'overlay': openOverlay(ep); break;
       case 'overlay-close': closeOverlay(); break;
+      case 'tab-player': setTab('player'); break;
+      case 'tab-tx': setTab('tx'); break;
     }
   });
 
@@ -182,6 +244,7 @@
     const t = e.target;
     if (t.isContentEditable || (t.matches('input, textarea, select') && t.type !== 'range')) return;
     if (e.key === ' ' && t.matches('button, a, summary')) return; // native activation
+    if (t.closest('.pp-tx__scroll')) return; // the transcript scrolls with these keys
     if (document.querySelector('.pswp--open')) return;
     const ep = overlay.hidden ? PP.state.current : overlayEp;
     if (!ep) return;
@@ -192,7 +255,12 @@
 
   /* ---------- lifecycle ---------- */
 
-  PP.on(render);
+  PP.on(type => {
+    if (type === 'load' || type === 'stop') {
+      views.forEach(v => { v.line = null; if (v.lines) v.lines.forEach(n => n.classList.remove('is-now')); });
+    }
+    render();
+  });
 
   const card = pageCard();
   if (card) PP.refresh(epFrom(card));

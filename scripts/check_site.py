@@ -231,6 +231,29 @@ def c7(site):
     return probs[:20]
 
 
+def c8(site):
+    """The transcript button is on the episodes that have a transcript, and on no other."""
+    probs = []
+    with_button = 0
+    for rel, html in full_pages(site):
+        if 'data-pp-scope="card"' not in html:
+            continue
+        folder = os.path.dirname(os.path.join(site, rel))
+        url = re.search(r'data-transcript="([^"]*)"', html)
+        button = 'data-pp-action="drawer"' in html
+        if os.path.isfile(os.path.join(folder, "transcript.json")):
+            with_button += 1
+            if not (button and url):
+                probs.append("%s: transcript without a button" % rel)
+            elif not os.path.isfile(os.path.join(site, unquote(url.group(1)).lstrip("/"))):
+                probs.append("%s: data-transcript points to a missing file" % rel)
+        elif button or url:
+            probs.append("%s: transcript button but no transcript" % rel)
+    if not with_button:
+        probs.append("no episode has a transcript button")
+    return probs[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -248,6 +271,7 @@ def main():
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
     results.append(report("C6 episode transcripts", c6(site)))
     results.append(report("C7 episode player", c7(site)))
+    results.append(report("C8 transcript button", c8(site)))
     return 0 if all(results) else 1
 
 
