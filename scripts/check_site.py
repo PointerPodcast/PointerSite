@@ -57,6 +57,9 @@ def c2(site):
         enc = it.find("enclosure")
         if enc is None or not enc.get("url"):
             probs.append("item '%s' missing enclosure url" % label)
+        length = enc.get("length", "") if enc is not None else ""
+        if enc is not None and not (length.isdigit() and int(length) > 0):
+            probs.append("item '%s' missing or zero enclosure length" % label)
     return probs
 
 
