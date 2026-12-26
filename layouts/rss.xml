@@ -1,0 +1,60 @@
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/">
+
+    <channel>
+        <title>{{ .Site.Params.podcast.podcastTitle }}</title>
+        <description>{{ .Site.Params.podcast.podcastDescription }}</description>
+        <itunes:image href="{{ .Site.Params.podcast.podcast_image }}" />
+        <language>{{ .Site.Params.podcast.language }}</language>
+        <itunes:category text="{{ .Site.Params.podcast.itunesCategory1 }}" />
+        <itunes:category text="{{ .Site.Params.podcast.itunesCategory2 }}">
+            <itunes:category text="{{ .Site.Params.podcast.itunessubcategory2 }}" />
+        </itunes:category>
+        <itunes:category text="{{ .Site.Params.podcast.itunesCategory3 }}">
+            <itunes:category text="{{ .Site.Params.podcast.itunessubcategory3 }}" />
+        </itunes:category>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:author>{{ .Site.Params.podcast.podcastAuthor }}</itunes:author>
+        <itunes:type>{{ .Site.Params.podcast.podcast_type }}</itunes:type>
+        <link>{{ .Site.Params.url }}</link>
+        <itunes:owner>
+            <itunes:name>{{ .Site.Params.podcast.podcastAuthor }}</itunes:name>
+            <itunes:email>{{ .Site.Params.podcast.podcastEmail }}</itunes:email>
+        </itunes:owner>
+        <copyright>{{ .Site.Params.podcast.copyright }}</copyright>
+
+        <atom:link href="{{ .Site.Params.url }}{{ .Site.Params.podcast.rssLink }}" rel="self" type="application/rss+xml" />
+        <itunes:summary>{{ .Site.Params.podcast.podcastSummary }}</itunes:summary>
+        <itunes:subtitle>{{ .Site.Params.podcast.PodcastSubtitle }}</itunes:subtitle>
+        <managingEditor>{{ .Site.Params.podcast.podcastEmail }} ({{ .Site.Params.podcast.podcastAuthor }})</managingEditor>
+        <image>
+            <title>{{ .Site.Params.podcast.podcastTitle }}</title>
+            <url>{{ .Site.Params.podcast.podcast_image }}</url>
+            <link>{{ .Site.Params.url }}</link>
+        </image>
+        {{ range first 400 .Site.Pages }}
+
+            {{ if eq .Type "episode"}}
+        <item>
+            <title>{{ title .Title }}</title>
+            {{ $episode_path := (printf "%s%s" "./records/" .Params.podcast ) }}
+            {{ $f := os.Stat $episode_path }}
+            <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ $f.Size }}" type="audio/mpeg" />
+            <guid isPermaLink="true">{{ .Permalink }}</guid>
+            <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+            <description>{{ .Description }}{{ .Content | html }}</description>
+            <link>{{ .Permalink }}</link>
+            <itunes:explicit>false</itunes:explicit>
+            {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
+            <itunes:author>Luca Corbucci, Alessandro Berti, Eugenio Paluello</itunes:author>
+            {{ with .Params.duration }}<itunes:duration>{{ . }}</itunes:duration>{{ end }}
+            <itunes:subtitle>{{ .Params.description | plainify | truncate 245 | htmlEscape }}</itunes:subtitle>
+            <itunes:summary>{{ .Params.description | plainify | htmlEscape }}</itunes:summary>
+            <itunes:keywords>Technology, Innovation, Programming, Research, News</itunes:keywords>
+            <itunes:block>no</itunes:block>
+        </item>
+        {{ end }}
+
+    {{ end }}
+    </channel>
+
+</rss>
