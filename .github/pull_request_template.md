@@ -17,6 +17,9 @@ e non finiscono nel sito.
 ## Descrizione
 <!-- Il testo che si legge nelle app di podcast. -->
 
+## Video YouTube
+<!-- Facoltativo: il link del video della puntata (watch?v=..., youtu.be/... oppure /live/...). -->
+
 ## Data
 <!-- AAAA-MM-GG, non nel futuro (altrimenti la puntata non viene pubblicata). -->
 

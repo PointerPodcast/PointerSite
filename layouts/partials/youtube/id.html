@@ -1,0 +1,7 @@
+{{- /* The video id of a watch?v=, youtu.be/ or /live/ URL; empty if it is none of these. */ -}}
+{{- $id := "" -}}
+{{- $url := trim (printf "%s" .) " \t\r\n" -}}
+{{- with findRESubmatch `^https?://(?:(?:(?:www|m)\.)?youtube\.com/(?:watch\?(?:[^#]*&)?v=|live/)|youtu\.be/)([A-Za-z0-9_-]{11})(?:[?&#/].*)?$` $url -}}
+  {{- $id = index . 0 1 -}}
+{{- end -}}
+{{- return $id -}}

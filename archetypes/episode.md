@@ -9,6 +9,9 @@ podcast: pointer{{ .File.ContentBaseName }}.mp3
 # Dimensione del file mp3 in byte.
 podcast_bytes:
 type: episode
+# Solo se la puntata è anche su YouTube, togliere il # e incollare il link del video
+# (watch?v=..., youtu.be/... oppure /live/...):
+# youtube: https://www.youtube.com/watch?v=
 # Nome del file in static/artworks/.
 artwork: pp{{ .File.ContentBaseName }}.png
 # Formato HH:MM:SS.
