@@ -34,7 +34,7 @@
         </image>
         {{ range where .Site.RegularPages "Type" "episode" }}
         <item>
-            <title>{{ .Title }}</title>
+            <title>{{ strings.FirstUpper .Title }}</title>
             <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ .Params.podcast_bytes }}" type="audio/mpeg" />
             <guid isPermaLink="true">{{ .Permalink }}</guid>
             <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
