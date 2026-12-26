@@ -1,0 +1,20 @@
+// Site styles, loaded after the theme's (it imports "custom.scss" last).
+
+// Descriptions in paragraphs, on the home and on the episode page.
+.pp-description {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    p {
+        margin: 0 0 0.9em;
+    }
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+// On the episode page it sits where the one-line subtitle was, inside the player card.
+.article-subtitle.pp-description {
+    font-weight: normal;
+}

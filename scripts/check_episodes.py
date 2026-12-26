@@ -29,6 +29,11 @@ MARKER = "<!-- episode-check -->"
 NOTHING = "Nessun file di episodio da controllare."
 QUOTED_THEN_COMMENT_RE = re.compile(r'''("(?:[^"\\]|\\.)*"|'(?:[^']|'')*')\s+#.*''')
 MAX_REPORT = 60000  # GitHub rejects comments longer than 65536 characters
+# "key: |" or "key: >": the value is the indented block below, blank lines included.
+BLOCK_RE = re.compile(r"[|>][+-]?[1-9]?[+-]?")
+# The texts of archetypes/episode.md and of the readme example.
+PLACEHOLDERS = {"primo paragrafo", "secondo paragrafo", "terzo paragrafo",
+                "descrizione", "descrizione della puntata", "todo"}
 
 
 def read(path):
@@ -48,23 +53,43 @@ def parse(text):
     """Returns (front matter fields, body), or (None, text) without front matter.
 
     Reads only the subset of YAML that episodes use: top level "key: value",
-    with continuation lines indented below the key. Hugo validates the YAML.
+    with continuation lines or a "|" block indented below the key. Hugo validates the YAML.
     """
     match = re.match(r"---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)", text, re.S)
     if not match:
         return None, text
-    fields, key = {}, None
+    fields, blocks, key, block = {}, {}, None, None
     for line in match.group(1).splitlines():
+        if block is not None:
+            if not line.strip() or line[0] in " \t":
+                block.append(line.strip())  # "#" is text here, not a comment
+                continue
+            block = None
         found = KEY_RE.match(line)
         if found:
             key = found.group(1)
             fields[key] = strip_comment(found.group(2).strip())
+            blocks.pop(key, None)
+            if BLOCK_RE.fullmatch(fields[key]):
+                block = blocks[key] = []
         elif key and line.strip() and not line.lstrip().startswith("#"):
             fields[key] = (fields[key] + "\n" + line.strip()).strip()
     for key, value in fields.items():
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+        if key in blocks:
+            fields[key] = "\n".join(blocks[key]).strip()
+        elif len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
             fields[key] = value[1:-1].strip()
     return fields, text[match.end():]
+
+
+def description_problem(text):
+    """Why a non-empty description cannot be published, or None."""
+    if not any(c.isalnum() for c in text):
+        return "description senza testo: scrivi la descrizione della puntata"
+    for line in text.split("\n"):
+        if line.strip().rstrip(".\u2026 ").lower() in PLACEHOLDERS:
+            return "description contiene ancora il testo di esempio: %s" % line.strip()
+    return None
 
 
 def link_problems(body):
@@ -147,6 +172,9 @@ def check_file(path, root=REPO_ROOT, probe=None):
                 warnings.append("episode mancante (accettato per le puntate speciali)")
             else:
                 errors.append("campo obbligatorio mancante o vuoto: %s" % name)
+
+    if fields.get("description") and description_problem(fields["description"]):
+        errors.append(description_problem(fields["description"]))
 
     if fields.get("title", "").endswith(":"):
         errors.append("title incompleto: manca il titolo dopo i due punti")

@@ -50,6 +50,32 @@ class Base(unittest.TestCase):
         return " | ".join(errors), " | ".join(warnings)
 
 
+class DescriptionAndVideo(Base):
+    def test_a_description_in_paragraphs_is_read_as_written(self):
+        path = self.episode(description="|\n  Uno.\n\n  # due, non è un commento\n  tre: quattro\n")
+        self.assertEqual(ce.parse(ce.read(path))[0]["description"],
+                         "Uno.\n\n# due, non è un commento\ntre: quattro")
+        self.assertEqual(self.check(path), ("", ""))
+
+    def test_an_empty_block_is_a_missing_description(self):
+        for value in ("|", "|\n\n  \n", ">-"):
+            with self.subTest(value):
+                self.assertIn("description", self.check(description=value)[0])
+
+    def test_example_and_placeholder_texts_are_refused(self):
+        for value in ('|\n  Primo paragrafo.\n\n  Secondo paragrafo.\n\n  Terzo paragrafo.',
+                      '|\n  Una descrizione vera.\n\n  Terzo paragrafo.',
+                      '"Descrizione della puntata"', '"..."', '"TODO"'):
+            with self.subTest(value):
+                self.assertIn("description", self.check(description=value)[0])
+
+    def test_the_archetype_as_it_comes_is_refused(self):
+        archetype = ce.read(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                         "archetypes", "episode.md"))
+        fields = ce.parse(archetype)[0]
+        self.assertTrue(ce.description_problem(fields["description"]))
+
+
 class Fields(Base):
     def test_good_episode_is_clean(self):
         self.assertEqual(self.check(), ("", ""))
