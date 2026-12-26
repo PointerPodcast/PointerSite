@@ -1,0 +1,8 @@
+{{- /* Circular skip arrow with the seconds inside. Context: "back" or "fwd". */ -}}
+<svg class="pp-skip__icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <g{{ if eq . "fwd" }} transform="matrix(-1 0 0 1 40 0)"{{ end }}>
+    <path d="M20 8A14 14 0 1 1 9.28 13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M13 8L21 2.6V13.4Z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+  <text x="20" y="26.4" text-anchor="middle" fill="currentColor">{{ if eq . "fwd" }}30{{ else }}15{{ end }}</text>
+</svg>

@@ -25,3 +25,7 @@ jobs:
         run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
       - name: Check site
         run: python3 scripts/check_site.py public
+      - name: Unit tests
+        run: |
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          node --test tests/test_*.js

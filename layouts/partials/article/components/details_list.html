@@ -1,0 +1,19 @@
+{{- /* Cards on list pages: artwork, title and date. The player lives on the episode page. */ -}}
+<div class="article-details pp-details">
+  <div class="pp-card pp-card--list">
+    <div class="pp-card__head">
+      {{ with .Params.artwork }}<a href="{{ $.RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ printf "/artworks/%s" . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+      <div class="pp-card__meta">
+        <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
+        {{- if not .Date.IsZero -}}
+        <footer class="article-time">
+          {{ partial "helper/icon" "clock" }}
+          <time class="article-time--published">
+            {{- .Date.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") -}}
+          </time>
+        </footer>
+        {{- end -}}
+      </div>
+    </div>
+  </div>
+</div>

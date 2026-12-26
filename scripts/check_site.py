@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Checks on a built Hugo site. Usage: python3 scripts/check_site.py <built-site-dir>"""
+import datetime
+import glob
+import html
+import json
 import os
 import re
 import sys
@@ -148,6 +152,154 @@ def c5(site):
     return []
 
 
+def front_matter(index_md):
+    with open(index_md, encoding="utf-8") as f:
+        parts = f.read().split("---")
+    return parts[1] if len(parts) > 2 else ""
+
+
+def is_published(front):
+    """False for what Hugo leaves out of the build: drafts and future dates."""
+    if re.search(r"^draft:[ \t]*true\b", front, re.M | re.I):
+        return False
+    date = re.search(r"""^date:[ \t]*["']?(\d{4}-\d{2}-\d{2})""", front, re.M)
+    return not date or date.group(1) <= datetime.date.today().isoformat()
+
+
+def listing_text(name, raw):
+    """What a feed or search index says, without the JSON or HTML escaping."""
+    if name.endswith(".json"):
+        try:
+            raw = "\n".join(str(value) for item in json.loads(raw) for value in item.values())
+        except (ValueError, AttributeError, TypeError):
+            pass  # search the raw file instead
+    return html.unescape(html.unescape(raw))
+
+
+def c6(site):
+    """Episode transcripts: all published, well formed, and only loaded on demand."""
+    sources = [p for p in glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "transcript.json"))
+               if is_published(front_matter(os.path.join(os.path.dirname(p), "index.md")))]
+    if not sources:
+        return ["no content/post/*/transcript.json in the repository"]
+    # Recursive: a title with a slash in it gives a nested episode URL.
+    published = sorted(glob.glob(os.path.join(site, "p", "**", "transcript.json"), recursive=True))
+    probs = []
+    if len(published) != len(sources):
+        probs.append("%d transcripts in content/ but %d published" % (len(sources), len(published)))
+    listings = {}
+    for name in ("index.xml", os.path.join("search", "index.json")):
+        path = os.path.join(site, name)
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as f:
+                listings[name] = listing_text(name, f.read())
+    for path in published:
+        rel = os.path.relpath(path, site)
+        try:
+            with open(path, encoding="utf-8") as f:
+                lines = json.load(f)
+            ok = bool(lines) and all(
+                isinstance(t, (int, float)) and isinstance(text, str) and text and "SPEAKER_" not in text
+                for t, text in lines)
+            ok = ok and all(a[0] <= b[0] for a, b in zip(lines, lines[1:]))
+        except (ValueError, TypeError):
+            ok = False
+        if not ok:
+            probs.append("%s: not a [[start, text], ...] list in time order" % rel)
+            continue
+        longest = max((text for _, text in lines), key=len)
+        if len(longest) >= 60:
+            probs += ["%s: text also found in %s" % (rel, name)
+                      for name, listing in listings.items() if longest in listing]
+    return probs[:20]
+
+
+def full_pages(site):
+    """(relative path, html) of every page built from the layouts.
+
+    Files copied as they are from static/ and redirect stubs (no <body>) are left out.
+    """
+    for path in glob.glob(os.path.join(site, "**", "*.html"), recursive=True):
+        if os.path.isfile(os.path.join(REPO_ROOT, "static", os.path.relpath(path, site))):
+            continue
+        with open(path, encoding="utf-8", errors="replace") as f:
+            html = f.read()
+        if "<body" in html:
+            yield os.path.relpath(path, site), html
+
+
+def episode_count():
+    """Published posts that have an mp3."""
+    count = 0
+    for path in glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "index.md")):
+        front = front_matter(path)
+        if is_published(front) and re.search(r"^podcast:[ \t]*\S", front, re.M):
+            count += 1
+    return count
+
+
+def c7(site):
+    """A player on each episode post and nowhere else; analytics on every page."""
+    probs = []
+    cards = 0
+    for rel, html in full_pages(site):
+        if 'data-pp-scope="card"' in html:
+            cards += 1
+            if html.count('data-pp-scope="card"') != 1 or not rel.startswith("p" + os.sep):
+                probs.append("%s: player card outside a single episode post" % rel)
+        if "js-player" in html or "/js/plyr.js" in html:
+            probs.append("%s: old Plyr player still present" % rel)
+        if html.count("<audio") != html.count('<audio id="pp-audio"'):
+            probs.append("%s: extra <audio> element" % rel)
+        if html.count('id="pp-audio"') != 1:
+            probs.append("%s: expected one shared player" % rel)
+        if html.count("plausible.js") != 1:
+            probs.append("%s: expected the analytics script once" % rel)
+    if cards != episode_count():
+        probs.insert(0, "%d posts have an mp3 but %d pages have a player" % (episode_count(), cards))
+    return probs[:20]
+
+
+def c8(site):
+    """The transcript button is on the episodes that have a transcript, and on no other."""
+    probs = []
+    with_button = 0
+    for rel, html in full_pages(site):
+        if 'data-pp-scope="card"' not in html:
+            continue
+        folder = os.path.dirname(os.path.join(site, rel))
+        url = re.search(r'data-transcript="([^"]*)"', html)
+        button = 'data-pp-action="drawer"' in html
+        if os.path.isfile(os.path.join(folder, "transcript.json")):
+            with_button += 1
+            if not (button and url):
+                probs.append("%s: transcript without a button" % rel)
+            elif not os.path.isfile(os.path.join(site, unquote(url.group(1)).lstrip("/"))):
+                probs.append("%s: data-transcript points to a missing file" % rel)
+        elif button or url:
+            probs.append("%s: transcript button but no transcript" % rel)
+    if not with_button:
+        probs.append("no episode has a transcript button")
+    return probs[:20]
+
+
+def c9(site):
+    """Every page carries the mini player and can be swapped by the in-site navigation."""
+    probs = []
+    for rel, html in full_pages(site):
+        missing = [name for name, pattern in (
+            ("mini player", r'class="?pp-mini[\s">]'),
+            ("transcript panel", r'id="?pp-panel[\s">]'),
+            ("router script", r'<script[^>]+src="?[^"\s>]*/player/router\.js'),
+            ("content column", r'<main[^>]+class="?main[\s">]'),
+        ) if not re.search(pattern, html)]
+        if len(re.findall(r'class="[^"]*\bmain-container\b', html)) != 1:
+            missing.append("one .main-container")
+        if missing:
+            probs.append(f"{rel}: missing {', '.join(missing)}")
+    return probs
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -163,6 +315,10 @@ def main():
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
+    results.append(report("C6 episode transcripts", c6(site)))
+    results.append(report("C7 episode player", c7(site)))
+    results.append(report("C8 transcript button", c8(site)))
+    results.append(report("C9 mini player and navigation", c9(site)))
     return 0 if all(results) else 1
 
 

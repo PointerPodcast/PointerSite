@@ -1,0 +1,59 @@
+<!-- Shared player. It lives outside the page content. -->
+<div id="pp-dock">
+  <audio id="pp-audio" preload="none"></audio>
+
+  <section class="pp-panel" id="pp-panel" data-pp-scope="panel" aria-label="Trascrizione in diretta" hidden>
+    <header class="pp-panel__head">
+      <strong>Trascrizione</strong>
+      <button type="button" class="pp-btn pp-icon" data-pp-action="panel-close" aria-label="Chiudi la trascrizione">✕</button>
+    </header>
+    <div class="pp-panel__body"></div>
+  </section>
+
+  <section class="pp-mini" data-pp-scope="mini" aria-label="Player" hidden>
+    <img class="pp-mini__art" data-pp="art" alt="">
+    <div class="pp-mini__info">
+      <a class="pp-mini__title" data-pp="title" href="/"></a>
+      <span class="pp-mini__sub">PointerPodcast</span>
+    </div>
+    <div class="pp-mini__buttons">
+      <button type="button" class="pp-btn pp-skip" data-pp-action="back" aria-label="Indietro di 15 secondi" title="Indietro di 15 secondi">{{ partial "player/skip.html" "back" }}</button>
+      <button type="button" class="pp-btn pp-play" data-pp-action="toggle" aria-label="Riproduci"></button>
+      <button type="button" class="pp-btn pp-skip" data-pp-action="fwd" aria-label="Avanti di 30 secondi" title="Avanti di 30 secondi">{{ partial "player/skip.html" "fwd" }}</button>
+    </div>
+    <div class="pp-mini__actions">
+      <button type="button" class="pp-btn pp-pill" data-pp-action="mini-tx" data-pp="txbtn" aria-expanded="false" aria-controls="pp-panel">Trascrizione</button>
+      <button type="button" class="pp-btn pp-pill pp-solid" data-pp-action="open-player">Apri player</button>
+    </div>
+    <button type="button" class="pp-btn pp-icon pp-mini__close" data-pp-action="stop" aria-label="Chiudi e ferma la riproduzione">✕</button>
+    <div class="pp-seekrow pp-mini__seek">
+      <span class="pp-time" data-pp="cur">0:00</span>
+      <input type="range" class="pp-seek" data-pp="seek" min="0" max="1" step="1" value="0" aria-label="Posizione nell'episodio">
+      <span class="pp-time" data-pp="dur">0:00</span>
+    </div>
+  </section>
+
+  <div class="pp-overlay" data-pp-scope="overlay" data-tab="player" role="dialog" aria-modal="true" aria-label="Player a schermo intero" hidden>
+    <header class="pp-overlay__head">
+      <div class="pp-overlay__tabs" role="group" aria-label="Vista">
+        <button type="button" data-pp-action="tab-player" aria-pressed="true">Player</button>
+        <button type="button" data-pp-action="tab-tx" aria-pressed="false">Trascrizione</button>
+      </div>
+      <button type="button" class="pp-btn pp-pill" data-pp-action="overlay-close">Chiudi ✕</button>
+    </header>
+    <div class="pp-overlay__body">
+      <section class="pp-overlay__player">
+        <img class="pp-overlay__art" data-pp="art" alt="">
+        <a class="pp-overlay__title" data-pp="title" href="/"></a>
+        <p class="pp-other" data-pp="other" hidden></p>
+        {{ partial "player/controls.html" . }}
+      </section>
+      <section class="pp-overlay__tx"></section>
+    </div>
+  </div>
+</div>
+<script src="/player/lib.js" defer></script>
+<script src="/player/player.js" defer></script>
+<script src="/player/transcript.js" defer></script>
+<script src="/player/ui.js" defer></script>
+<script src="/player/router.js" defer></script>
