@@ -239,6 +239,32 @@ class Safety(Base):
         self.assertIn('description: "a: b # c {{ .Site }} fine \U0001FAE9"', lines)
         self.assertFalse(self.exists("pwned"))
 
+    def test_paragraphs_are_kept(self):
+        text = "Primo.\n\n\n  Secondo   con spazi.\nTerzo: \"x\" # y\n\n---\n\ntype: altro"
+        self.assertEqual(self.run_form(form(Descrizione=text)), 0, self.comments)
+        written = self.read()
+        self.assertIn('description: |\n  Primo.\n\n  Secondo con spazi.\n\n  Terzo: "x" # y\n\n'
+                      '  ---\n\n  type: altro\ndate: 2020-01-02\n', written)
+        fields = ce.parse(written)[0]
+        self.assertEqual(fields["type"], "episode")
+        self.assertEqual(fields["description"].split("\n\n"),
+                         ["Primo.", "Secondo con spazi.", 'Terzo: "x" # y', "---", "type: altro"])
+
+    def test_youtube_link_is_written_only_when_given(self):
+        self.assertEqual(self.run_form(form()), 0, self.comments)
+        self.assertNotIn("youtube:", self.read().split("\n---\n")[0])
+        link = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        self.assertEqual(self.run_form(form(Video_YouTube=link)), 0, self.comments)
+        self.assertIn('\nyoutube: "%s"\n' % link, self.read())
+
+    def test_youtube_link_that_is_not_a_video_is_refused(self):
+        self.assert_refused(form(Video_YouTube="https://www.youtube.com/@pointerpodcast"), "Video YouTube")
+
+    def test_placeholder_description_is_refused(self):
+        for text in ("Primo paragrafo.\n\nSecondo paragrafo.", "...", "Descrizione della puntata"):
+            with self.subTest(text):
+                self.assert_refused(form(Descrizione=text), "Descrizione")
+
     def test_nothing_happens_without_a_filled_form(self):
         before = self.pushed()
         for body in (None, "", "## Titolo\n\nUna PR qualsiasi", TEMPLATE):
@@ -291,6 +317,35 @@ class Reporting(Base):
         self.git("rm", "-q", "cover.png")
         self.commit("no cover")
         self.assert_refused(form(), "carica l'immagine")
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class HugoReadsTheFile(unittest.TestCase):
+    """The YAML written from untrusted text has to say the same to Hugo."""
+
+    def test_paragraphs_survive_the_build(self):
+        paragraphs = ["---", "+++", "...", "# non è un commento", "- voce", "chiave: valore", "{{ .Site }}",
+                      '"virgolette', "'apice", "|", "> citazione", "&a *b !c %d @e `f` [g] {h}",
+                      "<b>grassetto</b> \\n", "\U0001F916 emoji \ufeff fine"]
+        values = {"title": "t", "description": "\n\n".join(paragraphs), "date": "2020-01-02",
+                  "categories": ["Podcast"], "number": "315", "podcast": "a.mp3", "podcast_bytes": "1",
+                  "artwork": "pp315.png", "duration": "00:00:01", "guests": [], "notes": "", "product": "",
+                  "youtube": ""}
+        text = ef.render(values, ce.read(os.path.join(ROOT, "archetypes", "episode.md")), 7)
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, content in (("hugo.toml", 'disableKinds = ["taxonomy", "term", "RSS", "sitemap"]\n'),
+                                  ("layouts/_default/single.html", "{{ jsonify .Params.description }}"),
+                                  ("layouts/_default/list.html", ""),
+                                  ("content/post/315.md", text)):
+                path = os.path.join(tmp, name)
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(content)
+            subprocess.run(["hugo", "--source", tmp, "--cacheDir", os.path.join(tmp, "cache")],
+                           check=True, capture_output=True)
+            with open(os.path.join(tmp, "public", "post", "315", "index.html"), encoding="utf-8") as f:
+                built = json.loads(f.read())
+        self.assertEqual(built.rstrip("\n"), values["description"])
 
 
 class Template(unittest.TestCase):

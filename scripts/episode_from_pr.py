@@ -29,6 +29,7 @@ REPORT_MARKER = "<!-- episode-form-report -->"
 STAMP_RE = re.compile(r"# episode-form pr=(\d+) sha256=([0-9a-f]{64})")
 HEADINGS = {
     "numero episodio": "number", "titolo": "title", "descrizione": "description",
+    "video youtube": "youtube",
     "data": "date", "durata": "duration", "copertina": "cover", "file audio": "podcast",
     "dimensione in byte": "podcast_bytes", "categorie": "categories", "ospiti": "guests",
     "cartella": "folder", "note puntata": "notes", "prodotto della settimana": "product",
@@ -74,6 +75,15 @@ def one_line(text):
     return " ".join(text.split())
 
 
+def paragraphs(text):
+    """One paragraph per non-empty line, separated by a blank line.
+
+    Splitting on "\\n" alone and then on whitespace leaves no other line break (U+2028 is one
+    for YAML), so nothing can get out of the indented block the text is written in.
+    """
+    return "\n\n".join(filter(None, (one_line(line) for line in text.split("\n"))))
+
+
 def read_fields(form, root, probe):
     """Validates everything but the cover. Returns (values, errors, notes)."""
     values, errors, notes = {}, [], []
@@ -98,9 +108,17 @@ def read_fields(form, root, probe):
     elif number and not title.lower().startswith("pointer["):
         title = "Pointer[%s]: %s" % (number, title)
     values["title"] = title
-    values["description"] = one_line(form["description"])
+    values["description"] = paragraphs(form["description"])
     if not values["description"]:
         errors.append("Descrizione: campo obbligatorio")
+    elif ce.description_problem(values["description"]):
+        errors.append("Descrizione: scrivi la descrizione della puntata, trovato: %s" %
+                      ce.code(values["description"]))
+
+    values["youtube"] = one_line(form["youtube"])
+    if values["youtube"] and not ce.YOUTUBE_RE.fullmatch(values["youtube"]):
+        errors.append("Video YouTube: incolla il link di un video (watch?v=, youtu.be/ o /live/), "
+                      "trovato: %s" % ce.code(values["youtube"]))
 
     date = one_line(form["date"])
     try:
@@ -168,8 +186,12 @@ def read_fields(form, root, probe):
 def render(values, archetype, number):
     """The episode file, stamped for pull request `number`."""
     quote = lambda value: json.dumps(value, ensure_ascii=False)  # a JSON string is valid YAML
-    lines = ["title: " + quote(values["title"]),
-             "description: " + quote(values["description"]),
+    description = values["description"].split("\n")
+    if len(description) == 1:
+        description = ["description: " + quote(description[0])]
+    else:  # a block, so that paragraphs can be read and edited
+        description = ["description: |"] + ["  " + line if line else "" for line in description]
+    lines = ["title: " + quote(values["title"])] + description + [
              "date: " + values["date"],
              "categories:"] + ["    - " + quote(c) for c in values["categories"]]
     if values["number"]:
@@ -179,6 +201,8 @@ def render(values, archetype, number):
               "type: episode",
               "artwork: " + quote(values["artwork"]),
               "duration: " + values["duration"]]
+    if values["youtube"]:
+        lines.append("youtube: " + quote(values["youtube"]))
     if values["guests"]:
         lines.append("guests: [%s]" % ", ".join("{%s: %s}" % (quote(s), quote(i)) for s, i in values["guests"]))
 
