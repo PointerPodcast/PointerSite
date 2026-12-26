@@ -1,0 +1,12 @@
+{{- /* Absolute URL for og:image and twitter:image: the episode artwork if the page
+       has one, the site logo otherwise. Files live in static/. */ -}}
+{{- $path := "images/logo_puntata.png" -}}
+{{- with .Params.artwork -}}
+    {{- $artwork := printf "artworks/%s" . -}}
+    {{- if fileExists (printf "static/%s" $artwork) -}}
+        {{- $path = $artwork -}}
+    {{- else -}}
+        {{- warnf "Artwork %q not found, using the site logo for %s" $artwork $.RelPermalink -}}
+    {{- end -}}
+{{- end -}}
+{{- return absURL $path -}}
