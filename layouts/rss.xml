@@ -40,14 +40,14 @@
             <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ .Params.podcast_bytes }}" type="audio/mpeg" />
             <guid isPermaLink="true">{{ .Permalink }}</guid>
             <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-            <description>{{ .Description }}{{ .Content | html }}</description>
+            <description>{{ partial "description/paragraphs.html" .Description }}{{ .Content | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
             {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
             <itunes:author>{{ .Site.Params.podcast.episodeAuthor | default .Site.Params.podcast.podcastAuthor }}</itunes:author>
             {{ with .Params.duration }}<itunes:duration>{{ . }}</itunes:duration>{{ end }}
-            <itunes:subtitle>{{ .Params.description | plainify | truncate 245 | htmlEscape }}</itunes:subtitle>
-            <itunes:summary>{{ .Params.description | plainify | htmlEscape }}</itunes:summary>
+            <itunes:subtitle>{{ partial "description/line.html" .Params.description | truncate 245 }}</itunes:subtitle>
+            <itunes:summary>{{ partial "description/line.html" .Params.description }}</itunes:summary>
             <itunes:keywords>Technology, Innovation, Programming, Research, News</itunes:keywords>
             <itunes:block>no</itunes:block>
         </item>

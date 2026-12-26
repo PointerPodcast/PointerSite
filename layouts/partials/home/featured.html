@@ -1,0 +1,47 @@
+{{- /* The newest episode, shown large at the top of the home. It is played by the shared player:
+      the data attributes are the same as on its own page (article/components/details.html). */ -}}
+{{- $tx := .Resources.GetMatch "transcript.json" -}}
+{{- $art := "/images/logo_puntata.png" -}}
+{{- with .Params.artwork }}{{ $art = printf "/artworks/%s" . }}{{ end -}}
+<article class="pp-featured pp-details">
+  <div class="pp-card pp-card--featured" data-pp-scope="card" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}"{{ if $tx }} data-transcript="{{ .RelPermalink }}transcript.json"{{ end }}>
+    <a class="pp-featured__artwork" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $art | relURL }}" alt=""></a>
+    <div class="pp-featured__body">
+      <p class="pp-featured__label">Ultima puntata</p>
+      <h2 class="pp-featured__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="pp-featured__meta">
+        {{ if not .Date.IsZero }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") }}</time>
+        {{ end }}
+        {{ with .Params.duration }}<span>Durata {{ . }}</span>{{ end }}
+      </p>
+      <p class="pp-other" data-pp="other" hidden></p>
+      {{ partial "player/controls.html" . }}
+    </div>
+
+    <div class="pp-featured__more">
+      <div class="pp-card__actions">
+        {{ if $tx }}
+        <button type="button" class="pp-btn pp-pill" data-pp-action="drawer" aria-expanded="false" aria-controls="pp-drawer">Trascrizione <span class="pp-chevron" aria-hidden="true">▾</span></button>
+        {{ end }}
+        <button type="button" class="pp-btn pp-pill pp-solid" data-pp-action="overlay">Apri player <span aria-hidden="true">⤢</span></button>
+        <a class="pp-btn pp-pill" href="{{ .RelPermalink }}">Vai alla puntata</a>
+        {{ with .Params.youtube }}
+        {{ if partial "youtube/id.html" . }}
+        <a class="pp-btn pp-pill" href="{{ . }}" target="_blank" rel="noopener">Guarda su YouTube</a>
+        {{ end }}
+        {{ end }}
+      </div>
+
+      {{ if $tx }}
+      <div class="pp-drawer" id="pp-drawer" hidden></div>
+      {{ end }}
+
+      {{ if .Params.description }}
+      <div class="pp-description">
+        {{ partial "description/paragraphs.html" .Params.description | safeHTML }}
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</article>
