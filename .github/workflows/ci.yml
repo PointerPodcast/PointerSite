@@ -19,13 +19,13 @@ jobs:
         with:
           hugo-version: "0.164.0"
           extended: true
-      - name: Unit tests
-        run: |
-          python3 -m unittest discover -s tests -p 'test_*.py'
-          node --test tests/test_*.js
       - name: Clear old build output (public/ is tracked in git on master)
         run: rm -rf public
       - name: Build site
         run: hugo --source . --destination public --cacheDir /tmp/hugo-cache
       - name: Check site
         run: python3 scripts/check_site.py public
+      - name: Unit tests
+        run: |
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          node --test tests/test_*.js
