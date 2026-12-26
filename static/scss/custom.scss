@@ -1,0 +1,30 @@
+// Site styles, loaded after the theme's (it imports "custom.scss" last).
+
+// Light scheme readability: the theme draws menu, dates and headings in
+// #bababa (1.8:1). Everything here is at least 4.5:1 (scripts/check_contrast.py).
+[data-scheme="light"] {
+    --body-text-color: #5c6066;
+    --card-text-color-secondary: #555;
+    --card-text-color-tertiary: #666;
+    --code-text-color: #333;
+
+    .article-details p.titleDescription {
+        color: var(--card-text-color-secondary);
+    }
+
+    .guest-card-placeholder {
+        color: #555;
+    }
+
+    // The player (static/player/player.css): white on its pink, and that pink as
+    // text, are 4.1:1; transcript timestamps and the search hint are just short too.
+    --pp-accent: #c2185b;
+
+    .pp-line time {
+        opacity: 1;
+    }
+
+    .pp-tx__search input::placeholder {
+        color: var(--card-text-color-secondary);
+    }
+}

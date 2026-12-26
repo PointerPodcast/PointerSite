@@ -83,6 +83,7 @@
         </div>
     </div>
     <style>
+        /* Light text belongs to the dark scheme only; :where() keeps the specificity. */
         .article-details #container {
             display: flex;
             align-items: flex-start;
@@ -95,13 +96,13 @@
             min-width: 0;
         }
 
-        .article-details,
-        .article-details h3,
-        .article-details li {
+        :where([data-scheme="dark"]) .article-details,
+        :where([data-scheme="dark"]) .article-details h3,
+        :where([data-scheme="dark"]) .article-details li {
             color: #eceff1;
         }
 
-        .article-details p.titleDescription {
+        :where([data-scheme="dark"]) .article-details p.titleDescription {
             color: #b0bec5;
         }
 

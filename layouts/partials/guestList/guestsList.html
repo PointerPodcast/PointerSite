@@ -1,5 +1,6 @@
 <div class="guest-card">
     <style>
+        /* Light text belongs to the dark scheme only; :where() keeps the specificity. */
         .main-article {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
@@ -19,6 +20,9 @@
             flex-direction: column;
             align-items: center;
             text-decoration: none;
+        }
+
+        :where([data-scheme="dark"]) .guest-card a {
             color: #eceff1;
         }
 
@@ -52,6 +56,9 @@
 
         .guest-card figcaption {
             text-align: center;
+        }
+
+        :where([data-scheme="dark"]) .guest-card figcaption {
             color: #eceff1;
         }
     </style>

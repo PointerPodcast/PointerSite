@@ -29,3 +29,5 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p 'test_*.py'
           node --test tests/test_*.js
+      - name: Check light theme contrast
+        run: python3 scripts/check_contrast.py public
