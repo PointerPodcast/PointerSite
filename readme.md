@@ -1,6 +1,6 @@
 # PointerPodcast
 
-[![pages-build-deployment](https://github.com/PointerPodcast/PointerSite/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/PointerPodcast/PointerSite/actions/workflows/pages/pages-build-deployment)
+[![Deploy site to GitHub Pages](https://github.com/PointerPodcast/PointerSite/actions/workflows/pages.yml/badge.svg)](https://github.com/PointerPodcast/PointerSite/actions/workflows/pages.yml)
 
 # Montaggio di un episodio
 
@@ -20,69 +20,87 @@ Per il montaggio di un episodio solitamente utilizziamo Adobe Audition, a differ
 
 # Come pubblicare un nuovo episodio
 
-- Creare una nuova cartella chiamandola con il numero della puntata in /content/post
-- Creare all'interno della cartella un file "index.md"
-- La struttura del file deve essere la seguente, cambiare i vari campi in base alla puntata:
+Si pubblica con una pull request: si aggiungono i file in un branch, i controlli girano da soli e il merge su `master` pubblica il sito. Non serve compilare il sito in locale e non si committa la cartella `docs/`.
+
+## 1. Caricare il file audio
+
+Il file .mp3 va caricato su Cloudflare R2, non nel repository. L'indirizzo pubblico del file è `params.podcast.hosting` di `config.toml` seguito dal nome del file (ad esempio `pointer315.mp3`).
+
+Annotare la dimensione del file in byte, che si ottiene con:
+
+```
+wc -c < pointer315.mp3
+```
+
+## 2. Creare i file della puntata
+
+In un nuovo branch:
+
+- Creare `content/post/<numero>/index.md`. Con Hugo installato si usa `hugo new --kind episode post/<numero>/index.md`, altrimenti si copia `archetypes/episode.md` e si sostituiscono a mano le parti tra doppie graffe.
+- Compilare i campi:
 
 ```
 ---
-title: "TITOLO PUNTATA"
-description:
-date: 2021-05-05
+title: "Pointer[315]: Titolo della puntata"
+description: "Descrizione della puntata"
+date: 2026-01-31
 categories:
-  - Podcast
-
-episode: 50
-podcast: records/pointer50.mp3
+    - Podcast
+episode: 315
+podcast: pointer315.mp3
+podcast_bytes: 12345678
 type: episode
+artwork: pp315.png
+duration: 00:45:00
 ---
+```
 
-Descrizione della puntata
+- `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
+- `duration` è nel formato `HH:MM:SS`.
+- Mettere la copertina in `static/artworks/`, con il nome indicato in `artwork`.
+- Aggiungere in `tests/records-sizes.txt` una riga con nome del file e dimensione in byte, ad esempio `pointer315.mp3 12345678`. Il feed RSS ha bisogno della dimensione: senza questa riga la build fallisce.
 
-## Note della puntata
+## 3. Aprire la pull request
 
-Link vari
+Aprire la PR verso `master` e compilare la checklist. Partono due controlli:
 
-Ascolta la puntata su [Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870) o [Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh).
+- **CI**: compila il sito e controlla il risultato.
+- **Episode check**: controlla le puntate modificate e scrive il risultato nel riepilogo del job e in un commento alla PR (per le PR da un fork il commento non viene scritto, resta il riepilogo). Gli errori (❌) vanno corretti, gli avvisi (⚠️) vanno letti.
 
-I nostri contatti:
-
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
+Lo stesso controllo si può lanciare in locale:
 
 ```
+python3 scripts/check_episodes.py content/post/315/index.md
+```
+
+## 4. Merge
+
+Dopo il merge il workflow `pages.yml` compila il sito, lo pubblica su GitHub Pages e controlla che il sito risponda. L'esito si vede nella scheda Actions.
 
 ## Come creare un nuovo ospite
 
-- L'immagine dell'ospite va inserita all'interno della cartella /static/guest_images.
-- Il nome dell'immagine che inseriamo deve essere nel formato "nome_cognome.jpg"
-- In /content/page/guests creare una nuova cartella chiamandola con il nome dell'ospite, il formato deve essere "nomecognome"
-- All'interno della cartella creare un file chiamato "nomecognome.md". 
-- Il contenuto del file deve essere il seguente:
+Tutti questi file vanno inclusi nella PR dell'episodio.
+
+- L'immagine dell'ospite va in `static/guest_images/`, con il nome nel formato `nome_cognome.jpg`.
+- Creare il file `content/page/guests/nomecognome/nomecognome.md`. Si può usare `hugo new --kind guests page/guests/nomecognome/nomecognome.md` oppure copiare `archetypes/guests.md`:
 
 ```
 ---
 title: Nome Cognome
 type: guests
-# URL
 slug: guests/nomecognome
-linkedin: 
-github: 
-website: 
+linkedin:
+github:
+website:
 layout: "guestPage"
-image: nome_cognome.jpg
+image: guest_images/nome_cognome.jpg
 bio: ""
-episodes: 
-    "Episodio 1"
-    "Episodio 2"
+episodes:
+    "Titolo della puntata": "/p/slug-della-puntata/"
 ---
 ```
-- Recarsi nella cartella /data/guests/ e creare un file relativo all'ospite con nome "nomecognome.json".
-- All'interno del file "nomecognome.json" inserire i seguenti dati:
+
+- Creare il file `data/guests/nomecognome.json`, che serve per l'elenco degli ospiti:
 
 ```
 {
@@ -93,21 +111,17 @@ episodes:
 }
 ```
 
-Per partire da un modello vuoto si può copiare il file `archetypes/guests.md` in `/content/page/guests/nomecognome/nomecognome.md` (oppure usare `hugo new --kind guests page/guests/nomecognome/nomecognome.md`) e compilare i campi. Il link al sito web dell'ospite va nel campo `website`. Il modello va incluso nella PR dell'episodio, insieme al file json in /data/guests/. Lo script `add_guest.py` non esiste più.
+## Come aggiungere gli ospiti all'episodio
 
-## Come aggiungere l'elenco degli ospiti all'episodio
-
-Se un episodio ha un ospite basterà modificare il post index.md aggiundo la voce "guests" sotto a "type", il formato è il seguente:
+Nel front matter dell'episodio aggiungere il campo `guests`. `nomecognome` e `nome_cognome.jpg` sono quelli usati per creare l'ospite:
 
 ```
 guests: [{"nomecognome": "nome_cognome.jpg"},
-        {"pippopaperino": "pippo_paperino.jpg"},
-        {"billgates": "bill_gates.jpg"}]
+        {"pippopaperino": "pippo_paperino.jpg"}]
 ```
 
-Notare che il "nomecognome" e "nome_cognome.jpg" sono gli stessi che abbiamo definito in precedenza quando abbiamo creato l'ospite.
+## Test degli script
 
-## Come caricare il file .mp3 della puntata
-
-- Il file .mp3 della puntata va inserito nella cartella /static/records.
-- Dopo aver fatto il push su GitHub, il sito viene pubblicato da GitHub Pages dalla cartella /docs del branch master. Lo script "sync.sh" non esiste più.
+```
+python3 -m unittest discover -s tests
+```
