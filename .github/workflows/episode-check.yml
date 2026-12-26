@@ -38,3 +38,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: python3 scripts/post_comment.py "$RUNNER_TEMP/episode-report.md"
+      # Last, so that a failing test never hides the episode report.
+      - name: Run the script unit tests
+        if: always()
+        run: python3 -m unittest discover -s tests
