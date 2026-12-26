@@ -1,6 +1,13 @@
 ---
 title: "Pointer[241]: Scopriamo DeepSeek"
-description: "🎧 A tenervi compagnia nella puntata 241 del Pointer podcast ci sono Eugenio e Luca. Ad aprire le danze è Eugenio che ci da preziosi suggerimenti su come aggiornare il firmware delle airpods. 🤖 Luca invece ha recentemente partecipato ad un colloquio abbastanza particolare, tenuto interamente da un chatbot vocale. Un'esperienza un po' in stile ‘black mirror’ insomma. 🇨🇳 Finalmente anche per noi è arrivato il momento di parlare di Deep seek, la nuova LLm cinese che sembra spaventare diverse grandi aziende. 🐳 Ma come e perchè nasce seep seek? Abbiamo provato a capirne un po' di più leggendo una rara intervista rilasciata dal suo CEO, in cui espone gli obiettivi dell'azienda e spiega come intende raggiungerli. Avete già sentito parlare di Deepseek e vorreste saperne di più? Questa è la puntata del PointerPodcast perfetta per voi!"
+description: |
+  🎧 A tenervi compagnia nella puntata 241 del Pointer podcast ci sono Eugenio e Luca. Ad aprire le danze è Eugenio che ci da preziosi suggerimenti su come aggiornare il firmware delle airpods.
+
+  🤖 Luca invece ha recentemente partecipato ad un colloquio abbastanza particolare, tenuto interamente da un chatbot vocale. Un'esperienza un po' in stile ‘black mirror’ insomma.
+
+  🇨🇳 Finalmente anche per noi è arrivato il momento di parlare di Deep seek, la nuova LLm cinese che sembra spaventare diverse grandi aziende.
+
+  🐳 Ma come e perchè nasce seep seek? Abbiamo provato a capirne un po' di più leggendo una rara intervista rilasciata dal suo CEO, in cui espone gli obiettivi dell'azienda e spiega come intende raggiungerli. Avete già sentito parlare di Deepseek e vorreste saperne di più? Questa è la puntata del PointerPodcast perfetta per voi!
 date: 2025-01-30
 categories:
     - Podcast

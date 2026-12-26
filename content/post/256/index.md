@@ -1,6 +1,11 @@
 ---
 title: "Pointer[256]: Algoritmi che si evolvono"
-description: "📱 La settimana del Google I/O ci ha fornito alcuni spunti per iniziare questa puntata. Appena in tempo per la registrazione è poi arrivata la notizia dell'acquisizione della startup di Jony Ive da parte di Open AI. Cosa nascerà da questa acquisizione? 🧬 Come avrete intuito dal titolo, non potevamo non parlare di AlphaEvolve, un nuovo modello di Google capace di far evolvere gli algoritmi con l'obiettivo di renderli più efficienti. AlphaEvolve sta facendo molto parlare di se, specialmente per i risultati che ha già portato, come un miglioramento dell'algoritmo di Strassen per la moltiplicazione di matrici. 🧠 In ultimo, vi consigliamo la lettura di un articolo pubblicato recentemente da Meta. Si tratta di studio dei modelli di apprendimento del linguaggio nel cervello umano in diversi stadi dello sviluppo. Non poteva mancare un confronto con il modo in cui invece imparano le LLM."
+description: |
+  📱 La settimana del Google I/O ci ha fornito alcuni spunti per iniziare questa puntata. Appena in tempo per la registrazione è poi arrivata la notizia dell'acquisizione della startup di Jony Ive da parte di Open AI. Cosa nascerà da questa acquisizione?
+
+  🧬 Come avrete intuito dal titolo, non potevamo non parlare di AlphaEvolve, un nuovo modello di Google capace di far evolvere gli algoritmi con l'obiettivo di renderli più efficienti. AlphaEvolve sta facendo molto parlare di se, specialmente per i risultati che ha già portato, come un miglioramento dell'algoritmo di Strassen per la moltiplicazione di matrici.
+
+  🧠 In ultimo, vi consigliamo la lettura di un articolo pubblicato recentemente da Meta. Si tratta di studio dei modelli di apprendimento del linguaggio nel cervello umano in diversi stadi dello sviluppo. Non poteva mancare un confronto con il modo in cui invece imparano le LLM.
 date: 2025-05-24
 categories:
     - Podcast

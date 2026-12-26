@@ -1,6 +1,11 @@
 ---
 title: "Pointer[209]: Pandas, Polars e il Dataframe Consortium - con Alessandro Romano"
-description: "🚀 Parliamo di Data Science! Con noi un ospite, Alessandro Romano che abbiamo conosciuto anche di persona al Pycon 2024. 📊 Parlare con Alessandro ci ha aiutato a capire meglio di cosa si occupa un Data Scientist e quali sono gli strumenti che utilizza quotidianamente. Diventa quindi d'obbligo parlare di Pandas e di Polars, due librerie molto popolari in questo ambito. 🐼 Come vengono utilizzate Pandas e Polars nel lavoro di un data scientist? Cosa spinge a scegliere una rispetto all'altra? Ma soprattutto, come mai differenti librerie di data science implementano in modo diverso la funzione media e che ruolo ha in tutto questo il Dataframe Consortium? "
+description: |
+  🚀 Parliamo di Data Science! Con noi un ospite, Alessandro Romano che abbiamo conosciuto anche di persona al Pycon 2024.
+
+  📊 Parlare con Alessandro ci ha aiutato a capire meglio di cosa si occupa un Data Scientist e quali sono gli strumenti che utilizza quotidianamente. Diventa quindi d'obbligo parlare di Pandas e di Polars, due librerie molto popolari in questo ambito.
+
+  🐼 Come vengono utilizzate Pandas e Polars nel lavoro di un data scientist? Cosa spinge a scegliere una rispetto all'altra? Ma soprattutto, come mai differenti librerie di data science implementano in modo diverso la funzione media e che ruolo ha in tutto questo il Dataframe Consortium?
 date: 2024-06-15
 categories:
     - Podcast

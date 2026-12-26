@@ -1,6 +1,13 @@
 ---
 title: "Pointer[180]: Cosa succede(va) ad OpenAI"
-description: "🤖 Avvertenza: la puntata di questa settimana potrebbe contenere previsioni ed opinioni invecchiate male. È uno dei rischi che si corrono quando si prova a commentare una vicenda come quella che ha coinvolto Sam Altman e OpenAI 😅.  😂 Come già anticipato nel titolo,il tema centrale della puntata di oggi è proprio il licenziamento di Sam Altman, CEO di OpenAI, vicenda a tratti comica che, negli ultimi giorni, è stata caratterizzata dal susseguirsi di diverse notizie. Non ci siamo limitati a riportare i fatti, ma abbiamo anche provato a proporvi anche qualche spunto di riflessione. 🕸 Anche Meta e Google sono stati argomento di discussione: la prima ha deciso di ridurre ulteriormente il suo team di Respinsible AI, la seconda sta volontariamente penalizzando gli utenti che utilizzano Mozilla Firefox. 🎵 Concludiamo in bellezza parlando della 'nuova' canzone dei Beatles recuperata grazie al Machine Learning. Ne avete già sentito parlare?"
+description: |
+  🤖 Avvertenza: la puntata di questa settimana potrebbe contenere previsioni ed opinioni invecchiate male. È uno dei rischi che si corrono quando si prova a commentare una vicenda come quella che ha coinvolto Sam Altman e OpenAI 😅.
+
+  😂 Come già anticipato nel titolo,il tema centrale della puntata di oggi è proprio il licenziamento di Sam Altman, CEO di OpenAI, vicenda a tratti comica che, negli ultimi giorni, è stata caratterizzata dal susseguirsi di diverse notizie. Non ci siamo limitati a riportare i fatti, ma abbiamo anche provato a proporvi anche qualche spunto di riflessione.
+
+  🕸 Anche Meta e Google sono stati argomento di discussione: la prima ha deciso di ridurre ulteriormente il suo team di Respinsible AI, la seconda sta volontariamente penalizzando gli utenti che utilizzano Mozilla Firefox.
+
+  🎵 Concludiamo in bellezza parlando della 'nuova' canzone dei Beatles recuperata grazie al Machine Learning. Ne avete già sentito parlare?
 date: 2023-11-23
 categories:
     - Podcast

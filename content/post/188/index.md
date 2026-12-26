@@ -1,6 +1,11 @@
 ---
 title: "Pointer[188]: Alla scoperta degli embedding"
-description: "🔓 Conoscete il browser Brave? Quanti di voi lo utilizzano? Di recente i ricercatori di Brave hanno pubblicato uno studio riguardante Boomerang. Si tratta di un nuovo protocollo privacy-preserving usato per decentralizzare i Brave reward sfruttando Zero-Knowledge Proofs. Abbiamo affrontato l'argomento con Eugenio che ci ha promesso a breve un approfondimento proprio su Zero-Knowledge. 🤖 Finalmente riusciamo ad occuparci degli embedding! Ultimamente è un argomento di cui si parla moltissimo nell' ambito NLP ed Information Retrieval. 🌐 Ne abbiamo analizzato la storia, dagli esordi negli anni '50 fino ad oggi, cercando anche di capire come possano essere sfruttati al meglio. Per esempio, possono essere utili per ottimizzare l'esperienza di un sito di podcast? Cosa si nasconde dietro ad un vettore di  floating point apparentemente privo di significato?"
+description: |
+  🔓 Conoscete il browser Brave? Quanti di voi lo utilizzano? Di recente i ricercatori di Brave hanno pubblicato uno studio riguardante Boomerang. Si tratta di un nuovo protocollo privacy-preserving usato per decentralizzare i Brave reward sfruttando Zero-Knowledge Proofs. Abbiamo affrontato l'argomento con Eugenio che ci ha promesso a breve un approfondimento proprio su Zero-Knowledge.
+
+  🤖 Finalmente riusciamo ad occuparci degli embedding! Ultimamente è un argomento di cui si parla moltissimo nell' ambito NLP ed Information Retrieval.
+
+  🌐 Ne abbiamo analizzato la storia, dagli esordi negli anni '50 fino ad oggi, cercando anche di capire come possano essere sfruttati al meglio. Per esempio, possono essere utili per ottimizzare l'esperienza di un sito di podcast? Cosa si nasconde dietro ad un vettore di  floating point apparentemente privo di significato?
 date: 2024-01-20
 categories:
     - Podcast

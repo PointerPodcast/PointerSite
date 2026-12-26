@@ -1,6 +1,11 @@
 ---
 title: "Pointer[177]: Mille Qubit ed Oltre"
-description: "⚛️  Oggi torniamo ad occuparci di un argomento a cui ultimamente abbiamo dedicato poco spazio: il Quantum Computing. Come forse saprete, di recente Atom Computing ha annunciato di aver superato il numero di 1000 qubit all'interno di un Quantum Computer ed è la prima azienda ad esserci riuscita. Quanto è importante questo traguardo? È effettivamente solo il numero dei qubit ad essere rilevante?  🤖 Nella puntata di oggi  torna anche un altro grande classico del PointerPodcast: l'etica dell'intelligenza artificiale. Abbiamo preso spunto per la nostra discussione dall' intervista rilasciata qualche giorno fa da Andrew NG e dalla lettera aperta pubblicata da Mozilla. 🧑🏻‍⚖ In entrambi i casi l'attenzione si è concentrata sull'importanza dei modelli open source e sul rischio che regolarizzazioni, emesse sull'onda della paura dell'AI, possano accentrare in poche aziende la creazione di questi modelli."
+description: |
+  ⚛️  Oggi torniamo ad occuparci di un argomento a cui ultimamente abbiamo dedicato poco spazio: il Quantum Computing. Come forse saprete, di recente Atom Computing ha annunciato di aver superato il numero di 1000 qubit all'interno di un Quantum Computer ed è la prima azienda ad esserci riuscita. Quanto è importante questo traguardo? È effettivamente solo il numero dei qubit ad essere rilevante?
+
+  🤖 Nella puntata di oggi  torna anche un altro grande classico del PointerPodcast: l'etica dell'intelligenza artificiale. Abbiamo preso spunto per la nostra discussione dall' intervista rilasciata qualche giorno fa da Andrew NG e dalla lettera aperta pubblicata da Mozilla.
+
+  🧑🏻‍⚖ In entrambi i casi l'attenzione si è concentrata sull'importanza dei modelli open source e sul rischio che regolarizzazioni, emesse sull'onda della paura dell'AI, possano accentrare in poche aziende la creazione di questi modelli.
 date: 2023-11-03
 categories:
     - Podcast

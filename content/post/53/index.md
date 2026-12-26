@@ -1,13 +1,13 @@
 ---
 title: "Pointer[53]: Ricerca & MongoDB con Remo Andreoli"
-description: "Anche nella cinquantatreesima puntata del PointerPodcast non siamo al completo: se nell'episodio precedente era stato assente Luca, oggi manca Alessandro. 
-Ma state tranquilli, sappiamo come affrontare questi imprevisti! 😎
-Oggi saremo comunque 3, la terza voce è quella del nostro collega e amico Remo Andreoli, attualmente Research Fellow presso la Scuola Superiore Sant'Anna di Pisa e che, tra le altre cose, è con noi uno dei fondatori di SuperHeroesValley, la community di cui [vi abbiamo già parlato](https://pointerpodcast.it/p/pointer44-superheroes-valley-la-nostra-community/).
+description: |
+  Anche nella cinquantatreesima puntata del PointerPodcast non siamo al completo: se nell'episodio precedente era stato assente Luca, oggi manca Alessandro. Ma state tranquilli, sappiamo come affrontare questi imprevisti!
 
-Remo ci ha parlato della sua tesi di laurea, svolta in collaborazione con la Scuola Superiore Sant'Anna, che ha come argomento principale i Real Time Database e MongoDB.
-Partendo dalla tesi abbiamo discusso delle applicazioni dei Real Time Database, del suo attuale progetto di ricerca e dei suoi progetti futuri.
+  😎 Oggi saremo comunque 3, la terza voce è quella del nostro collega e amico Remo Andreoli, attualmente Research Fellow presso la Scuola Superiore Sant'Anna di Pisa e che, tra le altre cose, è con noi uno dei fondatori di SuperHeroesValley, la community di cui [vi abbiamo già parlato](https://pointerpodcast.it/p/pointer44-superheroes-valley-la-nostra-community/).
 
-Insomma, possiamo dire che è stata una chiacchierata interessante su argomenti non troppo conosciuti che Remo è comunque riuscito a spiegare in modo tale da renderli comprensibili e affascinanti."
+  Remo ci ha parlato della sua tesi di laurea, svolta in collaborazione con la Scuola Superiore Sant'Anna, che ha come argomento principale i Real Time Database e MongoDB. Partendo dalla tesi abbiamo discusso delle applicazioni dei Real Time Database, del suo attuale progetto di ricerca e dei suoi progetti futuri.
+
+  Insomma, possiamo dire che è stata una chiacchierata interessante su argomenti non troppo conosciuti che Remo è comunque riuscito a spiegare in modo tale da renderli comprensibili e affascinanti.
 date: 2021-06-03
 categories:
   - Podcast

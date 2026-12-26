@@ -1,7 +1,13 @@
 ---
 title: "Pointer[205]: Parlando con le AI"
-description: "🥳 Arriva anche questa settimana, un po' in extremis, la puntata 205 del PointerPodcast, questa volta con Eugenio e Luca. 🚀 Spinti anche dai commenti letti nella PointerChat abbiamo voluto testare Aerospace, il porting di i3 su macOS. Ne abbiamo discusso cercando di capire i limiti di questo software e provando ad immaginare quali potrebbero essere le feature che lo renderebbero ancora più appetibile. 💬 Per chiudere, non potevamo non dedicare uno spazio alle ultime novità di OpenAI e Google che hanno introdotto nuovi modelli che portano l'interazione uomo-macchina ad un livello superiore. 👀 In aggiunta a tutto questo, Luca ha sorpreso Eugenio dando dei feedback riguardo ad un suo acquisto. No spoiler, se siete curiosi ascoltate la puntata!!
-"
+description: |
+  🥳 Arriva anche questa settimana, un po' in extremis, la puntata 205 del PointerPodcast, questa volta con Eugenio e Luca.
+
+  🚀 Spinti anche dai commenti letti nella PointerChat abbiamo voluto testare Aerospace, il porting di i3 su macOS. Ne abbiamo discusso cercando di capire i limiti di questo software e provando ad immaginare quali potrebbero essere le feature che lo renderebbero ancora più appetibile.
+
+  💬 Per chiudere, non potevamo non dedicare uno spazio alle ultime novità di OpenAI e Google che hanno introdotto nuovi modelli che portano l'interazione uomo-macchina ad un livello superiore.
+
+  👀 In aggiunta a tutto questo, Luca ha sorpreso Eugenio dando dei feedback riguardo ad un suo acquisto. No spoiler, se siete curiosi ascoltate la puntata!!
 date: 2024-05-18
 categories:
     - Podcast

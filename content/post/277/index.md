@@ -1,6 +1,11 @@
 ---
 title: "Pointer[277]: Clawdbot, ah no, Moltbot"
-description: "🤖 Protagonista del web nell'ultimo periodo è sicuramente Clawdbot, diventato poi Moltbot e poi ancora OpenClaw, a puntata già registrata. Potremmo quindi esimerci dal parlarne? 🤯 Moltbot ci ha letteralmente trasportato in avanti di anni, mostrandoci come un assistente virtuale dovrebbe funzionare per essere davvero utile. Luca lo ha provato e si è reso conto di cosa è capace: da operazioni semplici fino ad arrivare ad integrazioni con altri servizi. Importante però è non perdere di vista i potenziali problemi di sicurezza. 🍿 Chiudiamo con il ritorno dei PointerPicks. Nonostante le poche novità per quanto riguarda le serie TV, Luca ed Eugenio hanno molto da raccontare riguardo a ciò che hanno visto e letto nelle ultime settimane. "
+description: |
+  🤖 Protagonista del web nell'ultimo periodo è sicuramente Clawdbot, diventato poi Moltbot e poi ancora OpenClaw, a puntata già registrata. Potremmo quindi esimerci dal parlarne?
+
+  🤯 Moltbot ci ha letteralmente trasportato in avanti di anni, mostrandoci come un assistente virtuale dovrebbe funzionare per essere davvero utile. Luca lo ha provato e si è reso conto di cosa è capace: da operazioni semplici fino ad arrivare ad integrazioni con altri servizi. Importante però è non perdere di vista i potenziali problemi di sicurezza.
+
+  🍿 Chiudiamo con il ritorno dei PointerPicks. Nonostante le poche novità per quanto riguarda le serie TV, Luca ed Eugenio hanno molto da raccontare riguardo a ciò che hanno visto e letto nelle ultime settimane.
 date: 2026-02-01
 categories:
     - Podcast

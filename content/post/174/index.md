@@ -1,7 +1,13 @@
 ---
 title: "Pointer[174]: C'è lavoro per gli sviluppatori?"
-description: "
-🧑‍💻 Una delle figure professionali attualmente più richieste dalle aziende è quella del Dev. Nonostante questo spesso la ricerca di lavoro non è impresa facile, dovendo districarsi tra offerte poco trasparenti o con grosse ref flag. 📣 Proprio di questo parliamo con il nostro ospite Arnaldo Morena, Dev Talent Partner di Codemotion. 🧭 Codemotion ha lanciato da circa un anno Talent, una piattaforma pensata per facilitare i contatti tra sviluppatori e aziende, tenendo conto delle preferenze e dei requisiti di entrambi. 🔥 Nel corso dell' intervista abbiamo parlato con Arnaldo del ruolo che svolge in Codemotion, e soprattutto di Talent, cercando di capire come questa piattaforma possa aiutare a migliorare la situazione attuale della ricerca di lavoro in ambito IT."
+description: |
+  🧑‍💻 Una delle figure professionali attualmente più richieste dalle aziende è quella del Dev. Nonostante questo spesso la ricerca di lavoro non è impresa facile, dovendo districarsi tra offerte poco trasparenti o con grosse ref flag.
+
+  📣 Proprio di questo parliamo con il nostro ospite Arnaldo Morena, Dev Talent Partner di Codemotion.
+
+  🧭 Codemotion ha lanciato da circa un anno Talent, una piattaforma pensata per facilitare i contatti tra sviluppatori e aziende, tenendo conto delle preferenze e dei requisiti di entrambi.
+
+  🔥 Nel corso dell' intervista abbiamo parlato con Arnaldo del ruolo che svolge in Codemotion, e soprattutto di Talent, cercando di capire come questa piattaforma possa aiutare a migliorare la situazione attuale della ricerca di lavoro in ambito IT.
 date: 2023-10-13
 categories:
     - Podcast

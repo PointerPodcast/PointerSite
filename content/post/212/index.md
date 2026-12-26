@@ -1,6 +1,11 @@
 ---
 title: "Pointer[212]: Publish or Perish"
-description: "🤔 Cominciamo la puntata di questa settimana con gli aggiornamenti di due tematiche di cui ci siamo occupati di recente: Perplexity ha risposto alle critiche riguardanti lo scraping selvaggio, Mark Gurman ha rilasciato delle interessanti informazioni sul futuro di Apple Intelligence.  🧑‍🎓 Alessandro ha analizzato le statistiche di Arxiv notando un notevole aumento di paper pubblicati negli ultimi anni. Questo incremento potrebbe esacerbare ulteriormente il fenomeno del Publish and Perish? 🐍  Per finire, commentiamo un video che mostra nel dettaglio l'impresa compiuta da un ragazzo che  è riuscito a portare MicroPython su uno smartwatch da appena 3$."
+description: |
+  🤔 Cominciamo la puntata di questa settimana con gli aggiornamenti di due tematiche di cui ci siamo occupati di recente: Perplexity ha risposto alle critiche riguardanti lo scraping selvaggio, Mark Gurman ha rilasciato delle interessanti informazioni sul futuro di Apple Intelligence.
+
+  🧑‍🎓 Alessandro ha analizzato le statistiche di Arxiv notando un notevole aumento di paper pubblicati negli ultimi anni. Questo incremento potrebbe esacerbare ulteriormente il fenomeno del Publish and Perish?
+
+  🐍  Per finire, commentiamo un video che mostra nel dettaglio l'impresa compiuta da un ragazzo che  è riuscito a portare MicroPython su uno smartwatch da appena 3$.
 date: 2024-07-06
 categories:
     - Podcast

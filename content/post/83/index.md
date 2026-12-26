@@ -1,6 +1,11 @@
 ---
 title: "Pointer[83]: Hai dimenticato la password?"
-description: "📊 Avete partecipato ai sondaggi che abbiamo proposto nella PointerChat? Apriamo l'ottantatreesima puntata proprio analizzandoli. Il risultato del primo sondaggio ha rivelato ad Alessandro una sconvolgente realtà, grazie al secondo abbiamo trovato uno spunto interessante per il primo argomento della puntata. 🔑 Ricordate sempre le vostre password? Conoscete i password manager? Luca ha spiegato come gestisce le sue password, narrando anche di metodi decisamente pittoreschi adottati da persone di sua conoscenza, concentrandosi in particolare su Bitwarden e sulle sue qualità. Con Eugenio siamo poi entrati nel Metaverso, fantasticando su questa tecnologia e sui suoi possibili utilizzi e sviluppi. 👴 Venite con noi a fare un giro nel Metaverso? Volete qualche suggerimento su come gestire le password? Allora ascoltate la nostra ultima puntata!"
+description: |
+  📊 Avete partecipato ai sondaggi che abbiamo proposto nella PointerChat? Apriamo l'ottantatreesima puntata proprio analizzandoli. Il risultato del primo sondaggio ha rivelato ad Alessandro una sconvolgente realtà, grazie al secondo abbiamo trovato uno spunto interessante per il primo argomento della puntata.
+
+  🔑 Ricordate sempre le vostre password? Conoscete i password manager? Luca ha spiegato come gestisce le sue password, narrando anche di metodi decisamente pittoreschi adottati da persone di sua conoscenza, concentrandosi in particolare su Bitwarden e sulle sue qualità. Con Eugenio siamo poi entrati nel Metaverso, fantasticando su questa tecnologia e sui suoi possibili utilizzi e sviluppi.
+
+  👴 Venite con noi a fare un giro nel Metaverso? Volete qualche suggerimento su come gestire le password? Allora ascoltate la nostra ultima puntata!
 date: 2022-01-13
 categories:
   - Podcast

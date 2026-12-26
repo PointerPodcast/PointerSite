@@ -1,6 +1,11 @@
 ---
 title: "Pointer[193]: Verso un web a 3 dimensioni!"
-description: "🧪 Torniamo ad occuparci di Quantum Computing,  argomento complesso e molto interessante. A parlarci dell' argomento è il nostro Alessandro, appena tornato dall'evento dell'Osservatorio Digitale di Milano, in cui si è discusso degli ipotetici usi di questa tecnologia in diversi ambiti. 📽️ Non potevamo di certo esimerci dal toccare l'argomento Sora! No, non l'attrice, ma il nuovo modello di Open AI dedicato alla generazione di video. Questi video hanno anche degli effetti sonori generati da Eleven labs,  una software house del valore di 1,1 miliardi, che abbiamo scoperto analizzando le notizie riguardanti Sora. 🌐 Concludiamo con una riflessione profonda: considerando questo modelli generativi e l'avvento di dispositivi come l'Apple Vision Pro, stiamo andando verso un web tridimensionale?  Ascoltate la puntata per saperne di più e fateci sapere cosa ne pensate sulla nostra PointerChat"
+description: |
+  🧪 Torniamo ad occuparci di Quantum Computing,  argomento complesso e molto interessante. A parlarci dell' argomento è il nostro Alessandro, appena tornato dall'evento dell'Osservatorio Digitale di Milano, in cui si è discusso degli ipotetici usi di questa tecnologia in diversi ambiti.
+
+  📽️ Non potevamo di certo esimerci dal toccare l'argomento Sora! No, non l'attrice, ma il nuovo modello di Open AI dedicato alla generazione di video. Questi video hanno anche degli effetti sonori generati da Eleven labs,  una software house del valore di 1,1 miliardi, che abbiamo scoperto analizzando le notizie riguardanti Sora.
+
+  🌐 Concludiamo con una riflessione profonda: considerando questo modelli generativi e l'avvento di dispositivi come l'Apple Vision Pro, stiamo andando verso un web tridimensionale?  Ascoltate la puntata per saperne di più e fateci sapere cosa ne pensate sulla nostra PointerChat
 date: 2024-02-23
 categories:
     - Podcast

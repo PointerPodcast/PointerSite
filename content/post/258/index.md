@@ -1,6 +1,11 @@
 ---
 title: "Pointer[258]: Non pensano? Non penso proprio"
-description: "🦘 Dopo averlo introdotto nell'ultima puntata parliamo di nuovo di Roo Code. L'estensione si è aggiornata con l'introduzione di interessanti novità, come il marketplace degli MCP, che lo rendono ancora più promettente. A proposito di MCP ve ne consigliamo uno che permette una 'automazione' del training di modelli di Machine Learning. 🌐 Torniamo poi a parlare di browser. In passato Alessandro ci aveva raccontato era rimasto molto colpito da Arc. Ora però ci racconta la sua esperienza con Dia, un browser (ancora in beta) molto ben integrato con l'AI. 🤖 Avete sentito parlare dell'ultimo paper di Apple 'The illusion of thinking' che ha suscitato molto scalpore? Noi ne abbiamo discusso cercando di analizzare il punto di vista di chi ha smontato le varie tesi del paper."
+description: |
+  🦘 Dopo averlo introdotto nell'ultima puntata parliamo di nuovo di Roo Code. L'estensione si è aggiornata con l'introduzione di interessanti novità, come il marketplace degli MCP, che lo rendono ancora più promettente. A proposito di MCP ve ne consigliamo uno che permette una 'automazione' del training di modelli di Machine Learning.
+
+  🌐 Torniamo poi a parlare di browser. In passato Alessandro ci aveva raccontato era rimasto molto colpito da Arc. Ora però ci racconta la sua esperienza con Dia, un browser (ancora in beta) molto ben integrato con l'AI.
+
+  🤖 Avete sentito parlare dell'ultimo paper di Apple 'The illusion of thinking' che ha suscitato molto scalpore? Noi ne abbiamo discusso cercando di analizzare il punto di vista di chi ha smontato le varie tesi del paper.
 date: 2025-06-15
 categories:
     - Podcast

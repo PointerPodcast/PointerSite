@@ -1,6 +1,11 @@
 ---
 title: "Pointer[74]: I gattini di Schrödinger Hat"
-description: "😺 Questa settimana siamo solo in due ma niente paura! Ci fanno compagnia Miki e Wabri di Schrödinger Hat, per noi 'i gattini'. 😻 Miki e Wabri ci hanno raccontato di cosa si occupano e cos'è Schrödinger Hat. Ricordate l'Open Source day di Firenze a Settembre 2021? Ecco, lo hanno organizzato loro! 🙀È stata una chiacchierata piacevole e divertente e se ascoltate attentamente troverete anche qualche spoiler per i progetti futuri di Schrödinger Hat 👀."
+description: |
+  😺 Questa settimana siamo solo in due ma niente paura! Ci fanno compagnia Miki e Wabri di Schrödinger Hat, per noi 'i gattini'.
+
+  😻 Miki e Wabri ci hanno raccontato di cosa si occupano e cos'è Schrödinger Hat. Ricordate l'Open Source day di Firenze a Settembre 2021? Ecco, lo hanno organizzato loro!
+
+  🙀È stata una chiacchierata piacevole e divertente e se ascoltate attentamente troverete anche qualche spoiler per i progetti futuri di Schrödinger Hat 👀.
 date: 2021-11-10
 categories:
   - Podcast

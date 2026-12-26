@@ -1,6 +1,13 @@
 ---
 title: "Pointer[276]: Coding agent, istruzioni per l’uso"
-description: "🤖 Qualche mese fa avevamo parlato per la prima volta di agentic coding e di Roo Code. Oggi affrontiamo nuovamente l'argomento grazie ai recenti cambiamenti che hanno consentito di risolvere molti dei limiti storici degli agenti, soprattutto l'incapacità di lavorare a lungo su codebase già esistenti. ✨ Durante la puntata abbiamo condiviso le nostre esperienze con strumenti come Claude Code, Cursor e Gemini-cli: tool dotati di agenti che capiscono davvero il progetto, iterano sugli errori e aggiungono feature complesse senza perdersi (quasi mai) per strada. 🛠️ Ma come usarli nella maniera più efficace? System prompt, CLAUDE.md, MCP, workflow e persino architetture con gruppi di agenti possono aiutare a rendere più efficace e produttiva la vostra sessione di agentic coding. 🚀 Chiudiamo con qualche consiglio per chi vuole iniziare oggi con l'agentic coding: Antigravity, OpenCode e RooCode sono solo alcuni degli strumenti che potete adoperare per avvicinarvi a questo mondo gratuitamente."
+description: |
+  🤖 Qualche mese fa avevamo parlato per la prima volta di agentic coding e di Roo Code. Oggi affrontiamo nuovamente l'argomento grazie ai recenti cambiamenti che hanno consentito di risolvere molti dei limiti storici degli agenti, soprattutto l'incapacità di lavorare a lungo su codebase già esistenti.
+
+  ✨ Durante la puntata abbiamo condiviso le nostre esperienze con strumenti come Claude Code, Cursor e Gemini-cli: tool dotati di agenti che capiscono davvero il progetto, iterano sugli errori e aggiungono feature complesse senza perdersi (quasi mai) per strada.
+
+  🛠️ Ma come usarli nella maniera più efficace? System prompt, CLAUDE.md, MCP, workflow e persino architetture con gruppi di agenti possono aiutare a rendere più efficace e produttiva la vostra sessione di agentic coding.
+
+  🚀 Chiudiamo con qualche consiglio per chi vuole iniziare oggi con l'agentic coding: Antigravity, OpenCode e RooCode sono solo alcuni degli strumenti che potete adoperare per avvicinarvi a questo mondo gratuitamente.
 date: 2026-01-24
 categories:
     - Podcast

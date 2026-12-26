@@ -1,6 +1,17 @@
 ---
 title: "Pointer[243]: Minerva, L'LLM Italiano - Con Simone Conia"
-description: "Questa settimana torniamo con un'intervista imperdibile! Parliamo di come si addestra un LLM da zero con Simone Conia, ricercatore presso Sapienza Università di Roma.  🔥 In questo episodio: 🇮🇹 Minerva, l’LLM Italiano: Con Simone scopriamo come è nato Minerva, il modello di linguaggio sviluppato da Sapienza NLP: come si passa da un dataset ad un modello? 🤖 Dietro le quinte del training: Grazie alle domande di Stefano Fiorucci entriamo nei dettagli tecnici: il processo di training, il tokenizer scelto e come si valutano modelli di questa scala. ♻️ Etica & AI: Non potevamo non toccare temi cari al PointerPodcast come i problemi etici degli LLM e l'impatto ambientale. Quanto costa in termini di risorse un modello così grande? 🎧 Infine, uno sguardo al futuro di Minerva e ai suoi possibili utilizzi. Siete pronti a scoprire come si sviluppa un LLM da zero? "
+description: |
+  Questa settimana torniamo con un'intervista imperdibile! Parliamo di come si addestra un LLM da zero con Simone Conia, ricercatore presso Sapienza Università di Roma.
+
+  🔥 In questo episodio:
+
+  🇮🇹 Minerva, l’LLM Italiano: Con Simone scopriamo come è nato Minerva, il modello di linguaggio sviluppato da Sapienza NLP: come si passa da un dataset ad un modello?
+
+  🤖 Dietro le quinte del training: Grazie alle domande di Stefano Fiorucci entriamo nei dettagli tecnici: il processo di training, il tokenizer scelto e come si valutano modelli di questa scala.
+
+  ♻️ Etica & AI: Non potevamo non toccare temi cari al PointerPodcast come i problemi etici degli LLM e l'impatto ambientale. Quanto costa in termini di risorse un modello così grande?
+
+  🎧 Infine, uno sguardo al futuro di Minerva e ai suoi possibili utilizzi. Siete pronti a scoprire come si sviluppa un LLM da zero?
 date: 2025-02-15
 categories:
     - Podcast

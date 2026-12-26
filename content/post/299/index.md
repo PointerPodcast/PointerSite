@@ -1,6 +1,11 @@
 ---
 title: "Pointer[299]: Fable è tornato"
-description: "📺 Apriamo la puntata salutando TV Time, l'app che per anni abbiamo utilizzato per tracciare le serie tv e che ha recentemente annunciato la chiusura. Fortunatamente è possibile effettuare il backup dei nostri dati ed importarli in una della app alternative di cui abbiamo parlato.  📅 Una scoperta interessante è stata Rencal, un'app calendario open source ispirato a Fantastical pensato per Omarchy, distro Linux e macOS. Chiudiamo poi la sezione 'consigli per la app' con LibrePods, un progetto che porta un'esperienza più libera nell'uso delle AirPods all'interno dell'ecosistema Android. 🤖 Nella seconda parte ci siamo concentrati sul ritorno di Fable 5 e sull'arrivo di Sonnet 5.  Abbiamo discusso di quando abbia davvero senso utilizzare Fable, di quali task sembrino valorizzare maggiormente le sue capacità di pianificazione e ragionamento. Per concludere, Alessandro ci ha parlato della sua esperienza con Claude Science"
+description: |
+  📺 Apriamo la puntata salutando TV Time, l'app che per anni abbiamo utilizzato per tracciare le serie tv e che ha recentemente annunciato la chiusura. Fortunatamente è possibile effettuare il backup dei nostri dati ed importarli in una della app alternative di cui abbiamo parlato.
+
+  📅 Una scoperta interessante è stata Rencal, un'app calendario open source ispirato a Fantastical pensato per Omarchy, distro Linux e macOS. Chiudiamo poi la sezione 'consigli per la app' con LibrePods, un progetto che porta un'esperienza più libera nell'uso delle AirPods all'interno dell'ecosistema Android.
+
+  🤖 Nella seconda parte ci siamo concentrati sul ritorno di Fable 5 e sull'arrivo di Sonnet 5.  Abbiamo discusso di quando abbia davvero senso utilizzare Fable, di quali task sembrino valorizzare maggiormente le sue capacità di pianificazione e ragionamento. Per concludere, Alessandro ci ha parlato della sua esperienza con Claude Science
 date: 2026-07-05
 categories:
     - Podcast

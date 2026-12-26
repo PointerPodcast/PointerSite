@@ -1,6 +1,11 @@
 ---
 title: "Pointer[89]: La Polvere di Stelle con Stefano Guidolotti e Matteo Manzi"
-description: "🌌 Oggi lasciamo spazio a qualcosa che si allontana un po’ dall’informatica. Oggi voliamo tra le stelle! Abbiamo con noi, ad accompagnarci in questo viaggio Stefano Guidolotti e Matteo Manzi, entrambi laureati in #ingegneria aerospaziale. 🚀 Sapete come si chiama in gergo tecnico un razzo? Questa è una delle cose che abbiamo scoperto nel corso dell’intervista. Matteo e Stefano ci hanno parlato dei loro studi, delle loro attività di ricerca e per non farci mancare niente siamo riusciti a farli parlare anche di cryptovalute. Siamo pur sempre informatici! 🎙 Nel tempo libero Matteo e Stefano approfondiscono la loro passione per lo spazio nel podcast Stardust in cui intervistano esperti del settore e ricercatori. Viaggiate con noi tra le stelle!"
+description: |
+  🌌 Oggi lasciamo spazio a qualcosa che si allontana un po’ dall’informatica. Oggi voliamo tra le stelle! Abbiamo con noi, ad accompagnarci in questo viaggio Stefano Guidolotti e Matteo Manzi, entrambi laureati in #ingegneria aerospaziale.
+
+  🚀 Sapete come si chiama in gergo tecnico un razzo? Questa è una delle cose che abbiamo scoperto nel corso dell’intervista. Matteo e Stefano ci hanno parlato dei loro studi, delle loro attività di ricerca e per non farci mancare niente siamo riusciti a farli parlare anche di cryptovalute. Siamo pur sempre informatici!
+
+  🎙 Nel tempo libero Matteo e Stefano approfondiscono la loro passione per lo spazio nel podcast Stardust in cui intervistano esperti del settore e ricercatori. Viaggiate con noi tra le stelle!
 date: 2022-02-23
 categories:
   - Podcast

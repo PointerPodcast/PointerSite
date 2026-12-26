@@ -1,6 +1,11 @@
 ---
 title: "Pointer[169]: Cos'è il dottorato di ricerca"
-description: "🇮🇹 Probabilmente saprete che l'Italia è una delle nazioni europee con la più bassa percentuale di laureati, 63% rispetto alla media europea del 79%. I numeri sono ancora più impietosi se si parla di dottorato di ricerca: il nostro paese è solo sesto in Europa con 29480 dottorandi contro gli oltre 200000 della Germania. 👨🏻‍🎓 Proprio il dottorato di ricerca è l'argomento di cui ci siamo occupati in questa puntata. Per cominciare, che cos'è un dottorato e come si fa ad accedervi? 🎒 Alessandro e Luca hanno cercato di farci conoscere un po' più a fondo questa realtà: quali sono i compiti di un dottorando, come si svolge la ricerca, quali sono gli sbocchi possibili al termine del periodo di dottorato. Questo ed altro in una puntata che speriamo possa essere di ispirazione!"
+description: |
+  🇮🇹 Probabilmente saprete che l'Italia è una delle nazioni europee con la più bassa percentuale di laureati, 63% rispetto alla media europea del 79%. I numeri sono ancora più impietosi se si parla di dottorato di ricerca: il nostro paese è solo sesto in Europa con 29480 dottorandi contro gli oltre 200000 della Germania.
+
+  👨🏻‍🎓 Proprio il dottorato di ricerca è l'argomento di cui ci siamo occupati in questa puntata. Per cominciare, che cos'è un dottorato e come si fa ad accedervi?
+
+  🎒 Alessandro e Luca hanno cercato di farci conoscere un po' più a fondo questa realtà: quali sono i compiti di un dottorando, come si svolge la ricerca, quali sono gli sbocchi possibili al termine del periodo di dottorato. Questo ed altro in una puntata che speriamo possa essere di ispirazione!
 date: 2023-09-08
 categories:
     - Podcast
