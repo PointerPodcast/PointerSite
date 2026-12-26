@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+"""Validates episode files before they are published.
+
+Usage:
+  python3 scripts/check_episodes.py content/post/315/index.md [...]
+  python3 scripts/check_episodes.py --changed-since HEAD^1
+  python3 scripts/check_episodes.py --all
+
+Errors make the exit status 1; warnings do not. Messages are in Italian because
+the people publishing episodes read them.
+"""
+import argparse
+import datetime
+import glob
+import os
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REQUIRED = ("title", "description", "date", "categories", "episode",
+            "podcast", "type", "artwork", "duration")
+DURATION_RE = re.compile(r"\d{2}:[0-5]\d:[0-5]\d")
+KEY_RE = re.compile(r"([A-Za-z_][\w-]*)\s*:(.*)")
+GUEST_RE = re.compile(r'"([^"\n]*)"\s*:\s*"([^"\n]*)"')
+MARKER = "<!-- episode-check -->"
+MAX_REPORT = 60000  # GitHub rejects comments longer than 65536 characters
+
+
+def read(path):
+    with open(path, encoding="utf-8-sig", errors="replace") as f:
+        return f.read()
+
+
+def parse(text):
+    """Returns (front matter fields, body), or (None, text) without front matter.
+
+    Reads only the subset of YAML that episodes use: top level "key: value",
+    with continuation lines indented below the key. Hugo validates the YAML.
+    """
+    match = re.match(r"---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)", text, re.S)
+    if not match:
+        return None, text
+    fields, key = {}, None
+    for line in match.group(1).splitlines():
+        found = KEY_RE.match(line)
+        if found:
+            key = found.group(1)
+            fields[key] = found.group(2).strip()
+        elif key and line.strip() and not line.lstrip().startswith("#"):
+            fields[key] = (fields[key] + "\n" + line.strip()).strip()
+    for key, value in fields.items():
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+            fields[key] = value[1:-1].strip()
+        elif value.startswith("#"):
+            fields[key] = ""
+    return fields, text[match.end():]
+
+
+def link_problems(body):
+    body = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", body, flags=re.S | re.M)
+    body = re.sub(r"`[^`\n]*`", "", body)
+    problems = []
+    for line in body.splitlines():
+        for match in re.finditer(r"\]\[\s*https?:[^\]]*\]?", line):
+            problems.append("link scritto con le quadre, usa [testo](url): %s" % match.group(0))
+        for match in re.finditer(r"\]\(", line):
+            depth, end = 1, match.end()
+            while end < len(line) and depth:
+                depth += {"(": 1, ")": -1}.get(line[end], 0)
+                end += 1
+            if depth:
+                problems.append("link senza parentesi di chiusura: %s" % line[match.start():])
+            elif line[match.end():end - 1].strip() in ("", "<>"):
+                problems.append("link con destinazione vuota: %s" % line.strip())
+    return problems
+
+
+def plain_name(name):
+    return bool(name) and name == os.path.basename(name) and name not in (".", "..")
+
+
+def guest_problems(value, root):
+    errors, warnings = [], []
+    pairs = GUEST_RE.findall(value)
+    if not pairs and value not in ("", "[]"):
+        errors.append('guests non leggibile, formato atteso: [{"nomecognome": "nome_cognome.jpg"}]')
+    for slug, image in pairs:
+        page_dir = os.path.join(root, "content", "page", "guests", slug)
+        if not plain_name(slug) or not glob.glob(os.path.join(glob.escape(page_dir), "*.md")):
+            errors.append("guests: manca la pagina dell'ospite in content/page/guests/%s/" % slug)
+        elif not os.path.isfile(os.path.join(root, "data", "guests", slug + ".json")):
+            warnings.append("guests: manca data/guests/%s.json (l'ospite non compare nell'elenco)" % slug)
+        if not plain_name(image) or not os.path.isfile(os.path.join(root, "static", "guest_images", image)):
+            errors.append("guests: manca l'immagine static/guest_images/%s" % image)
+    return errors, warnings
+
+
+def build_error(fields, root):
+    """The RSS feed reads each audio file's size, and CI only creates the files
+    listed in tests/records-sizes.txt. A template under layouts/ that reads
+    podcast_bytes removes the need for that line.
+    """
+    sizes = os.path.join(root, "tests", "records-sizes.txt")
+    name = fields.get("podcast", "")
+    if not name or not os.path.isfile(sizes):
+        return None
+    if any(line.rsplit(None, 1)[:1] == [name] for line in read(sizes).splitlines()):
+        return None
+    templates = glob.glob(os.path.join(glob.escape(root), "layouts", "**", "*.xml"), recursive=True)
+    if fields.get("podcast_bytes") and any("podcast_bytes" in read(t) for t in templates):
+        return None
+    return ('aggiungi la riga "%s <dimensione in byte>" a tests/records-sizes.txt, '
+            "altrimenti la build del sito fallisce" % name)
+
+
+def probe_audio(url, opener=urllib.request.urlopen):
+    """Returns (problem or None, size in bytes or None)."""
+    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "episode-check"})
+    try:
+        with opener(request, timeout=10) as response:
+            length = response.headers.get("Content-Length")
+    except (OSError, ValueError) as error:
+        return str(error), None
+    return None, int(length) if length and length.isdigit() else None
+
+
+def audio_url(name, root):
+    config = os.path.join(root, "config.toml")
+    if not os.path.isfile(config):
+        return None
+    found = re.search(r'^\s*hosting\s*=\s*"([^"]+)"', read(config), re.M)
+    return found.group(1) + urllib.parse.quote(name) if found else None
+
+
+def check_file(path, root=REPO_ROOT, probe=None):
+    """Returns (errors, warnings) for one Markdown file under content/post."""
+    if os.path.islink(path):
+        return ["il file è un symlink"], []
+    if not os.path.isfile(path):
+        return ["file non trovato"], []
+    fields, body = parse(read(path))
+    if fields is None:
+        return ["front matter mancante (blocco tra due righe ---)"], []
+
+    folder = os.path.basename(os.path.dirname(os.path.abspath(path)))
+    numbered = folder.isdigit()
+    if not numbered and fields.get("type") == "post" and not fields.get("podcast"):
+        return link_problems(body), ["non è un episodio (type: post), controllati solo i link"]
+
+    errors, warnings = [], []
+    for name in REQUIRED:
+        if not fields.get(name):
+            if name == "episode" and not numbered:
+                warnings.append("episode mancante (accettato per le puntate speciali)")
+            else:
+                errors.append("campo obbligatorio mancante o vuoto: %s" % name)
+
+    if fields.get("title", "").endswith(":"):
+        errors.append("title incompleto: manca il titolo dopo i due punti")
+
+    episode = fields.get("episode")
+    if episode:
+        if not re.fullmatch(r"\d+", episode):
+            errors.append("episode deve essere un numero intero, trovato: %s" % episode)
+        elif numbered and int(episode) != int(folder):
+            warnings.append("episode è %s ma la cartella è %s" % (episode, folder))
+
+    if fields.get("type") not in (None, "", "episode"):
+        errors.append("type deve essere episode, trovato: %s" % fields["type"])
+
+    duration = fields.get("duration")
+    if duration and not DURATION_RE.fullmatch(duration):
+        errors.append("duration deve essere HH:MM:SS, trovato: %s" % duration)
+
+    date = fields.get("date")
+    if date:
+        try:
+            day = datetime.date.fromisoformat(date[:10])
+        except ValueError:
+            errors.append("date non valida, usa AAAA-MM-GG: %s" % date)
+        else:
+            if day > datetime.date.today():
+                warnings.append("date è nel futuro: Hugo non pubblica la puntata al merge")
+    if fields.get("draft", "").lower() == "true":
+        warnings.append("draft: true, la puntata non viene pubblicata")
+
+    artwork = fields.get("artwork")
+    if artwork and not (plain_name(artwork)
+                        and os.path.isfile(os.path.join(root, "static", "artworks", artwork))):
+        errors.append("artwork non trovato: static/artworks/%s" % artwork)
+
+    size = fields.get("podcast_bytes")
+    valid_size = None
+    if not size:
+        warnings.append("podcast_bytes mancante (dimensione del file audio in byte)")
+    elif re.fullmatch(r"[1-9]\d*", size):
+        valid_size = int(size)
+    else:
+        errors.append("podcast_bytes deve essere un intero positivo, trovato: %s" % size)
+
+    missing_size = build_error(fields, root)
+    if missing_size:
+        errors.append(missing_size)
+
+    url = audio_url(fields["podcast"], root) if probe and fields.get("podcast") else None
+    if url:
+        problem, remote_size = probe(url)
+        if problem:
+            warnings.append("audio non raggiungibile: %s (%s)" % (url, problem))
+        elif valid_size and remote_size and valid_size != remote_size:
+            warnings.append("podcast_bytes è %d ma il file online è di %d byte" % (valid_size, remote_size))
+
+    guest_errors, guest_warnings = guest_problems(fields.get("guests", ""), root)
+    return errors + guest_errors + link_problems(body), warnings + guest_warnings
+
+
+def all_episodes(root, folder=None):
+    pattern = "*" if folder is None else glob.escape(folder)
+    return sorted(glob.glob(os.path.join(glob.escape(root), "content", "post", pattern, "*.md")))
+
+
+def changed_episodes(root, base):
+    """Markdown files of every episode folder touched since the git revision base."""
+    out = subprocess.run(
+        ["git", "-C", root, "diff", "--name-only", "-z", "--no-renames", base, "HEAD", "--", "content/post"],
+        check=True, capture_output=True).stdout
+    found = set()
+    for name in out.split(b"\0"):
+        parts = os.fsdecode(name).split("/")
+        if len(parts) > 3:
+            found.update(all_episodes(root, parts[2]))
+        elif len(parts) == 3 and parts[2].endswith(".md"):
+            path = os.path.join(root, *parts)
+            if os.path.lexists(path):
+                found.add(path)
+    return sorted(found)
+
+
+def code(text):
+    """Text from the pull request, shown as inline code: no mentions, links or HTML."""
+    return "`%s`" % " ".join(text.replace("`", "'").split())[:300]
+
+
+def markdown(results):
+    errors = sum(len(r[1]) for r in results)
+    warnings = sum(len(r[2]) for r in results)
+    lines = [MARKER, "## Controllo episodi", ""]
+    if not results:
+        lines.append("Nessun file di episodio da controllare.")
+    else:
+        lines.append("%s File controllati: %d, errori: %d, avvisi: %d." %
+                     ("❌" if errors else "✅", len(results), errors, warnings))
+    for name, file_errors, file_warnings in results:
+        if file_errors or file_warnings:
+            lines += ["", "### " + code(name)]
+            lines += ["- ❌ " + code(m) for m in file_errors]
+            lines += ["- ⚠️ " + code(m) for m in file_warnings]
+    text = "\n".join(lines) + "\n"
+    if len(text) > MAX_REPORT:
+        text = text[:text.rfind("\n", 0, MAX_REPORT)] + "\n\nRapporto troncato: vedi il log del job.\n"
+    return text
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("files", nargs="*")
+    parser.add_argument("--all", action="store_true", help="check every file in content/post")
+    parser.add_argument("--changed-since", metavar="REV", help="check the episodes changed since REV")
+    parser.add_argument("--offline", action="store_true", help="do not contact the audio host")
+    parser.add_argument("--report", help="write a Markdown report to this file")
+    parser.add_argument("--root", default=REPO_ROOT)
+    args = parser.parse_args(argv)
+
+    files = list(args.files)
+    if args.all:
+        files += all_episodes(args.root)
+    if args.changed_since:
+        files += changed_episodes(args.root, args.changed_since)
+
+    probe = None if args.offline else probe_audio
+    results = []
+    for path in files:
+        name = os.path.relpath(path, args.root)
+        errors, warnings = check_file(path, args.root, probe)
+        results.append((name, errors, warnings))
+        # One line per message, never starting with "::", so text from a pull
+        # request cannot issue GitHub Actions workflow commands.
+        for level, messages in (("ERROR", errors), ("WARN ", warnings)):
+            for message in messages:
+                print("%s %s: %s" % (level, " ".join(name.split()), " ".join(message.split())))
+    print("Checked %d files: %d errors, %d warnings" %
+          (len(results), sum(len(r[1]) for r in results), sum(len(r[2]) for r in results)))
+    if args.report:
+        with open(args.report, "w", encoding="utf-8", errors="replace") as f:
+            f.write(markdown(results))
+    return 1 if any(r[1] for r in results) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
