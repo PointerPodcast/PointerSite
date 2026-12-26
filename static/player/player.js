@@ -210,9 +210,11 @@
   audio.addEventListener('error', () => {
     if (!state.current || !audio.getAttribute('src')) return;
     state.error = true;
+    audio.pause(); // Safari and Firefox stay "playing", so the next press would pause instead of retrying
     emit('error');
   });
-  window.addEventListener('pagehide', () => save(true));
+  /* Changes made while paused are already saved: an idle tab must not overwrite what another one saved since. */
+  window.addEventListener('pagehide', () => { if (!audio.paused) save(true); });
 
   window.PP = {
     audio, state, isCurrent, timeOf, durationOf, refresh, play, toggle, seek, skip, stop, setRate,

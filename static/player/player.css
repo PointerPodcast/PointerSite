@@ -5,6 +5,7 @@
 html.pp-mini-on body { padding-bottom: var(--pp-mini-h); }
 html.pp-noscroll { overflow: hidden; }
 html.pp-loading main.main { opacity: .55; }
+main.main:focus { outline: none; } /* focused after in-site navigation, not a control */
 .pp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- buttons, seek bar ---------- */

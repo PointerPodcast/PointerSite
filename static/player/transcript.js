@@ -46,7 +46,7 @@
           </div>
         </div>
         <p class="pp-tx__note">Trascrizione automatica</p>
-        <div class="pp-tx__scroll" tabindex="0" aria-label="Testo dell'episodio"><p class="pp-tx__status">Carico la trascrizione…</p></div>
+        <div class="pp-tx__scroll" tabindex="0" role="region" aria-label="Testo dell'episodio"><p class="pp-tx__status">Carico la trascrizione…</p></div>
         <button type="button" class="pp-btn pp-tx__back" hidden>↓ Torna al punto in ascolto</button>`;
       host.appendChild(el);
 
@@ -62,6 +62,7 @@
         this.update();
         this.jump(false);
       }).catch(() => {
+        this.failed = true;
         this.scroller.innerHTML = '<p class="pp-tx__status">Trascrizione non disponibile al momento.</p>';
       });
     }

@@ -110,6 +110,16 @@
 
   /* ---------- navigating ---------- */
 
+  /* The focused link went away with the old page: move focus to the new content, as a page load would,
+     so that screen readers announce it. Focus on a player control that is still there stays put. */
+  function focusContent() {
+    const active = document.activeElement;
+    if (active && active !== document.body && active.getClientRects().length) return;
+    const main = document.querySelector('.main-container main.main');
+    main.tabIndex = -1;
+    main.focus({ preventScroll: true });
+  }
+
   async function fetchPage(url) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), TIMEOUT);
@@ -173,6 +183,7 @@
       else if (anchor) anchor.scrollIntoView();
       else window.scrollTo(0, 0);
       window.PPUI.showPage();
+      if (push) focusContent();
     } catch (error) {
       console.error(error);
       swapping = Promise.resolve();

@@ -5,7 +5,7 @@
 <div class="article-details pp-details">
   <div class="pp-card" data-pp-scope="card" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}"{{ if $tx }} data-transcript="{{ .RelPermalink }}transcript.json"{{ end }}>
     <div class="pp-card__head">
-      <a href="{{ .RelPermalink }}" class="pp-card__art"><img src="{{ $art | relURL }}" alt=""></a>
+      <a href="{{ .RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ $art | relURL }}" alt=""></a>
       <div class="pp-card__meta">
         <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
         {{- if not .Date.IsZero -}}

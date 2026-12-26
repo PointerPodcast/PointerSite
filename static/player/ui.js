@@ -194,7 +194,8 @@
     host.hidden = !open;
     button.setAttribute('aria-expanded', String(open));
     if (open) {
-      const view = views.find(v => v.el.parentElement === host);
+      let view = views.find(v => v.el.parentElement === host);
+      if (view && view.failed) { destroyView(view); view = null; } // try the download again
       if (view) {
         view.following = true;
         view.update();
@@ -269,10 +270,10 @@
     overlayEp = null;
     root.classList.remove('pp-noscroll');
     $('.main-container').inert = false;
-    if (overlayReturn && overlayReturn.isConnected) overlayReturn.focus({ preventScroll: true });
     releaseSoon();
     watchCard();
-    render();
+    render(); // the mini bar, where this may have been opened from, has to be back before it can take focus
+    if (overlayReturn && overlayReturn.isConnected) overlayReturn.focus({ preventScroll: true });
   }
 
   /* ---------- events ---------- */
@@ -314,6 +315,13 @@
     e.target.parentElement.querySelector('[data-pp="cur"]').textContent = PPLib.format(e.target.value);
   });
 
+  /* A drag that ends where it started fires no "change": without this the bar would stop following.
+     The timeout lets "change", when there is one, run first. */
+  ['pointerup', 'pointercancel'].forEach(type => document.addEventListener(type, () => setTimeout(() => {
+    $$('[data-pp="seek"]').forEach(input => dragging.delete(input));
+    render();
+  })));
+
   document.addEventListener('change', e => {
     const scope = e.target.closest('[data-pp-scope]');
     if (!scope) return;
@@ -352,7 +360,10 @@
   PP.on(type => {
     if (type === 'load' || type === 'stop') {
       if (panelView && (!PP.state.current || panelView.ep.url !== PP.state.current.url)) closePanel();
-      views.forEach(v => { v.line = null; if (v.lines) v.lines.forEach(n => n.classList.remove('is-now')); });
+      views.forEach(v => {
+        v.line = null;
+        if (v.lines) v.lines.forEach(n => { n.classList.remove('is-now'); n.removeAttribute('aria-current'); });
+      });
       watchCard();
     }
     render();
