@@ -12,7 +12,7 @@ import os
 import sys
 import urllib.request
 
-from check_episodes import MARKER, NOTHING
+from check_episodes import NOTHING
 
 
 def github_api(token, base="https://api.github.com"):
@@ -29,11 +29,12 @@ def github_api(token, base="https://api.github.com"):
 
 
 def upsert(api, repo, number, body):
+    marker = body.split("\n", 1)[0]  # which of our comments this replaces
     page = 1
     while True:
         comments = api("GET", "/repos/%s/issues/%d/comments?per_page=100&page=%d" % (repo, number, page))
         for item in comments:
-            if item["user"]["login"] == "github-actions[bot]" and (item["body"] or "").startswith(MARKER):
+            if item["user"]["login"] == "github-actions[bot]" and (item["body"] or "").startswith(marker):
                 api("PATCH", "/repos/%s/issues/comments/%d" % (repo, item["id"]), {"body": body})
                 return
         if len(comments) < 100:

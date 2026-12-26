@@ -20,9 +20,33 @@ Per il montaggio di un episodio solitamente utilizziamo Adobe Audition, a differ
 
 # Come pubblicare un nuovo episodio
 
-Si pubblica con una pull request: si aggiungono i file in un branch, i controlli girano da soli e il merge su `master` pubblica il sito. Non serve compilare il sito in locale e non si committa la cartella `docs/`.
+Si pubblica con una pull request: il merge su `master` pubblica il sito. Non serve compilare il sito in locale e non si committa la cartella `docs/`.
 
-## 1. Caricare il file audio
+Ci sono due modi: dal browser, compilando il modulo nella descrizione della PR, oppure scrivendo i file a mano. In entrambi il file audio va caricato prima su Cloudflare R2.
+
+## Dal browser, senza clonare il repository
+
+1. Caricare il file .mp3 su Cloudflare R2 con il nome `pointer<numero>.mp3`.
+2. Su GitHub aprire la cartella `static/artworks/`, scegliere **Add file → Upload files** e caricare la copertina, con un nome che non esiste già (il nome finale `pp<numero>` viene dato da solo).
+3. In fondo alla pagina scegliere **Create a new branch for this commit and start a pull request** e confermare.
+4. Si apre la pagina della PR con un modulo già pronto. Scrivere sotto ogni titolo (le istruzioni sono nei commenti, che non si vedono nell'anteprima) e premere **Create pull request**.
+5. Poco dopo `content/post/<numero>/index.md` è nel branch e un commento alla PR dice com'è andata. Se mancano dei campi o sono sbagliati, correggere la **descrizione** della PR (menu `…` → Edit): il file viene creato o aggiornato a ogni modifica.
+6. Sul commit scritto dal bot gli altri controlli non partono da soli: nella pagina della PR premere **Approve workflows to run**, aspettare che siano verdi e fare il merge.
+
+Da sapere:
+
+- Funziona per chi ha accesso in scrittura al repository, con un branch di questo repository (non da un fork). Una puntata per PR.
+- Se si lascia vuota la dimensione in byte, viene letta dal server audio: l'mp3 deve essere già caricato.
+- Un file di puntata scritto o modificato a mano non viene mai sovrascritto. Per tornare a generarlo dalla descrizione, cancellare il file.
+- Le puntate già pubblicate non si possono modificare dal modulo.
+- Le puntate speciali (ad esempio `299_bis`) si fanno lasciando vuoto il numero e compilando **Cartella**.
+- Ospiti: la pagina, la foto e il file in `data/guests/` si aggiungono alla stessa PR (vedi sotto), la foto in `static/guest_images/`.
+
+## Scrivendo i file a mano
+
+In questo caso cancellare il modulo dalla descrizione della PR.
+
+### 1. Caricare il file audio
 
 Il file .mp3 va caricato su Cloudflare R2, non nel repository. L'indirizzo pubblico del file è `params.podcast.hosting` di `config.toml` seguito dal nome del file (ad esempio `pointer315.mp3`).
 
@@ -32,7 +56,7 @@ Annotare la dimensione del file in byte, che si ottiene con:
 wc -c < pointer315.mp3
 ```
 
-## 2. Creare i file della puntata
+### 2. Creare i file della puntata
 
 In un nuovo branch:
 
@@ -60,9 +84,9 @@ duration: 00:45:00
 - Mettere la copertina in `static/artworks/`, con il nome indicato in `artwork`.
 - `podcast_bytes` è obbligatorio: è la dimensione in byte del file audio, annotata al punto 1. Il feed RSS la legge da qui.
 
-## 3. Aprire la pull request
+### 3. Aprire la pull request
 
-Aprire la PR verso `master` e compilare la checklist. Partono due controlli:
+Aprire la PR verso `master`. Partono due controlli:
 
 - **CI**: compila il sito e controlla il risultato.
 - **Episode check**: controlla le puntate modificate e scrive il risultato nel riepilogo del job e in un commento alla PR (per le PR da un fork il commento non viene scritto, resta il riepilogo). Gli errori (❌) vanno corretti, gli avvisi (⚠️) vanno letti.
@@ -73,7 +97,7 @@ Lo stesso controllo si può lanciare in locale:
 python3 scripts/check_episodes.py content/post/315/index.md
 ```
 
-## 4. Merge
+### 4. Merge
 
 Dopo il merge il workflow `pages.yml` compila il sito, lo pubblica su GitHub Pages e controlla che il sito risponda. L'esito si vede nella scheda Actions.
 

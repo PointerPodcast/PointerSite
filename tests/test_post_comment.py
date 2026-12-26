@@ -7,9 +7,10 @@ import urllib.error
 from contextlib import redirect_stdout
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+import check_episodes as ce  # noqa: E402
 import post_comment as pc  # noqa: E402
 
-BODY = pc.MARKER + "\nrapporto\n"
+BODY = ce.MARKER + "\nrapporto\n"
 
 
 def comment(ident, body, kind="Bot", login="github-actions[bot]"):
@@ -38,14 +39,18 @@ class Upsert(unittest.TestCase):
         self.assertEqual(calls[-1], ("PATCH", "/repos/o/r/issues/comments/500", {"body": BODY}))
 
     def test_nothing_to_check_does_not_start_a_new_comment(self):
-        empty = pc.MARKER + "\n## Controllo episodi\n\n" + pc.NOTHING + "\n"
+        empty = ce.MARKER + "\n## Controllo episodi\n\n" + pc.NOTHING + "\n"
         calls = self.run_upsert([[comment(1, "altro")]], empty)
         self.assertEqual([c[0] for c in calls], ["GET"])
 
     def test_nothing_to_check_still_replaces_an_old_report(self):
-        empty = pc.MARKER + "\n" + pc.NOTHING + "\n"
+        empty = ce.MARKER + "\n" + pc.NOTHING + "\n"
         calls = self.run_upsert([[comment(9, BODY)]], empty)
         self.assertEqual(calls[-1], ("PATCH", "/repos/o/r/issues/comments/9", {"body": empty}))
+
+    def test_keeps_reports_with_different_markers_apart(self):
+        calls = self.run_upsert([[comment(1, "<!-- other -->\nx")]])
+        self.assertEqual(calls[-1][0], "POST")
 
     def test_leaves_comments_written_by_people_alone(self):
         calls = self.run_upsert([[comment(1, BODY, "User", "someone")]])
