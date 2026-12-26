@@ -1,0 +1,53 @@
+toggleMenu:
+  other: Apri o chiudi il menu
+
+darkMode:
+  other: Tema scuro
+
+list:
+  page:
+    one: "{{ .Count }} pagina"
+    other: "{{ .Count }} pagine"
+
+  section:
+    other: Sezione
+
+  subsection:
+    one: Sottosezione
+    other: Sottosezioni
+
+article:
+  relatedContents:
+    other: Contenuti correlati
+  lastUpdatedOn:
+    other: Ultimo aggiornamento il
+
+notFound:
+  title:
+    other: Pagina non trovata
+  subtitle:
+    other: Questa pagina non esiste.
+
+widget:
+  archives:
+    title:
+      other: Archivio
+    more:
+      other: Altro
+  tagCloud:
+    title:
+      other: Tag
+
+search:
+  title:
+    other: Cerca
+  placeholder:
+    other: Scrivi qualcosa...
+  resultTitle:
+    other: "#PAGES_COUNT pagine (#TIME_SECONDS secondi)"
+
+footer:
+  builtWith:
+    other: Realizzato con {{ .Generator }}
+  designedBy:
+    other: Tema {{ .Theme }} disegnato da {{ .DesignedBy }} e modificato da Luca Corbucci
