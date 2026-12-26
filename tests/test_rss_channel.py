@@ -12,6 +12,8 @@ PODCAST = "{https://podcastindex.org/namespace/1.0}"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 # UUIDv5 namespace defined by the Podcast Index for <podcast:guid>.
 GUID_NAMESPACE = uuid.UUID("ead4c236-bf58-58c6-a2c6-a6b28d128cb6")
+# Real episodes that once had no duration.
+DURATIONS = {"auguri_reti_unificate": "00:09:04", "pointer_evolve": "00:01:54"}
 
 
 @unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
@@ -27,6 +29,9 @@ class ChannelTagsTest(unittest.TestCase):
                 config = [line for line in f if not line.startswith("theme =")]
             with open(os.path.join(d, "config.toml"), "w", encoding="utf-8") as f:
                 f.writelines(config)
+            for name in DURATIONS:
+                shutil.copytree(os.path.join(ROOT, "content", "post", name),
+                                os.path.join(d, "content", "post", name))
             out = os.path.join(d, "public")
             subprocess.run(
                 ["hugo", "--source", d, "--destination", out, "--cacheDir", os.path.join(d, "cache")],
@@ -43,6 +48,11 @@ class ChannelTagsTest(unittest.TestCase):
     def test_copyright_ends_in_the_build_year(self):
         year = datetime.date.today().year
         self.assertEqual(self.channel.findtext("copyright"), f"© 2019-{year} PointerPodcast")
+
+    def test_episodes_have_their_duration(self):
+        found = {item.findtext("link").rstrip("/").rsplit("/", 1)[-1]: item.findtext(ITUNES + "duration")
+                 for item in self.channel.findall("item")}
+        self.assertCountEqual(found.values(), DURATIONS.values(), found)
 
 
 if __name__ == "__main__":
