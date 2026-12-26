@@ -1,6 +1,11 @@
 ---
 title: "Pointer[230]: Fuga da X"
-description: "🐦 Dopo le elezioni americane le azioni Tesla hanno avuto un incremento notevole, la stessa sorte non è toccata a X. Stiamo assistendo infatti ad una 'fuga' da X di persone note e meno note che non si trovano in sintonia con le idee espresse da Elon Musk. 🍎 Parliamo brevemente anche di Apple che sta riuscendo nell'impresa di monetizzare Apple Intelligence senza far pagare gli utenti. Da qualche giorno sono disponibili i nuovi Mac con processore M4, ne abbiamo parlato concentrandoci in particolare sul Mac Mini. 💽 Torniamo infine a parlare di dati sintetici. Mentre continuano ad esserci dubbi sulla loro utilità, c'è chi li ha già usati per il training delle LLM. Andando verso un futuro con una sempre minore disponibilità di nuovi dati, potranno quelli sintetici essere una svolta?"
+description: |
+  🐦 Dopo le elezioni americane le azioni Tesla hanno avuto un incremento notevole, la stessa sorte non è toccata a X. Stiamo assistendo infatti ad una 'fuga' da X di persone note e meno note che non si trovano in sintonia con le idee espresse da Elon Musk.
+
+  🍎 Parliamo brevemente anche di Apple che sta riuscendo nell'impresa di monetizzare Apple Intelligence senza far pagare gli utenti. Da qualche giorno sono disponibili i nuovi Mac con processore M4, ne abbiamo parlato concentrandoci in particolare sul Mac Mini.
+
+  💽 Torniamo infine a parlare di dati sintetici. Mentre continuano ad esserci dubbi sulla loro utilità, c'è chi li ha già usati per il training delle LLM. Andando verso un futuro con una sempre minore disponibilità di nuovi dati, potranno quelli sintetici essere una svolta?
 date: 2024-11-16
 categories:
     - Podcast

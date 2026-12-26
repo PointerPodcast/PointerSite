@@ -1,6 +1,11 @@
 ---
 title: "Pointer[141]: Strawberry 🍓, GraphQL e PyCon 🐍 - con Patrick Arminio"
-description: "📣 Questa il PointerPodcast torna a parlare di Python proponendovi l'intervista a Patrick Arminio, Senior Developer Advocate ad Apollo GraphQL e PSF Fellow. 🍓Patrick è autore e mantainer di Strawberry, la più famosa libreria Python per GraphQL che sfrutta dataclasses e type annotations. Come si gestisce un progetto così grande, quanto è importante avere una documentazione ben scritta e come la libreria si è evoluta nel tempo sono solo alcuni degli argomenti che abbiamo affrontato durante la puntata. 🐍 Patrick è anche molto attivo nella community Python, è Coordinatore di PyCon Italia e PSF Fellow. Di quest'ultimo ruolo non avevamo sentito parlare troppo e  ne abbiamo approfittato per cercare di saperne di più."
+description: |
+  📣 Questa il PointerPodcast torna a parlare di Python proponendovi l'intervista a Patrick Arminio, Senior Developer Advocate ad Apollo GraphQL e PSF Fellow.
+
+  🍓Patrick è autore e mantainer di Strawberry, la più famosa libreria Python per GraphQL che sfrutta dataclasses e type annotations. Come si gestisce un progetto così grande, quanto è importante avere una documentazione ben scritta e come la libreria si è evoluta nel tempo sono solo alcuni degli argomenti che abbiamo affrontato durante la puntata.
+
+  🐍 Patrick è anche molto attivo nella community Python, è Coordinatore di PyCon Italia e PSF Fellow. Di quest'ultimo ruolo non avevamo sentito parlare troppo e  ne abbiamo approfittato per cercare di saperne di più.
 date: 2023-02-23
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[103]: Un linuxettaro - con Alberto Massidda"
-description: "🐧 Linuxettaro (sost.) Persona che, durante gli studi in informatica, ha imparato ad usare Linux rendendolo successivamente il suo strumento di lavoro. 🧑‍💻 Alberto Massidda, nostro ospite di oggi è un rappresentante della categoria sopracitata. Durante l'intervista ci ha raccontato dei suoi studi, di come si è avvicinato al mondo di Linux e delle sue esperienze lavorative. 🔨 L'intervista è stata una occasione per parlare di un altro tema caro al podcast e ad Alberto, il Machine Learning. In particolare Alberto ci ha raccontato come ha scoperto il Machine Learning e, sfruttando il 'microfono' del podcast, si è lasciato andare ad una divertente invettiva rivolta a chi sta sfruttando le GPU per il mining di Bitcoin..... L'intervista con Alberto è stata per noi molto divertente ed istruttiva, fateci sapere cosa ne pensate!"
+description: |
+  🐧 Linuxettaro (sost.) Persona che, durante gli studi in informatica, ha imparato ad usare Linux rendendolo successivamente il suo strumento di lavoro.
+
+  🧑‍💻 Alberto Massidda, nostro ospite di oggi è un rappresentante della categoria sopracitata. Durante l'intervista ci ha raccontato dei suoi studi, di come si è avvicinato al mondo di Linux e delle sue esperienze lavorative.
+
+  🔨 L'intervista è stata una occasione per parlare di un altro tema caro al podcast e ad Alberto, il Machine Learning. In particolare Alberto ci ha raccontato come ha scoperto il Machine Learning e, sfruttando il 'microfono' del podcast, si è lasciato andare ad una divertente invettiva rivolta a chi sta sfruttando le GPU per il mining di Bitcoin..... L'intervista con Alberto è stata per noi molto divertente ed istruttiva, fateci sapere cosa ne pensate!
 date: 2022-06-01
 categories:
   - Podcast

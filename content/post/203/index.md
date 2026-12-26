@@ -1,6 +1,13 @@
 ---
 title: "Pointer[203]: Reinforcement Learning - con Giorgia Ramponi"
-description: "🤖 Il Reinforcement Learning è, insieme al Supervised e all'Unsupervised Learning uno dei tre paradigmi basilari del Machine Learning. 👩‍🏫 Oggi, per approfondire un argomento così complesso abbiamo con noi Giorgia Ramponi, Assistant Professor all'Università di Zurigo, precedentemente Postdoc presso l'ETH AI Center e Google Brain.  🧑‍💻 Giorgia ci ha introdotto al mondo del Reinforcement Learning, suo interesse di ricerca già ai tempi del dottorato. Ci ha descritto le caratteristiche principali di questo paradigma e i suoi casi d'uso più comuni. Non potevano ovviamente mancare riferimenti al training delle LLMs e in particolare all'utilizzo del RL from Human Feedback. 🧑‍🎓 Come succede spesso nelle nostre interviste, abbiamo dedicato uno spazio anche a parlare di carriera, sfruttando l'esperienza della nostra ospite per cercare di dare consigli a chi voglia intraprendere un percorso accademico."
+description: |
+  🤖 Il Reinforcement Learning è, insieme al Supervised e all'Unsupervised Learning uno dei tre paradigmi basilari del Machine Learning.
+
+  👩‍🏫 Oggi, per approfondire un argomento così complesso abbiamo con noi Giorgia Ramponi, Assistant Professor all'Università di Zurigo, precedentemente Postdoc presso l'ETH AI Center e Google Brain.
+
+  🧑‍💻 Giorgia ci ha introdotto al mondo del Reinforcement Learning, suo interesse di ricerca già ai tempi del dottorato. Ci ha descritto le caratteristiche principali di questo paradigma e i suoi casi d'uso più comuni. Non potevano ovviamente mancare riferimenti al training delle LLMs e in particolare all'utilizzo del RL from Human Feedback.
+
+  🧑‍🎓 Come succede spesso nelle nostre interviste, abbiamo dedicato uno spazio anche a parlare di carriera, sfruttando l'esperienza della nostra ospite per cercare di dare consigli a chi voglia intraprendere un percorso accademico.
 date: 2024-05-03
 categories:
     - Podcast

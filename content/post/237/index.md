@@ -1,6 +1,11 @@
 ---
 title: "Pointer[237]: OpenAI for profit"
-description: "🤑 Il 2025 è appena cominciato e il PointerPodcast torna a farci compagnia! Per cominciare ci occupiamo di OpenAI e di un importante cambiamento di cui è protagonista: per raggiungere l'AGI ha infatti bisogno di finanziamenti sempre maggiori e di una nuova struttura societaria.🤖 Sempre in ambito OpenAI: è stato da poco reso disponibile al pubblico il modello O1, ma è stato reso noto anche qualche dettaglio sul futuro O3. Abbiamo cercato di capire quali sono le caratteristiche di questi modelli e qual è il modo in cui funzionano.🤓 Concludiamo occupandoci  di una recente ricerca in ambito Quantum computing, che potrebbe avere un impatto sulla nostra società. Parliamo del teletrasporto quantistico su cavi di fibra ottica e di come questo tipo di informazione possa coesistere con l'informazione classica."
+description: |
+  🤑 Il 2025 è appena cominciato e il PointerPodcast torna a farci compagnia! Per cominciare ci occupiamo di OpenAI e di un importante cambiamento di cui è protagonista: per raggiungere l'AGI ha infatti bisogno di finanziamenti sempre maggiori e di una nuova struttura societaria.
+
+  🤖 Sempre in ambito OpenAI: è stato da poco reso disponibile al pubblico il modello O1, ma è stato reso noto anche qualche dettaglio sul futuro O3. Abbiamo cercato di capire quali sono le caratteristiche di questi modelli e qual è il modo in cui funzionano.
+
+  🤓 Concludiamo occupandoci  di una recente ricerca in ambito Quantum computing, che potrebbe avere un impatto sulla nostra società. Parliamo del teletrasporto quantistico su cavi di fibra ottica e di come questo tipo di informazione possa coesistere con l'informazione classica.
 date: 2025-01-04
 categories:
     - Podcast

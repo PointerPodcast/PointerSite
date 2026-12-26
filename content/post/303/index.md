@@ -1,6 +1,11 @@
 ---
 title: "Pointer[303]: Apriamo la Matrioska"
-description: "🤖 Questa settimana ci siamo chiesti cosa c'è davvero dietro ad un sistema agentico. Partendo da strumenti che utilizziamo quotidianamente come Claude Code, abbiamo separato i vari pezzi della matrioska: modello, agente, tool, MCP, skill, guardrail e soprattutto harness. 🧪 Una volta costruito un agente, come si possono valutare le sue qualità? Cambiare modello, tool o modalità di orchestrazione può infatti modificare costi, velocità e qualità del risultato. Valutare questi aspetti diventa fondamentale quando si iniziano a costruire workflow sempre più complessi. 🧠 La discussione ci porta infine a una riflessione più ampia su come stia cambiando il nostro rapporto con il software e con le competenze accumulate negli anni. Forse non stiamo semplicemente usando modelli migliori, ma stiamo imparando a costruire sistemi sempre più efficaci intorno a loro. "
+description: |
+  🤖 Questa settimana ci siamo chiesti cosa c'è davvero dietro ad un sistema agentico. Partendo da strumenti che utilizziamo quotidianamente come Claude Code, abbiamo separato i vari pezzi della matrioska: modello, agente, tool, MCP, skill, guardrail e soprattutto harness.
+
+  🧪 Una volta costruito un agente, come si possono valutare le sue qualità? Cambiare modello, tool o modalità di orchestrazione può infatti modificare costi, velocità e qualità del risultato. Valutare questi aspetti diventa fondamentale quando si iniziano a costruire workflow sempre più complessi.
+
+  🧠 La discussione ci porta infine a una riflessione più ampia su come stia cambiando il nostro rapporto con il software e con le competenze accumulate negli anni. Forse non stiamo semplicemente usando modelli migliori, ma stiamo imparando a costruire sistemi sempre più efficaci intorno a loro.
 date: 2026-08-08
 categories:
     - Podcast

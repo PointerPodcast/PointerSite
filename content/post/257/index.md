@@ -1,6 +1,11 @@
 ---
 title: "Pointer[257]: Un canguro per orchestrarli"
-description: "🤖 Andando alla ricerca di un sistema capace di navigare automaticamente in internet, visitare siti e fare scraping di informazioni, Alessandro si è imbattuto in Operator, un agente in grado di interagire con le interfacce grafiche dei dispositivi. Pur non avendolo ancora testato è 'veramente euforico'. 🦘 Abbiamo provato RooCode, ne parliamo insieme cercando di capire le feature offerte da questo strumento per scrivere codice tramite un sistema multi-agente che assegna compiti diversi ai diversi agenti. 📃 Per concludere prendiamo spunto da una discussione nata nella PointerChat riguardo all'uso dell'AI nella ricerca. È certamente un argomento molto complesso e abbiamo provato a parlarne tenendo conto del punto di vista dei ricercatori, dei reviewer e in generale, considerando l'evoluzione della scienza."
+description: |
+  🤖 Andando alla ricerca di un sistema capace di navigare automaticamente in internet, visitare siti e fare scraping di informazioni, Alessandro si è imbattuto in Operator, un agente in grado di interagire con le interfacce grafiche dei dispositivi. Pur non avendolo ancora testato è 'veramente euforico'.
+
+  🦘 Abbiamo provato RooCode, ne parliamo insieme cercando di capire le feature offerte da questo strumento per scrivere codice tramite un sistema multi-agente che assegna compiti diversi ai diversi agenti.
+
+  📃 Per concludere prendiamo spunto da una discussione nata nella PointerChat riguardo all'uso dell'AI nella ricerca. È certamente un argomento molto complesso e abbiamo provato a parlarne tenendo conto del punto di vista dei ricercatori, dei reviewer e in generale, considerando l'evoluzione della scienza.
 date: 2025-06-06
 categories:
     - Podcast

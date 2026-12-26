@@ -1,6 +1,11 @@
 ---
 title: "Pointer[170]: Apple Wonderlust"
-description: "🍎 Questa settimana vi proponiamo un episodio registrato 'a caldo': abbiamo appena assistito all'evento 'Wonderlust' di Apple in cui sono stati presentati i nuovi i Phone e i nuovi Apple Watch.  📲 Sia che lo amiate o che lo odiate, il brand Apple riesce sempre a fare parlare di sé. Nonostante l'evento un po' sottotono, già tutti parlano dei nuovi dispositivi appena lanciati e naturalmente anche noi non potevamo esimerci dall'esprimere il nostro parere. 🤓 In questa puntata, dopo un iniziale riassunto delle novità presentate, ci siamo lasciati andare ad alcune considerazioni sui nuovi prodotti. Quali ci avranno stupito maggiormente? Ma soprattutto, saremo riusciti a convincere Alessandro ad acquistare il nuovo iPhone 15?"
+description: |
+  🍎 Questa settimana vi proponiamo un episodio registrato 'a caldo': abbiamo appena assistito all'evento 'Wonderlust' di Apple in cui sono stati presentati i nuovi i Phone e i nuovi Apple Watch.
+
+  📲 Sia che lo amiate o che lo odiate, il brand Apple riesce sempre a fare parlare di sé. Nonostante l'evento un po' sottotono, già tutti parlano dei nuovi dispositivi appena lanciati e naturalmente anche noi non potevamo esimerci dall'esprimere il nostro parere.
+
+  🤓 In questa puntata, dopo un iniziale riassunto delle novità presentate, ci siamo lasciati andare ad alcune considerazioni sui nuovi prodotti. Quali ci avranno stupito maggiormente? Ma soprattutto, saremo riusciti a convincere Alessandro ad acquistare il nuovo iPhone 15?
 date: 2023-09-13
 categories:
     - Podcast

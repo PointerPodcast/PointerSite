@@ -1,6 +1,11 @@
 ---
 title: "Pointer[300]: Conosci gli host del Pointer 2/3 - con Alessandro Berti"
-description: "🎉 Il PointerPodcast questa settimana arriva finalmente alla puntata 300, stavolta per davvero! Per festeggiare questo traguardo abbiamo deciso di riproporvi una formula che in passato era stata apprezzata: un'intervista con uno degli host. Questa volta è toccato ad Alessandro, che ci ha parlato di come è nato il suo interesse per l'informatica, del suo avvicinamento al mondo del quantum computing e delle tappe che hanno caratterizzato il suo percorso fino ad oggi. 🤔 Ma non ci siamo occupati solo di tecnologia: nel corso dell'intervista abbiamo parlato dei problemi che lo appassionano, di come gestisce il tempo libero, dei momenti 'sindrome dell'impostore' e di altre curiosità che non anticipiamo. 🚀 Sia che ci seguiate da tanto, sia che siate nostri ascoltatori da poco, questa è l'occasione perfetta per conoscere meglio uno degli host che danno vita al PointerPodcast."
+description: |
+  🎉 Il PointerPodcast questa settimana arriva finalmente alla puntata 300, stavolta per davvero! Per festeggiare questo traguardo abbiamo deciso di riproporvi una formula che in passato era stata apprezzata: un'intervista con uno degli host. Questa volta è toccato ad Alessandro, che ci ha parlato di come è nato il suo interesse per l'informatica, del suo avvicinamento al mondo del quantum computing e delle tappe che hanno caratterizzato il suo percorso fino ad oggi.
+
+  🤔 Ma non ci siamo occupati solo di tecnologia: nel corso dell'intervista abbiamo parlato dei problemi che lo appassionano, di come gestisce il tempo libero, dei momenti 'sindrome dell'impostore' e di altre curiosità che non anticipiamo.
+
+  🚀 Sia che ci seguiate da tanto, sia che siate nostri ascoltatori da poco, questa è l'occasione perfetta per conoscere meglio uno degli host che danno vita al PointerPodcast.
 date: 2026-07-19
 categories:
     - Podcast

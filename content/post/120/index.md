@@ -1,6 +1,11 @@
 ---
 title: "Pointer[120]: Il sogno americano"
-description: "🇺🇸 Nella puntata 120 abbiamo di nuovo con noi Alessandro. Vi chiederete il perché del titolo di questo episodio: Alessandro sta trascorrendo un periodo negli USA, abbiamo colto l'occasione per fargli qualche domanda riguardo all'esperienza che sta vivendo e per farci raccontare qualche aneddoto divertente 😄. 🎮 È tornato anche il nostro angolo multimediale con i nostri consigli su serie TV e album dell'ultimo periodo. 🎙️Avete visto i nuovi iPhone? Eugenio ne ha da poco acquistato uno e ci ha esposto le sue prime impressioni dopo qualche giorno di utilizzo. Per chiudere in bellezza abbiamo discusso dell'ultima ricerca pubblicata da Open AI: parliamo di Whisper, il modello speech to text rilasciato da pochissimi giorni che sta già facendo parlare di se."
+description: |
+  🇺🇸 Nella puntata 120 abbiamo di nuovo con noi Alessandro. Vi chiederete il perché del titolo di questo episodio: Alessandro sta trascorrendo un periodo negli USA, abbiamo colto l'occasione per fargli qualche domanda riguardo all'esperienza che sta vivendo e per farci raccontare qualche aneddoto divertente 😄.
+
+  🎮 È tornato anche il nostro angolo multimediale con i nostri consigli su serie TV e album dell'ultimo periodo.
+
+  🎙️Avete visto i nuovi iPhone? Eugenio ne ha da poco acquistato uno e ci ha esposto le sue prime impressioni dopo qualche giorno di utilizzo. Per chiudere in bellezza abbiamo discusso dell'ultima ricerca pubblicata da Open AI: parliamo di Whisper, il modello speech to text rilasciato da pochissimi giorni che sta già facendo parlare di se.
 date: 2022-09-28
 categories:
   - Podcast

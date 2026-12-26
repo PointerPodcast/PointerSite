@@ -1,11 +1,11 @@
 ---
 title: "Pointer[55]: Mining, Null-Safety e How to Quantum Computing"
-description: "Vi ricordate dell’ottaedro di Alessandro? Che fine avrà fatto? 🤔
- In questa cinquantacinquesima puntata torniamo a parlare di tracciamento e gestione del tempo, come avevamo fatto [nell’episodio 50](https://pointerpodcast.it/p/soft-pointer50-ottaedri-tastiere-splittate-e-big-sur/).
+description: |
+  Vi ricordate dell’ottaedro di Alessandro? Che fine avrà fatto?
 
-Oltre ai vari follow-up, ognuno di noi questa volta tratterà un argomento che ha trovato particolarmente interessante e che condividerà con voi.
-E infine, per chiudere in bellezza, avremo anche un puntatore. Tranquilli niente spoiler! Semplicemente pensate allo sport più popolare che vi viene in mente e ad una delle tecnologie più in voga del momento di cui vi abbiamo già parlato. 👀
-"
+  🤔 In questa cinquantacinquesima puntata torniamo a parlare di tracciamento e gestione del tempo, come avevamo fatto [nell’episodio 50](https://pointerpodcast.it/p/soft-pointer50-ottaedri-tastiere-splittate-e-big-sur/).
+
+  Oltre ai vari follow-up, ognuno di noi questa volta tratterà un argomento che ha trovato particolarmente interessante e che condividerà con voi. E infine, per chiudere in bellezza, avremo anche un puntatore. Tranquilli niente spoiler! Semplicemente pensate allo sport più popolare che vi viene in mente e ad una delle tecnologie più in voga del momento di cui vi abbiamo già parlato. 👀
 date: 2021-06-16
 categories:
   - Podcast

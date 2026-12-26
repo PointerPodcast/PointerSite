@@ -1,6 +1,11 @@
 ---
 title: "Pointer[274]: Le nostre previsioni"
-description: "🎉 Prima puntata del 2026, un'occasione che cogliamo sia per farvi gli auguri per il nuovo anno che per ringraziarvi per il supporto dimostrato durante l'anno che si è appena concluso! 🔁 Iniziamo parlando di un argomento che ha fatto molto parlare di se negli ultimi giorni, i Recursive Language Models. Si tratta di una soluzione recentemente proposta da alcuni ricercatori del MIT che, con una tecnica piuttosto ingegnosa, cerca di mitigare il problema del 'context rot' di cui soffrono ancora i Large Language Models. 🔮 Concludiamo con qualcosa di inedito per il PointerPodcast: facciamo delle previsioni. Abbiamo provato ad immaginare cosa potrebbe accadere in ambito tech nel corso del 2026. Tra agenti, AI, Quantum Computing, previsioni quasi ovvie ed altre più rischiose, chi ne indovinerà di più? Questo potremo saperlo solamente tra 1 anno!"
+description: |
+  🎉 Prima puntata del 2026, un'occasione che cogliamo sia per farvi gli auguri per il nuovo anno che per ringraziarvi per il supporto dimostrato durante l'anno che si è appena concluso!
+
+  🔁 Iniziamo parlando di un argomento che ha fatto molto parlare di se negli ultimi giorni, i Recursive Language Models. Si tratta di una soluzione recentemente proposta da alcuni ricercatori del MIT che, con una tecnica piuttosto ingegnosa, cerca di mitigare il problema del 'context rot' di cui soffrono ancora i Large Language Models.
+
+  🔮 Concludiamo con qualcosa di inedito per il PointerPodcast: facciamo delle previsioni. Abbiamo provato ad immaginare cosa potrebbe accadere in ambito tech nel corso del 2026. Tra agenti, AI, Quantum Computing, previsioni quasi ovvie ed altre più rischiose, chi ne indovinerà di più? Questo potremo saperlo solamente tra 1 anno!
 date: 2026-01-11
 categories:
     - Podcast

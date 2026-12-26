@@ -1,6 +1,11 @@
 ---
 title: "Pointer[249]: In stile studio Ghibli per favore"
-description: "🌼 La scorsa settimana Londra si è tenuto il Flower AI Summit 2025, conferenza riguardante il Federated Learning. Ce ne parla Luca, che ha partecipato, spiegando per prima cosa cos'è il Federated Learning e quali sono i suoi utilizzi. 👩🏻‍⚕️ L'AI, se usata in ambito medico, può rappresentare una grande innovazione e opportunità. Allo stesso tempo può commettere errori e contenere bias. Ne parliamo raccontando l'ennesimo caso di un modello che nel fare diagnosi ha mostrato dei bias. 🏞️ Belle le foto generate da Chat GPT eh? Ma siamo sicuri che queste immagini non possano causare problemi legali ad Open AI? Visto il successo dello stile 'Studio Ghibli', come reagiranno gli artisti che lo hanno creato?"
+description: |
+  🌼 La scorsa settimana Londra si è tenuto il Flower AI Summit 2025, conferenza riguardante il Federated Learning. Ce ne parla Luca, che ha partecipato, spiegando per prima cosa cos'è il Federated Learning e quali sono i suoi utilizzi.
+
+  👩🏻‍⚕️ L'AI, se usata in ambito medico, può rappresentare una grande innovazione e opportunità. Allo stesso tempo può commettere errori e contenere bias. Ne parliamo raccontando l'ennesimo caso di un modello che nel fare diagnosi ha mostrato dei bias.
+
+  🏞️ Belle le foto generate da Chat GPT eh? Ma siamo sicuri che queste immagini non possano causare problemi legali ad Open AI? Visto il successo dello stile 'Studio Ghibli', come reagiranno gli artisti che lo hanno creato?
 date: 2025-03-30
 categories:
     - Podcast

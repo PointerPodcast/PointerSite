@@ -1,6 +1,11 @@
 ---
 title: "Pointer[140]: Vi raccontiamo il Fosdem"
-description: "🧑‍💻 Avete mai sentito parlare del Fosdem? Si tratta di un evento di 2 giorni organizzato a Bruxelles per promuovere l'uso di software open source. Quest'anno abbiamo avuto l'opportunità di partecipare e siamo volati a Bruxelles! dove, tra l'altro abbiamo anche rivisto Alessandro dal vivo! 🍟 Durante questa puntata vi raccontiamo il nostro Fosdem, cercando di dare qualche consiglio a chi deciderà di partecipare in futuro. Cosa ci è piaciuto del Fosdem? Quali sono i pro e i contro di una conferenza così grande? 🍺 Oltre ad essere stata un'occasione per assistere ai talk, la partecipazione al Fosdem ci ha anche dato l'opportunità di conoscere nuove persone e di incontrare vecchie conoscenze del PointerPodcast. Volete sapere di più sul Fosdem e su ciò che abbiamo mangiato a Bruxelles? Ascoltate l'ultima puntata del PointerPodcast!"
+description: |
+  🧑‍💻 Avete mai sentito parlare del Fosdem? Si tratta di un evento di 2 giorni organizzato a Bruxelles per promuovere l'uso di software open source. Quest'anno abbiamo avuto l'opportunità di partecipare e siamo volati a Bruxelles! dove, tra l'altro abbiamo anche rivisto Alessandro dal vivo!
+
+  🍟 Durante questa puntata vi raccontiamo il nostro Fosdem, cercando di dare qualche consiglio a chi deciderà di partecipare in futuro. Cosa ci è piaciuto del Fosdem? Quali sono i pro e i contro di una conferenza così grande?
+
+  🍺 Oltre ad essere stata un'occasione per assistere ai talk, la partecipazione al Fosdem ci ha anche dato l'opportunità di conoscere nuove persone e di incontrare vecchie conoscenze del PointerPodcast. Volete sapere di più sul Fosdem e su ciò che abbiamo mangiato a Bruxelles? Ascoltate l'ultima puntata del PointerPodcast!
 date: 2023-02-17
 categories:
     - Podcast

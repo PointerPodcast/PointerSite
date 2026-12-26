@@ -1,6 +1,17 @@
 ---
 title: "Pointer[162]: Imparare a dimenticare"
-description: "🚀 Nella puntata di oggi parliamo di due nuovi trend del mondo tech che abbiamo trovato molto intriganti: Machine Unlearning e la nuova app di Meta, Threads! 🤯 Dopo anni di ricerca per migliorare i modelli di Machine Learning, ora la sfida è ancora più complessa, insegnargli a dimenticare. 🤷‍♂️ Vi state chiedendo come mai? Questa sfida, è particolarmente interessante se applicata ai modelli generativi. Per rispettare regolamentazioni e garantire la privacy, questi modelli dovrebbero essere in grado di dimenticare una immagine o un testo visto durante il training. A proposito di questo argomento, Google ha da poco avviato una challenge di Machine Unlearning su Kaggle. Chi vincerà questa gara di oblio digitale? 🏆 📱 A proposito di privacy, questo è uno dei problemi che anche Meta deve affrontare con il suo nuovo social network, Threads.  🇪🇺 L'app infatti, proprio per ragioni legate all'accesso ai dati degli utenti, non è ancora disponibile in Europa. Noi l'abbiamo provata e oggi ne discutiamo condividendo opinioni e considerazioni.  💬 E voi, avete provato Threads? Che ne pensate? Fatecelo sapere nei commenti o nella nostra PointerChat!"
+description: |
+  🚀 Nella puntata di oggi parliamo di due nuovi trend del mondo tech che abbiamo trovato molto intriganti: Machine Unlearning e la nuova app di Meta, Threads!
+
+  🤯 Dopo anni di ricerca per migliorare i modelli di Machine Learning, ora la sfida è ancora più complessa, insegnargli a dimenticare.
+
+  🤷‍♂️ Vi state chiedendo come mai? Questa sfida, è particolarmente interessante se applicata ai modelli generativi. Per rispettare regolamentazioni e garantire la privacy, questi modelli dovrebbero essere in grado di dimenticare una immagine o un testo visto durante il training. A proposito di questo argomento, Google ha da poco avviato una challenge di Machine Unlearning su Kaggle. Chi vincerà questa gara di oblio digitale?
+
+  🏆 📱 A proposito di privacy, questo è uno dei problemi che anche Meta deve affrontare con il suo nuovo social network, Threads.
+
+  🇪🇺 L'app infatti, proprio per ragioni legate all'accesso ai dati degli utenti, non è ancora disponibile in Europa. Noi l'abbiamo provata e oggi ne discutiamo condividendo opinioni e considerazioni.
+
+  💬 E voi, avete provato Threads? Che ne pensate? Fatecelo sapere nei commenti o nella nostra PointerChat!
 date: 2023-07-21
 categories:
     - Podcast

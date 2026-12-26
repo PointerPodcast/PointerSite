@@ -1,6 +1,11 @@
 ---
 title: "Pointer[87]: Piacere, Ludwig - con Piero Molino"
-description: "🧑‍💻 Era da un po' che non parlavamo di Machine Learning, torniamo a farlo in grande stile in questa puntata con un ospite che ci parla dall'altra parte del mondo: Piero Molino. La sua storia inizia all'Università di Bari e continua prima a New York e poi a San Francisco, dove ha fondato la sua startup. Il curriculum di Piero è di tutto rispetto visto che comprende esperienze presso IBM, Uber e l'Università di Stanford. 🤖 Vi sarete chiesti cosa è Ludwig: si tratta di un progetto open source sviluppato inizialmente come 'side project' ma poi diventato il cuore della startup fondata da Piero che lo definisce come 'un approccio dichiarativo al Deep Learning'. Ma quale è stata l'evoluzione di Ludwig, quali sono state le difficoltà incontrate durante lo sviluppo? Grazie a Piero abbiamo cercato di trovare una risposta a queste e a tante altre domande. 🇺🇸 Prima di concludere la puntata abbiamo affrontato un tema meno tecnico cercando di capire quali sono le differenze tra il mondo delle startup in USA e in Italia."
+description: |
+  🧑‍💻 Era da un po' che non parlavamo di Machine Learning, torniamo a farlo in grande stile in questa puntata con un ospite che ci parla dall'altra parte del mondo: Piero Molino. La sua storia inizia all'Università di Bari e continua prima a New York e poi a San Francisco, dove ha fondato la sua startup. Il curriculum di Piero è di tutto rispetto visto che comprende esperienze presso IBM, Uber e l'Università di Stanford.
+
+  🤖 Vi sarete chiesti cosa è Ludwig: si tratta di un progetto open source sviluppato inizialmente come 'side project' ma poi diventato il cuore della startup fondata da Piero che lo definisce come 'un approccio dichiarativo al Deep Learning'. Ma quale è stata l'evoluzione di Ludwig, quali sono state le difficoltà incontrate durante lo sviluppo? Grazie a Piero abbiamo cercato di trovare una risposta a queste e a tante altre domande.
+
+  🇺🇸 Prima di concludere la puntata abbiamo affrontato un tema meno tecnico cercando di capire quali sono le differenze tra il mondo delle startup in USA e in Italia.
 date: 2022-02-09
 categories:
   - Podcast

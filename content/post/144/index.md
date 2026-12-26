@@ -1,6 +1,11 @@
 ---
 title: "Pointer[144]: Casa dolce server"
-description: "🤓 Nella puntata di oggi, Luca e Alessandro vi propongono una chiacchierata su server domestici e servizi self hosted. Come saprete, i servizi self hosted sono praticamente infiniti e potreste potenzialmente self hostarvi qualsiasi cosa. 📽️ Luca, che per ora non è ancora a livelli maniacali, ci racconta di come ha riciclato il suo vecchio MacBook convertendolo in un server domestico (ribattezzato Anton 😉, cogliete la citazione?) per self hostare alcuni servizi multimediali. In particolare ci siamo concentrati sul media player Plex, sulla visione condivisa e sulla possibilità di dare accesso alla libreria ad altri utenti. 🔒 Sempre rimanendo in tema di server domestici, avete mai sentito parlare di Tailscale? Vi sarà molto utile se volete self hostare i vostri servizi preferiti rendendo meno complicate le configurazioni. E voi avete già il vostro server domestico? Ascoltate la nostra chiacchierata e fateci sapere cosa ne pensate nella nostra chat!"
+description: |
+  🤓 Nella puntata di oggi, Luca e Alessandro vi propongono una chiacchierata su server domestici e servizi self hosted. Come saprete, i servizi self hosted sono praticamente infiniti e potreste potenzialmente self hostarvi qualsiasi cosa.
+
+  📽️ Luca, che per ora non è ancora a livelli maniacali, ci racconta di come ha riciclato il suo vecchio MacBook convertendolo in un server domestico (ribattezzato Anton 😉, cogliete la citazione?) per self hostare alcuni servizi multimediali. In particolare ci siamo concentrati sul media player Plex, sulla visione condivisa e sulla possibilità di dare accesso alla libreria ad altri utenti.
+
+  🔒 Sempre rimanendo in tema di server domestici, avete mai sentito parlare di Tailscale? Vi sarà molto utile se volete self hostare i vostri servizi preferiti rendendo meno complicate le configurazioni. E voi avete già il vostro server domestico? Ascoltate la nostra chiacchierata e fateci sapere cosa ne pensate nella nostra chat!
 date: 2023-03-16
 categories:
     - Podcast

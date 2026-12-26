@@ -1,6 +1,11 @@
 ---
 title: "Pointer[176]: L'anno del gaming su iOS 👾"
-description: "🕹️ Come forse avrete intuito già dal titolo, uno degli argomenti di cui ci occuperemo nel corso dell' episodio 176 del PointerPodcast è il gaming su iOS. Negli ultimi eventi Apple si è parlato molto di gaming su iOS e macOS, sono stati presentati dei titoli interessanti e sono state introdotte novità hardware e software utili per gli sviluppatori di videogiochi. L'avvento dell'USB-C ha fatto il resto 👾 Luca ed Eugenio hanno provato ad avventurarsi in questo mondo cercando di immaginare quali cambiamenti potranno esserci nel prossimo futuro anche grazie all'arrivo del Vision Pro. Ma non parliamo solo di gaming! 🐍 Il secondo argomento che vi proponiamo è il rilascio di Python 3.12. Questa nuova versione di Python ha introdotto delle novità molto interessanti ed è il primo step verso un linguaggio realmente multithread. Abbiamo quindi cercato di capire cos'è la GIL in Python e cosa si intende con 'per-interpreter-GIL'. E voi che ne pensate? Sarà davvero l'anno del gaming su iOS?"
+description: |
+  🕹️ Come forse avrete intuito già dal titolo, uno degli argomenti di cui ci occuperemo nel corso dell' episodio 176 del PointerPodcast è il gaming su iOS. Negli ultimi eventi Apple si è parlato molto di gaming su iOS e macOS, sono stati presentati dei titoli interessanti e sono state introdotte novità hardware e software utili per gli sviluppatori di videogiochi. L'avvento dell'USB-C ha fatto il resto
+
+  👾 Luca ed Eugenio hanno provato ad avventurarsi in questo mondo cercando di immaginare quali cambiamenti potranno esserci nel prossimo futuro anche grazie all'arrivo del Vision Pro. Ma non parliamo solo di gaming!
+
+  🐍 Il secondo argomento che vi proponiamo è il rilascio di Python 3.12. Questa nuova versione di Python ha introdotto delle novità molto interessanti ed è il primo step verso un linguaggio realmente multithread. Abbiamo quindi cercato di capire cos'è la GIL in Python e cosa si intende con 'per-interpreter-GIL'. E voi che ne pensate? Sarà davvero l'anno del gaming su iOS?
 date: 2023-10-26
 categories:
     - Podcast
