@@ -7,7 +7,7 @@ type: post
 artwork: xmas22.png
 ---
 
-![](stats_0.png "Title")
+![Copertina: Pointer Podcast 2021 Wrapped](stats_0.png "nocaption")
 
 Come ci piace dire all’inizio di ogni puntata, benvenuti ai nuovi ascoltatori e bentornati a quelli di lunga data, che conoscono e seguono il PointerPodcast dagli inizi.
 Siamo alla fine di questo incredibile 2021, un anno che ha visto, tra le altre cose, la crescita, la maturazione e la diffusione del nostro podcast.
@@ -19,15 +19,15 @@ Probabilmente vi starete chiedendo dove vogliamo arrivare con questo prologo, fo
 Da bravi amanti della tecnologia, dei numeri e delle statistiche, abbiamo voluto fare le cose in grande stile: ci siamo ispirati al lavoro di Spotify e abbiamo deciso di adattarlo al PointerPodcast e credeteci, è stata veramente una bella idea!
 Avrete forse già capito che parliamo del Wrapped, non negatelo, chiunque ascolti musica su spotify lo ha almeno sbirciato. Questo è ancora meglio: è il PointerPodcast Wrapped!
 
-![](stats_1.png "Title")
+![47 puntate registrate, 41 ore di registrazione, 51 minuti di durata media di un episodio](stats_1.png "nocaption")
 
 Come dicevamo, quest’anno il nostro lavoro è stato più regolare e meglio organizzato che in passato: abbiamo all’attivo ben 47 puntate registrate, con una durata media di 50 minuti. Non male se consideriamo che nel 2020 le puntate registrate sono state in totale 24: 15 solo con il nostro magnifico trio e 9 in compagnia di ospiti. Un bel salto di qualità!
 
-![](stats_2.png "Title")
+![33 interviste, 46 ospiti e una soddisfazione infinita dopo ogni intervista](stats_2.png "nocaption")
 
 Come ormai sapete, il nostro podcast ha smesso di essere una chiacchierata informale tra tre amici ed è cresciuto. Siamo cresciuti fino al punto di poter avere con noi diversi ospiti, tra cui svariate figure di rilievo.
 
-![](stats_3.png "Title")
+![I nostri ospiti: un collage con le loro foto](stats_3.png "nocaption")
 
 Un po’ di numeri? Eccoli qui per voi: abbiamo registrato 33 interviste per un totale di 46 ospiti.
 Avete idea del livello di adrenalina dopo ogni intervista? Credeteci, la soddisfazione che si prova è incommensurabile!
@@ -36,7 +36,7 @@ Inoltre, nonostante il periodo complicato che stiamo vivendo, non abbiamo rinunc
 
 E non è tutto: come i nostri ascoltatori già sanno, abbiamo lanciato una nuova chat, aperta a tutti, la PointerChat, se non siete ancora iscritti vi lasciamo il link per unirvi: [t.me/pointerpodcastgruppo](https://t.me/pointerpodcastgruppo).
 
-![](stats_4.png "Title")
+![Grazie!](stats_4.png "nocaption")
 
 I ringraziamenti per tutto questo vanno certamente ai nostri ospiti; ma soprattutto al nostro pubblico, che speriamo si ampli sempre di più nell’anno che sta per iniziare.
 È stato grazie a voi che abbiamo trovato gli stimoli giusti; vedere aumentare il numero di ascoltatori, ricevere consigli e commenti, sono stati l’input di cui avevamo bisogno per provare a migliorare sia noi che il podcast.
@@ -45,6 +45,6 @@ I ringraziamenti per tutto questo vanno certamente ai nostri ospiti; ma soprattu
 
 Infine chiudiamo facendo a tutti voi i nostri migliori auguri soprattutto per il nuovo anno che speriamo sia per tutti ricco di soddisfazioni!
 
-![](stats_5.png "Title")
+![Buon 2022!](stats_5.png "nocaption")
 
 _Articolo scritto da Simona, la nostra copywriter, che ringraziamo per aver migliorato la qualità delle descrizioni delle puntate del podcast durante il 2021._

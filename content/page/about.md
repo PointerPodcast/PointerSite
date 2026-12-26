@@ -46,7 +46,7 @@ menu:
 
 
 <div class='container2'>
-	<img src='/hosts/luca.webp' class='icon'>
+	<img src='/hosts/luca.webp' alt='Luca Corbucci' class='icon'>
     <div class="container1">
 	<b>Luca Corbucci</b>
 	<p>Sono attualmente uno dottorando in Informatica all'Università di Pisa. Il mio interesse di ricerca principale riguarda l'uso responsabile dell'intelligenza artificiale. Quando non lavoro mi piace dedicare il mio tempo libero al PointerPodcast e a due community: Superhero Valley e Pisa.dev. Quando non sono infortunato mi alleno con la speranza di poter correre una maratona.</p>
@@ -65,7 +65,7 @@ menu:
 
 <div class='container2'>
 		<div>
-			<img src='/hosts/alessandro.webp' class='icon'>
+			<img src='/hosts/alessandro.webp' alt='Alessandro Berti' class='icon'>
 		</div>	
     <div class="container1">
     <b>Alessandro Berti</b>	
@@ -86,7 +86,7 @@ menu:
 
 <div class='container2'>
 		<div>
-			<img src='/hosts/eugenio.webp' class='icon'>
+			<img src='/hosts/eugenio.webp' alt='Eugenio Paluello' class='icon'>
 		</div>
         <div class="container1">
         <b>Eugenio Paluello</b>
@@ -106,7 +106,7 @@ menu:
 
 <div class='container2'>
         <div>
-            <img src='/hosts/simona.webp' class='icon'>
+            <img src='/hosts/simona.webp' alt='Simona Smiraglio' class='icon'>
         </div>
         <div class="container1">
         <b>Simona Smiraglio</b>
