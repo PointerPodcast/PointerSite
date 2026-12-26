@@ -1,0 +1,90 @@
+name: PR preview
+
+on:
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  PROJECT: pointerpodcast-previews
+  PR: ${{ github.event.pull_request.number }}
+
+jobs:
+  preview:
+    # Forks and Dependabot don't receive the Cloudflare secrets, so they get no preview.
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.164.0"
+          extended: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Find the preview address (creates the Cloudflare Pages project on first run)
+        id: address
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          if ! body=$(curl -fsS --retry 3 -H "$auth" "$api/$PROJECT"); then
+            body=$(curl -fsS -H "$auth" -H "Content-Type: application/json" \
+              -d "{\"name\":\"$PROJECT\",\"production_branch\":\"production\"}" "$api")
+          fi
+          # Cloudflare may add a suffix to the project name, so read the real domain.
+          domain=$(jq -er '.result.subdomain' <<<"$body")
+          echo "url=https://pr-$PR.$domain" >> "$GITHUB_OUTPUT"
+      - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
+        run: |
+          # Needed only while records is a symlink to audio kept outside the repository.
+          if [ -L records ]; then
+            rm -f records
+            mkdir records
+            while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
+          fi
+      - name: Clear old build output (public/ is tracked in git on master)
+        run: rm -rf public
+      - name: Build site
+        env:
+          URL: ${{ steps.address.outputs.url }}
+        run: hugo --source . --destination public --cacheDir /tmp/hugo-cache --baseURL "$URL"
+      # Done on the built files: some old pages in static/ carry the script too.
+      - name: Remove analytics, so preview visits don't count in the site statistics
+        run: |
+          find public -name '*.html' -exec sed -i -E 's#<script[^>]*plausible\.pointerpodcast\.it[^>]*></script>##g' {} +
+          ! grep -rq 'plausible\.pointerpodcast\.it' public --include='*.html'
+      - name: Publish preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.177.0 pages deploy public --project-name="$PROJECT" --branch="pr-$PR" --commit-dirty=true
+      - name: Post the link on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ steps.address.outputs.url }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          body="Preview: $URL (commit ${SHA:0:7})"
+          # Update only the preview comment: other workflows also comment as github-actions.
+          ids=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR/comments" \
+            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"Preview: https://pr-$PR.\"))) | .id")
+          id=${ids%%$'\n'*}
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -f body="$body" > /dev/null
+          else
+            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "$body"
+          fi
