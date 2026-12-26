@@ -12,7 +12,7 @@ import os
 import sys
 import urllib.request
 
-MARKER = "<!-- episode-check -->"
+from check_episodes import MARKER, NOTHING
 
 
 def github_api(token, base="https://api.github.com"):
@@ -39,6 +39,8 @@ def upsert(api, repo, number, body):
         if len(comments) < 100:
             break
         page += 1
+    if NOTHING in body:  # nothing to say on a pull request we never commented on
+        return
     api("POST", "/repos/%s/issues/%d/comments" % (repo, number), {"body": body})
 
 

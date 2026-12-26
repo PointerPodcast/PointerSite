@@ -26,12 +26,22 @@ DURATION_RE = re.compile(r"\d{2}:[0-5]\d:[0-5]\d")
 KEY_RE = re.compile(r"([A-Za-z_][\w-]*)\s*:(.*)")
 GUEST_RE = re.compile(r'"([^"\n]*)"\s*:\s*"([^"\n]*)"')
 MARKER = "<!-- episode-check -->"
+NOTHING = "Nessun file di episodio da controllare."
+QUOTED_THEN_COMMENT_RE = re.compile(r'''("(?:[^"\\]|\\.)*"|'(?:[^']|'')*')\s+#.*''')
 MAX_REPORT = 60000  # GitHub rejects comments longer than 65536 characters
 
 
 def read(path):
     with open(path, encoding="utf-8-sig", errors="replace") as f:
         return f.read()
+
+
+def strip_comment(value):
+    """Drops a YAML comment after the value on a "key: value" line."""
+    if value[:1] in ('"', "'"):
+        quoted = QUOTED_THEN_COMMENT_RE.fullmatch(value)
+        return quoted.group(1) if quoted else value
+    return re.sub(r"(^|\s)#.*", "", value).strip()
 
 
 def parse(text):
@@ -48,14 +58,12 @@ def parse(text):
         found = KEY_RE.match(line)
         if found:
             key = found.group(1)
-            fields[key] = found.group(2).strip()
+            fields[key] = strip_comment(found.group(2).strip())
         elif key and line.strip() and not line.lstrip().startswith("#"):
             fields[key] = (fields[key] + "\n" + line.strip()).strip()
     for key, value in fields.items():
         if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
             fields[key] = value[1:-1].strip()
-        elif value.startswith("#"):
-            fields[key] = ""
     return fields, text[match.end():]
 
 
@@ -201,16 +209,22 @@ def all_episodes(root, folder=None):
 
 
 def changed_episodes(root, base):
-    """Markdown files of every episode folder touched since the git revision base."""
+    """Markdown files of every episode folder whose Markdown changed since the git revision base.
+
+    Other files (transcript.json, pictures) are not checked, so changing them alone
+    does not bring up the problems of an old episode.
+    """
     out = subprocess.run(
         ["git", "-C", root, "diff", "--name-only", "-z", "--no-renames", base, "HEAD", "--", "content/post"],
         check=True, capture_output=True).stdout
     found = set()
     for name in out.split(b"\0"):
         parts = os.fsdecode(name).split("/")
+        if not parts[-1].endswith(".md"):
+            continue
         if len(parts) > 3:
             found.update(all_episodes(root, parts[2]))
-        elif len(parts) == 3 and parts[2].endswith(".md"):
+        elif len(parts) == 3:
             path = os.path.join(root, *parts)
             if os.path.lexists(path):
                 found.add(path)
@@ -227,7 +241,7 @@ def markdown(results):
     warnings = sum(len(r[2]) for r in results)
     lines = [MARKER, "## Controllo episodi", ""]
     if not results:
-        lines.append("Nessun file di episodio da controllare.")
+        lines.append(NOTHING)
     else:
         lines.append("%s File controllati: %d, errori: %d, avvisi: %d." %
                      ("❌" if errors else "✅", len(results), errors, warnings))

@@ -104,6 +104,16 @@ class Fields(Base):
         self.assertIn("draft", self.check(draft="true")[1])
         self.assertIn("futuro", self.check(date="2999-01-01")[1])
 
+    def test_trailing_yaml_comments_are_not_part_of_the_value(self):
+        self.assertEqual(self.check(podcast_bytes="1000 # byte", duration="00:45:56 # HH:MM:SS",
+                                    artwork='"pp315.png" # copertina', type="episode\t# tipo"), ("", ""))
+        self.assertIn("description", self.check(description='"" # da scrivere')[0])
+
+    def test_hash_inside_a_quoted_value_is_kept(self):
+        fields = ce.parse('---\ntitle: "C# e \\"F#\\" #1" # x\nartwork: a#b.png\n---\n')[0]
+        self.assertEqual(fields["title"], 'C# e \\"F#\\" #1')
+        self.assertEqual(fields["artwork"], "a#b.png")
+
     def test_invalid_date(self):
         self.assertIn("date", self.check(date="domani")[0])
 
@@ -211,10 +221,13 @@ class CommandLine(Base):
         self.episode(folder="1")
         self.episode(folder="2")
         write(self.root, "content/post/3/index.md", "x")
+        self.episode(folder="4")
         git("add", "-A")
         git("commit", "-qm", "base")
         self.episode(folder="1", body="cambiato\n")
+        self.episode(folder="2", body="anche questo\n")
         write(self.root, "content/post/2/stats $(id).png", "img")
+        write(self.root, "content/post/4/transcript.json", "[]")
         os.remove(os.path.join(self.root, "content/post/3/index.md"))
         write(self.root, "content/post/città/index.md", "---\n---\n")
         git("add", "-A")

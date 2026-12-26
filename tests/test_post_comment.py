@@ -17,7 +17,7 @@ def comment(ident, body, kind="Bot", login="github-actions[bot]"):
 
 
 class Upsert(unittest.TestCase):
-    def run_upsert(self, pages):
+    def run_upsert(self, pages, body=BODY):
         calls = []
 
         def api(method, path, data=None):
@@ -25,7 +25,7 @@ class Upsert(unittest.TestCase):
             if method == "GET":
                 return pages[int(path.rsplit("=", 1)[1]) - 1]
             return {}
-        pc.upsert(api, "o/r", 7, BODY)
+        pc.upsert(api, "o/r", 7, body)
         return calls
 
     def test_creates_when_there_is_none(self):
@@ -36,6 +36,16 @@ class Upsert(unittest.TestCase):
         first = [comment(i, "x") for i in range(100)]
         calls = self.run_upsert([first, [comment(500, BODY)]])
         self.assertEqual(calls[-1], ("PATCH", "/repos/o/r/issues/comments/500", {"body": BODY}))
+
+    def test_nothing_to_check_does_not_start_a_new_comment(self):
+        empty = pc.MARKER + "\n## Controllo episodi\n\n" + pc.NOTHING + "\n"
+        calls = self.run_upsert([[comment(1, "altro")]], empty)
+        self.assertEqual([c[0] for c in calls], ["GET"])
+
+    def test_nothing_to_check_still_replaces_an_old_report(self):
+        empty = pc.MARKER + "\n" + pc.NOTHING + "\n"
+        calls = self.run_upsert([[comment(9, BODY)]], empty)
+        self.assertEqual(calls[-1], ("PATCH", "/repos/o/r/issues/comments/9", {"body": empty}))
 
     def test_leaves_comments_written_by_people_alone(self):
         calls = self.run_upsert([[comment(1, BODY, "User", "someone")]])
