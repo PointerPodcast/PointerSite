@@ -1,6 +1,11 @@
 ---
 title: "Pointer[118]: Da zero a Rust 🦀 - con Luca Palmieri"
-description: "🦀 Sempre più spesso sentiamo parlare di Rust, noi stessi l'abbiamo già citato in puntate precedenti discutendone anche con alcuni ospiti. Oggi torniamo a parlarne in compagnia di Luca Palmieri, Software Engineer ed esperto in materia. 👨‍💻 Approfittando delle conoscenze del nostro ospite abbiamo potuto affrontare vari temi che vanno da come servirsi di Rust per il backend a come convertire un team all'uso Rust come linguaggio principale. Chi vuole cercare di imparare oggi Rust troverà sicuramente consigli molto utili! 📚 Luca ha raccontato la sua esperienza nel libro 'Zero To Production In Rust', di cui ovviamente abbiamo parlato e che vi consigliamo! Siete incuriositi da Rust? State già studiando questo linguaggio? Fatecelo sapere nella nostra PointerChat."
+description: |
+  🦀 Sempre più spesso sentiamo parlare di Rust, noi stessi l'abbiamo già citato in puntate precedenti discutendone anche con alcuni ospiti. Oggi torniamo a parlarne in compagnia di Luca Palmieri, Software Engineer ed esperto in materia.
+
+  👨‍💻 Approfittando delle conoscenze del nostro ospite abbiamo potuto affrontare vari temi che vanno da come servirsi di Rust per il backend a come convertire un team all'uso Rust come linguaggio principale. Chi vuole cercare di imparare oggi Rust troverà sicuramente consigli molto utili!
+
+  📚 Luca ha raccontato la sua esperienza nel libro 'Zero To Production In Rust', di cui ovviamente abbiamo parlato e che vi consigliamo! Siete incuriositi da Rust? State già studiando questo linguaggio? Fatecelo sapere nella nostra PointerChat.
 date: 2022-09-14
 categories:
   - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[102]: Read it l̶a̶t̶e̶r̶ Never"
-description: "😆 Vi avevamo promesso che la puntata 100 sarebbe stata l'ultima, in realtà non ci credevamo neanche noi e infatti eccoci qua con una nuova chiacchierata senza ospiti, oggi ci siamo solo noi tre. 📰 Abbiamo approfittato di questa puntata per confrontarci sul modo in cui ognuno di noi utilizza i servizi di read it later. Li conoscete? Li utilizzate? Noi ci siamo resi conto di utilizzarli male e di essere accumulatori seriali di articoli che poi non leggeremo mai. Capita anche a voi? 🌑 Come saprete un altro argomento che ci appassiona è quello delle cryprovalute. Probabilmente negli ultimi giorni avrete sentito parlare del crollo di Luna e ovviamente non potevamo lasciarci sfuggire l'occasione di dire la nostra sull'argomento. Entrate nella nostra PointerChat e diteci la vostra!"
+description: |
+  😆 Vi avevamo promesso che la puntata 100 sarebbe stata l'ultima, in realtà non ci credevamo neanche noi e infatti eccoci qua con una nuova chiacchierata senza ospiti, oggi ci siamo solo noi tre.
+
+  📰 Abbiamo approfittato di questa puntata per confrontarci sul modo in cui ognuno di noi utilizza i servizi di read it later. Li conoscete? Li utilizzate? Noi ci siamo resi conto di utilizzarli male e di essere accumulatori seriali di articoli che poi non leggeremo mai. Capita anche a voi?
+
+  🌑 Come saprete un altro argomento che ci appassiona è quello delle cryprovalute. Probabilmente negli ultimi giorni avrete sentito parlare del crollo di Luna e ovviamente non potevamo lasciarci sfuggire l'occasione di dire la nostra sull'argomento. Entrate nella nostra PointerChat e diteci la vostra!
 date: 2022-05-25
 categories:
   - Podcast

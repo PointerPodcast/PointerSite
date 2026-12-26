@@ -1,6 +1,13 @@
 ---
 title: "Pointer[254]: Questo LLM non parla Croato"
-description: "🤖 Diverse aziende stanno iniziando ad utilizzare pesantemente strumenti di AI, anche se questo può voler dire rinunciare a risorse umane. Un esempio è ciò che è accaduto con Duolingo che ha annunciato di voler diventare AI-First. 🔒Rimanendo in ambito AI abbiamo preso spunto da un post di Nathan Lambert per discutere i benefici di avere LLM trasparenti e aperti.   🇭🇷 Avete mai pensato che un LLM possa smettere di parlare una lingua? A quanto pare può succedere, un esempio è un vecchio modello di GPT che ad un certo punto ha smesso di parlare croato. 🆗 Per concludere, parliamo di sicofanzia. Sapete cosa vuol dire? È un nuovo 'superpotere' di Chat GPT che però non è piaciuto agli utenti tanto che Open AI è stata costretta a ritirare l'ultimo aggiornamento di 4o."
+description: |
+  🤖 Diverse aziende stanno iniziando ad utilizzare pesantemente strumenti di AI, anche se questo può voler dire rinunciare a risorse umane. Un esempio è ciò che è accaduto con Duolingo che ha annunciato di voler diventare AI-First.
+
+  🔒Rimanendo in ambito AI abbiamo preso spunto da un post di Nathan Lambert per discutere i benefici di avere LLM trasparenti e aperti.
+
+  🇭🇷 Avete mai pensato che un LLM possa smettere di parlare una lingua? A quanto pare può succedere, un esempio è un vecchio modello di GPT che ad un certo punto ha smesso di parlare croato.
+
+  🆗 Per concludere, parliamo di sicofanzia. Sapete cosa vuol dire? È un nuovo 'superpotere' di Chat GPT che però non è piaciuto agli utenti tanto che Open AI è stata costretta a ritirare l'ultimo aggiornamento di 4o.
 date: 2025-05-04
 categories:
     - Podcast

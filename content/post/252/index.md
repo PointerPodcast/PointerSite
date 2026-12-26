@@ -1,6 +1,15 @@
 ---
 title: "Pointer[252]: AI Senza Catene"
-description: "Per cominciare la puntata di questa settimana prendiamo spunto da alcuni follow-up che abbiamo ricevuto nella PointerChat, e cerchiamo di rispondere ad una domanda, risalente a qualche settimana fa, riguardante le TPU. 🔥 In questo episodio: 🤖 Parliamo di Microsoft che di recente ha rilasciato un nuovo paper e i pesi  di 1-bit Large Lange Model con  due miliardi di parametri: l'obiettivo è migliorare l'efficienza energetica e ridurre i requisiti hardware necessari. 🏢 Prendendo spunto da un post di Gergely Orosz pubblicato sulla sua newsletter, ci addentriamo nel mondo delle assunzioni nel mondo tech valutando quanto negativamente l'AI stia influenzando la qualità delle interview. 🩸In chiusura ci occupiamo della notizia che ha ispirato il titolo della puntata: Open AI ha aggiornato il suo Preparedness Framework ed è stato annunciato che i loro modelli potranno 'manipolare' gli utenti senza che ci sia alcuna forma di controllo. Notizia passata un po' in sordina ma che nasconde insidie e potenziali pericoli."
+description: |
+  Per cominciare la puntata di questa settimana prendiamo spunto da alcuni follow-up che abbiamo ricevuto nella PointerChat, e cerchiamo di rispondere ad una domanda, risalente a qualche settimana fa, riguardante le TPU.
+
+  🔥 In questo episodio:
+
+  🤖 Parliamo di Microsoft che di recente ha rilasciato un nuovo paper e i pesi  di 1-bit Large Lange Model con  due miliardi di parametri: l'obiettivo è migliorare l'efficienza energetica e ridurre i requisiti hardware necessari.
+
+  🏢 Prendendo spunto da un post di Gergely Orosz pubblicato sulla sua newsletter, ci addentriamo nel mondo delle assunzioni nel mondo tech valutando quanto negativamente l'AI stia influenzando la qualità delle interview.
+
+  🩸In chiusura ci occupiamo della notizia che ha ispirato il titolo della puntata: Open AI ha aggiornato il suo Preparedness Framework ed è stato annunciato che i loro modelli potranno 'manipolare' gli utenti senza che ci sia alcuna forma di controllo. Notizia passata un po' in sordina ma che nasconde insidie e potenziali pericoli.
 date: 2025-04-19
 categories:
     - Podcast

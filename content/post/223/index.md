@@ -1,6 +1,13 @@
 ---
 title: "Pointer[223]: AI, Microsoft e CO2"
-description: "🍟 Vari temi questa settimana al PointerPodcast, primo tra tutti l'annuncio ufficiale delle date del Fosdem 2025.  📲  Non potevamo non dedicare una parte della puntata ai nuovi prodotti Apple: quale sarà il prodotto a cui Eugenio non ha saputo resistere? 💚 Chiudiamo con una discussione su un articolo dal titolo provocatorio: 'Microsoft’s Hypocrisy on AI'.  ⛽I sistemi di AI sono una fonte di CO2 per il loro costoso training. Ora però vengono anche utilizzati anche da aziende produttrici di combustibili fossili allo scopo di aumentare gli introiti e di essere sempre più efficaci nelle estrazioni.  Il tema della Green AI e di un'uso etico di questa tecnologia è sempre più dibattuto, diteci la vostra nei commenti."
+description: |
+  🍟 Vari temi questa settimana al PointerPodcast, primo tra tutti l'annuncio ufficiale delle date del Fosdem 2025.
+
+  📲  Non potevamo non dedicare una parte della puntata ai nuovi prodotti Apple: quale sarà il prodotto a cui Eugenio non ha saputo resistere?
+
+  💚 Chiudiamo con una discussione su un articolo dal titolo provocatorio: 'Microsoft’s Hypocrisy on AI'.
+
+  ⛽I sistemi di AI sono una fonte di CO2 per il loro costoso training. Ora però vengono anche utilizzati anche da aziende produttrici di combustibili fossili allo scopo di aumentare gli introiti e di essere sempre più efficaci nelle estrazioni.  Il tema della Green AI e di un'uso etico di questa tecnologia è sempre più dibattuto, diteci la vostra nei commenti.
 date: 2024-09-21
 categories:
     - Podcast

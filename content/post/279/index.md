@@ -1,6 +1,11 @@
 ---
 title: "Pointer[279]: Git commit -m I'm an agent"
-description: "👷🏻 La scorsa settimana è stata ricca di novità dal punto di vista dei rilasci di nuove LLM. Tra le novità presentate ci sono il nuovo Gemini Deep Think, Claude 5.3 Spark, GLM 5 e Minimax M2.5 . Iniziamo questa puntata facendo il punto della situazione e analizzando quali sono le peculiarità di questi modelli. 🌐 Come ricorderete, qualche settimana fa Eugenio aveva predetto per il 2026 un web pensato per agenti. Cloudflare ha da poco annunciato che offrirà agli agenti che navigano in internet la possibilità di ricevere pagine web in Markdown. Eugenio è stato profetico!  🤯 La notizia della settimana è però il botta e risposta tra uno dei maintainer di Matplotlib e un agente. Al rifiuto da parte del maintainer di accettare una PR con codice scritto interamente da un agente, l'agente, risentito, ha risposto con un blog post piuttosto aggressivo. Se vi abbiamo incuriosito non perdetevi la puntata del PointerPodcast!"
+description: |
+  👷🏻 La scorsa settimana è stata ricca di novità dal punto di vista dei rilasci di nuove LLM. Tra le novità presentate ci sono il nuovo Gemini Deep Think, Claude 5.3 Spark, GLM 5 e Minimax M2.5 . Iniziamo questa puntata facendo il punto della situazione e analizzando quali sono le peculiarità di questi modelli.
+
+  🌐 Come ricorderete, qualche settimana fa Eugenio aveva predetto per il 2026 un web pensato per agenti. Cloudflare ha da poco annunciato che offrirà agli agenti che navigano in internet la possibilità di ricevere pagine web in Markdown. Eugenio è stato profetico!
+
+  🤯 La notizia della settimana è però il botta e risposta tra uno dei maintainer di Matplotlib e un agente. Al rifiuto da parte del maintainer di accettare una PR con codice scritto interamente da un agente, l'agente, risentito, ha risposto con un blog post piuttosto aggressivo. Se vi abbiamo incuriosito non perdetevi la puntata del PointerPodcast!
 date: 2026-02-15
 categories:
     - Podcast

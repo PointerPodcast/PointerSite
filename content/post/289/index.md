@@ -1,6 +1,11 @@
 ---
 title: "Pointer[289]: Tokenmaxxing"
-description: "⚰️ La settimana che si è conclusa ha visto l'arrivo di GPT 5.5 e soprattutto di Deepseek v4. Per iniziare la puntata ci siamo occupati del blog post di Anthropic riguardante i problemi di Claude Code, segnalati da tantissimi utenti nelle scorse settimane, che comportavano consumi eccessivi di token e scarsa qualità delle risposte. 👊🏻 Sempre parlando di problematiche ed incidenti, Eugenio ci ha raccontato quello accaduto a Vercel che ha messo a rischio una parte di utenti e ha comportato la compromissioni delle loro variabili d'ambiente memorizzate su Vercel. 🧑🏻‍🚒 Per chiudere, parliamo del fenomeno del Tokenmaxxing e della enorme spinta delle aziende Big Tech verso l'utilizzo sempre più massiccio dell'AI. Questo porta i dipendenti ad usare l'AI anche in contesti dove non sarebbe necessario, tanto per il gusto di sprecare più token possibili e risultare produttivi."
+description: |
+  ⚰️ La settimana che si è conclusa ha visto l'arrivo di GPT 5.5 e soprattutto di Deepseek v4. Per iniziare la puntata ci siamo occupati del blog post di Anthropic riguardante i problemi di Claude Code, segnalati da tantissimi utenti nelle scorse settimane, che comportavano consumi eccessivi di token e scarsa qualità delle risposte.
+
+  👊🏻 Sempre parlando di problematiche ed incidenti, Eugenio ci ha raccontato quello accaduto a Vercel che ha messo a rischio una parte di utenti e ha comportato la compromissioni delle loro variabili d'ambiente memorizzate su Vercel.
+
+  🧑🏻‍🚒 Per chiudere, parliamo del fenomeno del Tokenmaxxing e della enorme spinta delle aziende Big Tech verso l'utilizzo sempre più massiccio dell'AI. Questo porta i dipendenti ad usare l'AI anche in contesti dove non sarebbe necessario, tanto per il gusto di sprecare più token possibili e risultare produttivi.
 date: 2026-04-26
 categories:
     - Podcast

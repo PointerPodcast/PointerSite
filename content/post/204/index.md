@@ -1,6 +1,11 @@
 ---
 title: "Pointer[204]: La delocalizzazione delle Big Tech"
-description: "🎉 Mancano pochi giorni al quinto compleanno del PointerPodcast! Dopo avervi proposto diverse interviste, questa volta torna il trio per una delle nostre chiacchierate. 😱 Si torna a parlare di Piombini. Avrete già capito che si parla di layoff? In particolare abbiamo discusso del layoff e della conseguente delocalizzazione di alcuni team di Google in nazioni diverse dagli Stati Uniti. 💬 Pavel Durov, in un post, ha evidenziato come Signal (e tante altre app) utilizzino dei protocolli che sono stati sviluppati grazie ad un grant finanziato dagli Stati Uniti. Partendo da qui abbiamo discusso di come questa falsa sensazione di sicurezza possa comportare problemi agli utenti."
+description: |
+  🎉 Mancano pochi giorni al quinto compleanno del PointerPodcast! Dopo avervi proposto diverse interviste, questa volta torna il trio per una delle nostre chiacchierate.
+
+  😱 Si torna a parlare di Piombini. Avrete già capito che si parla di layoff? In particolare abbiamo discusso del layoff e della conseguente delocalizzazione di alcuni team di Google in nazioni diverse dagli Stati Uniti.
+
+  💬 Pavel Durov, in un post, ha evidenziato come Signal (e tante altre app) utilizzino dei protocolli che sono stati sviluppati grazie ad un grant finanziato dagli Stati Uniti. Partendo da qui abbiamo discusso di come questa falsa sensazione di sicurezza possa comportare problemi agli utenti.
 date: 2024-05-11
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[240]: Ci sono molte persone alla porta"
-description: "😮Se una notifica vi annunciasse che ci sono 10 persone fuori alla porta di casa vostra, cosa pensereste? Questo è un errore che è stato commesso dalla funzione di summarization di Apple intelligence, e non è  nemmeno l'unico! 🕵🏻‍♂️ Durante la scorsa puntata ci siamo occupati degli AI agents. Come è nostra consuetudine oggi torniamo sull'argomento considerando anche un punto di vista etico. 💵 Concludiamo parlando di un altro uso poco etico della tecnologia, nello specifico della blockchain e della meme coin  $Trump"
+description: |
+  😮Se una notifica vi annunciasse che ci sono 10 persone fuori alla porta di casa vostra, cosa pensereste? Questo è un errore che è stato commesso dalla funzione di summarization di Apple intelligence, e non è  nemmeno l'unico!
+
+  🕵🏻‍♂️ Durante la scorsa puntata ci siamo occupati degli AI agents. Come è nostra consuetudine oggi torniamo sull'argomento considerando anche un punto di vista etico.
+
+  💵 Concludiamo parlando di un altro uso poco etico della tecnologia, nello specifico della blockchain e della meme coin  $Trump
 date: 2025-01-25
 categories:
     - Podcast

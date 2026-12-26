@@ -1,6 +1,11 @@
 ---
 title: "Pointer[231]: Questi non sono i virus che stavate cercando"
-description: "👩‍⚕️ Qualche giorno fa una notizia pubblicata su Nature ha attirato la nostra attenzione: una virologa ha tentato di curare un tumore di cui era affetta tramite l'uso di un virus fatto crescere in laboratorio. Essendo questo un campo un po' lontano dal nostro, abbiamo pensato di parlarne con un'ospite che ci ha aiutato ad approfondire l'argomento. 🦣 🦋 Torniamo a parlare di Mastodon vs Bluesky analizzando i protocolli che vengono utilizzati da queste due piattaforme diventate, nell'ultimo periodo, le più valide alternative ad X. 🎶 Per concludere, e in realtà anche per cominciare la puntata, vi proponiamo qualche idea sia per serie tv che film che per alcuni video di approfondimento sui nuovi Mac Mini con M4. "
+description: |
+  👩‍⚕️ Qualche giorno fa una notizia pubblicata su Nature ha attirato la nostra attenzione: una virologa ha tentato di curare un tumore di cui era affetta tramite l'uso di un virus fatto crescere in laboratorio. Essendo questo un campo un po' lontano dal nostro, abbiamo pensato di parlarne con un'ospite che ci ha aiutato ad approfondire l'argomento.
+
+  🦣 🦋 Torniamo a parlare di Mastodon vs Bluesky analizzando i protocolli che vengono utilizzati da queste due piattaforme diventate, nell'ultimo periodo, le più valide alternative ad X.
+
+  🎶 Per concludere, e in realtà anche per cominciare la puntata, vi proponiamo qualche idea sia per serie tv che film che per alcuni video di approfondimento sui nuovi Mac Mini con M4.
 date: 2024-11-23
 categories:
     - Podcast

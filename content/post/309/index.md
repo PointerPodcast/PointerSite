@@ -1,6 +1,11 @@
 ---
 title: "Pointer[309]: Non aprire quell'exe"
-description: "🌳 Per la puntata di questa settimana avevamo alcune idee, ma grazie a Eugenio, la scaletta è stata completamente stravolta. Eugenio infatti, nel pre-puntata, ha iniziato a raccontarci di come utilizza i Git Worktree per lavorare in parallelo su più attività utilizzando gli agenti, e ci ha parlato anche della sua nuova app mobile.Questo ci ha fornito lo spunto per confrontare i nostri modi di lavorare. 📱 Ma come si sviluppa un'app mobile tramite Claude Code? Eugenio ci ha parlato della sua esperienza, dal primo prompt fino all'applicazione funzionante, passando per planning, scelta dei modelli e strumenti. 🔐 In chiusura tornano i PointerPicks, ma prima vi raccontiamo una storia poco rassicurante. Se utilizzate abitualmente Torrent, fate attenzione ai file .exe che possono essere scaricati involontaramente. Una recente analisi ha evidenziato la presenza all'interno di alcuni file .exe di infostealer, progettati per rubare password, credenziali e dati sensibili."
+description: |
+  🌳 Per la puntata di questa settimana avevamo alcune idee, ma grazie a Eugenio, la scaletta è stata completamente stravolta. Eugenio infatti, nel pre-puntata, ha iniziato a raccontarci di come utilizza i Git Worktree per lavorare in parallelo su più attività utilizzando gli agenti, e ci ha parlato anche della sua nuova app mobile.Questo ci ha fornito lo spunto per confrontare i nostri modi di lavorare.
+
+  📱 Ma come si sviluppa un'app mobile tramite Claude Code? Eugenio ci ha parlato della sua esperienza, dal primo prompt fino all'applicazione funzionante, passando per planning, scelta dei modelli e strumenti.
+
+  🔐 In chiusura tornano i PointerPicks, ma prima vi raccontiamo una storia poco rassicurante. Se utilizzate abitualmente Torrent, fate attenzione ai file .exe che possono essere scaricati involontaramente. Una recente analisi ha evidenziato la presenza all'interno di alcuni file .exe di infostealer, progettati per rubare password, credenziali e dati sensibili.
 date: 2026-10-18
 categories:
     - Podcast

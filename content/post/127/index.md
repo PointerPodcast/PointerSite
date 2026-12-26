@@ -1,6 +1,11 @@
 ---
 title: "Pointer[127]: Che sta succedendo alle big tech?"
-description: "🤖 Oggi una puntata vecchio stile in cui discutiamo di vari argomenti d'attualità nel mondo informatico e non solo! 🐦Non potevamo non parlare della vendita di Twitter ad Elon Musk, evento che ha dato il via ad una ristrutturazione dell'azienda e a massicci licenziamenti. Twitter però non è stata l'unica big tech a tagliare parte della sua forza lavoro, molte altre aziende, di recente, si sono rese protagoniste di pesanti layoff. 🐍 Non troverete solo big tech in puntata. Da qualche giorno è stato rilasciato Python 3.11. Ne abbiamo parlato evidenziando le novità che ci hanno colpito cercando di spiegare a cosa è dovuto l'aumento delle performances del linguaggio. Come i nostri ascoltatori sapranno, la nostra PointerChat è sempre molto attiva e ci ha fatto scoprire un collegamento tra Toy Story e Debian. Ascoltate la puntata per saperne di più!"
+description: |
+  🤖 Oggi una puntata vecchio stile in cui discutiamo di vari argomenti d'attualità nel mondo informatico e non solo!
+
+  🐦Non potevamo non parlare della vendita di Twitter ad Elon Musk, evento che ha dato il via ad una ristrutturazione dell'azienda e a massicci licenziamenti. Twitter però non è stata l'unica big tech a tagliare parte della sua forza lavoro, molte altre aziende, di recente, si sono rese protagoniste di pesanti layoff.
+
+  🐍 Non troverete solo big tech in puntata. Da qualche giorno è stato rilasciato Python 3.11. Ne abbiamo parlato evidenziando le novità che ci hanno colpito cercando di spiegare a cosa è dovuto l'aumento delle performances del linguaggio. Come i nostri ascoltatori sapranno, la nostra PointerChat è sempre molto attiva e ci ha fatto scoprire un collegamento tra Toy Story e Debian. Ascoltate la puntata per saperne di più!
 date: 2022-11-16
 categories:
   - Podcast

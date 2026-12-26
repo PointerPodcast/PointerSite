@@ -1,6 +1,11 @@
 ---
 title: "Pointer[160]: Sfidare la natura - con Davide Corbelletto"
-description: "⚛️ Il Quantum computing è una tecnologia innovativa e in costante sviluppo che consente di risolvere problemi estremamente complessi. Le sue applicazioni possono interessare diversi ambiti, dalla finanza all'industria farmaceutica alle previsioni meteorologiche. 📣 Per parlare di un argomento così vasto e interessante abbiamo invitato Davide Corbelletto Quantum Technology Specialist presso Intesa Sanpaolo. 🏦 Intesa Sanpaolo è una delle principali banche italiane e sta investendo molto nella ricerca in ambito quantistico. Perché una banca ha così tanto interesse per la tecnologia quantistica? Quali sono i risultati che si spera di ottenere nel lungo periodo?"
+description: |
+  ⚛️ Il Quantum computing è una tecnologia innovativa e in costante sviluppo che consente di risolvere problemi estremamente complessi. Le sue applicazioni possono interessare diversi ambiti, dalla finanza all'industria farmaceutica alle previsioni meteorologiche.
+
+  📣 Per parlare di un argomento così vasto e interessante abbiamo invitato Davide Corbelletto Quantum Technology Specialist presso Intesa Sanpaolo.
+
+  🏦 Intesa Sanpaolo è una delle principali banche italiane e sta investendo molto nella ricerca in ambito quantistico. Perché una banca ha così tanto interesse per la tecnologia quantistica? Quali sono i risultati che si spera di ottenere nel lungo periodo?
 date: 2023-07-06
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[271]: Experimenter Agent"
-description: "👉🏻 I coding agent, sono ormai diventati di uso comune per la scrittura di codice. Recentemente Goodfire ha dimostrato come sia possibile utilizzare un experimenter agente per assistere i ricercatori durante le loro sperimentazioni. 🤖 Anziché aiutare solamente nello scrivere codice, questo agente aiuta ad esplorare più velocemente diversi esperimenti riuscendo a velocizzare il processo di ricerca e talvolta a notare dettagli non immediatamente percepibili da un umano. 🍿 Per chiudere parliamo dell'accordo tra Open AI e Disney. Questo prevede la possibilità di generare video contenenti personaggi Disney tramite Sora. La notizia ci ha sorpreso e ne abbiamo discusso cercando di capire a cosa potrebbe portare questo accordo."
+description: |
+  👉🏻 I coding agent, sono ormai diventati di uso comune per la scrittura di codice. Recentemente Goodfire ha dimostrato come sia possibile utilizzare un experimenter agente per assistere i ricercatori durante le loro sperimentazioni.
+
+  🤖 Anziché aiutare solamente nello scrivere codice, questo agente aiuta ad esplorare più velocemente diversi esperimenti riuscendo a velocizzare il processo di ricerca e talvolta a notare dettagli non immediatamente percepibili da un umano.
+
+  🍿 Per chiudere parliamo dell'accordo tra Open AI e Disney. Questo prevede la possibilità di generare video contenenti personaggi Disney tramite Sora. La notizia ci ha sorpreso e ne abbiamo discusso cercando di capire a cosa potrebbe portare questo accordo.
 date: 2025-12-21
 categories:
     - Podcast

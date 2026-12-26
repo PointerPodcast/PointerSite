@@ -1,6 +1,11 @@
 ---
 title: "Pointer[142]: Da Uniwhere a Replit: l'evoluzione di un imprenditore tech - con Gian Segato"
-description: "👨‍💻 Avete mai sentito parlare di Replit? È una startup che ha sviluppato un IDE che, tramite browser, permette di scrivere ed eseguire codice. Per approfondire l'argomento oggi vi proponiamo l'intervista a Gian Segato, growth engineering (e non solo) a Replit. 🚀 Replit è molto più di un semplice IDE online, anche grazie al lavoro di un team eccezionale in grado di sviluppare e rilasciare di continuo nuove features. 🎓 Replit non è l'unico argomento  di questa piacevole chiacchierata con Gian, che ci ha parlato anche del suo passato da founder di Uniwhere. Siete curiosi di sapere di cosa altro si è parlato? Non vi resta che ascoltare la nuova puntata in cui vi sorprenderemo  con una formazione inedita 😁"
+description: |
+  👨‍💻 Avete mai sentito parlare di Replit? È una startup che ha sviluppato un IDE che, tramite browser, permette di scrivere ed eseguire codice. Per approfondire l'argomento oggi vi proponiamo l'intervista a Gian Segato, growth engineering (e non solo) a Replit.
+
+  🚀 Replit è molto più di un semplice IDE online, anche grazie al lavoro di un team eccezionale in grado di sviluppare e rilasciare di continuo nuove features.
+
+  🎓 Replit non è l'unico argomento  di questa piacevole chiacchierata con Gian, che ci ha parlato anche del suo passato da founder di Uniwhere. Siete curiosi di sapere di cosa altro si è parlato? Non vi resta che ascoltare la nuova puntata in cui vi sorprenderemo  con una formazione inedita 😁
 date: 2023-03-03
 categories:
     - Podcast

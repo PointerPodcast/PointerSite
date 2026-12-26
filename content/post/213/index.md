@@ -1,6 +1,11 @@
 ---
 title: "Pointer[213]: Hardware per le AI"
-description: "🚀 Nuova settimana, nuova puntata in cui siamo, prevedibilmente, finiti a parlare di AI e di LLM. Questa volta però da una prospettiva diversa. 🧭 Gli sviluppi a cui stiamo assistendo in ambito AI richiedono GPU sempre più potenti. Tra le varie aziende che stanno lavorando in questo ambito, una in particolare ha fatto una grande scommessa progettando un Asic pensato appositamente per far girare al massimo delle performances i Transformer. 🎙️ Non potevamo poi non parlare di Moshi, la conversation AI di Kyutai. Siamo rimasti colpiti dalla sua semplicità di interazione e da quanto sia più avanzata degli assistenti virtuali a cui siamo abituati."
+description: |
+  🚀 Nuova settimana, nuova puntata in cui siamo, prevedibilmente, finiti a parlare di AI e di LLM. Questa volta però da una prospettiva diversa.
+
+  🧭 Gli sviluppi a cui stiamo assistendo in ambito AI richiedono GPU sempre più potenti. Tra le varie aziende che stanno lavorando in questo ambito, una in particolare ha fatto una grande scommessa progettando un Asic pensato appositamente per far girare al massimo delle performances i Transformer.
+
+  🎙️ Non potevamo poi non parlare di Moshi, la conversation AI di Kyutai. Siamo rimasti colpiti dalla sua semplicità di interazione e da quanto sia più avanzata degli assistenti virtuali a cui siamo abituati.
 date: 2024-07-13
 categories:
     - Podcast

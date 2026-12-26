@@ -1,6 +1,9 @@
 ---
 title: "Pointer[123]: Ora è anche un Linkedin Instructor - con Emanuele Bartolesi"
-description: "🥳 L'ospite della puntata di oggi è un gradito ritorno al PointerPodcast. Con noi c'è Emanuele Bartolesi che avevamo già intervistato circa un anno fa. Oggi Emanuele è anche un LinkedIn instructor ed uno degli autori del libro 'Mastering Minimal APIs in ASP.NET Core'. 👨‍🏫 Cosa vuol dire essere un LinkedIn instructor? Come funziona la piattaforma LinkedIn learning? Emanuele ci ha parlato del suo lavoro, abbiamo discusso del processo di registrazione del corso, del tipo di attrezzatura utilizzata, di tempi e qualità richiesti per pubblicarlo. Siete curiosi di saperne di più? Non vi resta che ascoltare l'intervista!"
+description: |
+  🥳 L'ospite della puntata di oggi è un gradito ritorno al PointerPodcast. Con noi c'è Emanuele Bartolesi che avevamo già intervistato circa un anno fa. Oggi Emanuele è anche un LinkedIn instructor ed uno degli autori del libro 'Mastering Minimal APIs in ASP.NET Core'.
+
+  👨‍🏫 Cosa vuol dire essere un LinkedIn instructor? Come funziona la piattaforma LinkedIn learning? Emanuele ci ha parlato del suo lavoro, abbiamo discusso del processo di registrazione del corso, del tipo di attrezzatura utilizzata, di tempi e qualità richiesti per pubblicarlo. Siete curiosi di saperne di più? Non vi resta che ascoltare l'intervista!
 date: 2022-10-19
 categories:
   - Podcast

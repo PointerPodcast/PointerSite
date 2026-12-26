@@ -1,6 +1,11 @@
 ---
 title: "Pointer[210]: AI -> Apple Intelligence"
-description: "⚽ Siamo nel pieno degli Europei, anche se non siete interessati al calcio, potreste trovare curioso quello che ci ha raccontato Eugenio. Il pallone Adidas utilizzato durante le partite, contiene infatti un sensore con una caratteristica particolare.  🍏 Non potevamo poi non parlare della WWDC 2024. Dopo aver criticato Siri in tante puntate e dopo molte speculazioni, possiamo dire di aver 'anticipato' buona parte delle novità introdotte da Apple in ambito AI. 🤖Per tutti AI vuol dire Artificial Intelligence, non per Apple, che ha personalizzato questo acronimo trasformandolo in Apple Intelligence. A questa tematica abbiamo dedicato molto spazio discutendo le implicazioni della collaborazione con Open AI."
+description: |
+  ⚽ Siamo nel pieno degli Europei, anche se non siete interessati al calcio, potreste trovare curioso quello che ci ha raccontato Eugenio. Il pallone Adidas utilizzato durante le partite, contiene infatti un sensore con una caratteristica particolare.
+
+  🍏 Non potevamo poi non parlare della WWDC 2024. Dopo aver criticato Siri in tante puntate e dopo molte speculazioni, possiamo dire di aver 'anticipato' buona parte delle novità introdotte da Apple in ambito AI.
+
+  🤖Per tutti AI vuol dire Artificial Intelligence, non per Apple, che ha personalizzato questo acronimo trasformandolo in Apple Intelligence. A questa tematica abbiamo dedicato molto spazio discutendo le implicazioni della collaborazione con Open AI.
 date: 2024-06-21
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[99]: Continual Learning - con Vincenzo Lomonaco"
-description: "🤖 Continuiamo ad occuparci di Machine Learning e parliamo di Continual Learning, una metodologia che propone di eseguire il training di modelli in un modo un po' diverso da quello a cui siamo abituati. Per l'occasione, il nostro ospite è Vincenzo Lomonaco, Assistant Professor presso l'Università di Pisa. 🧑‍🎓 Vincenzo ci ha parlato del suo campo di ricerca, il Continual Learning, mostrandoci i punti di forza di questa metodologia e i possibili casi d'uso.Inoltre, il nostro ospite è anche uno degli autori di Avalanche, una libreria scritta in Python per implementare facilmente modelli di Continual Learning. 🏔️ Siete curiosi di sapere qualcosa in più riguardo al Continua Learning? Volete conoscere meglio cosa c'è dietro Avalanche, quali sono i progetti futuri e come contribuire al progetto? Allora non perdetevi la novantanovesima puntata del PointerPodcast!"
+description: |
+  🤖 Continuiamo ad occuparci di Machine Learning e parliamo di Continual Learning, una metodologia che propone di eseguire il training di modelli in un modo un po' diverso da quello a cui siamo abituati. Per l'occasione, il nostro ospite è Vincenzo Lomonaco, Assistant Professor presso l'Università di Pisa.
+
+  🧑‍🎓 Vincenzo ci ha parlato del suo campo di ricerca, il Continual Learning, mostrandoci i punti di forza di questa metodologia e i possibili casi d'uso.Inoltre, il nostro ospite è anche uno degli autori di Avalanche, una libreria scritta in Python per implementare facilmente modelli di Continual Learning.
+
+  🏔️ Siete curiosi di sapere qualcosa in più riguardo al Continua Learning? Volete conoscere meglio cosa c'è dietro Avalanche, quali sono i progetti futuri e come contribuire al progetto? Allora non perdetevi la novantanovesima puntata del PointerPodcast!
 date: 2022-05-04
 categories:
   - Podcast

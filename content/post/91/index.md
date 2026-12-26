@@ -1,6 +1,13 @@
 ---
 title: "Pointer[91]: Un assaggio di Quantum Computer con Enrico Prati"
-description: "👨‍🔬 Approfondiamo il tema del Quantum Computer approfittando della presenza e della disponibilità di Enrico Prati, Senior Staff Researcher presso l'istituto di Fotonica e Nanotecnologie di Milano nonchè eccellenza del Quantum Computer. ⚛️ La nostra idea era di realizzare una piccola guida al Quantum Computer per consentire anche ai meno esperti in materia di avvicinarsi a questo mondo. Crediamo di aver realizzato il nostro scopo grazie ad Enrico Prati con cui siamo partiti dalle basi del Quantum Computer fino ad arrivare a parlare di temi più complessi. 🇮🇹 Enrico e il suo gruppo di ricerca sono gli autori di un articolo pubblicato sulla rivista Nature, nell'agosto del 2021, dal titolo ''Quantum compiling by deep reinforcement learning''. Questo articolo è stato poi celebrato dalla stampa come ''vittoria Italiana contro Google'', sull'onda dell'entusiasmo per la vittoria agli Europei di Calcio. 🌆 Ma qual è il futuro del Quantum Computing? Sarà una tecnologia accessibile e diffusa? Anche questi sono temi affrontati durante la nostra chiacchierata che come avrete capito, si è rivelata molto interessante."
+description: |
+  👨‍🔬 Approfondiamo il tema del Quantum Computer approfittando della presenza e della disponibilità di Enrico Prati, Senior Staff Researcher presso l'istituto di Fotonica e Nanotecnologie di Milano nonchè eccellenza del Quantum Computer.
+
+  ⚛️ La nostra idea era di realizzare una piccola guida al Quantum Computer per consentire anche ai meno esperti in materia di avvicinarsi a questo mondo. Crediamo di aver realizzato il nostro scopo grazie ad Enrico Prati con cui siamo partiti dalle basi del Quantum Computer fino ad arrivare a parlare di temi più complessi.
+
+  🇮🇹 Enrico e il suo gruppo di ricerca sono gli autori di un articolo pubblicato sulla rivista Nature, nell'agosto del 2021, dal titolo ''Quantum compiling by deep reinforcement learning''. Questo articolo è stato poi celebrato dalla stampa come ''vittoria Italiana contro Google'', sull'onda dell'entusiasmo per la vittoria agli Europei di Calcio.
+
+  🌆 Ma qual è il futuro del Quantum Computing? Sarà una tecnologia accessibile e diffusa? Anche questi sono temi affrontati durante la nostra chiacchierata che come avrete capito, si è rivelata molto interessante.
 date: 2022-03-09
 categories:
     - Podcast

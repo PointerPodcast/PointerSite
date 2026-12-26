@@ -1,6 +1,13 @@
 ---
 title: "Pointer[310]: Automatizzare la ricerca - con Giulio Starace (Paradigma)"
-description: "💡Per cominciare abbiamo parlato del percorso di Giulio, dall'università al periodo trascorso in OpenAI, fino alla nascita di Paradigma. 🤖 Naturalmente Paradigma è stata l'argomento centrale di buona parte della puntata. Giulio ci ha guidati alla scoperta della startup, spiegandoci cosa fa, come è nata l'idea di costruire un' infrastruttura per automatizzare il processo di ricerca scientifica e come mai si è scelto di fondare la startup in Italia. 🔥 Tra i primi risultati di Paradigma ci sono Flywheel, che ci permette di rappresentare la ricerca scientifica in un grado di ipotesi, e Violetto, il modello allenato da paradigma specializzato nel risolvere problemi matematici. 👀 Se volete conoscere più a fondo Paradigma non perdetevi la puntata di questa settimana"
+description: |
+  💡Per cominciare abbiamo parlato del percorso di Giulio, dall'università al periodo trascorso in OpenAI, fino alla nascita di Paradigma.
+
+  🤖 Naturalmente Paradigma è stata l'argomento centrale di buona parte della puntata. Giulio ci ha guidati alla scoperta della startup, spiegandoci cosa fa, come è nata l'idea di costruire un' infrastruttura per automatizzare il processo di ricerca scientifica e come mai si è scelto di fondare la startup in Italia.
+
+  🔥 Tra i primi risultati di Paradigma ci sono Flywheel, che ci permette di rappresentare la ricerca scientifica in un grado di ipotesi, e Violetto, il modello allenato da paradigma specializzato nel risolvere problemi matematici.
+
+  👀 Se volete conoscere più a fondo Paradigma non perdetevi la puntata di questa settimana
 date: 2026-11-01
 categories:
     - Podcast

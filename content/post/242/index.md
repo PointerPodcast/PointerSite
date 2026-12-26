@@ -1,6 +1,17 @@
 ---
 title: "Pointer[242]: Euro Large Language Model"
-description: "Questa settimana torniamo con una puntata post-FOSDEM, dove non potevamo fare a meno di raccontarvi ancora una volta della nostra conferenza preferita 🍟! 🔥 In questo episodio: 🐍 Dopo tanto parlare, Luca ha finalmente iniziato a usare uv! Ci racconta le sue prime impressioni e come sta affrontando la transizione da Poetry. 🦊 Vi siete mai chiesti se il contenuto che leggete online sia scritto da un essere umano o da un'AI? Vi consigliamo un’estensione per Firefox che potrebbe aiutarvi a scoprirlo! 🇪🇺 Il progetto europeo su un LLM open-source ci ha incuriosito: quali potrebbero essere i suoi obiettivi? Quali impatti avrà sul panorama AI? Ne parliamo e proviamo a immaginare gli scenari futuri. 🎧 Pronti? Mettete le cuffie e premete play! 🚀"
+description: |
+  Questa settimana torniamo con una puntata post-FOSDEM, dove non potevamo fare a meno di raccontarvi ancora una volta della nostra conferenza preferita 🍟!
+
+  🔥 In questo episodio:
+
+  🐍 Dopo tanto parlare, Luca ha finalmente iniziato a usare uv! Ci racconta le sue prime impressioni e come sta affrontando la transizione da Poetry.
+
+  🦊 Vi siete mai chiesti se il contenuto che leggete online sia scritto da un essere umano o da un'AI? Vi consigliamo un’estensione per Firefox che potrebbe aiutarvi a scoprirlo!
+
+  🇪🇺 Il progetto europeo su un LLM open-source ci ha incuriosito: quali potrebbero essere i suoi obiettivi? Quali impatti avrà sul panorama AI? Ne parliamo e proviamo a immaginare gli scenari futuri.
+
+  🎧 Pronti? Mettete le cuffie e premete play! 🚀
 date: 2025-02-08
 categories:
     - Podcast

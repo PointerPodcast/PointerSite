@@ -1,6 +1,11 @@
 ---
 title: "Pointer[189]: Due articoli scientifici"
-description: "🗽 Qualche settimana fa, come forse ricorderete, ci siamo occupati della disputa tra New York Times e Open AI. Oggi Alessandro e Luca tornano sull'argomento con un follow-up che analizza la vicenda da una nuova prospettiva. 🌐 Parliamo di computer quantistici: come potranno essere usati in futuro e qual è lo stato attuale? Alessandro ci aiuta a capirne di più parlandoci di un paper recentemente pubblicato da Microsoft a riguardo. 🤖 Per allenare 'superhuman agents' abbiamo bisogno 'superhuman feedback'! Meta ha da poco pubblicato un paper dal titolo 'Self-Rewarding Language Models' dove ha presentato una soluzione che potrebbe permette l'alignment di LLM senza la necessità di avere preferenze e feedback da parte di un umano."
+description: |
+  🗽 Qualche settimana fa, come forse ricorderete, ci siamo occupati della disputa tra New York Times e Open AI. Oggi Alessandro e Luca tornano sull'argomento con un follow-up che analizza la vicenda da una nuova prospettiva.
+
+  🌐 Parliamo di computer quantistici: come potranno essere usati in futuro e qual è lo stato attuale? Alessandro ci aiuta a capirne di più parlandoci di un paper recentemente pubblicato da Microsoft a riguardo.
+
+  🤖 Per allenare 'superhuman agents' abbiamo bisogno 'superhuman feedback'! Meta ha da poco pubblicato un paper dal titolo 'Self-Rewarding Language Models' dove ha presentato una soluzione che potrebbe permette l'alignment di LLM senza la necessità di avere preferenze e feedback da parte di un umano.
 date: 2024-01-26
 categories:
     - Podcast

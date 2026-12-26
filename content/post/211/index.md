@@ -1,6 +1,11 @@
 ---
 title: "Pointer[211]: Siamo perplexi"
-description: "🤔 E se i dati utilizzati per allenare i modelli di Machine Learning terminassero? Alcuni ricercatori hanno cercato di dare una risposta a questa domanda e noi abbiamo discusso la loro ricerca nella puntata di questa settimana. 🤖 Rimanendo in tema, si è recentemente scoperto che Perplexity (ed altre aziende) non rispettano le richieste presenti nei file robots.txt quando eseguono lo scraping dei siti web in cerca di dati su cui allenare i loro modelli. Questa vicenda avrà delle conseguenze? 🇪🇺 Concludiamo con una nuova puntata della serie EU vs Apple. Non solo alcune delle feature più attese di iOS 18 non saranno disponibili in Europa, ma ora Apple è anche indagata per non aver rispettato il DMA."
+description: |
+  🤔 E se i dati utilizzati per allenare i modelli di Machine Learning terminassero? Alcuni ricercatori hanno cercato di dare una risposta a questa domanda e noi abbiamo discusso la loro ricerca nella puntata di questa settimana.
+
+  🤖 Rimanendo in tema, si è recentemente scoperto che Perplexity (ed altre aziende) non rispettano le richieste presenti nei file robots.txt quando eseguono lo scraping dei siti web in cerca di dati su cui allenare i loro modelli. Questa vicenda avrà delle conseguenze?
+
+  🇪🇺 Concludiamo con una nuova puntata della serie EU vs Apple. Non solo alcune delle feature più attese di iOS 18 non saranno disponibili in Europa, ma ora Apple è anche indagata per non aver rispettato il DMA.
 date: 2024-06-28
 categories:
     - Podcast

@@ -1,6 +1,15 @@
 ---
 title: "Pointer[250]: Switchiamo"
-description: "Puntata 250 in cui tentiamo un esperimento, alcuni di voi infatti hanno già avuto la possibilità di ascoltarla live su Twitch! 🔥 In questo episodio: 👾  Dopo tanti rumors possiamo finalmente commentare le novità ufficiali della Nintendo Switch 2. Vi avvisiamo, non tutte vi piaceranno! Non parliamo soltanto del prezzo della console, ritenuto da molti troppo alto, ma anche dei presunti prezzi dei giochi, anche questi più alti rispetto al solito 🎮 Nonostante la polemica sul prezzo la Switch 2 farà certamente parlare molto di se nei prossimi mesi. Eugenio, che è pronto al pre-ordine, ci ha raccontato dei giochi e delle novità introdotte da Nintendo che è più impaziente di provare.  🤖 Chiudiamo parlando di Model Context Protocol, meglio noto come MCP. Questo nuovo protocollo, definito l'USB C dell'AI ha attirato ultimamente molto interesse degli addetti ai lavori che si stanno sbizzarrendo con l'implementazione di Server MCP per ogni possibile scenario. E voi, siete pronti a implementare il vostro MCP Server?"
+description: |
+  Puntata 250 in cui tentiamo un esperimento, alcuni di voi infatti hanno già avuto la possibilità di ascoltarla live su Twitch!
+
+  🔥 In questo episodio:
+
+  👾  Dopo tanti rumors possiamo finalmente commentare le novità ufficiali della Nintendo Switch 2. Vi avvisiamo, non tutte vi piaceranno! Non parliamo soltanto del prezzo della console, ritenuto da molti troppo alto, ma anche dei presunti prezzi dei giochi, anche questi più alti rispetto al solito
+
+  🎮 Nonostante la polemica sul prezzo la Switch 2 farà certamente parlare molto di se nei prossimi mesi. Eugenio, che è pronto al pre-ordine, ci ha raccontato dei giochi e delle novità introdotte da Nintendo che è più impaziente di provare.
+
+  🤖 Chiudiamo parlando di Model Context Protocol, meglio noto come MCP. Questo nuovo protocollo, definito l'USB C dell'AI ha attirato ultimamente molto interesse degli addetti ai lavori che si stanno sbizzarrendo con l'implementazione di Server MCP per ogni possibile scenario. E voi, siete pronti a implementare il vostro MCP Server?
 date: 2025-04-06
 categories:
     - Podcast
