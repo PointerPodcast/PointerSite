@@ -1,6 +1,7 @@
 """Builds the site with Hugo and checks robots.txt, social images and alt text.
 
-Set SITE_DIR to check an existing build instead. Skipped if Hugo is not installed.
+Set SITE_DIR to check an existing build instead. Without it, the test is skipped if
+the site cannot be built here: Hugo, the theme submodule or the audio files are missing.
 Pages copied verbatim from static/ (old hand-kept HTML) are not checked.
 """
 import os
@@ -55,6 +56,11 @@ class BuiltSite(unittest.TestCase):
         if not site:
             if not shutil.which("hugo"):
                 raise unittest.SkipTest("hugo is not installed")
+            if not os.path.isdir(os.path.join(ROOT, "themes", "hugo-theme-stack-podcast", "layouts")):
+                raise unittest.SkipTest("the theme submodule is not checked out")
+            records = os.path.join(ROOT, "records")
+            if os.path.islink(records) and not os.path.exists(records):
+                raise unittest.SkipTest("records is a broken symlink, so the RSS feed cannot be built")
             tmp = tempfile.mkdtemp(prefix="site-test-")
             cls.addClassCleanup(shutil.rmtree, tmp, ignore_errors=True)
             site = os.path.join(tmp, "site")

@@ -28,6 +28,7 @@ def leaves(path):
     return result
 
 
+@unittest.skipUnless(os.path.isfile(ENGLISH), "the theme submodule is not checked out")
 class ItalianStrings(unittest.TestCase):
     def test_same_keys_as_english(self):
         self.assertEqual(sorted(leaves(ITALIAN)), sorted(leaves(ENGLISH)))
