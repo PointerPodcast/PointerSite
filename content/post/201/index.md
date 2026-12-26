@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 201
 podcast: pointer201.mp3
+podcast_bytes: 22163417
 type: episode
 artwork: pp201.jpeg
 duration: 00:45:53

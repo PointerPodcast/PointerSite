@@ -7,6 +7,7 @@ categories:
 
 episode: 24
 podcast: Pointer24.mp3
+podcast_bytes: 78728192
 type: episode
 artwork: default.jpg
 duration: 00:54:44

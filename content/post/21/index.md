@@ -7,6 +7,7 @@ categories:
 
 episode: 21
 podcast: Pointer21.mp3
+podcast_bytes: 82554823
 type: episode
 artwork: default.jpg
 duration: 00:57:24

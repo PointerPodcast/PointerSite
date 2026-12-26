@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 97
 podcast: pointer97.mp3
+podcast_bytes: 44969186
 type: episode
 artwork: pp97.jpeg
 duration: 01:33:24

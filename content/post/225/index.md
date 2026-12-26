@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 225
 podcast: pointer225.mp3
+podcast_bytes: 20448300
 type: episode
 artwork: pp225.png
 duration: 00:41:56

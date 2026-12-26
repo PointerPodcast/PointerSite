@@ -7,6 +7,7 @@ categories:
 
 episode: 6
 podcast: Pointer06.mp3
+podcast_bytes: 67469639
 type: episode
 artwork: default.jpg
 duration: 00:46:54

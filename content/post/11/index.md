@@ -7,6 +7,7 @@ categories:
 
 episode: 11
 podcast: Pointer11.mp3
+podcast_bytes: 66252395
 type: episode
 artwork: default.jpg
 duration: 00:46:04

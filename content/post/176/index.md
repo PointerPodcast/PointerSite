@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 176
 podcast: pointer176.mp3
+podcast_bytes: 23282977
 type: episode
 artwork: pp176.jpeg
 duration: 00:48:14

@@ -7,6 +7,7 @@ categories:
 
 episode: 37
 podcast: pointer37.mp3
+podcast_bytes: 94499949
 type: episode
 guests: [{"priscillaraucci": "priscilla_raucci.jpg"}]
 artwork: prisci.jpg

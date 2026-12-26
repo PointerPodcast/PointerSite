@@ -13,6 +13,7 @@ categories:
   - Podcast
 episode: 60
 podcast: pointer60.mp3
+podcast_bytes: 34609670
 type: episode
 guests: [{"javierignacio": "javier_ignacio.jpg"},
         {"danielaureliogaleazzo": "daniel_galeazzo.jpg"},

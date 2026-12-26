@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 204
 podcast: pointer204.mp3
+podcast_bytes: 27540157
 type: episode
 artwork: pp204.png
 duration: 00:57:14

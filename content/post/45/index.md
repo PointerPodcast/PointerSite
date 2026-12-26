@@ -7,6 +7,7 @@ categories:
 
 episode: 45
 podcast: pointer45.mp3
+podcast_bytes: 23373232
 type: episode
 guests: [{"emanueltesoriello": "emanuel_tesoriello.jpg"},
         {"paolorizzello": "paolo_rizzello.jpg"},

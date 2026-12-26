@@ -23,11 +23,6 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p 'test_*.py'
           node --test tests/test_*.js
-      - name: Recreate audio placeholders (the RSS feed reads each episode's file size)
-        run: |
-          rm -f records
-          mkdir records
-          while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
       - name: Clear old build output (public/ is tracked in git on master)
         run: rm -rf public
       - name: Build site

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 249
 podcast: pointer249.mp3
+podcast_bytes: 26627118
 type: episode
 artwork: pp249.jpeg
 duration: 00:55:28

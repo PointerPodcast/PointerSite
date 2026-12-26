@@ -7,6 +7,7 @@ categories:
 
 episode: 5
 podcast: Pointer05.mp3
+podcast_bytes: 67938017
 type: episode
 artwork: default.jpg
 duration: 00:47:14

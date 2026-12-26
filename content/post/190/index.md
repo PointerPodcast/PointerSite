@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 190
 podcast: pointer190.mp3
+podcast_bytes: 31616337
 type: episode
 artwork: pp190.png
 duration: 01:05:19

@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 90
 podcast: pointer90.mp3
+podcast_bytes: 28285101
 type: episode
 artwork: pp90.jpeg
 duration: 00:58:37

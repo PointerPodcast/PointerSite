@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 220
 podcast: pointer220.mp3
+podcast_bytes: 25976754
 type: episode
 artwork: pp220.png
 duration: 00:53:28

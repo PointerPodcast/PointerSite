@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 93
 podcast: pointer93.mp3
+podcast_bytes: 21046324
 type: episode
 artwork: pp93.png
 duration: 00:42:45

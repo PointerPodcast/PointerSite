@@ -14,6 +14,7 @@ categories:
 
 episode: 52
 podcast: pointer52.mp3
+podcast_bytes: 23751802
 type: episode
 guests: [{"diegocolombo": "diego_colombo.jpg"}]
 artwork: pp52.jpg

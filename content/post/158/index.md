@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 158
 podcast: pointer158.mp3
+podcast_bytes: 32911341
 type: episode
 artwork: pp158.jpeg
 duration: 01:07:46

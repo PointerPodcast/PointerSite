@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 230
 podcast: pointer230.mp3
+podcast_bytes: 24270999
 type: episode
 artwork: pp230.png
 duration: 00:49:30

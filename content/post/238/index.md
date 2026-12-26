@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 238
 podcast: pointer238.mp3
+podcast_bytes: 31755329
 type: episode
 artwork: pp238.png
 duration: 01:05:06

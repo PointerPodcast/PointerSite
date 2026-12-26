@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 232
 podcast: pointer232.mp3
+podcast_bytes: 28201085
 type: episode
 artwork: pp232.png
 duration: 00:58:02

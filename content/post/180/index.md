@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 180
 podcast: pointer180.mp3
+podcast_bytes: 31171374
 type: episode
 artwork: pp180.png
 duration: 01:04:21

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 253
 podcast: pointer253.mp3
+podcast_bytes: 30053441
 type: episode
 artwork: pp253.png
 duration: 01:01:33

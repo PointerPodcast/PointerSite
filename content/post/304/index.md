@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 304
 podcast: pointer304.mp3
+podcast_bytes: 46557167
 type: episode
 artwork: default.jpg
 duration: 00:32:22

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 247
 podcast: pointer247.mp3
+podcast_bytes: 29191169
 type: episode
 artwork: pp247.png
 duration: 00:59:45

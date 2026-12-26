@@ -7,6 +7,7 @@ categories:
 
 episode: 44
 podcast: pointer44.mp3
+podcast_bytes: 47328422
 type: episode
 artwork: pp44.jpg
 duration: 00:32:30

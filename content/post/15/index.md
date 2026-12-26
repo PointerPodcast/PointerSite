@@ -7,6 +7,7 @@ categories:
 
 episode: 15
 podcast: Pointer15.mp3
+podcast_bytes: 56740437
 type: episode
 guests: [{"michelesciabarra": "michele_sciabarra.jpg"}]
 artwork: default.jpg

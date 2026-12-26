@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 188
 podcast: pointer188.mp3
+podcast_bytes: 25452421
 type: episode
 artwork: pp188.png
 duration: 00:52:17

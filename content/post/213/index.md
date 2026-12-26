@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 213
 podcast: pointer213.mp3
+podcast_bytes: 18897973
 type: episode
 artwork: pp213.png
 duration: 00:38:18

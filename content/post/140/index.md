@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 140
 podcast: pointer140.mp3
+podcast_bytes: 27271371
 type: episode
 artwork: pp140.png
 duration: 00:56:12

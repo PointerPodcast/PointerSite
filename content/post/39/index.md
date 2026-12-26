@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 39
 podcast: pointer39.mp3
+podcast_bytes: 60723042
 type: episode
 guests: [{ "simoneseverini": "simone_severini.jpg" }]
 artwork: severini.jpg

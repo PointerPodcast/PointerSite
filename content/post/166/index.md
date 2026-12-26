@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 166
 podcast: pointer166.mp3
+podcast_bytes: 19263733
 type: episode
 artwork: pp166.png
 duration: 00:39:53

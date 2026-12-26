@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 296
 podcast: pointer296.mp3
+podcast_bytes: 17420952
 type: episode
 artwork: pp296.jpeg
 duration: 00:25:00

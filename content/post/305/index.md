@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 305
 podcast: pointer305.mp3
+podcast_bytes: 20044271
 type: episode
 artwork: default.jpg
 duration: 00:41:37

@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 77
 podcast: pointer77.mp3
+podcast_bytes: 35606934
 type: episode
 artwork: pp77.png
 duration: 01:13:36

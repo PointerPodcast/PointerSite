@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 159
 podcast: pointer159.mp3
+podcast_bytes: 51136685
 type: episode
 artwork: pp159.png
 duration: 00:52:49

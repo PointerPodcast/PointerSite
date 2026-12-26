@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 285
 podcast: pointer285.mp3
+podcast_bytes: 21723329
 type: episode
 artwork: pp285.jpeg
 duration: 00:44:10

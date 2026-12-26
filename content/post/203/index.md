@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 203
 podcast: pointer203.mp3
+podcast_bytes: 15694806
 type: episode
 artwork: pp203.jpeg
 duration: 00:32:23

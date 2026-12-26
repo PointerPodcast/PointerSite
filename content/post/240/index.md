@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 240
 podcast: pointer240.mp3
+podcast_bytes: 26623745
 type: episode
 artwork: pp240.png
 duration: 00:54:24

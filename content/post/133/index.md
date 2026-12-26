@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 133
 podcast: pointer133.mp3
+podcast_bytes: 62390852
 type: episode
 artwork: pp133.png
 duration: 02:09:27

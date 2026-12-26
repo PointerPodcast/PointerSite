@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 200
 podcast: pointer200.mp3
+podcast_bytes: 31907424
 type: episode
 artwork: pp200.png
 duration: 01:05:33

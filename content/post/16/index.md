@@ -7,6 +7,7 @@ categories:
 
 episode: 16
 podcast: Pointer16.mp3
+podcast_bytes: 77779712
 type: episode
 artwork: default.jpg
 duration: 00:54:05

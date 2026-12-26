@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 231
 podcast: pointer231.mp3
+podcast_bytes: 32643137
 type: episode
 artwork: default.jpg
 duration: 01:06:56

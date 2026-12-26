@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 139
 podcast: pointer139.mp3
+podcast_bytes: 28899690
 type: episode
 artwork: pp139.png
 duration: 00:59:41

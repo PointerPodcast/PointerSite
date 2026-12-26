@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 71
 podcast: pointer71.mp3
+podcast_bytes: 28438796
 type: episode
 artwork: pp71.png
 duration: 00:58:12

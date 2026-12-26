@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 84
 podcast: pointer84.mp3
+podcast_bytes: 29926665
 type: episode
 artwork: pp84.jpeg
 duration: 01:02:02

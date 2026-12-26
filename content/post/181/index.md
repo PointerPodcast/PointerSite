@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 181
 podcast: pointer181.mp3
+podcast_bytes: 25875139
 type: episode
 artwork: pp181.png
 duration: 00:52:58

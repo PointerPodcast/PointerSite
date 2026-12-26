@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 280
 podcast: pointer280.mp3
+podcast_bytes: 25127063
 type: episode
 artwork: pp280.png
 duration: 00:51:16

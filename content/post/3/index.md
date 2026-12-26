@@ -7,6 +7,7 @@ categories:
 
 episode: 3
 podcast: Pointer03.mp3
+podcast_bytes: 69648581
 type: episode
 artwork: default.jpg
 duration: 00:48:21

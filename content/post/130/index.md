@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 130
 podcast: pointer130.mp3
+podcast_bytes: 28576250
 type: episode
 artwork: pp130.jpeg
 duration: 00:59:12

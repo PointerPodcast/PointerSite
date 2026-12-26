@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 228
 podcast: pointer228.mp3
+podcast_bytes: 23610792
 type: episode
 guests: [{"carlotursi": "carlo_tursi.jpg"}]
 artwork: pp228.jpeg

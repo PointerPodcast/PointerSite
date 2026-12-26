@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 100
 podcast: pointer100.mp3
+podcast_bytes: 34536806
 type: episode
 artwork: pp100.jpeg
 duration: 01:11:36
