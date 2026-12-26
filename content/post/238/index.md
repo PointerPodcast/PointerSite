@@ -1,6 +1,11 @@
 ---
 title: "Pointer[238]: AI in a box"
-description: "➡️ Il 2025 è appena cominciato ma ne sono già successe di cose! Per questa puntata abbiamo pensato di selezionare un paio delle notizie più succulente. 😕 Cominciamo con Meta che ha deciso di cambiare le sue politiche d'uso delle sue varie piattaforme. Non solo non sarà più presente un fact checking automatizzato, verrà anche data più 'libertà di parola' agli utenti. Una scelta esclusivamente politica che, tra le altre cose, potrebbe avere effetti negativi sulla diffusione di fake news. 📦  Nvidia ha iniziato con il botto il nuovo anno presentando al mondo il Project Digit, un supercomputer per AI dalle dimensioni piuttosto ridotte e dal costo relativamente contenuto. Sarà davvero il 2025 l'anno dell'AI on Device? "
+description: |
+  ➡️ Il 2025 è appena cominciato ma ne sono già successe di cose! Per questa puntata abbiamo pensato di selezionare un paio delle notizie più succulente.
+
+  😕 Cominciamo con Meta che ha deciso di cambiare le sue politiche d'uso delle sue varie piattaforme. Non solo non sarà più presente un fact checking automatizzato, verrà anche data più 'libertà di parola' agli utenti. Una scelta esclusivamente politica che, tra le altre cose, potrebbe avere effetti negativi sulla diffusione di fake news.
+
+  📦  Nvidia ha iniziato con il botto il nuovo anno presentando al mondo il Project Digit, un supercomputer per AI dalle dimensioni piuttosto ridotte e dal costo relativamente contenuto. Sarà davvero il 2025 l'anno dell'AI on Device?
 date: 2025-01-11
 categories:
     - Podcast

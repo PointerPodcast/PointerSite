@@ -1,6 +1,11 @@
 ---
 title: "Pointer[233]: Un tetris privato?"
-description: "❄️ Questa settimana si è tenuto il Github Winterfest, un evento che ci ha permesso di scoprire alcune features recentemente introdotte in Copilot e di cui vi parliamo in questa puntata. 🤖 Di nuovo LLM! Sappiamo che possono essere utili per migliorare la nostra produttività quando scriviamo codice. Purtroppo, a volte, può capitare che i suggerimenti introducano dei bug o addirittura dei link malevoli all'interno del codice. Volete saperne di più? 🔓 Tetris lo conosciamo tutti. Quanti invece conoscono la Differential Privacy? E se combinassimo il popolare gioco con questa tecnica di mitigazione del rischio della privacy? Da qui nasce un modo originale e didattico per capire questo concetto complesso. Siete curiosi di giocare alla versione Differentially Private di Tetris?"
+description: |
+  ❄️ Questa settimana si è tenuto il Github Winterfest, un evento che ci ha permesso di scoprire alcune features recentemente introdotte in Copilot e di cui vi parliamo in questa puntata.
+
+  🤖 Di nuovo LLM! Sappiamo che possono essere utili per migliorare la nostra produttività quando scriviamo codice. Purtroppo, a volte, può capitare che i suggerimenti introducano dei bug o addirittura dei link malevoli all'interno del codice. Volete saperne di più?
+
+  🔓 Tetris lo conosciamo tutti. Quanti invece conoscono la Differential Privacy? E se combinassimo il popolare gioco con questa tecnica di mitigazione del rischio della privacy? Da qui nasce un modo originale e didattico per capire questo concetto complesso. Siete curiosi di giocare alla versione Differentially Private di Tetris?
 date: 2024-12-08
 categories:
     - Podcast

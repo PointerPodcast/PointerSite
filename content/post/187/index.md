@@ -1,6 +1,11 @@
 ---
 title: "Pointer[187]: A reMarkable calendar"
-description: "📅 Esistono tantissime applicazioni per aiutarci a gestire gli impegni e il calendario. Eugenio attualmente è alla ricerca dell'app calendario perfetta per le sue esigenze, ne sta provando diverse e ne abbiamo discusso scambiandoci suggerimenti. Non vediamo l'ora di aggiornarvi su questa interessante ricerca! 🍏 Apple ha annunciato la disponibilità del Vision Pro, che arriverà a Febbraio negli USA. Eugenio e Luca ne hanno parlato discutendo delle ultime novità che riguardano l'attesissimo prodotto di Cupertino. 📄 Eugenio ha provato un reMarkable 2, un prodotto di cui avrete probabilmente visto delle inserzioni sui social. Questo ha aperto un dibattito sui suoi possibili utilizzi e su quali potrebbe essere il suo futuro confrontandolo con iPad e Kindle Scribe."
+description: |
+  📅 Esistono tantissime applicazioni per aiutarci a gestire gli impegni e il calendario. Eugenio attualmente è alla ricerca dell'app calendario perfetta per le sue esigenze, ne sta provando diverse e ne abbiamo discusso scambiandoci suggerimenti. Non vediamo l'ora di aggiornarvi su questa interessante ricerca!
+
+  🍏 Apple ha annunciato la disponibilità del Vision Pro, che arriverà a Febbraio negli USA. Eugenio e Luca ne hanno parlato discutendo delle ultime novità che riguardano l'attesissimo prodotto di Cupertino.
+
+  📄 Eugenio ha provato un reMarkable 2, un prodotto di cui avrete probabilmente visto delle inserzioni sui social. Questo ha aperto un dibattito sui suoi possibili utilizzi e su quali potrebbe essere il suo futuro confrontandolo con iPad e Kindle Scribe.
 date: 2024-01-12
 categories:
     - Podcast

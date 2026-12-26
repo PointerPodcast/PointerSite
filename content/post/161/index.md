@@ -1,6 +1,11 @@
 ---
 title: "Pointer[161]: Open source e big tech: sostegno o controllo? - con Luca Palmieri, Vincenzo Palazzo e Lorenzo Sciandra"
-description: "🔥 La nostra PointerChat, come sapranno tutti quelli che la frequentano, offre sempre spunti di dialogo e di confronto. Proprio da una discussione nata in chat tra Luca Palmieri, Vincenzo Palazzo e Lorenzo Sciandra, che sono i nostri ospiti di oggi, nasce l'idea di questa puntata in cui parleremo principalmente del rapporto tra progetti open source e big tech companies. 🦀 Per cominciare abbiamo analizzato il caso specifico di Rust, cercando di capire quale sia l'impatto delle big tech su questo progetto e sui vari workgroup. Perché una big tech dovrebbe supportare un progetto open source o deciderne il futuro? Quale vantaggio può avere un progetto open source ad essere in relazione con una big tech? 🏦 Un altro aspetto della discussione riguarda la sostenibilità di questi progetti. Troppo spesso succede infatti che il nostro software dipenda da 'un progetto open source mantenuto da una persona sconosciuta in Nebraska'. Su questa tematica i nostri ospiti hanno espresso visioni differenti scaturite in una discussione davvero interessante e con tanti spunti di riflessione."
+description: |
+  🔥 La nostra PointerChat, come sapranno tutti quelli che la frequentano, offre sempre spunti di dialogo e di confronto. Proprio da una discussione nata in chat tra Luca Palmieri, Vincenzo Palazzo e Lorenzo Sciandra, che sono i nostri ospiti di oggi, nasce l'idea di questa puntata in cui parleremo principalmente del rapporto tra progetti open source e big tech companies.
+
+  🦀 Per cominciare abbiamo analizzato il caso specifico di Rust, cercando di capire quale sia l'impatto delle big tech su questo progetto e sui vari workgroup. Perché una big tech dovrebbe supportare un progetto open source o deciderne il futuro? Quale vantaggio può avere un progetto open source ad essere in relazione con una big tech?
+
+  🏦 Un altro aspetto della discussione riguarda la sostenibilità di questi progetti. Troppo spesso succede infatti che il nostro software dipenda da 'un progetto open source mantenuto da una persona sconosciuta in Nebraska'. Su questa tematica i nostri ospiti hanno espresso visioni differenti scaturite in una discussione davvero interessante e con tanti spunti di riflessione.
 date: 2023-07-14
 categories:
     - Podcast

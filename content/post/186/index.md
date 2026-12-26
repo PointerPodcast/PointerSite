@@ -1,6 +1,11 @@
 ---
 title: "Pointer[186]: Mario e Luigi sono fratelli"
-description: "🕹️ Prima puntata del 2024 del PointerPodcast! Per cominciare Luca ci racconta della sua esperienza con Ryujinx, l'emulatore della Nintendo Switch, che questa volta ha utilizzato con un joystick. 🤖 Nel corso della puntata abbiamo affrontato altri due argomenti di grande interesse: ci siamo occupati del dibattito sulle capacità dei modelli generativi (LLM e non solo) di ricreare contenuti protetti da copyright e delle azioni legali intraprese dal NYT contro Open AI. 📔 Avete mai ascoltato un audiolibro? Luca ha voluto provarci e ci ha raccontato la sua esperienza con questo nuovo tipo di contenuto. Riuscirà ad incuriosirvi?"
+description: |
+  🕹️ Prima puntata del 2024 del PointerPodcast! Per cominciare Luca ci racconta della sua esperienza con Ryujinx, l'emulatore della Nintendo Switch, che questa volta ha utilizzato con un joystick.
+
+  🤖 Nel corso della puntata abbiamo affrontato altri due argomenti di grande interesse: ci siamo occupati del dibattito sulle capacità dei modelli generativi (LLM e non solo) di ricreare contenuti protetti da copyright e delle azioni legali intraprese dal NYT contro Open AI.
+
+  📔 Avete mai ascoltato un audiolibro? Luca ha voluto provarci e ci ha raccontato la sua esperienza con questo nuovo tipo di contenuto. Riuscirà ad incuriosirvi?
 date: 2024-01-07
 categories:
     - Podcast

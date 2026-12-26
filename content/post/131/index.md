@@ -1,6 +1,11 @@
 ---
 title: "Pointer[131]: Flutter è meraviglioso - con Carlo Lucera"
-description: "📱 Qualche settimana fa abbiamo parlato di React Native. Oggi ci occupiamo della concorrenza e parliamo di Flutter. 📣 Come vi diciamo spesso, ci fa piacere raccogliere le opinioni e i suggerimenti dei nostri ascoltatori. Proprio grazie ad uno di voi è nata l'idea di questa puntata in cui vi proponiamo l'intervista a Carlo Lucera, GDE per Flutter. 👨‍💻 Per il PointerPodcast non è una novità parlare di Flutter e non possiamo non aggiornarvi sulle novità degli ultimi anni. Sapevate, ad esempio, che oltre ad app per smartphone è possibile sviluppare una web app o un'app desktop usando Flutter? Di questo e di molto altro abbiamo parlato con Carlo, è stata una intervista molto piacevole, oltre che istruttiva. Forse ascoltandola potrebbe venire la voglia di provare Flutter, se non l'avete già fatto! Siete curiosi di ascoltarla? Avete mai provato Flutter?"
+description: |
+  📱 Qualche settimana fa abbiamo parlato di React Native. Oggi ci occupiamo della concorrenza e parliamo di Flutter.
+
+  📣 Come vi diciamo spesso, ci fa piacere raccogliere le opinioni e i suggerimenti dei nostri ascoltatori. Proprio grazie ad uno di voi è nata l'idea di questa puntata in cui vi proponiamo l'intervista a Carlo Lucera, GDE per Flutter.
+
+  👨‍💻 Per il PointerPodcast non è una novità parlare di Flutter e non possiamo non aggiornarvi sulle novità degli ultimi anni. Sapevate, ad esempio, che oltre ad app per smartphone è possibile sviluppare una web app o un'app desktop usando Flutter? Di questo e di molto altro abbiamo parlato con Carlo, è stata una intervista molto piacevole, oltre che istruttiva. Forse ascoltandola potrebbe venire la voglia di provare Flutter, se non l'avete già fatto! Siete curiosi di ascoltarla? Avete mai provato Flutter?
 date: 2022-12-15
 categories:
     - Podcast
