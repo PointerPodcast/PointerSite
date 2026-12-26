@@ -1,6 +1,12 @@
 ---
 title: "Pointer[{{ .File.ContentBaseName }}]: "
-description: ""
+# Ogni riga è un paragrafo: separare i paragrafi con una riga vuota. Solo testo, niente HTML o Markdown.
+description: |
+  Primo paragrafo.
+
+  Secondo paragrafo.
+
+  Terzo paragrafo.
 date: {{ dateFormat "2006-01-02" .Date }}
 categories:
     - Podcast
