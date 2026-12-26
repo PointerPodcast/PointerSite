@@ -49,5 +49,59 @@ class TranscriptCheckTest(unittest.TestCase):
         self.assertEqual(len(found), 2, found)
 
 
+def card(url, transcript=False):
+    extra = ' data-transcript="%stranscript.json"' % url if transcript else ""
+    button = '<button data-pp-action="drawer">' if transcript else ""
+    return '<div data-pp-scope="card" data-url="%s"%s>%s</div>' % (url, extra, button)
+
+
+class HomePlayerCheckTest(unittest.TestCase):
+    """The home has one player, for the featured episode; other list pages have none."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.repo = Path(tmp.name, "repo")
+        self.site = Path(tmp.name, "site")
+        patch = mock.patch.object(check_site, "REPO_ROOT", str(self.repo))
+        patch.start()
+        self.addCleanup(patch.stop)
+        post = self.repo / "content" / "post" / "uno"
+        post.mkdir(parents=True)
+        (post / "index.md").write_text("---\npodcast: a.mp3\ndate: 2020-01-01\n---\n", encoding="utf-8")
+        self.page("p/uno", card("/p/uno/", transcript=True))
+        (self.site / "p" / "uno" / "transcript.json").write_text('[[0, "a"]]', encoding="utf-8")
+
+    def page(self, folder, content):
+        path = self.site / folder
+        path.mkdir(parents=True, exist_ok=True)
+        (path / "index.html").write_text(
+            '<body><script src="plausible.js"></script>%s<audio id="pp-audio"></audio></body>' % content,
+            encoding="utf-8")
+
+    def test_one_featured_player_on_the_home_is_allowed(self):
+        self.page("", card("/p/uno/", transcript=True))
+        self.page("page/2", "")
+        self.assertEqual(check_site.c7(str(self.site)), [])
+        self.assertEqual(check_site.c8(str(self.site)), [])
+
+    def test_the_home_needs_its_featured_player(self):
+        self.page("", "")
+        self.assertIn("index.html", " ".join(check_site.c7(str(self.site))))
+
+    def test_two_players_on_the_home_are_refused(self):
+        self.page("", card("/p/uno/") * 2)
+        self.assertIn("index.html", " ".join(check_site.c7(str(self.site))))
+
+    def test_other_list_pages_cannot_have_a_player(self):
+        self.page("", card("/p/uno/", transcript=True))
+        self.page("page/2", card("/p/uno/", transcript=True))
+        self.assertIn("page/2", " ".join(check_site.c7(str(self.site))))
+
+    def test_the_home_player_needs_the_transcript_button_of_its_episode(self):
+        self.page("", card("/p/uno/"))
+        self.assertIn("index.html", " ".join(check_site.c8(str(self.site))))
+
+
 if __name__ == "__main__":
     unittest.main()

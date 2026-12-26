@@ -239,11 +239,16 @@ def episode_count():
 
 
 def c7(site):
-    """A player on each episode post and nowhere else; analytics on every page."""
+    """A player on each episode post, one for the featured episode on the home, none elsewhere;
+    analytics on every page."""
     probs = []
     cards = 0
     for rel, html in full_pages(site):
-        if 'data-pp-scope="card"' in html:
+        if rel == "index.html":
+            found = html.count('data-pp-scope="card"')
+            if found != 1 and episode_count():
+                probs.append("%s: expected one player, for the featured episode, found %d" % (rel, found))
+        elif 'data-pp-scope="card"' in html:
             cards += 1
             if html.count('data-pp-scope="card"') != 1 or not rel.startswith("p" + os.sep):
                 probs.append("%s: player card outside a single episode post" % rel)
@@ -267,7 +272,10 @@ def c8(site):
     for rel, html in full_pages(site):
         if 'data-pp-scope="card"' not in html:
             continue
-        folder = os.path.dirname(os.path.join(site, rel))
+        # The episode the card plays: on the home it is not the folder of the page.
+        page = re.search(r'data-url="([^"]*)"', html)
+        folder = os.path.join(site, unquote(page.group(1)).strip("/")) if page \
+            else os.path.dirname(os.path.join(site, rel))
         url = re.search(r'data-transcript="([^"]*)"', html)
         button = 'data-pp-action="drawer"' in html
         if os.path.isfile(os.path.join(folder, "transcript.json")):

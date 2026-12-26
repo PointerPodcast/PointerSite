@@ -1,0 +1,98 @@
+// Site styles, loaded after the theme's (it imports "custom.scss" last).
+
+// Latest episode on the home. The player inside is the shared one (static/player/).
+.pp-featured {
+    padding: var(--card-padding);
+    margin-bottom: var(--section-separation);
+    background: var(--card-background);
+    border-radius: var(--card-border-radius);
+    box-shadow: var(--shadow-l2);
+    color: var(--card-text-color-main);
+
+    .pp-card--featured {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 0 var(--card-padding);
+    }
+
+    &__artwork img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: var(--card-border-radius);
+    }
+
+    &__body {
+        align-self: center;
+        min-width: 0;
+    }
+
+    &__label {
+        margin: 0;
+        font-size: 1.3rem;
+        font-weight: bold;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--card-text-color-secondary);
+    }
+
+    &__title {
+        margin: 8px 0;
+        font-size: 2.6rem;
+        line-height: 1.25;
+
+        a {
+            color: var(--card-text-color-main);
+        }
+    }
+
+    &__meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 20px;
+        margin: 0;
+        font-size: 1.4rem;
+        color: var(--card-text-color-secondary);
+    }
+
+    &__more {
+        grid-column: 1 / -1;
+        min-width: 0;
+    }
+
+    .pp-description {
+        margin-top: 18px;
+        font-size: 1.75rem;
+    }
+
+    @media (max-width: $on-phone) {
+        .pp-card--featured {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        &__artwork {
+            justify-self: center;
+            width: 100%;
+            max-width: 320px;
+            margin-bottom: 16px;
+        }
+
+        &__title {
+            font-size: 2.2rem;
+        }
+    }
+}
+
+// Descriptions in paragraphs, on the home and on the episode page.
+.pp-description {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    p {
+        margin: 0 0 0.9em;
+    }
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
