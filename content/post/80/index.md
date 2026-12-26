@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 80
 podcast: pointer80.mp3
+podcast_bytes: 31993982
 type: episode
 artwork: pp80.jpeg
 duration: 01:06:25

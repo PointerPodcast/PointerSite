@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 104
 podcast: pointer104.mp3
+podcast_bytes: 11755631
 type: episode
 artwork: pp104.jpeg
 duration: 00:24:12

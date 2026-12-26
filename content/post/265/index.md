@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 265
 podcast: pointer265.mp3
+podcast_bytes: 29233935
 type: episode
 artwork: pp265.jpeg
 duration: 01:00:45

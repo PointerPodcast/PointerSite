@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 114
 podcast: pointer114.mp3
+podcast_bytes: 20431242
 type: episode
 artwork: pp114.png
 duration: 00:41:29

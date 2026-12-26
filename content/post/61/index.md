@@ -12,6 +12,7 @@ categories:
   - Podcast
 episode: 61
 podcast: pointer61.mp3
+podcast_bytes: 27494830
 type: episode
 artwork: artwork_pp61.jpg
 duration: 00:56:11

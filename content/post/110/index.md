@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 110
 podcast: pointer110.mp3
+podcast_bytes: 24937992
 type: episode
 artwork: pp110.png
 duration: 00:50:58

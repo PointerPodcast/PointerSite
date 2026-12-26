@@ -7,6 +7,7 @@ categories:
 
 episode: 14
 podcast: Pointer14.mp3
+podcast_bytes: 100832915
 type: episode
 artwork: default.jpg
 duration: 01:10:07

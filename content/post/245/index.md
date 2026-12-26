@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 245
 podcast: pointer245.mp3
+podcast_bytes: 18202382
 type: episode
 artwork: pp245.png
 duration: 00:36:59

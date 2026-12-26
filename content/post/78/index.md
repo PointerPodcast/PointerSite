@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 78
 podcast: pointer78.mp3
+podcast_bytes: 27842220
 type: episode
 artwork: pp78.png
 duration: 00:57:23

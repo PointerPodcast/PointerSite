@@ -7,6 +7,7 @@ categories:
 
 episode: 41
 podcast: pointer41.mp3
+podcast_bytes: 31100543
 type: episode
 guests: [{"dianabernabei": "diana_bernabei.jpg"}]
 artwork: dianabernabei.jpg

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 300
 podcast: pointer300.mp3
+podcast_bytes: 33181350
 type: episode
 artwork: pp300.png
 duration: 01:08:17

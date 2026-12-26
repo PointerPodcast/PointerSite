@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 310
 podcast: pointer310.mp3
+podcast_bytes: 79179638
 type: episode
 artwork: pp310.jpg
 duration: 00:53:36

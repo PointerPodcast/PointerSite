@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 85
 podcast: pointer85.mp3
+podcast_bytes: 25806468
 type: episode
 artwork: pp85.jpeg
 duration: 00:53:31

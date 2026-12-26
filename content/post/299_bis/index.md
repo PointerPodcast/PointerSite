@@ -5,6 +5,7 @@ date: 2026-07-12
 categories:
     - Podcast
 podcast: pointer299_bis.mp3
+podcast_bytes: 24408889
 type: episode
 artwork: pp299_bis.png
 duration: 00:49:45

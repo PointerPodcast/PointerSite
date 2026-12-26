@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 96
 podcast: pointer96.mp3
+podcast_bytes: 18617835
 type: episode
 artwork: pp96.jpeg
 duration: 00:38:26

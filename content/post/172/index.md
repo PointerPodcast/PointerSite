@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 172
 podcast: pointer172.mp3
+podcast_bytes: 21346418
 type: episode
 artwork: pp172.jpeg
 duration: 00:43:51

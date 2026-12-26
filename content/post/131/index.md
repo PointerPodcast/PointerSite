@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 131
 podcast: pointer131.mp3
+podcast_bytes: 28320527
 type: episode
 artwork: pp131.jpeg
 duration: 00:58:39

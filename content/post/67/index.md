@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 67
 podcast: pointer67.mp3
+podcast_bytes: 17572953
 type: episode
 artwork: pp67.jpg
 duration: 00:35:39

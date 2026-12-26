@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 281
 podcast: pointer281.mp3
+podcast_bytes: 26228896
 type: episode
 artwork: pp281.jpeg
 duration: 00:54:21

@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 105
 podcast: pointer105.mp3
+podcast_bytes: 12133748
 type: episode
 artwork: pp105.png
 duration: 00:24:13

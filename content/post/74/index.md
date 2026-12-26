@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 74
 podcast: pointer74.mp3
+podcast_bytes: 35434514
 type: episode
 artwork: pp74.png
 duration: 01:12:52

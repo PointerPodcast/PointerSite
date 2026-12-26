@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 298
 podcast: pointer298.mp3
+podcast_bytes: 64188388
 type: episode
 artwork: default.jpg
 duration: 01:06:50

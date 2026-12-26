@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 211
 podcast: pointer211.mp3
+podcast_bytes: 27320744
 type: episode
 artwork: pp211.jpeg
 duration: 00:56:23

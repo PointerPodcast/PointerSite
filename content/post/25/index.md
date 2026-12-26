@@ -7,6 +7,7 @@ categories:
 
 episode: 25
 podcast: Pointer25.mp3
+podcast_bytes: 82662538
 type: episode
 guests:
     [

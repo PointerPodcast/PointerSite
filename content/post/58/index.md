@@ -10,6 +10,7 @@ categories:
   - Podcast
 episode: 58
 podcast: pointer58.mp3
+podcast_bytes: 49465722
 type: episode
 guests: [{"francescoromano": "francesco_romano.jpg"}]
 artwork: pp58.jpg

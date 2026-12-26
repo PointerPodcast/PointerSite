@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 98
 podcast: pointer98.mp3
+podcast_bytes: 41767691
 type: episode
 artwork: pp98.jpeg
 duration: 01:26:41

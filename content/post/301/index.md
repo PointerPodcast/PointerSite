@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 301
 podcast: pointer301.mp3
+podcast_bytes: 30757121
 type: episode
 artwork: pp301.png
 duration: 01:03:01

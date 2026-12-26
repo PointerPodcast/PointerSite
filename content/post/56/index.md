@@ -15,6 +15,7 @@ categories:
 
 episode: 56
 podcast: pointer56.mp3
+podcast_bytes: 84855824
 type: episode
 guests: [{"ceciliapanigutti": "cecilia_panigutti.jpg"}, {"mattiasetzu": "mattia_setzu.jpg"}]
 artwork: pp56.jpg

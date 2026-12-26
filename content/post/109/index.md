@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 109
 podcast: pointer109.mp3
+podcast_bytes: 28784508
 type: episode
 artwork: pp109.jpeg
 duration: 00:59:38

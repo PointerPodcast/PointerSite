@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 123
 podcast: pointer123.mp3
+podcast_bytes: 37077709
 type: episode
 artwork: pp123.jpeg
 duration: 01:16:57

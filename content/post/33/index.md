@@ -7,6 +7,7 @@ categories:
 
 episode: 33
 podcast: pointer33.mp3
+podcast_bytes: 79979644
 type: episode
 artwork: default.jpg
 duration: 00:55:12

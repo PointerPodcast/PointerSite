@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 290
 podcast: pointer290.mp3
+podcast_bytes: 23744129
 type: episode
 artwork: default.jpg
 duration: 00:48:24

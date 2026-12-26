@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 79
 podcast: pointer79.mp3
+podcast_bytes: 27849425
 type: episode
 artwork: pp79.png
 duration: 00:57:15

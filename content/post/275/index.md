@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 275
 podcast: pointer275.mp3
+podcast_bytes: 20641502
 type: episode
 artwork: pp275.jpeg
 duration: 00:42:51

@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 118
 podcast: pointer117.mp3
+podcast_bytes: 27985803
 type: episode
 artwork: pp117.png
 duration: 00:57:13

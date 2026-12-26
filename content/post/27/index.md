@@ -7,6 +7,7 @@ categories:
 
 episode: 27
 podcast: pointer27.mp3
+podcast_bytes: 107400956
 type: episode
 guests: [{"emanueltesoriello": "emanuel_tesoriello.jpg"}]
 artwork: default.jpg

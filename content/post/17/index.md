@@ -7,6 +7,7 @@ categories:
 
 episode: 17
 podcast: Pointer17.mp3
+podcast_bytes: 112628489
 type: episode
 guests: [{"antoniopitasi": "antonio_pitasi.jpg"}]
 artwork: default.jpg

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 270
 podcast: pointer270.mp3
+podcast_bytes: 26607398
 type: episode
 artwork: pp270.jpeg
 duration: 00:55:04

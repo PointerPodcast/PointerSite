@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 122
 podcast: pointer122.mp3
+podcast_bytes: 28753229
 type: episode
 artwork: pp122.png
 duration: 00:58:53

@@ -6,6 +6,7 @@ categories:
   - Podcast
 
 podcast: trailer.mp3
+podcast_bytes: 4575667
 type: episode
 artwork: default.jpg
 ---

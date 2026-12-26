@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 235
 podcast: pointer235.mp3
+podcast_bytes: 23347841
 type: episode
 artwork: pp235.png
 duration: 00:47:35

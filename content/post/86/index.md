@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 86
 podcast: pointer86.mp3
+podcast_bytes: 23690404
 type: episode
 artwork: pp86.png
 duration: 00:48:49

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 266
 podcast: pointer266.mp3
+podcast_bytes: 23258434
 type: episode
 artwork: pp266.png
 duration: 00:47:28

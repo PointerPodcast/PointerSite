@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 83
 podcast: pointer83.mp3
+podcast_bytes: 20141668
 type: episode
 artwork: pp83.jpeg
 duration: 00:41:51

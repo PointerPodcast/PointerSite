@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 147
 podcast: pointer147.mp3
+podcast_bytes: 30812099
 type: episode
 artwork: pp147.jpeg
 duration: 01:03:42

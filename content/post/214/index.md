@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 214
 podcast: pointer214.mp3
+podcast_bytes: 31293465
 type: episode
 artwork: pp214.jpeg
 duration: 01:04:18

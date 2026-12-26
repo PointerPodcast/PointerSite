@@ -7,6 +7,7 @@ categories:
 
 episode: 8
 podcast: Pointer08.mp3
+podcast_bytes: 95815894
 type: episode
 artwork: default.jpg
 duration: 01:06:37

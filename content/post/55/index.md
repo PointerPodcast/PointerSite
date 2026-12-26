@@ -12,6 +12,7 @@ categories:
 
 episode: 55
 podcast: pointer55.mp3
+podcast_bytes: 68330225
 type: episode
 artwork: pp55.jpg
 duration: 00:47:30

@@ -7,6 +7,7 @@ categories:
     - Podcast
 episode: 174
 podcast: pointer174.mp3
+podcast_bytes: 19856851
 type: episode
 artwork: pp174.jpeg
 duration: 00:40:46

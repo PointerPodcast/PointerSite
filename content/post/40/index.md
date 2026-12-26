@@ -7,6 +7,7 @@ categories:
 
 episode: 40
 podcast: pointer40.mp3
+podcast_bytes: 73169059
 type: episode
 guests: [{"lucapappalardo": "luca_pappalardo.jpg"}]
 artwork: lucapappalardo.jpg

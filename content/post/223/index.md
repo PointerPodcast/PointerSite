@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 223
 podcast: pointer223.mp3
+podcast_bytes: 23552587
 type: episode
 artwork: default.jpg
 duration: 00:48:55

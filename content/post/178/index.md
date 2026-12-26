@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 178
 podcast: pointer178.mp3
+podcast_bytes: 26315535
 type: episode
 artwork: pp178.jpeg
 duration: 00:54:02

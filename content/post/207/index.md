@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 206
 podcast: pointer207.mp3
+podcast_bytes: 31985388
 type: episode
 artwork: pp207.jpeg
 duration: 01:05:35

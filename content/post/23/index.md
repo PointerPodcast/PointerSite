@@ -7,6 +7,7 @@ categories:
 
 episode: 23
 podcast: Pointer23.mp3
+podcast_bytes: 92992522
 type: episode
 artwork: default.jpg
 duration: 01:04:40

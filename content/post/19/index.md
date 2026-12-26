@@ -7,6 +7,7 @@ categories:
 
 episode: 19
 podcast: Pointer19.mp3
+podcast_bytes: 90037755
 type: episode
 artwork: default.jpg
 duration: 01:02:36

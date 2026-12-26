@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 154
 podcast: pointer154.mp3
+podcast_bytes: 33872388
 type: episode
 artwork: pp154.png
 duration: 01:10:04

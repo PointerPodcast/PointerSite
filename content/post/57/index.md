@@ -14,6 +14,7 @@ categories:
 
 episode: 57
 podcast: pointer57.mp3
+podcast_bytes: 56980285
 type: episode
 guests: [{"riccardocipolleschi": "riccardo_cipolleschi.jpg"}]
 artwork: pp57.jpg

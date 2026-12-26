@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 113
 podcast: pointer113.mp3
+podcast_bytes: 19049204
 type: episode
 artwork: pp113.jpeg
 duration: 00:39:23

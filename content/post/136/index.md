@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 136
 podcast: pointer136.mp3
+podcast_bytes: 37045872
 type: episode
 artwork: pp136.jpeg
 duration: 01:16:56

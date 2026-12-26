@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 160
 podcast: pointer160.mp3
+podcast_bytes: 59388064
 type: episode
 artwork: pp160.jpeg
 duration: 01:00:54

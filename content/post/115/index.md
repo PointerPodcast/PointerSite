@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 115
 podcast: pointer115.mp3
+podcast_bytes: 27807484
 type: episode
 artwork: pp115.png
 tags: ["Quantum Computing"]

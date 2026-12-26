@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 63
 podcast: pointer63.mp3
+podcast_bytes: 75778384
 type: episode
 artwork: pp63.jpg
 duration: 00:52:16
