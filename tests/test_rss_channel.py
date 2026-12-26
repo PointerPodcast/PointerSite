@@ -40,6 +40,10 @@ class ChannelTagsTest(unittest.TestCase):
     def test_feed_is_locked(self):
         self.assertEqual(self.channel.findtext(PODCAST + "locked"), "yes")
 
+    def test_copyright_ends_in_the_build_year(self):
+        year = datetime.date.today().year
+        self.assertEqual(self.channel.findtext("copyright"), f"© 2019-{year} PointerPodcast")
+
 
 if __name__ == "__main__":
     unittest.main()

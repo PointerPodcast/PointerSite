@@ -23,7 +23,7 @@
             <itunes:name>{{ .Site.Params.podcast.podcastAuthor }}</itunes:name>
             <itunes:email>{{ .Site.Params.podcast.podcastEmail }}</itunes:email>
         </itunes:owner>
-        <copyright>{{ .Site.Params.podcast.copyright }}</copyright>
+        <copyright>© 2019-{{ now.Year }} PointerPodcast</copyright>
 
         <atom:link href="{{ .Site.Params.url }}{{ .Site.Params.podcast.rssLink }}" rel="self" type="application/rss+xml" />
         <itunes:summary>{{ .Site.Params.podcast.podcastSummary }}</itunes:summary>
