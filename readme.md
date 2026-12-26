@@ -144,8 +144,12 @@ guests: [{"nomecognome": "nome_cognome.jpg"},
         {"pippopaperino": "pippo_paperino.jpg"}]
 ```
 
-## Test degli script
+## Test degli script e controlli del sito
 
 ```
 python3 -m unittest discover -s tests
+node --test tests/test_*.js
+hugo -d /tmp/pointer-site
+python3 scripts/check_site.py /tmp/pointer-site
+python3 scripts/check_contrast.py /tmp/pointer-site   # leggibilità del tema chiaro, anche col player in uso; serve Google Chrome
 ```
