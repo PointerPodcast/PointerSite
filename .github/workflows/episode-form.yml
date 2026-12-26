@@ -1,0 +1,40 @@
+name: Episode form
+
+# Writes content/post/<number>/index.md from the form in the pull request
+# description. See scripts/episode_from_pr.py.
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+    branches: [master]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+# Not cancelled while running: it may be in the middle of a push.
+concurrency:
+  group: episode-form-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  write-episode:
+    # Same repository only, and never in reaction to the commit this job pushed.
+    # The description itself is read by the script from the event file.
+    if: >-
+      github.event.pull_request.state == 'open' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.sender.login != 'github-actions[bot]' &&
+      contains(github.event.pull_request.body, '<!-- episode-form -->')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          # The whole history, to tell what the pull request added.
+          fetch-depth: 0
+          filter: blob:none
+      - name: Write the episode file from the description
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/episode_from_pr.py
