@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Checks on a built Hugo site. Usage: python3 scripts/check_site.py <built-site-dir>"""
+import datetime
 import glob
+import html
 import json
 import os
 import re
@@ -147,9 +149,34 @@ def c5(site):
     return []
 
 
+def front_matter(index_md):
+    with open(index_md, encoding="utf-8") as f:
+        parts = f.read().split("---")
+    return parts[1] if len(parts) > 2 else ""
+
+
+def is_published(front):
+    """False for what Hugo leaves out of the build: drafts and future dates."""
+    if re.search(r"^draft:[ \t]*true\b", front, re.M | re.I):
+        return False
+    date = re.search(r"""^date:[ \t]*["']?(\d{4}-\d{2}-\d{2})""", front, re.M)
+    return not date or date.group(1) <= datetime.date.today().isoformat()
+
+
+def listing_text(name, raw):
+    """What a feed or search index says, without the JSON or HTML escaping."""
+    if name.endswith(".json"):
+        try:
+            raw = "\n".join(str(value) for item in json.loads(raw) for value in item.values())
+        except (ValueError, AttributeError, TypeError):
+            pass  # search the raw file instead
+    return html.unescape(html.unescape(raw))
+
+
 def c6(site):
     """Episode transcripts: all published, well formed, and only loaded on demand."""
-    sources = glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "transcript.json"))
+    sources = [p for p in glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "transcript.json"))
+               if is_published(front_matter(os.path.join(os.path.dirname(p), "index.md")))]
     if not sources:
         return ["no content/post/*/transcript.json in the repository"]
     # Recursive: a title with a slash in it gives a nested episode URL.
@@ -162,7 +189,7 @@ def c6(site):
         path = os.path.join(site, name)
         if os.path.isfile(path):
             with open(path, encoding="utf-8") as f:
-                listings[name] = f.read()
+                listings[name] = listing_text(name, f.read())
     for path in published:
         rel = os.path.relpath(path, site)
         try:
@@ -199,12 +226,11 @@ def full_pages(site):
 
 
 def episode_count():
-    """Posts that have an mp3."""
+    """Published posts that have an mp3."""
     count = 0
     for path in glob.glob(os.path.join(REPO_ROOT, "content", "post", "*", "index.md")):
-        with open(path, encoding="utf-8") as f:
-            parts = f.read().split("---")
-        if len(parts) > 2 and re.search(r"^podcast:[ \t]*\S", parts[1], re.M):
+        front = front_matter(path)
+        if is_published(front) and re.search(r"^podcast:[ \t]*\S", front, re.M):
             count += 1
     return count
 
