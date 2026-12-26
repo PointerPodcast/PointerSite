@@ -98,24 +98,6 @@ def guest_problems(value, root):
     return errors, warnings
 
 
-def build_error(fields, root):
-    """The RSS feed reads each audio file's size, and CI only creates the files
-    listed in tests/records-sizes.txt. A template under layouts/ that reads
-    podcast_bytes removes the need for that line.
-    """
-    sizes = os.path.join(root, "tests", "records-sizes.txt")
-    name = fields.get("podcast", "")
-    if not name or not os.path.isfile(sizes):
-        return None
-    if any(line.rsplit(None, 1)[:1] == [name] for line in read(sizes).splitlines()):
-        return None
-    templates = glob.glob(os.path.join(glob.escape(root), "layouts", "**", "*.xml"), recursive=True)
-    if fields.get("podcast_bytes") and any("podcast_bytes" in read(t) for t in templates):
-        return None
-    return ('aggiungi la riga "%s <dimensione in byte>" a tests/records-sizes.txt, '
-            "altrimenti la build del sito fallisce" % name)
-
-
 def probe_audio(url, opener=urllib.request.urlopen):
     """Returns (problem or None, size in bytes or None)."""
     request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "episode-check"})
@@ -195,15 +177,11 @@ def check_file(path, root=REPO_ROOT, probe=None):
     size = fields.get("podcast_bytes")
     valid_size = None
     if not size:
-        warnings.append("podcast_bytes mancante (dimensione del file audio in byte)")
+        errors.append("campo obbligatorio mancante o vuoto: podcast_bytes (dimensione del file audio in byte)")
     elif re.fullmatch(r"[1-9]\d*", size):
         valid_size = int(size)
     else:
         errors.append("podcast_bytes deve essere un intero positivo, trovato: %s" % size)
-
-    missing_size = build_error(fields, root)
-    if missing_size:
-        errors.append(missing_size)
 
     url = audio_url(fields["podcast"], root) if probe and fields.get("podcast") else None
     if url:

@@ -38,7 +38,6 @@ class Base(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.root = tmp.name
         write(self.root, "config.toml", '[params.podcast]\nhosting = "https://audio.example/"\n')
-        write(self.root, "tests/records-sizes.txt", "pointer315.mp3 1000\n")
         write(self.root, "static/artworks/pp315.png")
 
     def episode(self, folder="315", body="Testo [link](https://example.org).\n", **over):
@@ -97,10 +96,7 @@ class Fields(Base):
         self.assertIn("artwork", self.check(artwork="../../config.toml")[0])
 
     def test_podcast_bytes(self):
-        errors, warnings = self.check(podcast_bytes=None)
-        self.assertEqual(errors, "")
-        self.assertIn("podcast_bytes", warnings)
-        for bad in ("0", "-3", "12MB"):
+        for bad in (None, "", "0", "-3", "12MB"):
             with self.subTest(bad):
                 self.assertIn("podcast_bytes", self.check(podcast_bytes=bad)[0])
 
@@ -120,18 +116,6 @@ class Fields(Base):
         os.makedirs(os.path.dirname(path))
         os.symlink(os.path.join(self.root, "config.toml"), path)
         self.assertIn("symlink", self.check(path)[0])
-
-
-class AudioSizes(Base):
-    def test_audio_missing_from_sizes_list_breaks_the_build(self):
-        write(self.root, "tests/records-sizes.txt", "altro.mp3 1\n")
-        self.assertIn("records-sizes.txt", self.check()[0])
-
-    def test_not_needed_once_the_feed_reads_podcast_bytes(self):
-        write(self.root, "tests/records-sizes.txt", "altro.mp3 1\n")
-        write(self.root, "layouts/rss.xml", "{{ .Params.podcast_bytes }}")
-        self.assertEqual(self.check()[0], "")
-        self.assertIn("records-sizes.txt", self.check(podcast_bytes=None)[0])
 
 
 class Guests(Base):

@@ -58,7 +58,7 @@ duration: 00:45:00
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.
 - Mettere la copertina in `static/artworks/`, con il nome indicato in `artwork`.
-- Aggiungere in `tests/records-sizes.txt` una riga con nome del file e dimensione in byte, ad esempio `pointer315.mp3 12345678`. Il feed RSS ha bisogno della dimensione: senza questa riga la build fallisce.
+- `podcast_bytes` è obbligatorio: è la dimensione in byte del file audio, annotata al punto 1. Il feed RSS la legge da qui.
 
 ## 3. Aprire la pull request
 
