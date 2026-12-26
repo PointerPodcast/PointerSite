@@ -7,6 +7,7 @@ categories:
 
 episode: 30
 podcast: pointer30.mp3
+podcast_bytes: 99215213
 type: episode
 artwork: default.jpg
 duration: 01:08:33

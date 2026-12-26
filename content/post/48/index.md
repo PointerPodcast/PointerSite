@@ -7,6 +7,7 @@ categories:
 
 episode: 48
 podcast: pointer48.mp3
+podcast_bytes: 26656254
 type: episode
 guests: [{"jagasantagostino": "jaga_santagostino.jpg"}]
 artwork: jaga.png

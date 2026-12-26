@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 314
 podcast: pointer314.mp3
+podcast_bytes: 22121511
 type: episode
 artwork: pp314.png
 duration: 00:45:56

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 137
 podcast: pointer137.mp3
+podcast_bytes: 29589566
 type: episode
 artwork: pp137.png
 duration: 01:01:25

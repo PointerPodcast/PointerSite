@@ -8,6 +8,7 @@ categories:
 
 episode: 4
 podcast: Pointer04.mp3
+podcast_bytes: 48403097
 type: episode
 guests: [{"carloalessi": "carlo_alessi.jpg"}]
 artwork: default.jpg

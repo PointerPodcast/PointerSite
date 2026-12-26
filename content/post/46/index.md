@@ -7,6 +7,7 @@ categories:
 
 episode: 46
 podcast: pointer46.mp3
+podcast_bytes: 58891023
 type: episode
 guests: [{"federicoterzi": "federico_terzi.jpg"}]
 artwork: pp46.jpg

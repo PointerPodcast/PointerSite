@@ -13,6 +13,7 @@ categories:
   - Podcast
 episode: 53
 podcast: pointer53.mp3
+podcast_bytes: 48639737
 type: episode
 guests: [{"remoandreoli": "remo_andreoli.jpg"}]
 artwork: remo.jpg

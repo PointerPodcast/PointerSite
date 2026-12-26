@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 294
 podcast: pointer294.mp3
+podcast_bytes: 14553477
 type: episode
 artwork: pp294.jpeg
 duration: 00:29:14

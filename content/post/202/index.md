@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 202
 podcast: pointer202.mp3
+podcast_bytes: 29027331
 type: episode
 artwork: pp202.jpeg
 duration: 01:00:10

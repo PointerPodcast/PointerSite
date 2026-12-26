@@ -14,6 +14,7 @@ categories:
   - Podcast
 episode: 51
 podcast: pointer51.mp3
+podcast_bytes: 66282767
 type: episode
 artwork: default.jpg
 duration: 00:46:01

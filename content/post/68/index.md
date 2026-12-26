@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 68
 podcast: pointer68.mp3
+podcast_bytes: 21485333
 type: episode
 artwork: pp68.png
 duration: 00:43:45

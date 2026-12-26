@@ -7,6 +7,7 @@ categories:
 
 episode: 36
 podcast: pointer36.mp3
+podcast_bytes: 89588085
 type: episode
 artwork: pp36.jpg
 duration: 01:01:51

@@ -7,6 +7,7 @@ categories:
 
 episode: 31
 podcast: pointer31.mp3
+podcast_bytes: 162746374
 type: episode
 guests: [{"mauromurru": "mauro_murru.jpg"}]
 artwork: default.jpg

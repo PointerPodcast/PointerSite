@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 121
 podcast: pointer121.mp3
+podcast_bytes: 18737809
 type: episode
 artwork: pp121.jpeg
 duration: 00:38:45

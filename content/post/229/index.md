@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 229
 podcast: pointer229.mp3
+podcast_bytes: 23567903
 type: episode
 artwork: default.jpg
 duration: 00:48:02

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 288
 podcast: pointer288.mp3
+podcast_bytes: 27369473
 type: episode
 artwork: pp288.jpeg
 duration: 00:55:56

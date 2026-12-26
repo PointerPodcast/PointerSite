@@ -7,6 +7,7 @@ categories:
 
 episode: 0
 podcast: Pointer0.mp3
+podcast_bytes: 36619915
 type: episode
 artwork: default.jpg
 duration: 00:25:25

@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 87
 podcast: pointer87.mp3
+podcast_bytes: 23412639
 type: episode
 artwork: pp87.jpeg
 duration: 00:48:32

@@ -7,6 +7,7 @@ categories:
 
 episode: 26
 podcast: pointer26.mp3
+podcast_bytes: 78978334
 type: episode
 guests: [{"vincenzodinicola": "vincenzo_dinicola.jpg"}]
 artwork: default.jpg

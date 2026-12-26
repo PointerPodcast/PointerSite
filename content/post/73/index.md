@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 73
 podcast: pointer73.mp3
+podcast_bytes: 41961468
 type: episode
 artwork: pp73.png
 guests: [{"emanuelebartolesi": "emanuele_bartolesi.jpg"}]

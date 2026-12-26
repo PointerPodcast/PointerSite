@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 187
 podcast: pointer187.mp3
+podcast_bytes: 25326473
 type: episode
 artwork: pp187.png
 duration: 00:52:03

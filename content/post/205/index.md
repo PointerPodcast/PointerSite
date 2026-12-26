@@ -7,6 +7,7 @@ categories:
     - Podcast
 episode: 205
 podcast: pointer205.mp3
+podcast_bytes: 21267571
 type: episode
 artwork: pp205.png
 duration: 00:43:14

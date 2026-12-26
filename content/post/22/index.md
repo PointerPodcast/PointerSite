@@ -7,6 +7,7 @@ categories:
 
 episode: 22
 podcast: Pointer22.mp3
+podcast_bytes: 105288818
 type: episode
 artwork: default.jpg
 duration: 01:13:13

@@ -6,6 +6,7 @@ categories:
   - Podcast
 
 podcast: auguri2020.mp3
+podcast_bytes: 4823697
 type: episode
 artwork: retiunificate.jpg
 ---

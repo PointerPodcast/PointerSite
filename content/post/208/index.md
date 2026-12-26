@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 206
 podcast: pointer208.mp3
+podcast_bytes: 23870490
 type: episode
 artwork: pp208.jpeg
 duration: 00:49:36

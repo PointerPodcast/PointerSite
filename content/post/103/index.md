@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 103
 podcast: pointer103.mp3
+podcast_bytes: 33001508
 type: episode
 artwork: pp103.jpeg
 duration: 01:08:26

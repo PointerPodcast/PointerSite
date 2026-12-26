@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 132
 podcast: pointer132.mp3
+podcast_bytes: 27559367
 type: episode
 artwork: pp132.jpeg
 duration: 00:57:06

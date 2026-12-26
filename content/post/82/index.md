@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 82
 podcast: pointer82.mp3
+podcast_bytes: 24202925
 type: episode
 artwork: pp82.png
 duration: 00:49:51

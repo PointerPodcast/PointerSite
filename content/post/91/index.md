@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 91
 podcast: pointer91.mp3
+podcast_bytes: 13364578
 type: episode
 artwork: pp91.jpeg
 tags: ["Quantum Computing"]

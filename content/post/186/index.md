@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 186
 podcast: pointer186.mp3
+podcast_bytes: 23277317
 type: episode
 artwork: pp186.png
 duration: 00:47:52

@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 138
 podcast: pointer138.mp3
+podcast_bytes: 17839121
 type: episode
 artwork: pp138.png
 duration: 00:36:54

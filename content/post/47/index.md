@@ -7,6 +7,7 @@ categories:
 
 episode: 47
 podcast: pointer47.mp3
+podcast_bytes: 55753057
 type: episode
 artwork: pp47.jpg
 duration: 00:38:21

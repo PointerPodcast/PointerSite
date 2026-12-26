@@ -7,6 +7,7 @@ categories:
 
 episode: 13
 podcast: Pointer13.mp3
+podcast_bytes: 105836269
 type: episode
 guests: [{"aldodaquino": "aldo_daquino.jpg"}]
 artwork: default.jpg

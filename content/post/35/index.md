@@ -7,6 +7,7 @@ categories:
 
 episode: 35
 podcast: pointer35.mp3
+podcast_bytes: 164743293
 type: episode
 guests: [{"nicolacorti": "nicola_corti.jpg"}]
 artwork: nicolacorti.jpg

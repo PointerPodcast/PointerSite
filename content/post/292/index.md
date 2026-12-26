@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 292
 podcast: pointer292.mp3
+podcast_bytes: 31119427
 type: episode
 artwork: pp292.jpeg
 duration: 01:03:46

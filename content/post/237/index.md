@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 237
 podcast: pointer237.mp3
+podcast_bytes: 21813621
 type: episode
 artwork: pp237.png
 duration: 00:44:42

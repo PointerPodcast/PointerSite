@@ -7,6 +7,7 @@ categories:
 
 episode: 43
 podcast: pointer43.mp3
+podcast_bytes: 60815839
 type: episode
 guests: [{ "davideventurelli": "davide_venturelli.jpg" }]
 artwork: pp43.png

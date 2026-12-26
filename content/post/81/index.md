@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 81
 podcast: pointer81.mp3
+podcast_bytes: 18887603
 type: episode
 artwork: pp81.jpeg
 duration: 00:39:07

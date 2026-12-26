@@ -7,6 +7,7 @@ categories:
 
 episode: 28
 podcast: pointer28.mp3
+podcast_bytes: 71111746
 type: episode
 guests: [{"federicopoloni": "federico_poloni.jpg"}]
 artwork: default.jpg

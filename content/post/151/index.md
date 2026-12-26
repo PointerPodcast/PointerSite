@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 151
 podcast: pointer151.mp3
+podcast_bytes: 30924733
 type: episode
 artwork: pp151.jpeg
 duration: 01:04:09

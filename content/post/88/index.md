@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 88
 podcast: pointer88.mp3
+podcast_bytes: 25023739
 type: episode
 artwork: pp88.jpeg
 duration: 00:52:01

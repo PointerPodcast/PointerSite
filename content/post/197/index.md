@@ -7,6 +7,7 @@ categories:
     - Podcast
 episode: 197
 podcast: pointer197.mp3
+podcast_bytes: 27512469
 type: episode
 artwork: pp197.jpeg
 duration: 00:57:01

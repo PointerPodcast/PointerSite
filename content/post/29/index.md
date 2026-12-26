@@ -7,6 +7,7 @@ categories:
 
 episode: 29
 podcast: Pointer29.mp3
+podcast_bytes: 94368464
 type: episode
 artwork: default.jpg
 

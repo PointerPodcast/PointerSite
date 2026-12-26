@@ -7,6 +7,7 @@ categories:
 
 episode: 49
 podcast: pointer49.mp3
+podcast_bytes: 46050280
 type: episode
 guests: [{ "antoniogulli": "antonio_gulli.jpg" }]
 artwork: gulli.jpg

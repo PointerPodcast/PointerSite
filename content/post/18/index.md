@@ -7,6 +7,7 @@ categories:
 
 episode: 18
 podcast: Pointer18.mp3
+podcast_bytes: 75143609
 type: episode
 artwork: default.jpg
 duration: 00:52:15

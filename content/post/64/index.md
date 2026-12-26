@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 64
 podcast: pointer64.mp3
+podcast_bytes: 37307180
 type: episode
 artwork: pp64.png
 duration: 01:16:39

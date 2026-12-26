@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 69
 podcast: pointer69.mp3
+podcast_bytes: 25427602
 type: episode
 artwork: pp69.png
 duration: 00:51:59

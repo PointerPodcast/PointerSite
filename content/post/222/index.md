@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 222
 podcast: pointer222.mp3
+podcast_bytes: 41271940
 type: episode
 artwork: pp222.jpeg
 duration: 01:25:13

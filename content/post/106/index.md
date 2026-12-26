@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 106
 podcast: pointer106.mp3
+podcast_bytes: 11310191
 type: episode
 artwork: pp106.jpeg
 tags: ["Quantum Computing"]

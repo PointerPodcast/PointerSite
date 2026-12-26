@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 65
 podcast: pointer65.mp3
+podcast_bytes: 30852819
 type: episode
 artwork: pp65.png
 duration: 01:03:15

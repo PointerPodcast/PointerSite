@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 218
 podcast: pointer218.mp3
+podcast_bytes: 19215804
 type: episode
 artwork: pp218.jpeg
 duration: 00:36:22

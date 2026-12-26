@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 254
 podcast: pointer254.mp3
+podcast_bytes: 25260490
 type: episode
 artwork: pp254.jpeg
 duration: 00:52:11

@@ -8,6 +8,7 @@ categories:
     - Podcast
 episode: 182
 podcast: pointer182.mp3
+podcast_bytes: 24145686
 type: episode
 artwork: pp182.jpeg
 duration: 00:49:30

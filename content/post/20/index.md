@@ -6,6 +6,7 @@ categories:
   - Podcast
 episode: 20
 podcast: Pointer20.mp3
+podcast_bytes: 85960274
 type: episode
 artwork: default.jpg
 duration: 00:59:46

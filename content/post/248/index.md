@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 248
 podcast: pointer248.mp3
+podcast_bytes: 27881348
 type: episode
 artwork: pp248.png
 duration: 00:58:05

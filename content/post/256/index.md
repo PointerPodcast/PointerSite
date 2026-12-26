@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 256
 podcast: pointer256.mp3
+podcast_bytes: 21847553
 type: episode
 artwork: pp256.jpeg
 duration: 00:44:27

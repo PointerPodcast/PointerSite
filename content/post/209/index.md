@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 209
 podcast: pointer209.mp3
+podcast_bytes: 30015619
 type: episode
 artwork: pp209.png
 duration: 01:01:32

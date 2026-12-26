@@ -13,6 +13,7 @@ categories:
 
 episode: 54
 podcast: pointer54.mp3
+podcast_bytes: 20594529
 type: episode
 artwork: pp54.jpg
 duration: 00:41:51

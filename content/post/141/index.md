@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 141
 podcast: pointer141.mp3
+podcast_bytes: 23358084
 type: episode
 artwork: pp141.png
 duration: 00:48:00

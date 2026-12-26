@@ -7,6 +7,7 @@ categories:
 
 episode: 32
 podcast: pointer32.mp3
+podcast_bytes: 118503084
 type: episode
 guests: [{"andreadraghetti": "andrea_draghetti.jpg"}]
 artwork: default.jpg

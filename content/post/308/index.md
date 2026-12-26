@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 308
 podcast: pointer308.mp3
+podcast_bytes: 20180544
 type: episode
 artwork: pp308.png
 duration: 00:41:03

@@ -10,6 +10,7 @@ categories:
   - Podcast
 episode: 59
 podcast: pointer59.mp3
+podcast_bytes: 47869223
 type: episode
 guests: [{"lucarestagno": "luca_restagno.jpg"}]
 artwork: lucarestagno.jpg

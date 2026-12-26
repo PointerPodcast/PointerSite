@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 135
 podcast: pointer135.mp3
+podcast_bytes: 28122950
 type: episode
 artwork: pp135.jpeg
 duration: 00:58:15

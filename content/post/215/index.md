@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 215
 podcast: pointer215.mp3
+podcast_bytes: 27769639
 type: episode
 artwork: pp215.png
 duration: 00:56:48

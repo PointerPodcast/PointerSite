@@ -6,6 +6,7 @@ categories:
     - Podcast
 episode: 264
 podcast: pointer264.mp3
+podcast_bytes: 27691265
 type: episode
 artwork: pp264.jpeg
 duration: 00:56:38
