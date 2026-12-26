@@ -1,0 +1,40 @@
+name: Episode check
+
+on:
+  pull_request:
+    paths:
+      - "content/post/**"
+
+# Pull requests from forks get a read-only token whatever is written here; the
+# comment step then only logs a message.
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: episode-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  episodes:
+    runs-on: ubuntu-latest
+    steps:
+      # The checkout is the merge commit, so its first parent is the base branch.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check the changed episodes
+        run: python3 scripts/check_episodes.py --changed-since HEAD^1 --report "$RUNNER_TEMP/episode-report.md"
+      - name: Write the job summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/episode-report.md" ]; then
+            cat "$RUNNER_TEMP/episode-report.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Post or update the pull request comment
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: python3 scripts/post_comment.py "$RUNNER_TEMP/episode-report.md"
