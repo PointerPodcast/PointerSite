@@ -1,3 +1,4 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/">
 
     <channel>
@@ -31,21 +32,17 @@
             <url>{{ .Site.Params.podcast.podcast_image }}</url>
             <link>{{ .Site.Params.url }}</link>
         </image>
-        {{ range first 400 .Site.Pages }}
-
-            {{ if eq .Type "episode"}}
+        {{ range where .Site.RegularPages "Type" "episode" }}
         <item>
-            <title>{{ title .Title }}</title>
-            {{ $episode_path := (printf "%s%s" "./records/" .Params.podcast ) }}
-            {{ $f := os.Stat $episode_path }}
-            <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ $f.Size }}" type="audio/mpeg" />
+            <title>{{ .Title }}</title>
+            <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ .Params.podcast_bytes }}" type="audio/mpeg" />
             <guid isPermaLink="true">{{ .Permalink }}</guid>
             <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
             <description>{{ .Description }}{{ .Content | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
             {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
-            <itunes:author>Luca Corbucci, Alessandro Berti, Eugenio Paluello</itunes:author>
+            <itunes:author>{{ .Site.Params.podcast.episodeAuthor | default .Site.Params.podcast.podcastAuthor }}</itunes:author>
             {{ with .Params.duration }}<itunes:duration>{{ . }}</itunes:duration>{{ end }}
             <itunes:subtitle>{{ .Params.description | plainify | truncate 245 | htmlEscape }}</itunes:subtitle>
             <itunes:summary>{{ .Params.description | plainify | htmlEscape }}</itunes:summary>
@@ -53,8 +50,6 @@
             <itunes:block>no</itunes:block>
         </item>
         {{ end }}
-
-    {{ end }}
     </channel>
 
 </rss>
