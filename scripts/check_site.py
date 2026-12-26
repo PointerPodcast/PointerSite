@@ -300,6 +300,24 @@ def c9(site):
     return probs
 
 
+INVALID_YOUTUBE_RE = re.compile(r'data-invalid-youtube="?([^">]*)')
+
+
+def c10(site):
+    """Episodes whose `youtube` front matter the embed template could not read."""
+    problems = []
+    for dp, _, files in os.walk(site):
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            page = os.path.join(dp, fn)
+            with open(page, encoding="utf-8", errors="replace") as f:
+                for m in INVALID_YOUTUBE_RE.finditer(f.read()):
+                    problems.append("%s: not a YouTube video URL (watch?v=, youtu.be/ or /live/): %s"
+                                    % (os.path.relpath(page, site), m.group(1)))
+    return sorted(problems)
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -319,6 +337,7 @@ def main():
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
     results.append(report("C9 mini player and navigation", c9(site)))
+    results.append(report("C10 episode YouTube links are valid", c10(site)))
     return 0 if all(results) else 1
 
 

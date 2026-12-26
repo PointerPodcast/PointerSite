@@ -29,6 +29,7 @@ REPORT_MARKER = "<!-- episode-form-report -->"
 STAMP_RE = re.compile(r"# episode-form pr=(\d+) sha256=([0-9a-f]{64})")
 HEADINGS = {
     "numero episodio": "number", "titolo": "title", "descrizione": "description",
+    "video youtube": "youtube",
     "data": "date", "durata": "duration", "copertina": "cover", "file audio": "podcast",
     "dimensione in byte": "podcast_bytes", "categorie": "categories", "ospiti": "guests",
     "cartella": "folder", "note puntata": "notes", "prodotto della settimana": "product",
@@ -101,6 +102,11 @@ def read_fields(form, root, probe):
     values["description"] = one_line(form["description"])
     if not values["description"]:
         errors.append("Descrizione: campo obbligatorio")
+
+    values["youtube"] = one_line(form["youtube"])
+    if values["youtube"] and not ce.YOUTUBE_RE.fullmatch(values["youtube"]):
+        errors.append("Video YouTube: incolla il link di un video (watch?v=, youtu.be/ o /live/), "
+                      "trovato: %s" % ce.code(values["youtube"]))
 
     date = one_line(form["date"])
     try:
@@ -179,6 +185,8 @@ def render(values, archetype, number):
               "type: episode",
               "artwork: " + quote(values["artwork"]),
               "duration: " + values["duration"]]
+    if values["youtube"]:
+        lines.append("youtube: " + quote(values["youtube"]))
     if values["guests"]:
         lines.append("guests: [%s]" % ", ".join("{%s: %s}" % (quote(s), quote(i)) for s, i in values["guests"]))
 

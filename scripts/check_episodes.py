@@ -29,6 +29,9 @@ MARKER = "<!-- episode-check -->"
 NOTHING = "Nessun file di episodio da controllare."
 QUOTED_THEN_COMMENT_RE = re.compile(r'''("(?:[^"\\]|\\.)*"|'(?:[^']|'')*')\s+#.*''')
 MAX_REPORT = 60000  # GitHub rejects comments longer than 65536 characters
+# The same forms layouts/partials/youtube/id.html can embed.
+YOUTUBE_RE = re.compile(r"https?://(?:(?:(?:www|m)\.)?youtube\.com/(?:watch\?(?:[^#]*&)?v=|live/)|youtu\.be/)"
+                        r"[A-Za-z0-9_-]{11}(?:[?&#/].*)?")
 
 
 def read(path):
@@ -147,6 +150,10 @@ def check_file(path, root=REPO_ROOT, probe=None):
                 warnings.append("episode mancante (accettato per le puntate speciali)")
             else:
                 errors.append("campo obbligatorio mancante o vuoto: %s" % name)
+
+    youtube = fields.get("youtube")
+    if youtube and not YOUTUBE_RE.fullmatch(youtube):
+        errors.append("youtube non è il link di un video (watch?v=, youtu.be/ o /live/): %s" % youtube)
 
     if fields.get("title", "").endswith(":"):
         errors.append("title incompleto: manca il titolo dopo i due punti")

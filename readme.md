@@ -35,6 +35,7 @@ Ci sono due modi: dal browser, compilando il modulo nella descrizione della PR, 
 
 Da sapere:
 
+- Nel campo **Video YouTube** (facoltativo) va il link del video della puntata.
 - Funziona per chi ha accesso in scrittura al repository, con un branch di questo repository (non da un fork). Una puntata per PR.
 - Se si lascia vuota la dimensione in byte, viene letta dal server audio: l'mp3 deve essere già caricato.
 - Un file di puntata scritto o modificato a mano non viene mai sovrascritto. Per tornare a generarlo dalla descrizione, cancellare il file.
@@ -76,9 +77,11 @@ podcast_bytes: 12345678
 type: episode
 artwork: pp315.png
 duration: 00:45:00
+youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO
 ---
 ```
 
+- `youtube` è facoltativo: toglierlo se la puntata non è su YouTube. Sono accettati i link `watch?v=`, `youtu.be/` e `/live/`. Il video compare nella pagina della puntata; con un link di altro tipo i controlli falliscono. I link presenti nelle note della puntata non vengono usati.
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.
 - Mettere la copertina in `static/artworks/`, con il nome indicato in `artwork`.
