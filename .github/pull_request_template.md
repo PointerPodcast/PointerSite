@@ -24,7 +24,18 @@ e non finiscono nel sito.
 <!-- HH:MM:SS, ad esempio 00:45:00. -->
 
 ## Copertina
-<!-- Lascia vuoto se in questa PR hai caricato una sola immagine. Altrimenti scrivi il nome del file. -->
+<!--
+L'immagine va caricata come file nel branch di questa PR, nella cartella static/artworks/, con un nome
+che non esiste già. NON trascinarla qui nella descrizione: il bot non la trova.
+
+- PR non ancora aperta: apri static/artworks/ su GitHub, Add file → Upload files, carica l'immagine e scegli
+  "Create a new branch for this commit and start a pull request". Si apre la PR con questo modulo.
+- PR già aperta: seleziona il branch della PR, apri static/artworks/, Add file → Upload files
+  e fai il commit sullo stesso branch.
+
+Formati: png, jpg, jpeg, webp. Il bot la rinomina in pp<numero> da solo.
+Qui lascia vuoto se hai caricato una sola immagine, altrimenti scrivi il nome del file (es. copertina.png).
+-->
 
 ## File audio
 <!-- Lascia vuoto se il file su Cloudflare R2 si chiama pointer<numero>.mp3. -->

@@ -27,7 +27,7 @@ Ci sono due modi: dal browser, compilando il modulo nella descrizione della PR, 
 ## Dal browser, senza clonare il repository
 
 1. Caricare il file .mp3 su Cloudflare R2 con il nome `pointer<numero>.mp3`.
-2. Su GitHub aprire la cartella `static/artworks/`, scegliere **Add file → Upload files** e caricare la copertina, con un nome che non esiste già (il nome finale `pp<numero>` viene dato da solo).
+2. Su GitHub aprire la cartella `static/artworks/`, scegliere **Add file → Upload files** e caricare la copertina, con un nome che non esiste già (il nome finale `pp<numero>` viene dato da solo). La copertina deve essere un file nel branch della PR: trascinata nella descrizione non viene trovata. Se la PR è già aperta, selezionare il suo branch e caricarla nella stessa cartella.
 3. In fondo alla pagina scegliere **Create a new branch for this commit and start a pull request** e confermare.
 4. Si apre la pagina della PR con un modulo già pronto. Scrivere sotto ogni titolo (le istruzioni sono nei commenti, che non si vedono nell'anteprima) e premere **Create pull request**.
 5. Poco dopo `content/post/<numero>/index.md` è nel branch e un commento alla PR dice com'è andata. Se mancano dei campi o sono sbagliati, correggere la **descrizione** della PR (menu `…` → Edit): il file viene creato o aggiornato a ogni modifica.
