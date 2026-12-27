@@ -1,6 +1,11 @@
 ---
 title: "Pointer[136]: Licenze Open Source e vita da nomade digitale - con Lorenzo Pieri"
-description: "📣 Di recente nella PointerChat abbiamo trattato più volte l'argomento open source parlando soprattutto delle licenze che si possono usare per questo genere di progetti. Oggi approfondiamo questo tema insieme a Lorenzo Pieri, senior software engineer e membro della community Schrödinger Hat. 🧑‍💻 Per parlare di open source non potevamo non iniziare cercando di capire perché dovremmo contribuire ad uno o più progetti e come sceglierli. Abbiamo poi spostato l'interesse sui tipi di licenze che possono essere utilizzate per questi progetti valutando i pro e i contro delle più comuni. 🥥 Prima di concludere, ci siamo occupati anche di altri due argomenti: l'impatto ambientale dei software che produciamo e il passato da nomade digitale di Lorenzo. Curiosi di saperne di più?"
+description: |
+  📣 Di recente nella PointerChat abbiamo trattato più volte l'argomento open source parlando soprattutto delle licenze che si possono usare per questo genere di progetti. Oggi approfondiamo questo tema insieme a Lorenzo Pieri, senior software engineer e membro della community Schrödinger Hat.
+
+  🧑‍💻 Per parlare di open source non potevamo non iniziare cercando di capire perché dovremmo contribuire ad uno o più progetti e come sceglierli. Abbiamo poi spostato l'interesse sui tipi di licenze che possono essere utilizzate per questi progetti valutando i pro e i contro delle più comuni.
+
+  🥥 Prima di concludere, ci siamo occupati anche di altri due argomenti: l'impatto ambientale dei software che produciamo e il passato da nomade digitale di Lorenzo. Curiosi di saperne di più?
 date: 2023-01-20
 categories:
     - Podcast

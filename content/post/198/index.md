@@ -1,6 +1,11 @@
 ---
 title: "Pointer[198]: Educare all'informatica - con il Prof. Alberto Montresor"
-description: "🧑‍🔬 Questa settimana , nell'ambito della nostra serie 'A lezione di Ricerca', vi proponiamo l'intervista al Prof. Alberto Montresor, professore ordinario presso il dipartimento di Informatica dell'Università di Trento. 🧑‍🏫 L'insegnamento implica la necessità di essere sempre aggiornati ma anche di saper adattare il proprio metodo di insegnamento in base alle esigenze delle nuove generazioni di studenti. Proprio il cambiamento e il sapersi adattare è stato uno dei temi di discussione affrontati durante la nostra intervista. ☯️ Il professore nel corso degli anni ha iniziato ad interessarsi anche all'insegnamento dell'Informatica occupandosi del corso 'Laboratory of Computer Science Education' destinato a chi vuole diventare insegnante e seguendo anche il progetto 'Coderdojo Verona'. Curiosi di scoprire la storia del Prof. Montresor? Non perdetevi l'ultima puntata del PointerPodcast"
+description: |
+  🧑‍🔬 Questa settimana , nell'ambito della nostra serie 'A lezione di Ricerca', vi proponiamo l'intervista al Prof. Alberto Montresor, professore ordinario presso il dipartimento di Informatica dell'Università di Trento.
+
+  🧑‍🏫 L'insegnamento implica la necessità di essere sempre aggiornati ma anche di saper adattare il proprio metodo di insegnamento in base alle esigenze delle nuove generazioni di studenti. Proprio il cambiamento e il sapersi adattare è stato uno dei temi di discussione affrontati durante la nostra intervista.
+
+  ☯️ Il professore nel corso degli anni ha iniziato ad interessarsi anche all'insegnamento dell'Informatica occupandosi del corso 'Laboratory of Computer Science Education' destinato a chi vuole diventare insegnante e seguendo anche il progetto 'Coderdojo Verona'. Curiosi di scoprire la storia del Prof. Montresor? Non perdetevi l'ultima puntata del PointerPodcast
 date: 2024-03-27
 categories:
     - Podcast

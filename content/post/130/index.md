@@ -1,6 +1,9 @@
 ---
 title: "Pointer[130]: Quel pollo parla di IA? - con Piero Savastano e il pollo Watzlawick"
-description: "🤔 Sapreste dire che differenza c'è tra Intelligenza artificiale e Machine Learning? E quali sono i compiti di un data scientist? Per rispondere a queste domande (e non solo) abbiamo invitato pollo Watzlawick, esperto internazionale di AI, e il suo assistente professionale Piero Savastano. 🐔 Avrete sicuramente visto Piero e il pollo Watzlawick sui social o su palchi di conferenze. È una coppia collaudata ma abbastanza insolita e proprio per questo non potevamo non iniziare la puntata parlando della storia del pollo Watzlawick. Troverete questa puntata un po' diversa dalle altre, più 'improvvisata' e meno schematica grazie all'abilità del nostro ospite di saper improvvisare parlando di argomenti anche diversi tra loro. Vi abbiamo incuriosito abbastanza? Venite a conoscere il pollo e il suo assistente Piero, ne varrà la pena!"
+description: |
+  🤔 Sapreste dire che differenza c'è tra Intelligenza artificiale e Machine Learning? E quali sono i compiti di un data scientist? Per rispondere a queste domande (e non solo) abbiamo invitato pollo Watzlawick, esperto internazionale di AI, e il suo assistente professionale Piero Savastano.
+
+  🐔 Avrete sicuramente visto Piero e il pollo Watzlawick sui social o su palchi di conferenze. È una coppia collaudata ma abbastanza insolita e proprio per questo non potevamo non iniziare la puntata parlando della storia del pollo Watzlawick. Troverete questa puntata un po' diversa dalle altre, più 'improvvisata' e meno schematica grazie all'abilità del nostro ospite di saper improvvisare parlando di argomenti anche diversi tra loro. Vi abbiamo incuriosito abbastanza? Venite a conoscere il pollo e il suo assistente Piero, ne varrà la pena!
 date: 2022-12-07
 categories:
   - Podcast

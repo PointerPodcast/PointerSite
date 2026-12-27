@@ -1,6 +1,11 @@
 ---
 title: "Pointer[179]: La magia degli algoritmi - con il Prof. Paolo Ferragina"
-description: "🏆 Come avevamo promesso nella PointerChat, siamo finalmente riusciti ad avere con noi un ospite speciale. Questa settimana, dietro ai microfoni del PointerPodcast, abbiamo il professor Paolo Ferragina, Professore ordinario di Algoritmica presso l' Università di Pisa e neo vincitore del prestigioso premio 'ACM Paris Kanellakis Award' per l'invenzione dell'FM-index. 🧑‍🎓 Con il Prof. Ferragina abbiamo ripercorso la sua carriera da ricercatore, a partire dal dottorato fino ad oggi, cercando di capire come sia cambiato il ruolo del dottorando nel corso degli anni e, soprattutto, quali siano le competenze e i requisiti che deve avere un ricercatore di successo. 📚 Per  concludere la nostra chiacchierata, non potevamo non parlare di 'Pearls of Algorithm Engineering', il libro recentemente pubblicato dal professore, sottolineando l'importanza dello studio degli algoritmi e delle strutture dati anche in un mondo sempre più AI-centrico."
+description: |
+  🏆 Come avevamo promesso nella PointerChat, siamo finalmente riusciti ad avere con noi un ospite speciale. Questa settimana, dietro ai microfoni del PointerPodcast, abbiamo il professor Paolo Ferragina, Professore ordinario di Algoritmica presso l' Università di Pisa e neo vincitore del prestigioso premio 'ACM Paris Kanellakis Award' per l'invenzione dell'FM-index.
+
+  🧑‍🎓 Con il Prof. Ferragina abbiamo ripercorso la sua carriera da ricercatore, a partire dal dottorato fino ad oggi, cercando di capire come sia cambiato il ruolo del dottorando nel corso degli anni e, soprattutto, quali siano le competenze e i requisiti che deve avere un ricercatore di successo.
+
+  📚 Per  concludere la nostra chiacchierata, non potevamo non parlare di 'Pearls of Algorithm Engineering', il libro recentemente pubblicato dal professore, sottolineando l'importanza dello studio degli algoritmi e delle strutture dati anche in un mondo sempre più AI-centrico.
 date: 2023-11-16
 categories:
     - Podcast

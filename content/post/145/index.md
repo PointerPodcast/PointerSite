@@ -1,6 +1,11 @@
 ---
 title: "Pointer[145]: Organizzare una DevFest - con il GDG Pisa"
-description: "💚 Come certamente ricorderete, abbiamo parlato varie volte della DevFest Pisa del 2019, ricordandola come la conferenza che ci ha permesso, tra le altre cose, di cambiare il nostro approccio alle community. Nella puntata di oggi parliamo proprio di DevFest insieme ai nostri ospiti: Nicola Corti, Mariagiovanna Rotundo, Leonardo Dipilato, Gabriele Pappalardo e Alessandro Di Maria,  tutti (o quasi) i componenti del team del GDG Pisa. 👉 Con loro abbiamo ripercorso la storia del GDG a partire dal primo evento fino ad arrivare alla Dev fest 2023 che si terrà il 1 Aprile! 🧑‍🔧 Dietro un grande evento c'è naturalmente tanto lavoro: quali sono i compiti che il team deve svolgere per riuscire ad organizzare un evento accogliente e inclusivo che prevede la partecipazione di circa 500 persone? Siete curiosi di saperne di più? Non perdetevi le nostra ultima puntata e fateci sapere se sarete alla Devfest Pisa 2023!"
+description: |
+  💚 Come certamente ricorderete, abbiamo parlato varie volte della DevFest Pisa del 2019, ricordandola come la conferenza che ci ha permesso, tra le altre cose, di cambiare il nostro approccio alle community. Nella puntata di oggi parliamo proprio di DevFest insieme ai nostri ospiti: Nicola Corti, Mariagiovanna Rotundo, Leonardo Dipilato, Gabriele Pappalardo e Alessandro Di Maria,  tutti (o quasi) i componenti del team del GDG Pisa.
+
+  👉 Con loro abbiamo ripercorso la storia del GDG a partire dal primo evento fino ad arrivare alla Dev fest 2023 che si terrà il 1 Aprile!
+
+  🧑‍🔧 Dietro un grande evento c'è naturalmente tanto lavoro: quali sono i compiti che il team deve svolgere per riuscire ad organizzare un evento accogliente e inclusivo che prevede la partecipazione di circa 500 persone? Siete curiosi di saperne di più? Non perdetevi le nostra ultima puntata e fateci sapere se sarete alla Devfest Pisa 2023!
 date: 2023-03-23
 categories:
     - Podcast

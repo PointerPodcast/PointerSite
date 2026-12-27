@@ -1,6 +1,11 @@
 ---
 title: "Pointer[114]: Wikipedia ringrazia Sphere - con Fabio Petroni"
-description: "🤓 Vi eravate abituati alle puntate estive? Per noi del PointerPodcast è già tempo di tornare al lavoro! Oggi vi proponiamo un'intervista, l'ospite è Fabio Petroni, Research Tech Lead Manager presso Meta. 🧑‍🎓 Come altri ospiti che abbiamo avuto in passato, dopo il dottorato, Fabio ha abbandonato l'accademia spostandosi nel mondo dell'industria. Abbiamo voluto approfondire le differenze tra i due mondi e in che modo gli interessi di un ricercatore cambiano nel corso del tempo. 📰 Un'ampia parte dell'intervista è dedicata a Sphere, l'ultima ricerca portata avanti dal nostro ospite: quali sono gli obiettivi di questo progetto, quali problemi va a risolvere? Siete curiosi? Per saperne di più ascoltate l'intervista a Fabio Petroni!"
+description: |
+  🤓 Vi eravate abituati alle puntate estive? Per noi del PointerPodcast è già tempo di tornare al lavoro! Oggi vi proponiamo un'intervista, l'ospite è Fabio Petroni, Research Tech Lead Manager presso Meta.
+
+  🧑‍🎓 Come altri ospiti che abbiamo avuto in passato, dopo il dottorato, Fabio ha abbandonato l'accademia spostandosi nel mondo dell'industria. Abbiamo voluto approfondire le differenze tra i due mondi e in che modo gli interessi di un ricercatore cambiano nel corso del tempo.
+
+  📰 Un'ampia parte dell'intervista è dedicata a Sphere, l'ultima ricerca portata avanti dal nostro ospite: quali sono gli obiettivi di questo progetto, quali problemi va a risolvere? Siete curiosi? Per saperne di più ascoltate l'intervista a Fabio Petroni!
 date: 2022-08-17
 categories:
   - Podcast

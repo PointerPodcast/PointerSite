@@ -1,6 +1,13 @@
 ---
 title: "Pointer[273]: Simulare il mondo"
-description: "Prima puntata del 2026, buon anno a tutti! ⚛️ Il 17 dicembre a Roma, si sono tenuti gli Stati Generali delle Tecnologie Quantistiche, evento dedicato all’attuazione della Strategia Nazionale sul Quantum e al dialogo tra istituzioni, ricerca e industria. Alessandro, che ha partecipato, ce ne parla esponendo il suo punto di vista. 🧠 Il cuore della puntata è dedicato ai World Models: cosa sono, perché si ispirano ai modelli mentali umani e in cosa si differenziano dai modelli generativi. Abbiamo ripercorso la loro storia dalle origini del termine fino ai giorni nostri. 🤖 Uno spunto di discussione è il ruolo dei world models nel panorama AI attuale, tra LLM, AGI e nuove architetture, dalle idee di Yann LeCun fino ad esempi concreti come Genie 3 di Google e GWM-1 di Runway, modelli che puntano a simulare mondi fisicamente coerenti per agenti e robot."
+description: |
+  Prima puntata del 2026, buon anno a tutti!
+
+  ⚛️ Il 17 dicembre a Roma, si sono tenuti gli Stati Generali delle Tecnologie Quantistiche, evento dedicato all’attuazione della Strategia Nazionale sul Quantum e al dialogo tra istituzioni, ricerca e industria. Alessandro, che ha partecipato, ce ne parla esponendo il suo punto di vista.
+
+  🧠 Il cuore della puntata è dedicato ai World Models: cosa sono, perché si ispirano ai modelli mentali umani e in cosa si differenziano dai modelli generativi. Abbiamo ripercorso la loro storia dalle origini del termine fino ai giorni nostri.
+
+  🤖 Uno spunto di discussione è il ruolo dei world models nel panorama AI attuale, tra LLM, AGI e nuove architetture, dalle idee di Yann LeCun fino ad esempi concreti come Genie 3 di Google e GWM-1 di Runway, modelli che puntano a simulare mondi fisicamente coerenti per agenti e robot.
 date: 2026-01-03
 categories:
     - Podcast

@@ -1,6 +1,13 @@
 ---
 title: "Pointer[173]: È ora di parlare di salute mentale - Con Lorenzo Sciandra e Roberto Clapis"
-description: "🧠 Da qualche anno a questa parte sta assumendo sempre maggiore rilievo il tema della Mental Health. Si sta prendendo sempre di più consapevolezza di quanto sia importante occuparsi della propria salute mentale oltre che di quella fisica. 🎤 Con l'avvicinarsi del 10 Ottobre, giornata mondiale della salute mentale, abbiamo pensato di dedicare la puntata di oggi proprio a questo tema proponendovi una chiacchierata con Lorenzo Sciandra e Roberto Clapis, che sono già stati nostri ospiti in passato. 💆 Non è sempre facile parlare di salute mentale, tuttavia Lorenzo e Roberto sono stati capaci non solo di raccontarci la loro esperienza personale ma anche di dare alcuni consigli utili. Abbiamo dato un ampio spazio alla gestione della salute mentale nei luoghi di lavoro, in particolare in ambito tech, cercando di capire se e come le aziende si stanno impegnando per tutelare i proprio dipendenti. 🧑‍💻 Altro argomento che abbiamo affrontato è il burnout: spesso non ci rendiamo conto che stiamo andando oltre i nostri limiti e che è arrivato il momento di fermarci. Oltre a spiegare in cosa consiste il burnout, abbiamo cercato di individuarne sia le possibili cause che le soluzioni per uscirne."
+description: |
+  🧠 Da qualche anno a questa parte sta assumendo sempre maggiore rilievo il tema della Mental Health. Si sta prendendo sempre di più consapevolezza di quanto sia importante occuparsi della propria salute mentale oltre che di quella fisica.
+
+  🎤 Con l'avvicinarsi del 10 Ottobre, giornata mondiale della salute mentale, abbiamo pensato di dedicare la puntata di oggi proprio a questo tema proponendovi una chiacchierata con Lorenzo Sciandra e Roberto Clapis, che sono già stati nostri ospiti in passato.
+
+  💆 Non è sempre facile parlare di salute mentale, tuttavia Lorenzo e Roberto sono stati capaci non solo di raccontarci la loro esperienza personale ma anche di dare alcuni consigli utili. Abbiamo dato un ampio spazio alla gestione della salute mentale nei luoghi di lavoro, in particolare in ambito tech, cercando di capire se e come le aziende si stanno impegnando per tutelare i proprio dipendenti.
+
+  🧑‍💻 Altro argomento che abbiamo affrontato è il burnout: spesso non ci rendiamo conto che stiamo andando oltre i nostri limiti e che è arrivato il momento di fermarci. Oltre a spiegare in cosa consiste il burnout, abbiamo cercato di individuarne sia le possibili cause che le soluzioni per uscirne.
 date: 2023-10-04
 categories:
     - Podcast

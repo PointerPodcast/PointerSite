@@ -1,6 +1,11 @@
 ---
 title: "Pointer[178]: Arriva Grok"
-description: "🐦 Torniamo a parlare di un personaggio controverso, Elon Musk. Questa volta non lo facciamo per 'criticare' una delle sue strane decisioni riguardanti X, ma per discutere di Grok, il LLM rilasciato da xAI.  🤖 xAI è l'azienda che si occupa di ricerca in ambito AI fondata da Musk. Nonostante quest'ultimo abbia firmato la lettera per mettere in pausa lo sviluppo dell'AI, qualche giorno fa ha annunciato l'arrivo di Grok. ⛓️ Siamo anche ritornati su uno degli argomenti che ci accompagnano dall'inizio della nostra avventura al PointerPodcast, Ton, la blockchain di Telegram. Ton ha da poco stabilito un record, di cui abbiamo discusso cercando di capire quali potrebbero essere gli scenari futuri."
+description: |
+  🐦 Torniamo a parlare di un personaggio controverso, Elon Musk. Questa volta non lo facciamo per 'criticare' una delle sue strane decisioni riguardanti X, ma per discutere di Grok, il LLM rilasciato da xAI.
+
+  🤖 xAI è l'azienda che si occupa di ricerca in ambito AI fondata da Musk. Nonostante quest'ultimo abbia firmato la lettera per mettere in pausa lo sviluppo dell'AI, qualche giorno fa ha annunciato l'arrivo di Grok.
+
+  ⛓️ Siamo anche ritornati su uno degli argomenti che ci accompagnano dall'inizio della nostra avventura al PointerPodcast, Ton, la blockchain di Telegram. Ton ha da poco stabilito un record, di cui abbiamo discusso cercando di capire quali potrebbero essere gli scenari futuri.
 date: 2023-11-10
 categories:
     - Podcast

@@ -35,6 +35,7 @@ Ci sono due modi: dal browser, compilando il modulo nella descrizione della PR, 
 
 Da sapere:
 
+- Nel campo **Descrizione** si può andare a capo: separare i paragrafi con una riga vuota, sul sito e nel feed restano separati.
 - Nel campo **Video YouTube** (facoltativo) va il link del video della puntata.
 - Funziona per chi ha accesso in scrittura al repository, con un branch di questo repository (non da un fork). Una puntata per PR.
 - Se si lascia vuota la dimensione in byte, viene letta dal server audio: l'mp3 deve essere già caricato.
@@ -67,7 +68,12 @@ In un nuovo branch:
 ```
 ---
 title: "Pointer[315]: Titolo della puntata"
-description: "Descrizione della puntata"
+description: |
+  Primo paragrafo.
+
+  Secondo paragrafo.
+
+  Terzo paragrafo.
 date: 2026-01-31
 categories:
     - Podcast
@@ -81,6 +87,7 @@ youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO
 ---
 ```
 
+- `description` si scrive con `description: |` e il testo nelle righe successive, rientrato di due spazi. Ogni riga è un paragrafo: non andare a capo a metà frase, e separare i paragrafi con una riga vuota. È solo testo (HTML e Markdown non vengono interpretati). I paragrafi compaiono nella pagina della puntata e nel feed RSS. I testi di esempio vanno sostituiti: il controllo episodi li rifiuta.
 - `youtube` è facoltativo: toglierlo se la puntata non è su YouTube. Sono accettati i link `watch?v=`, `youtu.be/` e `/live/`. Il video compare nella pagina della puntata; con un link di altro tipo i controlli falliscono. I link presenti nelle note della puntata non vengono usati.
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.
