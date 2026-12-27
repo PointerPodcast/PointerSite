@@ -1,6 +1,11 @@
 ---
 title: "Pointer[253]: Ethereum si Fa in (Risc)-Five"
-description: "⛓️ Dopo un periodo di silenzio torniamo a parlare di blockchain ed in particolare di Ethereum. Recentemente Vitalik Buterin ha pubblicato una proposta per sostituire la Ethereum Virtual Machine con RISC-V. Cosa potrebbe succedere se questa proposta dovesse tramutarsi in realtà? ⚽ Come fanno le squadre di calcio a individuare i nuovi talenti? Luca ci ha raccontato di come la squadra di calcio del Siviglia abbia utilizzato Llama 3.1 per ottimizzare la ricerca dei nuovi talenti partendo dai dati non strutturati raccolti dagli osservatori. 🌐 Chiudiamo con una notizia riguardante il browser Chrome di Google. Per motivi legati al monopolio evidenziati dall'Antitrust, Google potrebbe essere obbligata a vendere il suo browser. Chi riuscirà ad aggiudicarsi Chrome e soprattutto a mantenere un prodotto gratuito del genere se non Google?"
+description: |
+  ⛓️ Dopo un periodo di silenzio torniamo a parlare di blockchain ed in particolare di Ethereum. Recentemente Vitalik Buterin ha pubblicato una proposta per sostituire la Ethereum Virtual Machine con RISC-V. Cosa potrebbe succedere se questa proposta dovesse tramutarsi in realtà?
+
+  ⚽ Come fanno le squadre di calcio a individuare i nuovi talenti? Luca ci ha raccontato di come la squadra di calcio del Siviglia abbia utilizzato Llama 3.1 per ottimizzare la ricerca dei nuovi talenti partendo dai dati non strutturati raccolti dagli osservatori.
+
+  🌐 Chiudiamo con una notizia riguardante il browser Chrome di Google. Per motivi legati al monopolio evidenziati dall'Antitrust, Google potrebbe essere obbligata a vendere il suo browser. Chi riuscirà ad aggiudicarsi Chrome e soprattutto a mantenere un prodotto gratuito del genere se non Google?
 date: 2025-04-27
 categories:
     - Podcast

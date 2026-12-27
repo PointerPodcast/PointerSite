@@ -1,0 +1,13 @@
+{{- /* The episode's video. Guests also have a `youtube` field (their channel). */ -}}
+{{- if and (eq .Type "episode") .Params.youtube -}}
+  {{- with partial "youtube/id.html" .Params.youtube }}
+  <div class="pp-youtube">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="Video YouTube della puntata"
+      loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  {{- else }}
+  {{- /* scripts/check_site.py fails on this marker. */}}
+  <div hidden data-invalid-youtube="{{ .Params.youtube }}"></div>
+  {{- end -}}
+{{- end -}}

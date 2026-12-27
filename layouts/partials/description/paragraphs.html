@@ -1,0 +1,9 @@
+{{- /* Plain text to escaped <p> elements: every line break (or <br>) starts a paragraph. */ -}}
+{{- $paragraphs := slice -}}
+{{- range split (replaceRE `(?i)<br\s*/?>` "\n" (printf "%s" (default "" .))) "\n" -}}
+  {{- /* Old descriptions carry entities such as &nbsp;: decode them so they are escaped once. */ -}}
+  {{- with trim (htmlUnescape .) " \t\r\u00a0" -}}
+    {{- $paragraphs = $paragraphs | append (printf "<p>%s</p>" (htmlEscape .)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return (printf "%s" (delimit $paragraphs "\n")) -}}

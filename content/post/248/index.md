@@ -1,6 +1,15 @@
 ---
 title: "Pointer[248]: Mundus Sine Caesaribus"
-description: "Siete stupiti di vedere un titolo in latino? Se vi state chiedendo il perché, troverete la risposta ascoltando la puntata di questa settimana. 🔥 In questo episodio: ⌚ Iniziamo parlando dell'operazione nostalgia messa in piedi da Pebble: dopo diversi anni l'azienda torna sul mercato con due nuovi smartwatch che nel design sono identici ai modelli usciti anni fa, ma come potrete immaginare molto differenti per quanto riguarda l'hardware. 📃 Di recente è stato sviluppato, tra Francia e Germania, Docs. Si tratta di un progetto open source che si propone come alternativa europea a Google Docs. Seppure ancora giovane offre già molte delle feature che ci si possono aspettare da un tool di questo genere. 🤖 Per concludere la puntata abbiamo discusso di come si potrebbe implementare un sistema di speech to text in tempo reale analizzando alcune possibili soluzioni e cercando di dare alcuni suggerimenti per chi, come Eugenio, sta cercando di sviluppare un side project nel mondo AI."
+description: |
+  Siete stupiti di vedere un titolo in latino? Se vi state chiedendo il perché, troverete la risposta ascoltando la puntata di questa settimana.
+
+  🔥 In questo episodio:
+
+  ⌚ Iniziamo parlando dell'operazione nostalgia messa in piedi da Pebble: dopo diversi anni l'azienda torna sul mercato con due nuovi smartwatch che nel design sono identici ai modelli usciti anni fa, ma come potrete immaginare molto differenti per quanto riguarda l'hardware.
+
+  📃 Di recente è stato sviluppato, tra Francia e Germania, Docs. Si tratta di un progetto open source che si propone come alternativa europea a Google Docs. Seppure ancora giovane offre già molte delle feature che ci si possono aspettare da un tool di questo genere.
+
+  🤖 Per concludere la puntata abbiamo discusso di come si potrebbe implementare un sistema di speech to text in tempo reale analizzando alcune possibili soluzioni e cercando di dare alcuni suggerimenti per chi, come Eugenio, sta cercando di sviluppare un side project nel mondo AI.
 date: 2025-03-23
 categories:
     - Podcast

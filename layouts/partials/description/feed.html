@@ -1,0 +1,25 @@
+{{- /* Episode notes for the feed: without video embeds and without "listen to us on Spotify"
+       links, which only make sense on the website. Links that ask for a review stay, and so do
+       links to a single episode (Apple's ?i=…). feed_extras in scripts/check_site.py reports
+       what is not recognised here: keep the two in step. */ -}}
+{{- $video := `(?is)<iframe\b[^>]*\ssrc=["']?(?:https?:)?//(?:[a-z-]+\.)*(?:youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|dailymotion\.com|twitch\.tv)/[^>]*>.*?</iframe>|<video\b.*?</video>` -}}
+{{- $show := `https?://(?:open\.spotify\.com/(?:intl-[a-z]+/)?show/3XmDzcZv4rCIx1VpWrbrkh|(?:podcasts|itunes)\.apple\.com/(?:[a-z]+/)?podcast/(?:[^/"'?#]+/)?id1465505870|music\.amazon\.[a-z.]+/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2)/?(?:\?(?:(?:[^"'&=;#i]|[^"'&=;#]{2,})=[^"'&#]*(?:&(?:amp;)?)?)*)?(?:#[^"']*)?` -}}
+{{- $open := printf `<a\s(?:[^>]*\s)?href=["']%s["'][^>]*>\s*` $show -}}
+{{- $name := `(?:Spotify|Apple Podcasts?|Amazon Music|<img\b[^>]*>)\s*</a>` -}}
+{{- $lead := `(?:Ascolta(?:ci| la puntata| l['’]episodio)?|Ci trovi)(?: anche)? su:?\s*` -}}
+{{- $link := printf `%s%s` $open $name -}}
+{{- /* "Ascoltaci su X", with the link on X or on all of it. */ -}}
+{{- $listen := printf `%s%s|%s%s%s` $lead $link $open $lead $name -}}
+{{- $more := printf `(?:\s*(?:[,|·-]|e|o|<br\s*/?>)?\s*(?:su\s+)?%s)*\s*[.!]?\s*` $link -}}
+{{- $html := replaceRE $video "" (printf "%s" .) -}}
+{{- $sections := slice -}}
+{{- range split (replaceRE `(<h[1-6])` "\x1f$1" $html) "\x1f" -}}
+  {{- /* A link that is only a name, such as [Spotify], may be there for a review. */ -}}
+  {{- $first := cond (findRE `(?i)recension` . 1 | len | eq 0) (printf `(?:%s|%s)` $listen $link) (printf `(?:%s)` $listen) -}}
+  {{- $section := replaceRE (printf `(?i)<li>\s*(?:<p>)?\s*%s%s(?:</p>)?\s*</li>\n?` $first $more) "" . -}}
+  {{- $section = replaceRE (printf `(?i)<p>\s*%s%s</p>\n?` $first $more) "" $section -}}
+  {{- /* A list that is now empty goes, with its heading if nothing else was there. */ -}}
+  {{- $section = replaceRE `^<h[1-6][^>]*>[^<]*</h[1-6]>\s*<[uo]l>\s*</[uo]l>\s*$` "" $section -}}
+  {{- $sections = $sections | append (replaceRE `<[uo]l>\s*</[uo]l>\n?` "" $section) -}}
+{{- end -}}
+{{- return (replaceRE `<(?:p|div)(?:\s[^>]*)?>\s*</(?:p|div)>\n?` "" (delimit $sections "")) -}}

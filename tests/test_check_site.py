@@ -76,7 +76,8 @@ class HomePlayerCheckTest(unittest.TestCase):
         path = self.site / folder
         path.mkdir(parents=True, exist_ok=True)
         (path / "index.html").write_text(
-            '<body><script src="plausible.js"></script>%s<audio id="pp-audio"></audio></body>' % content,
+            '<body><script src="plausible.js"></script><script src="https://cloud.umami.is/script.js"></script>'
+            '%s<audio id="pp-audio"></audio></body>' % content,
             encoding="utf-8")
 
     def test_one_featured_player_on_the_home_is_allowed(self):

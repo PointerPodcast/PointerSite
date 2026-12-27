@@ -1,5 +1,38 @@
 // Site styles, loaded after the theme's (it imports "custom.scss" last).
 
+// Descriptions in paragraphs, on the home and on the episode page.
+.pp-description {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    p {
+        margin: 0 0 0.9em;
+    }
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+// On the episode page it sits where the one-line subtitle was, inside the player card.
+.article-subtitle.pp-description {
+    font-weight: normal;
+}
+
+// YouTube video on the episode page.
+.pp-youtube {
+    padding: var(--card-padding) var(--card-padding) 0;
+
+    iframe {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        border: 0;
+        border-radius: var(--card-border-radius);
+    }
+}
+
 // Latest episode on the home. The player inside is the shared one (static/player/).
 .pp-featured {
     padding: var(--card-padding);
@@ -80,19 +113,5 @@
         &__title {
             font-size: 2.2rem;
         }
-    }
-}
-
-// Descriptions in paragraphs, on the home and on the episode page.
-.pp-description {
-    line-height: 1.6;
-    overflow-wrap: anywhere;
-
-    p {
-        margin: 0 0 0.9em;
-    }
-
-    p:last-child {
-        margin-bottom: 0;
     }
 }

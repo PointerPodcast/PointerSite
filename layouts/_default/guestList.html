@@ -1,5 +1,6 @@
 {{ define "container-class" }}article-page with-toolbar keep-sidebar{{ end }}
 {{ define "main" }}
+<h1 class="pp-sr">{{ .Title }}</h1>
 <article class="{{ if .Params.image }}has-image {{ end }}main-article">
     
     {{ range $.Site.Data.guests }}

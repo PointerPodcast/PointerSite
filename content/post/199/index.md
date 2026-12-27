@@ -1,6 +1,13 @@
 ---
 title: "Pointer[199]: IA per identificare antibiotici - con Angelica Cesaro"
-description: "🤖 Nella puntata di oggi del PointerPodcast torniamo ad occuparci di AI. Questa volta vi proponiamo un approccio diverso dal solito, infatti proviamo a capire come l'AI possa essere applicata in ambiti che abbiano un impatto 'concreto' sulla nostra vita. 💊 Per farlo abbiamo con noi Angelica Cesaro, postdoc presso l'università della Pennsylvania dove studia l'identificazione di nuovi antibiotici anche mediante l' utilizzo di tecniche di AI. 👩‍🔬 Si tratta di un argomento nuovo per noi, quindi Angelica per cominciare ci ha parlato delle tecniche classiche usate per identificare e sintetizzare nuovi antibiotici. Successivamente abbiamo provato a capire in che modo si possano utilizzare modelli di machine learning per ottimizzare questo processo. 🤯 È stata una puntata un po' diversa dal solito in cui abbiamo voluto vedere come l'AI viene applicata anche in contesti diversi da quelli a cui siamo abituati e quanto la multidisciplinarietà sia importante per portare avanti ricerche di questo tipo."
+description: |
+  🤖 Nella puntata di oggi del PointerPodcast torniamo ad occuparci di AI. Questa volta vi proponiamo un approccio diverso dal solito, infatti proviamo a capire come l'AI possa essere applicata in ambiti che abbiano un impatto 'concreto' sulla nostra vita.
+
+  💊 Per farlo abbiamo con noi Angelica Cesaro, postdoc presso l'università della Pennsylvania dove studia l'identificazione di nuovi antibiotici anche mediante l' utilizzo di tecniche di AI.
+
+  👩‍🔬 Si tratta di un argomento nuovo per noi, quindi Angelica per cominciare ci ha parlato delle tecniche classiche usate per identificare e sintetizzare nuovi antibiotici. Successivamente abbiamo provato a capire in che modo si possano utilizzare modelli di machine learning per ottimizzare questo processo.
+
+  🤯 È stata una puntata un po' diversa dal solito in cui abbiamo voluto vedere come l'AI viene applicata anche in contesti diversi da quelli a cui siamo abituati e quanto la multidisciplinarietà sia importante per portare avanti ricerche di questo tipo.
 date: 2024-04-05
 categories:
     - Podcast

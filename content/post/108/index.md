@@ -8,6 +8,7 @@ episode: 108
 podcast: pointer108.mp3
 podcast_bytes: 21252471
 type: episode
+youtube: https://www.youtube.com/watch?v=DZetososKWk
 artwork: pp108.jpeg
 duration: 00:43:56
 ---

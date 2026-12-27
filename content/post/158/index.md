@@ -1,6 +1,11 @@
 ---
 title: "Pointer[158]: One More Thing"
-description: "😎 Come sicuramente saprete, visto che da qualche settimana non si parla d'altro, Apple è finalmente entrata nel mercato dei visori mixed reality. 😮 Dopo anni di ricerca e sviluppo è stato infatti presentato il Vision Pro, un prodotto altamente tecnologico (e altamente nerd🤓) che ha generato un effetto 'WOW' tra gli addetti ai lavori. 🪰 Durante l'ultimo episodio del PointerPodcast Luca ed Eugenio hanno parlato proprio del Vision Pro, analizzandone le caratteristiche tecniche più interessanti e pensando ai  suoi possibili usi: produttività, gaming, multimedialità. E voi cosa ne pensate? Come utilizzereste il Visione Pro?"
+description: |
+  😎 Come sicuramente saprete, visto che da qualche settimana non si parla d'altro, Apple è finalmente entrata nel mercato dei visori mixed reality.
+
+  😮 Dopo anni di ricerca e sviluppo è stato infatti presentato il Vision Pro, un prodotto altamente tecnologico (e altamente nerd🤓) che ha generato un effetto 'WOW' tra gli addetti ai lavori.
+
+  🪰 Durante l'ultimo episodio del PointerPodcast Luca ed Eugenio hanno parlato proprio del Vision Pro, analizzandone le caratteristiche tecniche più interessanti e pensando ai  suoi possibili usi: produttività, gaming, multimedialità. E voi cosa ne pensate? Come utilizzereste il Visione Pro?
 date: 2023-06-23
 categories:
     - Podcast

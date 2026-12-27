@@ -5,9 +5,9 @@
 <div class="article-details pp-details">
   <div class="pp-card" data-pp-scope="card" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}"{{ if $tx }} data-transcript="{{ .RelPermalink }}transcript.json"{{ end }}>
     <div class="pp-card__head">
-      <a href="{{ .RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ $art | relURL }}" alt=""></a>
+      <div class="pp-card__art"><img src="{{ $art | relURL }}" alt="Copertina della puntata {{ .Title }}"></div>
       <div class="pp-card__meta">
-        <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
+        <h1 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h1>
         {{- if not .Date.IsZero -}}
         <footer class="article-time">
           {{ partial "helper/icon" "clock" }}
@@ -33,8 +33,10 @@
     <div class="pp-drawer" id="pp-drawer" hidden></div>
     {{ end }}
 
-    {{ with .Params.description }}
-    <h3 class="article-subtitle pp-card__desc">{{ . }}</h3>
+    {{ if .Params.description }}
+    <div class="article-subtitle pp-card__desc pp-description">
+      {{ partial "description/paragraphs.html" .Params.description | safeHTML }}
+    </div>
     {{ end }}
   </div>
 
@@ -47,9 +49,9 @@
 
 {{ else }}
 <div class="article-details">
-  <h2 class="article-title">
+  <h1 class="article-title">
     <a href="{{ .RelPermalink }}">{{- .Title -}}</a>
-  </h2>
+  </h1>
   {{- if not .Date.IsZero -}}
   <footer class="article-time">
     {{ partial "helper/icon" "clock" }}

@@ -1,0 +1,9 @@
+{{- /* The podcast, with the same values as the channel of the feed. */ -}}
+{{- $podcast := .Site.Params.podcast -}}
+{{- return (dict
+  "@type" "PodcastSeries"
+  "name" $podcast.podcastTitle
+  "description" $podcast.podcastDescription
+  "url" site.Home.Permalink
+  "webFeed" (printf "%s%s" site.Params.url $podcast.rssLink)
+  "image" $podcast.podcast_image) -}}

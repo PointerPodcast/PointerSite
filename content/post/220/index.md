@@ -1,6 +1,11 @@
 ---
 title: "Pointer[220]: Taxi Volanti"
-description: "💭 Ultima puntata di questo torrido mese di Agosto. Torniamo sull'argomento dell'AI Apocalypse per commentare nuovi ed inquietanti report da poco pubblicati. 👮 Avrete sicuramente letto dell'arresto di Pavel Durov, il fondatore di Telegram. Abbiamo affrontato l'argomento parlando dei motivi dell'arresto e di quanto i messaggi su Telegram siano effettivamente cryptati. 🚕 Per concludere abbiamo poi parlato di una startup un po' particolare che sta sviluppando dei 'taxi volanti'. Un progetto sicuramente ambizioso che potrebbe rivoluzionare il modo in cui ci sposteremo nel futuro."
+description: |
+  💭 Ultima puntata di questo torrido mese di Agosto. Torniamo sull'argomento dell'AI Apocalypse per commentare nuovi ed inquietanti report da poco pubblicati.
+
+  👮 Avrete sicuramente letto dell'arresto di Pavel Durov, il fondatore di Telegram. Abbiamo affrontato l'argomento parlando dei motivi dell'arresto e di quanto i messaggi su Telegram siano effettivamente cryptati.
+
+  🚕 Per concludere abbiamo poi parlato di una startup un po' particolare che sta sviluppando dei 'taxi volanti'. Un progetto sicuramente ambizioso che potrebbe rivoluzionare il modo in cui ci sposteremo nel futuro.
 date: 2024-08-31
 categories:
     - Podcast

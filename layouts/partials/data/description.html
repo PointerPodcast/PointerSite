@@ -1,0 +1,8 @@
+{{- /* As in the theme, but on one line for the meta, Open Graph and Twitter tags. */ -}}
+{{- $description := .Site.Params.sidebar.subtitle -}}
+{{- if .Description -}}
+  {{- $description = .Description -}}
+{{- else if .IsPage -}}
+  {{- $description = .Summary -}}
+{{- end -}}
+{{- return (partial "description/line.html" $description) -}}

@@ -8,6 +8,7 @@ episode: 96
 podcast: pointer96.mp3
 podcast_bytes: 18617835
 type: episode
+youtube: https://www.youtube.com/watch?v=Db2lmkZbENc
 artwork: pp96.jpeg
 duration: 00:38:26
 ---
