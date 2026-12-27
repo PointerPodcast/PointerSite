@@ -4,7 +4,7 @@ description: "🐍 Come forse saprete, la scorsa settimana si è tenuto il Pycon
 date: 2024-06-01
 categories:
     - Podcast
-episode: 206
+episode: 207
 podcast: pointer207.mp3
 podcast_bytes: 31985388
 type: episode

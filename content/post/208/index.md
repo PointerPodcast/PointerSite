@@ -4,7 +4,7 @@ description: "🤔 Non potevamo non iniziare la puntata raccontandovi della DevF
 date: 2024-06-08
 categories:
     - Podcast
-episode: 206
+episode: 208
 podcast: pointer208.mp3
 podcast_bytes: 23870490
 type: episode

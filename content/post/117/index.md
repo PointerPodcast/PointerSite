@@ -4,7 +4,7 @@ description: "🍂 Le vacanze sono finite, almeno per noi, e torniamo con una nu
 date: 2022-09-09
 categories:
   - Podcast
-episode: 118
+episode: 117
 podcast: pointer117.mp3
 podcast_bytes: 27985803
 type: episode
