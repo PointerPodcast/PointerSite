@@ -18,3 +18,17 @@
 .article-subtitle.pp-description {
     font-weight: normal;
 }
+
+// YouTube video on the episode page.
+.pp-youtube {
+    padding: var(--card-padding) var(--card-padding) 0;
+
+    iframe {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        border: 0;
+        border-radius: var(--card-border-radius);
+    }
+}

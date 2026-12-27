@@ -13,6 +13,7 @@ episode: 210
 podcast: pointer210.mp3
 podcast_bytes: 27732265
 type: episode
+youtube: https://www.youtube.com/watch?v=5GJQDDRg5PU
 artwork: pp210.jpeg
 duration: 00:57:30
 ---

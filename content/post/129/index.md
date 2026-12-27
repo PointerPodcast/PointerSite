@@ -13,6 +13,7 @@ episode: 129
 podcast: pointer129.mp3
 podcast_bytes: 17449004
 type: episode
+youtube: https://www.youtube.com/watch?v=z1cdDlXQ2AU
 artwork: pp129.jpeg
 duration: 00:36:03
 ---

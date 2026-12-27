@@ -13,6 +13,7 @@ episode: 228
 podcast: pointer228.mp3
 podcast_bytes: 23610792
 type: episode
+youtube: https://www.youtube.com/watch?v=kPmw3OndQsg
 guests: [{"carlotursi": "carlo_tursi.jpg"}]
 artwork: pp228.jpeg
 duration: 00:48:56

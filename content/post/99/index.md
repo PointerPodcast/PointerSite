@@ -13,6 +13,7 @@ episode: 99
 podcast: pointer99.mp3
 podcast_bytes: 31842352
 type: episode
+youtube: https://www.youtube.com/watch?v=w7tiB_zYD5k
 artwork: pp99.png
 duration: 01:05:21
 ---

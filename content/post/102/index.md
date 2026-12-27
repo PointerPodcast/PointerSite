@@ -13,6 +13,7 @@ episode: 102
 podcast: pointer102.mp3
 podcast_bytes: 21744983
 type: episode
+youtube: https://www.youtube.com/watch?v=_MAMkaNhI3c
 artwork: pp102.jpeg
 duration: 00:45:03
 ---

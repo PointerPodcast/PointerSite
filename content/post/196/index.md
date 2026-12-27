@@ -15,6 +15,7 @@ episode: 196
 podcast: pointer196.mp3
 podcast_bytes: 28832181
 type: episode
+youtube: https://www.youtube.com/watch?v=-GNYeQxoAUE
 artwork: pp196.png
 duration: 00:59:20
 ---

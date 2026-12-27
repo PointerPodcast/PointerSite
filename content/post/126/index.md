@@ -13,6 +13,7 @@ episode: 126
 podcast: pointer126.mp3
 podcast_bytes: 36713064
 type: episode
+youtube: https://www.youtube.com/watch?v=7b-GhsrVV_E
 artwork: pp126.jpeg
 duration: 01:16:11
 ---

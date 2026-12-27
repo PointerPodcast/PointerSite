@@ -4,12 +4,16 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import check_site
+
 
 SITE = "https://pointerpodcast.it"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
@@ -129,6 +133,27 @@ class EpisodePagesTest(unittest.TestCase):
 
     def page(self, *parts):
         return Tree(os.path.join(self.public, *parts, "index.html")).root
+
+    # YouTube
+
+    def test_youtube_embed_for_each_url_form(self):
+        for number, video in ((7, "watchVid_07"), (6, "shortVid-06"), (5, "liveVideo_5")):
+            (frame,) = self.page("p", f"pointer{number}-prova").find("iframe")
+            self.assertEqual(frame.attrs["src"], f"https://www.youtube-nocookie.com/embed/{video}")
+            self.assertEqual(frame.attrs["loading"], "lazy")
+        self.assertEqual(self.page("p", "pointer3-prova").find("iframe"), [])
+
+    def test_invalid_youtube_url_fails_the_site_check(self):
+        self.assertEqual(self.page("p", "pointer4-prova").find("iframe"), [])
+        problems = check_site.c10(self.public)
+        self.assertEqual(len(problems), 1, problems)
+        self.assertIn("pointer4-prova", problems[0])
+        self.assertIn("vimeo.com", problems[0])
+
+    def test_guest_youtube_channel_is_not_an_episode_video(self):
+        guest = self.page("guests", "ada")
+        self.assertEqual(guest.find("iframe"), [])
+        self.assertIn("https://www.youtube.com/@ada", [a.attrs.get("href") for a in guest.find("a")])
 
     def paragraphs(self, node):
         (description,) = node.find(cls="pp-description")

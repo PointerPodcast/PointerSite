@@ -15,6 +15,7 @@ episode: 146
 podcast: pointer146.mp3
 podcast_bytes: 34849748
 type: episode
+youtube: https://www.youtube.com/watch?v=d7dQsPVNvRk
 artwork: pp146.jpeg
 duration: 01:11:58
 ---

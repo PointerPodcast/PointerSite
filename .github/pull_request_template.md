@@ -18,6 +18,9 @@ e non finiscono nel sito.
 <!-- Il testo che si legge sul sito e nelle app di podcast. Per separare i paragrafi lascia una riga vuota.
      Solo testo, niente Markdown. -->
 
+## Video YouTube
+<!-- Facoltativo: il link del video della puntata (watch?v=..., youtu.be/... oppure /live/...). -->
+
 ## Data
 <!-- AAAA-MM-GG, non nel futuro (altrimenti la puntata non viene pubblicata). -->
 

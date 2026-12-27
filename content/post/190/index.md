@@ -13,6 +13,7 @@ episode: 190
 podcast: pointer190.mp3
 podcast_bytes: 31616337
 type: episode
+youtube: https://www.youtube.com/watch?v=18ohVYIk2bc
 artwork: pp190.png
 duration: 01:05:19
 ---

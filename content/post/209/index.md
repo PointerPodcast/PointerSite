@@ -13,6 +13,7 @@ episode: 209
 podcast: pointer209.mp3
 podcast_bytes: 30015619
 type: episode
+youtube: https://www.youtube.com/watch?v=pM5lF3Yuuz4
 artwork: pp209.png
 duration: 01:01:32
 ---

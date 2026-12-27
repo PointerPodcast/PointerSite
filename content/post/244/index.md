@@ -17,6 +17,7 @@ episode: 244
 podcast: pointer244.mp3
 podcast_bytes: 22682036
 type: episode
+youtube: https://www.youtube.com/watch?v=9a3GmI7DUjk
 artwork: pp244.png
 duration: 00:46:23
 ---

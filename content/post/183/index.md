@@ -13,6 +13,7 @@ episode: 183
 podcast: pointer183.mp3
 podcast_bytes: 35406463
 type: episode
+youtube: https://www.youtube.com/watch?v=vrf4_XMSlE0
 artwork: pp183.png
 duration: 01:13:12
 ---

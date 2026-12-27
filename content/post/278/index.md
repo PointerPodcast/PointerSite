@@ -13,6 +13,7 @@ episode: 278
 podcast: pointer278.mp3
 podcast_bytes: 20856954
 type: episode
+youtube: https://www.youtube.com/watch?v=B2WdPyyC57k
 artwork: pp278.jpeg
 duration: 00:42:58
 ---

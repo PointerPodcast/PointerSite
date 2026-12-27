@@ -11,6 +11,7 @@ episode: 143
 podcast: pointer143.mp3
 podcast_bytes: 18967244
 type: episode
+youtube: https://www.youtube.com/watch?v=kU4ZnBq4BqE
 artwork: pp143.jpeg
 duration: 00:39:16
 ---

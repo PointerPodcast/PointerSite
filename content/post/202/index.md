@@ -13,6 +13,7 @@ episode: 202
 podcast: pointer202.mp3
 podcast_bytes: 29027331
 type: episode
+youtube: https://www.youtube.com/watch?v=HoopnM2gCIA
 artwork: pp202.jpeg
 duration: 01:00:10
 ---

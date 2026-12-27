@@ -13,6 +13,7 @@ episode: 308
 podcast: pointer308.mp3
 podcast_bytes: 20180544
 type: episode
+youtube: https://www.youtube.com/watch?v=Y-BMZQUK0Jg
 artwork: pp308.png
 duration: 00:41:03
 ---

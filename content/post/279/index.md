@@ -13,6 +13,7 @@ episode: 279
 podcast: pointer279.mp3
 podcast_bytes: 22482499
 type: episode
+youtube: https://www.youtube.com/watch?v=jerZwcC-WoE
 artwork: pp279.jpeg
 duration: 00:45:47
 ---

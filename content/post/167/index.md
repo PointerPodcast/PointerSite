@@ -13,6 +13,7 @@ episode: 167
 podcast: pointer167.mp3
 podcast_bytes: 39868045
 type: episode
+youtube: https://www.youtube.com/watch?v=7jVURr0bixk
 artwork: pp167.jpeg
 duration: 01:22:34
 ---

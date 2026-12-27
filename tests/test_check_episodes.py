@@ -51,6 +51,19 @@ class Base(unittest.TestCase):
 
 
 class DescriptionAndVideo(Base):
+    def test_youtube_is_optional(self):
+        for value in (None, "", '""', "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+                      "https://www.youtube.com/watch?app=desktop&v=dQw4w9WgXcQ&t=3s",
+                      "https://youtu.be/dQw4w9WgXcQ?si=a", '"https://youtube.com/live/dQw4w9WgXcQ"'):
+            with self.subTest(value):
+                self.assertEqual(self.check(youtube=value), ("", ""))
+
+    def test_a_youtube_link_that_is_not_a_video_is_refused(self):
+        for value in ("https://www.youtube.com/@pointerpodcast", "https://vimeo.com/12345678901",
+                      "youtu.be/dQw4w9WgXcQ", "https://youtu.be/corto"):
+            with self.subTest(value):
+                self.assertIn("youtube", self.check(youtube=value)[0])
+
     def test_a_description_in_paragraphs_is_read_as_written(self):
         path = self.episode(description="|\n  Uno.\n\n  # due, non è un commento\n  tre: quattro\n")
         self.assertEqual(ce.parse(ce.read(path))[0]["description"],

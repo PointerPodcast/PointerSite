@@ -239,6 +239,16 @@ class Safety(Base):
         self.assertIn('description: "a: b # c {{ .Site }} fine \U0001FAE9"', lines)
         self.assertFalse(self.exists("pwned"))
 
+    def test_youtube_link_is_written_only_when_given(self):
+        self.assertEqual(self.run_form(form()), 0, self.comments)
+        self.assertNotIn("youtube:", self.read().split("\n---\n")[0])
+        link = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        self.assertEqual(self.run_form(form(Video_YouTube=link)), 0, self.comments)
+        self.assertIn('\nyoutube: "%s"\n' % link, self.read())
+
+    def test_youtube_link_that_is_not_a_video_is_refused(self):
+        self.assert_refused(form(Video_YouTube="https://www.youtube.com/@pointerpodcast"), "Video YouTube")
+
     def test_paragraphs_are_kept(self):
         text = "Primo.\n\n\n  Secondo   con spazi.\nTerzo: \"x\" # y\n\n---\n\ntype: altro"
         self.assertEqual(self.run_form(form(Descrizione=text)), 0, self.comments)

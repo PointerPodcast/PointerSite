@@ -13,6 +13,7 @@ episode: 142
 podcast: pointer142.mp3
 podcast_bytes: 41861501
 type: episode
+youtube: https://www.youtube.com/watch?v=FBnWz7mUOUY
 artwork: pp142.jpeg
 duration: 01:26:57
 ---
