@@ -1,4 +1,4 @@
-"""Which pages search engines may index, and check C15 of scripts/check_site.py.
+"""Which pages search engines may index, and check C16 of scripts/check_site.py.
 
 The site is built once, from a copy of content/ with two extra guests. The build is
 skipped when Hugo or the theme submodule is missing.
@@ -103,11 +103,11 @@ class BuiltSite(unittest.TestCase):
             with self.subTest(path=path):
                 self.assert_indexable(path)
 
-    def test_check_c15_passes(self):
-        self.assertEqual(check_site.c15(str(self.site)), [])
+    def test_check_c16_passes(self):
+        self.assertEqual(check_site.c16(str(self.site)), [])
 
 
-class CheckC15Test(unittest.TestCase):
+class CheckC16Test(unittest.TestCase):
     EPISODE = "p/pointer1-è-qui/"
 
     def setUp(self):
@@ -139,13 +139,13 @@ class CheckC15Test(unittest.TestCase):
             encoding="utf-8")
 
     def assert_one_problem(self, *words):
-        found = check_site.c15(str(self.site))
+        found = check_site.c16(str(self.site))
         self.assertEqual(len(found), 1, found)
         for word in words:
             self.assertIn(word, found[0])
 
     def test_good_site_passes(self):
-        self.assertEqual(check_site.c15(str(self.site)), [])
+        self.assertEqual(check_site.c16(str(self.site)), [])
 
     def test_noindex_page_in_the_sitemap(self):
         self.sitemap(self.EPISODE, "archives/", "search/")
@@ -158,7 +158,7 @@ class CheckC15Test(unittest.TestCase):
     def test_noindex_episode(self):
         self.page(self.EPISODE, head=NOINDEX, body='<div data-pp-scope="card"></div>')
         self.sitemap("archives/")
-        found = check_site.c15(str(self.site))
+        found = check_site.c16(str(self.site))
         self.assertTrue(any(self.EPISODE in p and "noindex" in p for p in found), found)
 
     def test_archives_missing_from_the_sitemap(self):
@@ -168,7 +168,7 @@ class CheckC15Test(unittest.TestCase):
     def test_noindex_archives(self):
         self.page("archives/", head="<meta content='NOINDEX' name='Robots'>")
         self.sitemap(self.EPISODE)
-        found = check_site.c15(str(self.site))
+        found = check_site.c16(str(self.site))
         self.assertTrue(any("archives/" in p and "noindex" in p for p in found), found)
 
     def test_fewer_episode_pages_than_episodes(self):

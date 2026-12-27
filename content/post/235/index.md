@@ -1,6 +1,15 @@
 ---
 title: "Pointer[235]: Scoprire le forme"
-description: "🎅 Puntata pre natalizia del PointerPodcast! Per cominciare vi facciamo i nostri migliori auguri e vi ringraziamo per un altro anno passato insieme. 👾 Tornando a temi da podcast, parliamo di nuovo di Nintendo Switch 2. Sembra proprio che l'arrivo della nuova console di Nintendo sia ormai questione di mesi! 🤖 Ormai non c'è una puntata in cui non parliamo di AI!  Anche oggi è stata protagonista, diversi utenti hanno iniziato ad utilizzare Apple Intelligence e i pareri sembrano piuttosto contrastanti. 🍿 Per concludere, prima di consigliarvi alcune serie tv da guardare durante il periodo natalizio, abbiamo discusso di Amazon haul, la risposta di Amazon a Temu e simili che proprio non ci è piaciuta! 🎄Buon natale Pointerini!"
+description: |
+  🎅 Puntata pre natalizia del PointerPodcast! Per cominciare vi facciamo i nostri migliori auguri e vi ringraziamo per un altro anno passato insieme.
+
+  👾 Tornando a temi da podcast, parliamo di nuovo di Nintendo Switch 2. Sembra proprio che l'arrivo della nuova console di Nintendo sia ormai questione di mesi!
+
+  🤖 Ormai non c'è una puntata in cui non parliamo di AI!  Anche oggi è stata protagonista, diversi utenti hanno iniziato ad utilizzare Apple Intelligence e i pareri sembrano piuttosto contrastanti.
+
+  🍿 Per concludere, prima di consigliarvi alcune serie tv da guardare durante il periodo natalizio, abbiamo discusso di Amazon haul, la risposta di Amazon a Temu e simili che proprio non ci è piaciuta!
+
+  🎄Buon natale Pointerini!
 date: 2024-12-21
 categories:
     - Podcast

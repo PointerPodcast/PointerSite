@@ -1,0 +1,23 @@
+{{- /* The whole transcript as text in the episode page, for search engines and readers. The synced
+      player does not use it: it loads transcript.json on demand. Start times are left out. */ -}}
+{{- with .Resources.GetMatch "transcript.json" -}}
+  {{- $paragraphs := slice -}}
+  {{- $paragraph := "" -}}
+  {{- range . | transform.Unmarshal -}}
+    {{- $paragraph = trim (printf "%s %s" $paragraph (trim (index . 1) " \r\n\t")) " " -}}
+    {{- $length := strings.RuneCount $paragraph -}}
+    {{- /* Break after a sentence once long enough; many transcripts have no punctuation at all. */ -}}
+    {{- if or (ge $length 900) (and (ge $length 400) (findRE `[.?!…]$` $paragraph)) -}}
+      {{- $paragraphs = $paragraphs | append $paragraph -}}
+      {{- $paragraph = "" -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $paragraph }}{{ $paragraphs = $paragraphs | append . }}{{ end -}}
+<details class="pp-text">
+  <summary>Leggi la trascrizione</summary>
+  <p class="pp-text__note">Trascrizione automatica</p>
+  <div class="pp-text__body">
+{{ range $paragraphs }}<p>{{ . }}</p>
+{{ end }}  </div>
+</details>
+{{- end -}}

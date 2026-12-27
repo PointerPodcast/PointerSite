@@ -1,13 +1,14 @@
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'>
 
-{{- $description := partialCached "data/description" . .RelPermalink -}}
+{{- $description := partial "seo/description.html" . -}}
 <meta name='description' content='{{ $description }}'>
 
-{{- $title := partialCached "data/title" . .RelPermalink -}}
+{{- $title := partial "seo/title.html" . -}}
 <title>{{ $title }}</title>
 
 <link rel='canonical' href='{{ partial "head/canonical.html" . }}'>
+{{ partial "head/robots.html" . }}
 
 {{- partial "head/style.html" . -}}
 {{- partial "head/script.html" . -}}

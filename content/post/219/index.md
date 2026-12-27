@@ -1,6 +1,13 @@
 ---
 title: "Pointer[219]: Una lettera per Deepmind"
-description: "🌴 Questa settimana il PointerPodcast ritorna, dopo il momento leggero di Ferragosto, proponendovi una puntata ricca di contenuti. 👨‍💻 Torniamo ad occuparci di editor di testo: Eugenio ci ha parlato di Cursor, Luca invece di Zed cui manca ancora il supporto ai Jupyter notebook per poter considerare un passaggio da VSCode. 🚅 Un altro paio di temi interessanti hanno catturato la nostra attenzione: una strana richiesta fatta a Google dalla Fifa e la lettera scritta dai dipendenti di Deepmind che non vogliono lavorare su prodotti destinati ad essere usati per scopi bellici. 📷 Concludiamo poi parlando delle capacità di AI dei nuovi Google Pixel e di quali possibili implicazioni potrebbero derivare dall'utilizzo di una tecnologia così avanzata."
+description: |
+  🌴 Questa settimana il PointerPodcast ritorna, dopo il momento leggero di Ferragosto, proponendovi una puntata ricca di contenuti.
+
+  👨‍💻 Torniamo ad occuparci di editor di testo: Eugenio ci ha parlato di Cursor, Luca invece di Zed cui manca ancora il supporto ai Jupyter notebook per poter considerare un passaggio da VSCode.
+
+  🚅 Un altro paio di temi interessanti hanno catturato la nostra attenzione: una strana richiesta fatta a Google dalla Fifa e la lettera scritta dai dipendenti di Deepmind che non vogliono lavorare su prodotti destinati ad essere usati per scopi bellici.
+
+  📷 Concludiamo poi parlando delle capacità di AI dei nuovi Google Pixel e di quali possibili implicazioni potrebbero derivare dall'utilizzo di una tecnologia così avanzata.
 date: 2024-08-24
 categories:
     - Podcast

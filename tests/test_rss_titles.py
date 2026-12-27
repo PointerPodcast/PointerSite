@@ -21,6 +21,8 @@ class ItemTitleTest(unittest.TestCase):
             os.makedirs(os.path.join(d, "layouts"))
             os.makedirs(os.path.join(d, "content", "episode"))
             shutil.copy(os.path.join(ROOT, "layouts", "rss.xml"), os.path.join(d, "layouts"))
+            shutil.copytree(os.path.join(ROOT, "layouts", "partials", "description"),
+                            os.path.join(d, "layouts", "partials", "description"))
             with open(os.path.join(d, "hugo.toml"), "w", encoding="utf-8") as f:
                 f.write(CONFIG)
             for number, title in enumerate(titles, start=1):

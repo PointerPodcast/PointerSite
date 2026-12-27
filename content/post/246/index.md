@@ -1,6 +1,15 @@
 ---
 title: "Pointer[246]: Alle LLM piacciono i Pokemon"
-description: "Vi sarà sicuramente capato di imbattervi in streaming di video giochi su Twitch. E se scopriste che a giocare non è un umano, ma un LLM? 🔥 In questo episodio: 🤖  Anthropic ha rilasciato Claude 3.7, una nuova LLM con capacità di 'ragionamento'. Per metterla alla prova i ricercatori le hanno chiesto di giocare a Pokémon Rosso: Claude 3.7 ha finalmente ottenuto i risultati sperati, a differenza delle versioni precedenti. La cosa più incredibile? Sta giocando in diretta su Twitch proprio adesso! 🦊 Torniamo a parlare di Mozilla Firefox, browser che ha sempre fatto della privacy un suo punto di forza. Proprio per questo, i cambiamenti introdotti nella privacy policy e l'obiettivo di andare sempre di più verso l'integrazione dell'AI, hanno creato del malcontento tra gli utenti. 🤑 Chiudiamo con alcuni rumors riguardanti OpenAI. L'azienda starebbe per lanciare agenti AI specializzati dal costo di 20.000$ al mese. Nonostante  non sia ancora redditizia, OpenAI continua ad attirare investimenti. Riuscirà Sam Altman a convincere i suoi utenti della necessità di utilizzare questi agenti? "
+description: |
+  Vi sarà sicuramente capato di imbattervi in streaming di video giochi su Twitch. E se scopriste che a giocare non è un umano, ma un LLM?
+
+  🔥 In questo episodio:
+
+  🤖  Anthropic ha rilasciato Claude 3.7, una nuova LLM con capacità di 'ragionamento'. Per metterla alla prova i ricercatori le hanno chiesto di giocare a Pokémon Rosso: Claude 3.7 ha finalmente ottenuto i risultati sperati, a differenza delle versioni precedenti. La cosa più incredibile? Sta giocando in diretta su Twitch proprio adesso!
+
+  🦊 Torniamo a parlare di Mozilla Firefox, browser che ha sempre fatto della privacy un suo punto di forza. Proprio per questo, i cambiamenti introdotti nella privacy policy e l'obiettivo di andare sempre di più verso l'integrazione dell'AI, hanno creato del malcontento tra gli utenti.
+
+  🤑 Chiudiamo con alcuni rumors riguardanti OpenAI. L'azienda starebbe per lanciare agenti AI specializzati dal costo di 20.000$ al mese. Nonostante  non sia ancora redditizia, OpenAI continua ad attirare investimenti. Riuscirà Sam Altman a convincere i suoi utenti della necessità di utilizzare questi agenti?
 date: 2025-03-08
 categories:
     - Podcast

@@ -1,0 +1,4 @@
+{{- /* Plain text on one line. */ -}}
+{{- $text := replaceRE `(?i)<br\s*/?>` " " (printf "%s" .) -}}
+{{- $text = htmlUnescape (printf "%s" (plainify $text)) -}}
+{{- return trim (replaceRE `[\s\x{00a0}\x{2028}]+` " " $text) " " -}}

@@ -1,0 +1,10 @@
+{{- /* The page title is the only h1: a "# " heading in the text becomes an h2 that looks the same. */ -}}
+{{- $level := .Level -}}
+{{- $attributes := .Attributes -}}
+{{- if eq $level 1 -}}
+  {{- $level = 2 -}}
+  {{- $attributes = merge $attributes (dict "class" (trim (printf "pp-h1 %s" (or .Attributes.class "")) " ")) -}}
+{{- end -}}
+<h{{ $level }} id="{{ .Anchor }}"
+  {{- range $name, $value := $attributes }}{{ if ne $name "id" }} {{ $name | safeHTMLAttr }}="{{ $value }}"{{ end }}{{ end -}}
+>{{ .Text }}</h{{ $level }}>

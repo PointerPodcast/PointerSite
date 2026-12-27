@@ -1,0 +1,23 @@
+{{- /* Description of a guest page, only from its front matter and episodes. */ -}}
+{{- $numbers := slice -}}
+{{- $topic := "" -}}
+{{- /* "Topic con Guest": the guest is already named. */ -}}
+{{- $with := printf `(?i)(\s+[-–]\s*con\s.*|\s+con\s[^:]*?%s.*)$` (replaceRE `([.+*?()|\[\]{}^$\\])` `\$1` .Title) -}}
+{{- range $url := .Params.episodes -}}
+  {{- /* Same lookup by number as the list of episodes on the page. */ -}}
+  {{- range findRESubmatch `(?i)pointer(\d+)` (printf "%s" $url) 1 -}}
+    {{- $number := int (default "0" (strings.TrimLeft "0" (index . 1))) -}}
+    {{- range first 1 (where site.RegularPages "Params.episode" $number) -}}
+      {{- $numbers = $numbers | append $number -}}
+      {{- $topic = replaceRE $with "" (replaceRE `(?i)^((soft-)?pointer\[\d+\]:?\s*)+` "" .Title) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $text := printf "%s, ospite del PointerPodcast" .Title -}}
+{{- if eq (len $numbers) 1 -}}
+  {{- $text = printf "%s nell'episodio %d: %s" $text (index $numbers 0) (trim $topic " .") -}}
+{{- else if $numbers -}}
+  {{- $text = printf "%s negli episodi %s" $text (delimit (sort $numbers) ", " " e ") -}}
+{{- end -}}
+{{- if not (findRE `[.!?…]$` $text) }}{{ $text = printf "%s." $text }}{{ end -}}
+{{- return printf "%s %s" $text (default "" .Params.bio) -}}
