@@ -1,0 +1,35 @@
+{{- /* Meta, og: and twitter: description: one line of at most 156 characters. */ -}}
+{{- $number := partial "seo/page-number.html" . -}}
+{{- $text := "" -}}
+{{- /* The first paragraph of the description, and the next ones while it is very short. */ -}}
+{{- range split (replaceRE `(?i)<br\s*/?>` "\n" (printf "%s" .Description)) "\n" -}}
+  {{- if lt (strings.RuneCount $text) 70 -}}
+    {{- $text = trim (printf "%s %s" $text (partial "seo/line.html" .)) " " -}}
+  {{- end -}}
+{{- end -}}
+{{- if .IsHome -}}
+  {{- $text = site.Params.seo.description -}}
+  {{- if gt $number 1 -}}
+    {{- $text = printf "Gli episodi del PointerPodcast, podcast italiano di tecnologia, informatica e AI: pagina %d." $number -}}
+  {{- end -}}
+{{- else if .IsNode -}}
+  {{- $text = default (printf "Tutti i contenuti della sezione %s sul PointerPodcast" .Title) $text -}}
+  {{- if gt $number 1 }}{{ $text = printf "%s, pagina %d" $text $number }}{{ end -}}
+{{- else if not $text -}}
+  {{- if eq .Type "guests" -}}
+    {{- $text = partial "seo/guest.html" . -}}
+  {{- else if eq .Type "episode" -}}
+    {{- $text = printf "Ascolta «%s», un episodio del PointerPodcast." (strings.FirstUpper .Title) -}}
+  {{- else if eq .Kind "404" -}}
+    {{- $text = "Pagina non trovata sul sito del PointerPodcast." -}}
+  {{- else -}}
+    {{- $text = default (printf "%s: una pagina del PointerPodcast." .Title) (partial "seo/line.html" .Summary) -}}
+  {{- end -}}
+{{- end -}}
+{{- $text = partial "seo/line.html" $text -}}
+{{- /* Too long: cut at a word boundary. */ -}}
+{{- if gt (strings.RuneCount $text) 155 -}}
+  {{- $text = replaceRE `[\s,;:(«–-]*\s\S*$` "" (substr $text 0 156) -}}
+  {{- $text = printf "%s…" $text -}}
+{{- end -}}
+{{- return $text -}}
