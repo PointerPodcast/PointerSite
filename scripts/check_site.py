@@ -339,6 +339,8 @@ def c7(site):
             probs.append("%s: expected one shared player" % rel)
         if html.count("plausible.js") != 1:
             probs.append("%s: expected the analytics script once" % rel)
+        if html.count("cloud.umami.is/script.js") != 1:
+            probs.append("%s: expected the Umami script once" % rel)
     if cards != episode_count():
         probs.insert(0, "%d posts have an mp3 but %d pages have a player" % (episode_count(), cards))
     return probs[:20]
