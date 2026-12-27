@@ -1,6 +1,11 @@
 ---
 title: "Pointer[202]: Il padre dell'AI Act - con Gabriele Mazzini"
-description: "⚖️ Ve lo avevamo anticipato e finalmente il momento è arrivato: questa settimana al PointerPodcast abbiamo uno dei padri dell'AI Act. Gabriele Mazzini ha un dottorato di ricerca in diritto penale italiano e attualmente lavora presso la Commissione Europea, dove ha guidato come Team Leader lo sviluppo dell'AI Act. 🇪🇺 L'AI Act, come saprete è un insieme di norme che regolamentano l'utilizzo dell'AI in Europa. Dietro alla redazione di una proposta così complessa che deve tenere conto di esigenze diverse e che ha un impatto su milioni di persone ci sono anni di lavoro. Abbiamo cercato di capire come si è riusciti a sviluppare questa regolamentazione e quali sono stati i passaggi che ne hanno portato all'approvazione nel Marzo scorso. 🤖 Il mondo dell'AI, specialmente nell'ultimo periodo, è in continua evoluzione. Una critica che abbiamo spesso sentito è che una regolamentazione in questo campo può quindi diventare obsoleta o addirittura essere di intralcio al progresso. Con Gabriele abbiamo affrontato anche questi temi più spinosi cercando di capire perché non si corrono questi rischi. Curiosi di saperne di più?"
+description: |
+  ⚖️ Ve lo avevamo anticipato e finalmente il momento è arrivato: questa settimana al PointerPodcast abbiamo uno dei padri dell'AI Act. Gabriele Mazzini ha un dottorato di ricerca in diritto penale italiano e attualmente lavora presso la Commissione Europea, dove ha guidato come Team Leader lo sviluppo dell'AI Act.
+
+  🇪🇺 L'AI Act, come saprete è un insieme di norme che regolamentano l'utilizzo dell'AI in Europa. Dietro alla redazione di una proposta così complessa che deve tenere conto di esigenze diverse e che ha un impatto su milioni di persone ci sono anni di lavoro. Abbiamo cercato di capire come si è riusciti a sviluppare questa regolamentazione e quali sono stati i passaggi che ne hanno portato all'approvazione nel Marzo scorso.
+
+  🤖 Il mondo dell'AI, specialmente nell'ultimo periodo, è in continua evoluzione. Una critica che abbiamo spesso sentito è che una regolamentazione in questo campo può quindi diventare obsoleta o addirittura essere di intralcio al progresso. Con Gabriele abbiamo affrontato anche questi temi più spinosi cercando di capire perché non si corrono questi rischi. Curiosi di saperne di più?
 date: 2024-04-26
 categories:
     - Podcast

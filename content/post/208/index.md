@@ -1,6 +1,11 @@
 ---
 title: "Pointer[208]: Monosemanticità"
-description: "🤔 Non potevamo non iniziare la puntata raccontandovi della DevFest Pisa che si è tenuta lo scorso fine settimana. Luca ed Eugenio hanno poi continuato discutendo di come gestiscono le icone nella menu bar di macOS consigliando un'app per organizzarla al meglio. 📦 Il pezzo forte della puntata è l'articolo di Antrophic recentemente pubblicato, in cui l'azienda ha cercato di dare un senso ai poco interpretabili 'ragionamenti' delle LLM. Nell'articolo si spiega come estrarre delle monosemantic features da Claude 3 Sonnet, un bel passo in avanti per quel che riguarda l'interpretabilità dei black box models. 🍿 Chiudiamo poi con il gradito ritorno dei PointerPicks che mancavano da un po'. Speriamo siano mancati anche a voi! Eugenio ha tanti consigli da condividere con voi!"
+description: |
+  🤔 Non potevamo non iniziare la puntata raccontandovi della DevFest Pisa che si è tenuta lo scorso fine settimana. Luca ed Eugenio hanno poi continuato discutendo di come gestiscono le icone nella menu bar di macOS consigliando un'app per organizzarla al meglio.
+
+  📦 Il pezzo forte della puntata è l'articolo di Antrophic recentemente pubblicato, in cui l'azienda ha cercato di dare un senso ai poco interpretabili 'ragionamenti' delle LLM. Nell'articolo si spiega come estrarre delle monosemantic features da Claude 3 Sonnet, un bel passo in avanti per quel che riguarda l'interpretabilità dei black box models.
+
+  🍿 Chiudiamo poi con il gradito ritorno dei PointerPicks che mancavano da un po'. Speriamo siano mancati anche a voi! Eugenio ha tanti consigli da condividere con voi!
 date: 2024-06-08
 categories:
     - Podcast

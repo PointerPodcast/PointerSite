@@ -1,6 +1,11 @@
 ---
 title: "Pointer[278]: Swarm di agenti"
-description: "🧑🏻‍💻 Chi segue i nostri canali social avrà notato che negli ultimi giorni abbiamo pubblicato dei reel sottotitolati. Per produrli abbiamo usato Da Vinci Resolve ed un pratico tool open source chiamato AutoSubs. Quest'ultimo permette di ottenere facilmente la trascrizione di audio tramite modelli che girano in locale. 💶 Sapete che per avere un dottorato potrebbe bastare pagare 250? Sembra incredibile ma nel dark web, a seguito di un attacco hacker, vengono venduti certificati di questo tipo emessi dall'Università Sapienza di Roma. Oltre a questo, l'attacco ha causato molti altri disagi a studenti, docenti e a tutto il personale. 🎑 Per chiudere, abbiamo analizzato il Technical report di Kimi K2.5. Questo modello ha fatto molto parlare di se negli ultimi giorni, specialmente per le sue capacità di coding e per l'abilità di creare degli swarm di agenti. Lo avete già provato? Se vi incuriosisce ne parliamo nella PointerChat! "
+description: |
+  🧑🏻‍💻 Chi segue i nostri canali social avrà notato che negli ultimi giorni abbiamo pubblicato dei reel sottotitolati. Per produrli abbiamo usato Da Vinci Resolve ed un pratico tool open source chiamato AutoSubs. Quest'ultimo permette di ottenere facilmente la trascrizione di audio tramite modelli che girano in locale.
+
+  💶 Sapete che per avere un dottorato potrebbe bastare pagare 250? Sembra incredibile ma nel dark web, a seguito di un attacco hacker, vengono venduti certificati di questo tipo emessi dall'Università Sapienza di Roma. Oltre a questo, l'attacco ha causato molti altri disagi a studenti, docenti e a tutto il personale.
+
+  🎑 Per chiudere, abbiamo analizzato il Technical report di Kimi K2.5. Questo modello ha fatto molto parlare di se negli ultimi giorni, specialmente per le sue capacità di coding e per l'abilità di creare degli swarm di agenti. Lo avete già provato? Se vi incuriosisce ne parliamo nella PointerChat!
 date: 2026-02-08
 categories:
     - Podcast

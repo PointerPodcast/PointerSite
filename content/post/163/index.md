@@ -1,6 +1,13 @@
 ---
 title: "Pointer[163]: Effect-TS con Michael Arnaldi"
-description: "🤓 Arrivati alla puntata 163 del nostro podcast, parliamo finalmente di programmazione funzionale, un paradigma di programmazione alternativo alla più classica programmazione imperativa. 🔥 Per avere una visione più ampia dell'argomento, abbiamo con noi un ospite d'eccezione, Michael Arnaldi, creatore di Effect-TS. 🧑‍💻 Effect è la popolare libreria Typescript che ha l'obiettivo di facilitare lo sviluppo di software complesso, sincrono ed asincrono. 🤔 Ma come nasce Effect, quali sono i progetti integrati in questo ecosistema, quale sarà il suo sviluppo futuro? Questi sono solo alcuni degli argomenti affrontati nel corso di una puntata ricchissima di contenuti!"
+description: |
+  🤓 Arrivati alla puntata 163 del nostro podcast, parliamo finalmente di programmazione funzionale, un paradigma di programmazione alternativo alla più classica programmazione imperativa.
+
+  🔥 Per avere una visione più ampia dell'argomento, abbiamo con noi un ospite d'eccezione, Michael Arnaldi, creatore di Effect-TS.
+
+  🧑‍💻 Effect è la popolare libreria Typescript che ha l'obiettivo di facilitare lo sviluppo di software complesso, sincrono ed asincrono.
+
+  🤔 Ma come nasce Effect, quali sono i progetti integrati in questo ecosistema, quale sarà il suo sviluppo futuro? Questi sono solo alcuni degli argomenti affrontati nel corso di una puntata ricchissima di contenuti!
 date: 2023-07-28
 categories:
     - Podcast

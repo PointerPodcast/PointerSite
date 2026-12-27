@@ -1,6 +1,13 @@
 ---
 title: "Pointer[200]: Conosci gli host del Pointer 1/3 - con Luca Corbucci"
-description: "🥳 Ed eccoci arrivati alla puntata 200 del PointerPodcast! Per festeggiare, abbiamo deciso di inaugurare una serie di tre episodi: 'Conosci gli host del PointerPodcast'. Il primo sarà Luca! 🙏 Cominciamo però con un doveroso ringraziamento. Se siamo arrivati a pubblicare 200 puntate (anzi, 201 per la precisione) è soprattutto grazie a voi che ci seguite e abbiamo pensato che potesse farvi piacere conoscere meglio i vostri podcaster (speriamo) preferiti 😄. 🤓 L'intervista a Luca è stata un'occasione per conoscere meglio sia attività svolte nel passato, come la collaborazione con BiteYourApple, sia per parlare del suo lavoro attuale come PhD Student e delle sue attività tra cui Superhero Valley e Pisa.dev. 🤷‍♂️ Non vi resta che ascoltare l'intervista a Luca in attesa di conoscere meglio anche Alessandro ed Eugenio"
+description: |
+  🥳 Ed eccoci arrivati alla puntata 200 del PointerPodcast! Per festeggiare, abbiamo deciso di inaugurare una serie di tre episodi: 'Conosci gli host del PointerPodcast'. Il primo sarà Luca!
+
+  🙏 Cominciamo però con un doveroso ringraziamento. Se siamo arrivati a pubblicare 200 puntate (anzi, 201 per la precisione) è soprattutto grazie a voi che ci seguite e abbiamo pensato che potesse farvi piacere conoscere meglio i vostri podcaster (speriamo) preferiti 😄.
+
+  🤓 L'intervista a Luca è stata un'occasione per conoscere meglio sia attività svolte nel passato, come la collaborazione con BiteYourApple, sia per parlare del suo lavoro attuale come PhD Student e delle sue attività tra cui Superhero Valley e Pisa.dev.
+
+  🤷‍♂️ Non vi resta che ascoltare l'intervista a Luca in attesa di conoscere meglio anche Alessandro ed Eugenio
 date: 2024-04-12
 categories:
     - Podcast

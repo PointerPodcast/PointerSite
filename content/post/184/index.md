@@ -1,6 +1,11 @@
 ---
 title: "Pointer[184]: La rincorsa di Apple"
-description: "🎅 La puntata 184 del PointerPodcast arriva in tempo per augurarvi Buon Natale! Ne approfittiamo anche per  annunciarvi  una sorpresa che condivideremo a breve sui nostri canali social. 🧵 Ma non ci siamo limitati auguri;  siamo infatti tornati a parlare di Threads. Il social di Meta è finalmente arrivato anche in Europa ed è pronto ad implementare il protocollo per integrarsi con il Fediverso. 🍎 Dopo le critiche di alcuni mesi fa, abbiamo voluto analizzare i progressi di Apple nel campo AI. Prima, l'implementazione dei transformer sui dispositivi Apple Silicon, poi il rilascio di MLX e ora la pubblicazione del paper 'LLM in a Flash' hanno riacceso l’entusiasmo degli utenti Apple. Concludiamo augurandovi un sereno periodo delle festività!"
+description: |
+  🎅 La puntata 184 del PointerPodcast arriva in tempo per augurarvi Buon Natale! Ne approfittiamo anche per  annunciarvi  una sorpresa che condivideremo a breve sui nostri canali social.
+
+  🧵 Ma non ci siamo limitati auguri;  siamo infatti tornati a parlare di Threads. Il social di Meta è finalmente arrivato anche in Europa ed è pronto ad implementare il protocollo per integrarsi con il Fediverso.
+
+  🍎 Dopo le critiche di alcuni mesi fa, abbiamo voluto analizzare i progressi di Apple nel campo AI. Prima, l'implementazione dei transformer sui dispositivi Apple Silicon, poi il rilascio di MLX e ora la pubblicazione del paper 'LLM in a Flash' hanno riacceso l’entusiasmo degli utenti Apple. Concludiamo augurandovi un sereno periodo delle festività!
 date: 2023-12-23
 categories:
     - Podcast

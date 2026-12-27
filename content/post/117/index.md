@@ -1,6 +1,11 @@
 ---
 title: "Pointer[117]: Arriva un tornado (cash)"
-description: "🍂 Le vacanze sono finite, almeno per noi, e torniamo con una nuova puntata con Eugenio e Luca dietro ai microfoni. Prima di cominciare con gli argomenti più 'seri' ci siamo concessi una chiacchierata su musica e serie tv, sperando, almeno questa volta, di incontrare il consenso degli ascoltatori 😄! 🤖 L'argomento del momento è Stable Diffusion e ovviamente non potevamo non parlarne. Ci siamo limitati ad una spiegazione di cosa è possibile fare con questo modello di arte generativa e di quali potrebbero essere i problemi che potrebbe creare. 🌪️ Torna anche l'angolo della blockchain! Sono tanti i temi da affrontare: dall'annuncio di Pavel Durov, relativo a Ton, passando per l'imminente Merge di Ethereum fino ad arrivare a Tornado Cash, l'argomento che ha ispirato il titolo della puntata."
+description: |
+  🍂 Le vacanze sono finite, almeno per noi, e torniamo con una nuova puntata con Eugenio e Luca dietro ai microfoni. Prima di cominciare con gli argomenti più 'seri' ci siamo concessi una chiacchierata su musica e serie tv, sperando, almeno questa volta, di incontrare il consenso degli ascoltatori 😄!
+
+  🤖 L'argomento del momento è Stable Diffusion e ovviamente non potevamo non parlarne. Ci siamo limitati ad una spiegazione di cosa è possibile fare con questo modello di arte generativa e di quali potrebbero essere i problemi che potrebbe creare.
+
+  🌪️ Torna anche l'angolo della blockchain! Sono tanti i temi da affrontare: dall'annuncio di Pavel Durov, relativo a Ton, passando per l'imminente Merge di Ethereum fino ad arrivare a Tornado Cash, l'argomento che ha ispirato il titolo della puntata.
 date: 2022-09-09
 categories:
   - Podcast

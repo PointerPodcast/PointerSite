@@ -1,7 +1,11 @@
 ---
 title: "Pointer[217]: Un amico in me"
-description: "🏄‍♂️  Anche sotto l' ombrellone il pointer podcast vi fa compagnia con una nuova puntata! 🤖 Luca ed Eugenio hanno commentato le ultime notizie riguardanti gli introiti delle startup in ambito AI, in particolare di Open AI. Siamo di fronte ad una bolla pronta ad esplodere? 🥇 Sempre in tema di startup in procinto di fallire, avete sentito parlare di 'Friend'
-? Una bellissima AI-collana da 99$, pensata per farvi compagnia, che di sicuro vince la medaglia d'oro per il gadget più inutile e il drama più avvincente dell' ultimo periodo"
+description: |
+  🏄‍♂️  Anche sotto l' ombrellone il pointer podcast vi fa compagnia con una nuova puntata!
+
+  🤖 Luca ed Eugenio hanno commentato le ultime notizie riguardanti gli introiti delle startup in ambito AI, in particolare di Open AI. Siamo di fronte ad una bolla pronta ad esplodere?
+
+  🥇 Sempre in tema di startup in procinto di fallire, avete sentito parlare di 'Friend' ? Una bellissima AI-collana da 99$, pensata per farvi compagnia, che di sicuro vince la medaglia d'oro per il gadget più inutile e il drama più avvincente dell' ultimo periodo
 date: 2024-08-09
 categories:
     - Podcast

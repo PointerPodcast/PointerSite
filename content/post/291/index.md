@@ -1,6 +1,9 @@
 ---
 title: "Pointer[291]: Dentro la mente di un LLM"
-description: "Questa settimana il nostro podcast è affidato esclusivamente a Luca, con cui analizziamo il paper 'Natural Language Autoencoders: Turning Claude’s thoughts into text' di Anthropic. 🧠 I  ricercatori di Anthropic hanno proposto un  metodo chiamato Natural Language Autoencoder (NLA), che viene  utilizzato per entrare nella mente di Claude con lo scopo di capire quali pensieri possano portare a generare un output. Durante la puntata abbiamo spiegato come le activations del modello sono trasformate tramite un NLA in spiegazioni in linguaggio naturale del pensiero di Claude e come i vari componenti di questo NLA vengono allenati."
+description: |
+  Questa settimana il nostro podcast è affidato esclusivamente a Luca, con cui analizziamo il paper 'Natural Language Autoencoders: Turning Claude’s thoughts into text' di Anthropic.
+
+  🧠 I  ricercatori di Anthropic hanno proposto un  metodo chiamato Natural Language Autoencoder (NLA), che viene  utilizzato per entrare nella mente di Claude con lo scopo di capire quali pensieri possano portare a generare un output. Durante la puntata abbiamo spiegato come le activations del modello sono trasformate tramite un NLA in spiegazioni in linguaggio naturale del pensiero di Claude e come i vari componenti di questo NLA vengono allenati.
 date: 2026-05-10
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[207]: Allucinations collettive"
-description: "🐍 Come forse saprete, la scorsa settimana si è tenuto il Pycon. Luca, che è stato uno degli speaker, ci racconta come sono stati questi tre giorni di conferenza, in cui ha avuto modo di ascoltare diversi talk interessanti e di incontrare vecchie e nuove conoscenze. 🤖 Torniamo a parlare di Google e delle funzioni AI di recente introduzione, che potremmo definire non prive di allucinazioni. 📓 L'argomento che invece chiude la nostra chiacchierata è Notion; ci siamo confrontati sull'uso che ognuno di noi ne fa, di come gestiamo  la to-do-list  e quali template usiamo per mantenere più semplice e facilmente gestibile questo strumento"
+description: |
+  🐍 Come forse saprete, la scorsa settimana si è tenuto il Pycon. Luca, che è stato uno degli speaker, ci racconta come sono stati questi tre giorni di conferenza, in cui ha avuto modo di ascoltare diversi talk interessanti e di incontrare vecchie e nuove conoscenze.
+
+  🤖 Torniamo a parlare di Google e delle funzioni AI di recente introduzione, che potremmo definire non prive di allucinazioni.
+
+  📓 L'argomento che invece chiude la nostra chiacchierata è Notion; ci siamo confrontati sull'uso che ognuno di noi ne fa, di come gestiamo  la to-do-list  e quali template usiamo per mantenere più semplice e facilmente gestibile questo strumento
 date: 2024-06-01
 categories:
     - Podcast

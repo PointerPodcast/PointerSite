@@ -1,6 +1,11 @@
 ---
 title: "Pointer[307]: La conoscenza è frizione cognitiva"
-description: "🏫 Chi tra voi ha studiato prima dell'avvento delle LLM, ha mai pensato a come sarebbe stato il suo percorso se invece avesse avuto a disposizione questi strumenti? Nella puntata di questa settimana abbiamo discusso del report rilasciato dal MIT, riguardante l'impatto che l'AI sta avendo sull'educazione e sull'insegnamento. 🧑‍🎓 Si tratta di un tema molto delicato che presenta molteplici sfaccettature e che non può essere ignorato. L'avvento e l'uso non consapevole dell'AI potrebbe portare infatti ad avere studenti sempre meno interessati ad apprendere, e a docenti costretti a correggere delle compiti scritti da LLM. 🧵 Il report non fornisce una soluzione a questo problema; noi ne abbiamo discusso cercando di capire come la scuola e l'università povrebbero evolversi per rimanere al passo nell'era dell'AI."
+description: |
+  🏫 Chi tra voi ha studiato prima dell'avvento delle LLM, ha mai pensato a come sarebbe stato il suo percorso se invece avesse avuto a disposizione questi strumenti? Nella puntata di questa settimana abbiamo discusso del report rilasciato dal MIT, riguardante l'impatto che l'AI sta avendo sull'educazione e sull'insegnamento.
+
+  🧑‍🎓 Si tratta di un tema molto delicato che presenta molteplici sfaccettature e che non può essere ignorato. L'avvento e l'uso non consapevole dell'AI potrebbe portare infatti ad avere studenti sempre meno interessati ad apprendere, e a docenti costretti a correggere delle compiti scritti da LLM.
+
+  🧵 Il report non fornisce una soluzione a questo problema; noi ne abbiamo discusso cercando di capire come la scuola e l'università povrebbero evolversi per rimanere al passo nell'era dell'AI.
 date: 2026-09-20
 categories:
     - Podcast

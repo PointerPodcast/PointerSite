@@ -1,6 +1,13 @@
 ---
 title: "Pointer[215]: Un branco di lama 🦙"
-description: "⚠️ La scaletta di questa puntata ha subito importanti cambiamenti a causa di un branco di (L)lama! ⚠️ 🦙 No, non stiamo scherzando. Poco prima di registrare il mondo delle LLM open source è stato 'scosso' dal rilascio di Llama 3.1. Non potevamo ignorare la cosa e quindi, ci siamo avventurati a parlarne nonostante ci fossero ancora poche informazioni riguardanti i nuovi modelli rilasciati da Meta.  🇪🇺 Siamo poi tornati ad occuparci di regolamentazioni Europee che potrebbero rallentare lo sviluppo tecnologico nel nostro continente ma che sono quantomai necessarie dopo le ultime notizie riguardante lo scraping incontrollato del web. ✈️ Per concludere, ci siamo soffermati sulla vicenda Crowdstrike che ha 'fermato' il mondo lo scorso venerdì, discutendo poi di quanto siamo ormai dipendenti dalla tecnologia."
+description: |
+  ⚠️ La scaletta di questa puntata ha subito importanti cambiamenti a causa di un branco di (L)lama!
+
+  ⚠️ 🦙 No, non stiamo scherzando. Poco prima di registrare il mondo delle LLM open source è stato 'scosso' dal rilascio di Llama 3.1. Non potevamo ignorare la cosa e quindi, ci siamo avventurati a parlarne nonostante ci fossero ancora poche informazioni riguardanti i nuovi modelli rilasciati da Meta.
+
+  🇪🇺 Siamo poi tornati ad occuparci di regolamentazioni Europee che potrebbero rallentare lo sviluppo tecnologico nel nostro continente ma che sono quantomai necessarie dopo le ultime notizie riguardante lo scraping incontrollato del web.
+
+  ✈️ Per concludere, ci siamo soffermati sulla vicenda Crowdstrike che ha 'fermato' il mondo lo scorso venerdì, discutendo poi di quanto siamo ormai dipendenti dalla tecnologia.
 date: 2024-07-24
 categories:
     - Podcast
