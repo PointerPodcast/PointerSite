@@ -1,4 +1,7 @@
 import io
+import pathlib
+import io
+import contextlib
 import os
 import subprocess
 import sys
@@ -290,6 +293,32 @@ class CommandLine(Base):
 
     def test_no_files(self):
         self.assertEqual(self.run_main()[0], 0)
+
+    def test_an_old_episode_without_description_only_warns(self):
+        def git(*args):
+            subprocess.run(["git", "-C", self.root, "-c", "user.name=t", "-c", "user.email=t@example.com",
+                            "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)
+
+        def write(folder, text):
+            path = pathlib.Path(self.root, "content", "post", folder, "index.md")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+
+        git("init", "-q")
+        write("1", "---\ntitle: a\ndescription:\n---\n")
+        write("2", "---\ntitle: b\ndescription: testo\n---\n")
+        git("add", "-A")
+        git("commit", "-qm", "base")
+        write("1", "---\ntitle: a2\ndescription:\n---\n")
+        write("2", "---\ntitle: b2\ndescription:\n---\n")
+        write("3", "---\ntitle: c\ndescription:\n---\n")
+        git("add", "-A")
+        git("commit", "-qm", "change")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            ce.main(["--changed-since", "HEAD^1", "--offline", "--root", self.root])
+        lines = [line for line in out.getvalue().splitlines() if "description" in line]
+        self.assertEqual([line.split()[0] for line in lines], ["WARN", "ERROR", "ERROR"])
 
     def test_changed_files_from_git(self):
         def git(*args):

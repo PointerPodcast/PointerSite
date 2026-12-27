@@ -20,6 +20,7 @@ import urllib.parse
 import urllib.request
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MISSING_DESCRIPTION = "campo obbligatorio mancante o vuoto: description"
 REQUIRED = ("title", "description", "date", "categories", "episode",
             "podcast", "type", "artwork", "duration")
 DURATION_RE = re.compile(r"\d{2}:[0-5]\d:[0-5]\d")
@@ -313,6 +314,16 @@ def changed_episodes(root, base):
     return sorted(found)
 
 
+def had_no_description(root, base, name):
+    """True when this file was already published without a description at revision base."""
+    old = subprocess.run(["git", "-C", root, "show", "%s:%s" % (base, name.replace(os.sep, "/"))],
+                         capture_output=True)
+    if old.returncode:
+        return False
+    fields, _ = parse(old.stdout.decode("utf-8", errors="replace"))
+    return fields is not None and not fields.get("description")
+
+
 def code(text):
     """Text from the pull request, shown as inline code: no mentions, links or HTML."""
     return "`%s`" % " ".join(text.replace("`", "'").split())[:300]
@@ -359,6 +370,11 @@ def main(argv=None):
     for path in files:
         name = os.path.relpath(path, args.root)
         errors, warnings = check_file(path, args.root, probe)
+        # Old episodes without a description stay that way; new ones must have it.
+        if args.changed_since and MISSING_DESCRIPTION in errors and \
+                had_no_description(args.root, args.changed_since, name):
+            errors.remove(MISSING_DESCRIPTION)
+            warnings.append("description mancante (accettato: la puntata era già senza)")
         results.append((name, errors, warnings))
         # One line per message, never starting with "::", so text from a pull
         # request cannot issue GitHub Actions workflow commands.
