@@ -1,0 +1,9 @@
+{{- /* Whether a page is too thin for search engines. Used by the robots meta tag and
+       the sitemap: category and tag lists, guests with nothing written about them, and
+       pages with "noindex: true" in their front matter. */ -}}
+{{- $noindex := or (eq .Params.noindex true) (in (slice "taxonomy" "term") .Kind) -}}
+{{- if eq .Type "guests" -}}
+  {{- $about := printf "%s%s" (default "" .Params.bio) (default "" .Description) -}}
+  {{- $noindex = or $noindex (not (trim $about " \r\n\t")) -}}
+{{- end -}}
+{{- return $noindex -}}

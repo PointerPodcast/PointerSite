@@ -9,6 +9,7 @@ import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from urllib.parse import unquote
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,6 +66,62 @@ def c2(site):
         if enc is not None and not (length.isdigit() and int(length) > 0):
             probs.append("item '%s' missing or zero enclosure length" % label)
     return probs
+
+
+class RobotsMeta(HTMLParser):
+    """Whether a page asks search engines not to index it."""
+    noindex = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = {name: (value or "").lower() for name, value in attrs}
+        if tag == "meta" and attrs.get("name") == "robots" and "noindex" in attrs.get("content", ""):
+            self.noindex = True
+
+
+def c15(site):
+    """No sitemap URL is noindex; every episode and /archives/ are listed and indexable."""
+    try:
+        root = ET.parse(os.path.join(site, "sitemap.xml")).getroot()
+    except (OSError, ET.ParseError) as e:
+        return ["sitemap.xml missing or unreadable: %s" % e]
+
+    def nfc(path):
+        return unicodedata.normalize("NFC", path)
+
+    listed = {nfc(unquote(re.sub(r"^\s*https?://[^/]+/", "", loc.text.strip())))
+              for loc in root.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+    probs = []
+    noindex = set()
+    for path in sorted(listed):
+        try:
+            with open(os.path.join(site, path, "index.html"), encoding="utf-8", errors="replace") as f:
+                page = RobotsMeta()
+                page.feed(f.read())
+        except OSError:
+            probs.append("%s: in the sitemap but not built" % path)
+            continue
+        if page.noindex:
+            noindex.add(path)
+            probs.append("%s: in the sitemap but noindex" % path)
+
+    episodes = {nfc(rel.replace(os.sep, "/")[:-len("index.html")]): text
+                for rel, text in full_pages(site) if 'data-pp-scope="card"' in text}
+    if len(episodes) < episode_count():
+        probs.insert(0, "%d episodes in content/ but %d episode pages" % (episode_count(), len(episodes)))
+    required = dict(episodes)
+    try:
+        with open(os.path.join(site, "archives", "index.html"), encoding="utf-8") as f:
+            required["archives/"] = f.read()
+    except OSError:
+        probs.append("archives/: not built")
+    for path, text in sorted(required.items()):
+        page = RobotsMeta()
+        page.feed(text)
+        if page.noindex and path not in noindex:
+            probs.append("%s: must be indexable but is noindex" % path)
+        if path not in listed:
+            probs.append("%s: not in the sitemap" % path)
+    return probs[:20]
 
 
 def c3(site):
@@ -317,6 +374,7 @@ def main():
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
     results.append(report("C6 episode transcripts", c6(site)))
     results.append(report("C7 episode player", c7(site)))
+    results.append(report("C15 sitemap and noindex agree", c15(site)))
     results.append(report("C8 transcript button", c8(site)))
     results.append(report("C9 mini player and navigation", c9(site)))
     return 0 if all(results) else 1
