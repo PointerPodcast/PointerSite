@@ -9,6 +9,7 @@ import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from urllib.parse import unquote
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -150,6 +151,49 @@ def c5(site):
     if content != "pointerpodcast.it":
         return ["CNAME content is %r, expected 'pointerpodcast.it'" % content]
     return []
+
+
+class Head(HTMLParser):
+    """The <title> and the named <meta> tags of a page."""
+
+    def __init__(self, text):
+        super().__init__()
+        self.title, self.meta, self.in_title = "", {}, False
+        self.feed(text.split("<body", 1)[0])
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "title":
+            self.in_title = True
+        elif tag == "meta":
+            self.meta[attrs.get("name") or attrs.get("property")] = (attrs.get("content") or "").strip()
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
+
+
+def meta_problems(site):
+    """Every page has its own title and description, repeated in the og: and twitter: tags."""
+    probs = []
+    seen = {"title": {}, "description": {}}
+    for rel, text in sorted(full_pages(site)):
+        head = Head(text)
+        for what, value in (("title", head.title.strip()), ("description", head.meta.get("description", ""))):
+            if value:
+                seen[what].setdefault(value, []).append(rel)
+            else:
+                probs.append("%s: empty %s" % (rel, what))
+            probs += ["%s: %s:%s differs from the %s" % (rel, prefix, what, what)
+                      for prefix in ("og", "twitter") if head.meta.get("%s:%s" % (prefix, what), "") != value]
+    for what, values in seen.items():
+        probs += ["same %s %r on %d pages: %s" % (what, value, len(pages), ", ".join(pages[:4]))
+                  for value, pages in values.items() if len(pages) > 1]
+    return probs[:40]
 
 
 def front_matter(index_md):
@@ -315,6 +359,7 @@ def main():
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
+    results.append(report("C11 unique titles and descriptions", meta_problems(site)))
     results.append(report("C6 episode transcripts", c6(site)))
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
