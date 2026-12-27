@@ -15,7 +15,8 @@ e non finiscono nel sito.
 <!-- Senza "Pointer[315]:", che viene aggiunto da solo. -->
 
 ## Descrizione
-<!-- Il testo che si legge nelle app di podcast. -->
+<!-- Il testo che si legge sul sito e nelle app di podcast. Per separare i paragrafi lascia una riga vuota.
+     Solo testo, niente Markdown. -->
 
 ## Data
 <!-- AAAA-MM-GG, non nel futuro (altrimenti la puntata non viene pubblicata). -->

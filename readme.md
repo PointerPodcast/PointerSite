@@ -35,6 +35,7 @@ Ci sono due modi: dal browser, compilando il modulo nella descrizione della PR, 
 
 Da sapere:
 
+- Nel campo **Descrizione** si può andare a capo: separare i paragrafi con una riga vuota, sul sito e nel feed restano separati.
 - Funziona per chi ha accesso in scrittura al repository, con un branch di questo repository (non da un fork). Una puntata per PR.
 - Se si lascia vuota la dimensione in byte, viene letta dal server audio: l'mp3 deve essere già caricato.
 - Un file di puntata scritto o modificato a mano non viene mai sovrascritto. Per tornare a generarlo dalla descrizione, cancellare il file.
@@ -66,7 +67,12 @@ In un nuovo branch:
 ```
 ---
 title: "Pointer[315]: Titolo della puntata"
-description: "Descrizione della puntata"
+description: |
+  Primo paragrafo.
+
+  Secondo paragrafo.
+
+  Terzo paragrafo.
 date: 2026-01-31
 categories:
     - Podcast
@@ -79,6 +85,7 @@ duration: 00:45:00
 ---
 ```
 
+- `description` si scrive con `description: |` e il testo nelle righe successive, rientrato di due spazi. Ogni riga è un paragrafo: non andare a capo a metà frase, e separare i paragrafi con una riga vuota. È solo testo (HTML e Markdown non vengono interpretati). I paragrafi compaiono nella pagina della puntata e nel feed RSS. I testi di esempio vanno sostituiti: il controllo episodi li rifiuta.
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.
 - Mettere la copertina in `static/artworks/`, con il nome indicato in `artwork`.

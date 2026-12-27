@@ -1,0 +1,4 @@
+{{- /* The same text on one line, without markup: for meta tags and the feed. */ -}}
+{{- $text := replaceRE `(?i)<br\s*/?>` " " (printf "%s" (default "" .)) -}}
+{{- $plain := htmlUnescape (printf "%s" (plainify $text)) -}}
+{{- return (trim (replaceRE `[\s\x{00a0}]+` " " $plain) " ") -}}
