@@ -32,10 +32,12 @@ duration:
 
 # Supporta il PointerPodcast
 
-- [Fai acquisti partedendo dalla nostra vetrina Amazon](https://amzn.to/3V9YYXo)
-- [Iscriviti ad Audible dal nostro link per ricevere 1 mese di ascolto gratuito, 60 giorni se sei già utente Amazon Prime](https://amzn.to/4xWsNtI)
-- [Iscriviti a Kindle Unlimited dal nostro link per ricevere 3 mesi di letture gratuite](https://link.amazon/A09Rq9L26)
-- [Iscriviti a amazon music dal nostro link per ricevere 4 mesi di uso gratuito](https://link.amazon/A0iInEXMJ)
+- [Fai acquisti partendo dalla nostra vetrina Amazon](https://amzn.to/3V9YYXo)
+- [Iscriviti ad Audible dal nostro link](https://amzn.to/4xWsNtI)
+- [Iscriviti a Kindle+ dal nostro link](https://link.amazon/A09Rq9L26)
+- [Iscriviti ad Amazon Music Unlimited dal nostro link](https://link.amazon/A0iInEXMJ)
+- [Iscriviti ad Amazon Prime dal nostro link](https://link.amazon/B097fElWl)
+- [Sei uno studente? Iscriviti a Prime Student dal nostro link](https://link.amazon/B0hLxighl)
 - [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
 
 ### Lascia una recensione su Spotify o Apple Podcast
