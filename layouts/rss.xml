@@ -40,7 +40,7 @@
             <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ .Params.podcast_bytes }}" type="audio/mpeg" />
             <guid isPermaLink="true">{{ .Permalink }}</guid>
             <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-            <description>{{ partial "description/paragraphs.html" .Description }}{{ .Content | html }}</description>
+            <description>{{ partial "description/paragraphs.html" .Description }}{{ partial "description/feed.html" .Content | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
             {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
