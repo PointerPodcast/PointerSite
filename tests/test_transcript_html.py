@@ -19,8 +19,7 @@ LINES = [[0, "Ciao a tutti, benvenuti."],
 
 
 def block(*paragraphs):
-    return ('<details class="pp-text"><summary>Leggi la trascrizione</summary>'
-            '<p class="pp-text__note">Trascrizione automatica</p><div class="pp-text__body">%s</div></details>'
+    return ('<div class="pp-text" hidden><div class="pp-text__body">%s</div></div>'
             % "".join("<p>%s</p>\n" % html.escape(p) for p in paragraphs))
 
 
@@ -52,6 +51,10 @@ class TranscriptTextCheckTest(unittest.TestCase):
             with self.subTest(body=body):
                 self.page("p/uno", body, transcript=LINES)
                 self.assertEqual(len(self.problems()), 1, self.problems())
+
+    def test_fails_when_the_text_is_not_hidden(self):
+        self.page("p/uno", block(self.text).replace(" hidden", ""), transcript=LINES)
+        self.assertEqual(len(self.problems()), 1, self.problems())
 
     def test_fails_when_the_text_is_not_escaped(self):
         self.page("p/uno", block(self.text).replace("&lt;ecco&gt;", "<ecco>"), transcript=LINES)
@@ -116,9 +119,10 @@ class TranscriptPartialTest(unittest.TestCase):
     def paragraphs(self, name):
         return [html.unescape(p) for p in re.findall(r"<p>(.*?)</p>", self.pages[name], re.S)]
 
-    def test_collapsed_details_with_an_italian_summary(self):
-        self.assertIn('<details class="pp-text">', self.pages["escape"])
-        self.assertRegex(self.pages["escape"], r"<summary>Leggi la trascrizione</summary>")
+    def test_the_text_is_in_the_page_but_hidden(self):
+        self.assertIn('<div class="pp-text" hidden>', self.pages["escape"])
+        self.assertNotIn("Leggi la trascrizione", self.pages["escape"])
+        self.assertNotIn("<summary>", self.pages["escape"])
 
     def test_text_is_escaped_and_has_no_timestamps(self):
         self.assertNotIn("<script>", self.pages["escape"])

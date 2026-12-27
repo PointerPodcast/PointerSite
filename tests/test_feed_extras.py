@@ -17,6 +17,7 @@ CONFIG = ("baseURL = 'https://example.org/'\n[params.podcast]\nhosting = 'https:
 SPOTIFY = "https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh"
 APPLE = "https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870"
 AMAZON = "https://music.amazon.it/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2"
+SUPPORT = '<h2 id="supporta-il-pointerpodcast">'
 VIDEO = '<iframe src="https://www.youtube.com/embed/abc" allowfullscreen=""></iframe>'
 
 # name: (Markdown of the episode, HTML expected in the feed)
@@ -81,6 +82,9 @@ class FeedTest(unittest.TestCase):
             shutil.copy(os.path.join(ROOT, "layouts", "rss.xml"), os.path.join(d, "layouts"))
             shutil.copytree(os.path.join(ROOT, "layouts", "partials", "description"),
                             os.path.join(d, "layouts", "partials", "description"))
+            shutil.copytree(os.path.join(ROOT, "layouts", "partials", "episode"),
+                            os.path.join(d, "layouts", "partials", "episode"))
+            shutil.copytree(os.path.join(ROOT, "data"), os.path.join(d, "data"))
             with open(os.path.join(d, "hugo.toml"), "w", encoding="utf-8") as f:
                 f.write(CONFIG)
             for number, (name, source) in enumerate(episodes.items()):
@@ -90,7 +94,8 @@ class FeedTest(unittest.TestCase):
             subprocess.run(
                 ["hugo", "--source", d, "--destination", out, "--cacheDir", os.path.join(d, "cache")],
                 check=True, capture_output=True)
-            cls.found = {item.findtext("title").lower(): item.findtext("description").strip()
+            # The support section and the contacts follow the notes on every item.
+            cls.found = {item.findtext("title").lower(): item.findtext("description").split(SUPPORT)[0].strip()
                          for item in ET.parse(os.path.join(out, "index.xml")).iter("item")}
             cls.problems = check_site.feed_extras(out)
 

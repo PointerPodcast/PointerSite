@@ -23,6 +23,9 @@ class ItemTitleTest(unittest.TestCase):
             shutil.copy(os.path.join(ROOT, "layouts", "rss.xml"), os.path.join(d, "layouts"))
             shutil.copytree(os.path.join(ROOT, "layouts", "partials", "description"),
                             os.path.join(d, "layouts", "partials", "description"))
+            shutil.copytree(os.path.join(ROOT, "layouts", "partials", "episode"),
+                            os.path.join(d, "layouts", "partials", "episode"))
+            shutil.copytree(os.path.join(ROOT, "data"), os.path.join(d, "data"))
             with open(os.path.join(d, "hugo.toml"), "w", encoding="utf-8") as f:
                 f.write(CONFIG)
             for number, title in enumerate(titles, start=1):

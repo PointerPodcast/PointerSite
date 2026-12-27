@@ -351,12 +351,12 @@ def c6(site):
     return probs[:20]
 
 
-TEXT_BLOCK_RE = re.compile(r'<details class="pp-text">(.*?)</details>', re.S)
+TEXT_BLOCK_RE = re.compile(r'<div class="pp-text" hidden>\s*(<div class="pp-text__body">.*?</div>)\s*</div>', re.S)
 TEXT_BODY_RE = re.compile(r'<div class="pp-text__body">(.*?)</div>', re.S)
 
 
 def c13(site):
-    """Every episode with a transcript has all of its text in the HTML, and no other page has any."""
+    """Every episode with a transcript has all of its text in the HTML, hidden; no other page has any."""
     waiting = {os.path.relpath(os.path.dirname(p), site)
                for p in glob.glob(os.path.join(site, "p", "**", "transcript.json"), recursive=True)}
     if not waiting:
@@ -544,6 +544,45 @@ def c15(site):
     return sorted(p for p in probs if p)[:20]
 
 
+# The parts that layouts/partials/article/components/content.html puts on an episode page, in order.
+SECTIONS = (
+    ("description heading", r'<h2 id="descrizione">', False),
+    ("listen links", r'<div class="pp-listen">', True),
+    ("notes heading", r'<h2 id="note-puntata">', False),
+    ("support section", r'<h2 id="supporta-il-pointerpodcast">', True),
+    ("contacts", r'<h2 id="i-nostri-contatti">', True),
+)
+
+
+def c17(site):
+    """Episode pages and feed items have the standard parts once, and in order."""
+    probs = []
+    for rel, page in full_pages(site):
+        if 'data-pp-scope="card"' not in page:
+            continue
+        last = 0
+        for name, pattern, required in SECTIONS:
+            found = [m.start() for m in re.finditer(pattern, page)]
+            if len(found) > 1 or (required and not found):
+                probs.append("%s: %s %d times" % (rel, name, len(found)))
+            elif found:
+                if found[0] < last:
+                    probs.append("%s: %s out of order" % (rel, name))
+                last = found[0]
+    try:
+        items = ET.parse(os.path.join(site, "index.xml")).getroot().findall("channel/item")
+    except (OSError, ET.ParseError):
+        items = []  # C2 reports a missing or malformed feed
+    for item in items:
+        text = item.findtext("description") or ""
+        for name, pattern, required in SECTIONS:
+            if required and name != "listen links" and len(re.findall(pattern, text)) != 1:
+                probs.append("item '%s': expected the %s once in the feed" % (item.findtext("title"), name))
+        if "pp-listen" in text or "Ascoltaci anche su" in text:
+            probs.append("item '%s': listen links in the feed" % item.findtext("title"))
+    return sorted(probs)[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -570,6 +609,7 @@ def main():
     results.append(report("C10 episode YouTube links are valid", c10(site)))
     results.append(report("C12 one h1 on every page", check_h1(site)))
     results.append(report("C15 structured data", c15(site)))
+    results.append(report("C17 episode page structure", c17(site)))
     return 0 if all(results) else 1
 
 

@@ -1,0 +1,102 @@
+# The links and texts shown on every episode page and in the RSS feed.
+# Change them here: nothing is copied into the episode files.
+# See layouts/partials/episode/.
+
+# The big button above the episode notes (website only).
+telegram:
+  url: https://t.me/pointerpodcastgruppo
+  title: Unisciti al gruppo Telegram
+  subtitle: Discuti della puntata con noi
+
+# "Ascoltaci anche su" (website only, never in the feed).
+listen_title: Ascoltaci anche su
+listen:
+  - name: Spotify
+    url: https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh
+    icon: /images/listen/spotify.jpg
+  - name: Apple Podcasts
+    url: https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870
+    icon: /images/listen/apple.jpg
+  - name: YouTube
+    url: https://www.youtube.com/@pointerpodcast
+    icon: /images/listen/youtube.jpg
+  - name: Amazon Music
+    url: https://music.amazon.it/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2
+    icon: /images/listen/amazonmusic.jpg
+  - name: Deezer
+    url: https://www.deezer.com/it/show/1003932121
+    icon: /images/listen/deezer.jpg
+  - name: Pocket Casts
+    url: https://pocketcasts.com/podcast/pointerpodcast/3efa8360-74cc-0138-eddb-0acc26574db2
+    icon: /images/listen/pocketcasts.jpg
+  - name: Castamatic
+    url: https://castamatic.com/itunes/1465505870
+    icon: /images/listen/castamatic.jpg
+  - name: RSS
+    url: https://pointerpodcast.it/index.xml
+    icon: /images/listen/rss.svg
+
+# Round icons on the website, text links in the feed.
+contacts_title: I nostri contatti
+contacts:
+  - name: Telegram
+    url: https://t.me/pointerpodcastgruppo
+    icon: /images/telegram.png
+  - name: LinkedIn
+    url: https://www.linkedin.com/company/pointerpodcast/
+    icon: /images/linkedin.png
+  - name: YouTube
+    url: https://www.youtube.com/@pointerpodcast
+    icon: /images/youtube.png
+  - name: Instagram
+    url: https://www.instagram.com/pointerpodcast/
+    icon: /images/instagram.png
+  - name: Twitch
+    url: https://www.twitch.tv/pointerpodcast
+    icon: /images/twitch.png
+  - name: Twitter
+    url: https://twitter.com/PointerPodcast
+    icon: /images/twitter.png
+  - name: Email
+    url: mailto:info@pointerpodcast.it
+    icon: /images/listen/mail.svg
+
+# The support section, the same on the website and in the feed.
+support:
+  title: Supporta il PointerPodcast
+  amazon_title: Compra su Amazon
+  amazon_note: (per te il prezzo non cambia, a noi arriva una piccola commissione)
+  # A temporary promotion is one more entry with an end date. It is shown up to and
+  # including that day and left out by every build after it:
+  #   - name: Nome della promozione
+  #     url: https://...
+  #     until: 2027-01-31
+  amazon:
+    - name: Fai acquisti partendo dalla nostra vetrina Amazon
+      url: https://amzn.to/3V9YYXo
+    - name: Iscriviti ad Audible dal nostro link
+      url: https://amzn.to/4xWsNtI
+    - name: Iscriviti a Kindle+ dal nostro link
+      url: https://link.amazon/A09Rq9L26
+    - name: Iscriviti ad Amazon Music Unlimited dal nostro link
+      url: https://link.amazon/A0iInEXMJ
+    - name: Iscriviti ad Amazon Prime dal nostro link
+      url: https://link.amazon/B097fElWl
+    - name: Sei uno studente? Iscriviti a Prime Student dal nostro link
+      url: https://link.amazon/B0hLxighl
+  # Shown only on episodes with `product` in their front matter.
+  product_title: Prodotto della settimana
+  reviews_title: Lascia una recensione
+  reviews:
+    - name: Su Apple Podcasts
+      url: https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870
+    - name: Su Spotify
+      url: https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh
+    - name: Dai le stelle su Pocket Casts
+      url: https://pocketcasts.com/podcast/pointerpodcast/3efa8360-74cc-0138-eddb-0acc26574db2
+    - name: Iscriviti e commenta su YouTube
+      url: https://www.youtube.com/@pointerpodcast
+  more:
+    name: Tutti i modi per supportarci
+    url: https://pointerpodcast.it/supportaci/
+  disclosure: In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.

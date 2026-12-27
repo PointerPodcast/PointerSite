@@ -1,4 +1,31 @@
-{{ partial "youtube/embed.html" . }}
+{{- if eq .Section "post" -}}
+{{- /* Every episode page, in this order. The episode file holds only the description, the
+       notes, `product` and `youtube`; the rest comes from data/links.yaml. */ -}}
+<section class="article-content pp-episode">
+    {{- with partial "description/paragraphs.html" .Params.description }}
+    <h2 id="descrizione">Descrizione</h2>
+    <div class="pp-description">
+      {{ . | safeHTML }}
+    </div>
+    {{- end }}
+    {{ partial "episode/listen.html" . }}
+    {{- if trim .Content " \r\n\t" }}
+    {{- if .Params.podcast }}
+    <h2 id="note-puntata">Note Puntata</h2>
+    {{- end }}
+    {{ .Content }}
+    {{- end }}
+    {{- $video := partial "youtube/embed.html" . }}
+    {{- if trim $video " \r\n\t" }}
+    <h2 id="video">Video</h2>
+    {{ $video }}
+    {{- end }}
+    {{ partial "episode/support.html" . }}
+    {{ partial "episode/contacts.html" (dict "icons" true) }}
+</section>
+{{- else -}}
 <section class="article-content">
+    <!-- Refer to https://discourse.gohugo.io/t/is-there-a-way-to-find-and-replace-specific-text-in-content-markdown-files-during-build/30142 -->
     {{ .Content }}
 </section>
+{{- end -}}

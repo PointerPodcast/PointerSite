@@ -15,9 +15,6 @@ from urllib.parse import unquote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://pointerpodcast.it/"
 LOGO = BASE + "images/logo_puntata.png"
-# These badges live in article/components/details.html, which the transcript and
-# player pull request rewrites (with alt text), so they are not fixed here.
-ALT_PENDING = {"/images/telegram_group.svg", "/images/apple_podcast.svg", "/images/spotify.svg"}
 
 
 class Page(HTMLParser):
@@ -128,7 +125,7 @@ class BuiltSite(unittest.TestCase):
     def test_images_have_alt_attributes(self):
         missing = sorted({"%s: %s" % (rel, img.get("src"))
                           for rel, page in self.pages.items() for img in page.images
-                          if "alt" not in img and img.get("src") not in ALT_PENDING})
+                          if "alt" not in img})
         self.assertEqual(missing[:40], [], "%d images without alt" % len(missing))
 
 

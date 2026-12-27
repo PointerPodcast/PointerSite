@@ -40,7 +40,12 @@
             <enclosure url="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" length="{{ .Params.podcast_bytes }}" type="audio/mpeg" />
             <guid isPermaLink="true">{{ .Permalink }}</guid>
             <pubDate>{{ .Params.date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-            <description>{{ partial "description/paragraphs.html" .Description }}{{ partial "description/feed.html" .Content | html }}</description>
+            {{- /* Show notes: description, notes, then the same support section as the page and the
+                   contacts as text links. No video and no "Ascoltaci anche su": website only. */ -}}
+            {{- $notes := printf "%s" (partial "description/feed.html" .Content) }}
+            {{- if and .Params.podcast (trim $notes " \r\n\t") }}{{ $notes = printf "<h2 id=\"note-puntata\">Note Puntata</h2>\n%s" $notes }}{{ end }}
+            {{- $notes = printf "%s\n%s\n%s" $notes (partial "episode/support.html" .) (partial "episode/contacts.html" (dict "icons" false)) }}
+            <description>{{ partial "description/paragraphs.html" .Description }}{{ $notes | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
             {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
