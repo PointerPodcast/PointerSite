@@ -1,0 +1,5 @@
+{{- /* Pages 2, 3, ... of a list are their own canonical. Pointing them at page 1 while
+       they are noindex would tell search engines to drop page 1 too. */ -}}
+{{- $url := .Permalink -}}
+{{- if gt (partial "seo/page-number.html" .) 1 }}{{ $url = .Paginator.URL | absURL }}{{ end -}}
+{{- return $url -}}

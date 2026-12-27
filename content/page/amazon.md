@@ -1,6 +1,7 @@
 ---
 title: I nostri prodotti amazon preferiti
 slug: "amazon"
+noindex: true
 ---
 
 **Ti ricordiamo che acquistando prodotti da questa pagina tramite i link Amazon, ci aiuterai a sostenere il podcast senza costi aggiuntivi per te. Grazie per il supporto!**

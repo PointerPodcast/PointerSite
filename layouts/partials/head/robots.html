@@ -1,0 +1,4 @@
+{{- /* Thin pages, and pages 2, 3, ... of every list, stay out of search engines. */ -}}
+{{- if or (partial "seo/noindex.html" .) (gt (partial "seo/page-number.html" .) 1) -}}
+<meta name="robots" content="noindex,follow">
+{{- end -}}
