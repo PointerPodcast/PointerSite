@@ -1,0 +1,11 @@
+{{- /* A guest page. */ -}}
+{{- $data := dict "@type" "Person" "name" .Title "url" .Permalink -}}
+{{- with .Params.bio -}}
+  {{- $data = merge $data (dict "description" .) -}}
+{{- end -}}
+{{- with .Params.image -}}
+  {{- if fileExists (printf "static/%s" .) -}}
+    {{- $data = merge $data (dict "image" (absURL .)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}
