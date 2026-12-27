@@ -7,7 +7,7 @@
     <div class="pp-card__head">
       <a href="{{ .RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ $art | relURL }}" alt=""></a>
       <div class="pp-card__meta">
-        <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
+        <h1 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h1>
         {{- if not .Date.IsZero -}}
         <footer class="article-time">
           {{ partial "helper/icon" "clock" }}
@@ -47,9 +47,9 @@
 
 {{ else }}
 <div class="article-details">
-  <h2 class="article-title">
+  <h1 class="article-title">
     <a href="{{ .RelPermalink }}">{{- .Title -}}</a>
-  </h2>
+  </h1>
   {{- if not .Date.IsZero -}}
   <footer class="article-time">
     {{ partial "helper/icon" "clock" }}

@@ -9,6 +9,7 @@ import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from urllib.parse import unquote
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -300,6 +301,25 @@ def c9(site):
     return probs
 
 
+class H1Counter(HTMLParser):
+    count = 0
+
+    def handle_starttag(self, tag, attrs):
+        self.count += tag == "h1"
+
+
+def check_h1(site):
+    """Every page built from the layouts has exactly one h1."""
+    probs = []
+    for rel, page in full_pages(site):
+        counter = H1Counter()
+        counter.feed(page)
+        if counter.count != 1:
+            probs.append("%s: %d h1 elements, expected 1" % (rel, counter.count))
+    probs.sort()
+    return probs[:20] + (["... %d more" % (len(probs) - 20)] if len(probs) > 20 else [])
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -319,6 +339,7 @@ def main():
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
     results.append(report("C9 mini player and navigation", c9(site)))
+    results.append(report("C12 one h1 on every page", check_h1(site)))
     return 0 if all(results) else 1
 
 
