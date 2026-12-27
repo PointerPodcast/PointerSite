@@ -82,6 +82,13 @@ class BuiltSite(unittest.TestCase):
         self.assertEqual([str(p) for p in deep if p.read_text(encoding="utf-8").count(NOINDEX) != 1], [])
         self.assertEqual([u for u in self.listed if re.search(r"(^|/)page/\d+/", u)], [])
 
+    def test_every_page_of_a_list_is_its_own_canonical(self):
+        for path in ("", "page/2/", "post/page/3/", "categories/podcast/page/2/",
+                     "tags/quantum-computing/page/2/", "archives/"):
+            with self.subTest(path=path):
+                found = re.findall(r"""<link rel=["']canonical["'] href=["']([^"']*)["']""", self.html(path))
+                self.assertEqual(found, [BASE + path])
+
     def test_main_pages_stay_indexable(self):
         for path in ("", "archives/", "chi-siamo/", "init/", "il-pointerpodcast/",
                      "supportaci/", "guests/", "post/"):
