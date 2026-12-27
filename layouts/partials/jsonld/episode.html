@@ -1,0 +1,56 @@
+{{- /* A property is left out when the front matter has no value for it. */ -}}
+{{- $audio := printf "%s%s" .Site.Params.podcast.hosting .Params.podcast -}}
+{{- $data := dict
+  "@type" "PodcastEpisode"
+  "name" .Title
+  "url" .Permalink
+  "partOfSeries" (dict "@type" "PodcastSeries" "name" .Site.Params.podcast.podcastTitle "url" site.Home.Permalink)
+  "associatedMedia" (dict "@type" "AudioObject" "contentUrl" $audio "encodingFormat" "audio/mpeg") -}}
+
+{{- with .Params.description -}}
+  {{- with partial "jsonld/first-paragraph.html" . -}}
+    {{- $data = merge $data (dict "description" (htmlUnescape (truncate 300 .))) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not .Date.IsZero -}}
+  {{- $data = merge $data (dict "datePublished" (.Date.Format "2006-01-02")) -}}
+{{- end -}}
+{{- with partial "jsonld/duration.html" .Params.duration -}}
+  {{- $data = merge $data (dict "duration" .) -}}
+{{- end -}}
+{{- /* `string`, because episode 0 is a number too. */ -}}
+{{- if string .Params.episode -}}
+  {{- $data = merge $data (dict "episodeNumber" .Params.episode) -}}
+{{- end -}}
+
+{{- /* Guests listed in the front matter that have a file in data/guests. */ -}}
+{{- $guests := slice -}}
+{{- range .Params.guests -}}
+  {{- range $key, $_ := . -}}
+    {{- with index hugo.Data.guests $key -}}
+      {{- $guest := dict "@type" "Person" "name" .Name -}}
+      {{- with site.GetPage (printf "/page/guests/%s/%s.md" .url .url) -}}
+        {{- $guest = merge $guest (dict "url" .Permalink) -}}
+      {{- end -}}
+      {{- $guests = $guests | append $guest -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $guests -}}
+  {{- $data = merge $data (dict "contributor" .) -}}
+{{- end -}}
+
+{{- /* Optional `youtube` link: watch?v=, youtu.be/ or /live/. */ -}}
+{{- with .Params.youtube -}}
+  {{- $url := trim (printf "%v" .) " \t\r\n" -}}
+  {{- with findRESubmatch `^https?://(?:(?:(?:www|m)\.)?youtube\.com/(?:watch\?(?:[^#]*&)?v=|live/)|youtu\.be/)([A-Za-z0-9_-]{11})(?:[?&#/].*)?$` $url 1 -}}
+    {{- $id := index . 0 1 -}}
+    {{- $data = merge $data (dict "video" (dict
+      "@type" "VideoObject"
+      "name" $.Title
+      "url" $url
+      "embedUrl" (printf "https://www.youtube-nocookie.com/embed/%s" $id)
+      "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id))) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

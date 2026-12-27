@@ -1,0 +1,12 @@
+{{- /* JSON-LD for search engines: the podcast on the home, each episode, each guest page. */ -}}
+{{- $data := false -}}
+{{- if .IsHome -}}
+  {{- $data = partial "jsonld/series.html" . -}}
+{{- else if and .IsPage (eq .Type "episode") .Params.podcast -}}
+  {{- $data = partial "jsonld/episode.html" . -}}
+{{- else if and .IsPage (eq .Type "guests") -}}
+  {{- $data = partial "jsonld/person.html" . -}}
+{{- end -}}
+{{- with $data }}
+<script type="application/ld+json">{{ merge (dict "@context" "https://schema.org") . | jsonify | safeJS }}</script>
+{{ end -}}
