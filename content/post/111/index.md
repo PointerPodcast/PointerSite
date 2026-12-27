@@ -8,6 +8,7 @@ episode: 111
 podcast: pointer111.mp3
 podcast_bytes: 20734126
 type: episode
+youtube: https://www.youtube.com/watch?v=oo-jDhgLBR0
 artwork: pp111.jpeg
 duration: 00:43:03
 ---

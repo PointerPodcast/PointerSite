@@ -8,6 +8,7 @@ episode: 95
 podcast: pointer95.mp3
 podcast_bytes: 39244385
 type: episode
+youtube: https://www.youtube.com/watch?v=9ZQYA7gsG3s
 artwork: pp95.jpeg
 duration: 01:21:24
 ---

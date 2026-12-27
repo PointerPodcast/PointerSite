@@ -8,6 +8,7 @@ episode: 154
 podcast: pointer154.mp3
 podcast_bytes: 33872388
 type: episode
+youtube: https://www.youtube.com/watch?v=I4qpxvUDnb0
 artwork: pp154.png
 duration: 01:10:04
 ---

@@ -8,6 +8,7 @@ episode: 100
 podcast: pointer100.mp3
 podcast_bytes: 34536806
 type: episode
+youtube: https://www.youtube.com/watch?v=ric3H1KrmMQ
 artwork: pp100.jpeg
 duration: 01:11:36
 ---

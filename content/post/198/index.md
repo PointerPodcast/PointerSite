@@ -8,6 +8,7 @@ episode: 198
 podcast: pointer198.mp3
 podcast_bytes: 29376655
 type: episode
+youtube: https://www.youtube.com/watch?v=jp3mYJmLtag
 artwork: pp198.jpeg
 duration: 01:00:50
 ---

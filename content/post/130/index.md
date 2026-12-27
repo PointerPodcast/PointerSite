@@ -8,6 +8,7 @@ episode: 130
 podcast: pointer130.mp3
 podcast_bytes: 28576250
 type: episode
+youtube: https://www.youtube.com/watch?v=HLWrSHYBAhY
 artwork: pp130.jpeg
 duration: 00:59:12
 ---

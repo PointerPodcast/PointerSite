@@ -8,6 +8,7 @@ episode: 120
 podcast: pointer120.mp3
 podcast_bytes: 32011037
 type: episode
+youtube: https://www.youtube.com/watch?v=0fd3PdhSc7k
 artwork: pp120.jpeg
 duration: 01:06:23
 ---

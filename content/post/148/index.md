@@ -8,6 +8,7 @@ episode: 148
 podcast: pointer148.mp3
 podcast_bytes: 28551349
 type: episode
+youtube: https://www.youtube.com/watch?v=OCWfZBV4gCg
 artwork: pp148.png
 duration: 00:58:45
 ---

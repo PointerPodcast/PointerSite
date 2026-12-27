@@ -8,6 +8,7 @@ episode: 179
 podcast: pointer179.mp3
 podcast_bytes: 25925693
 type: episode
+youtube: https://www.youtube.com/watch?v=uLOy-O2OiRE
 artwork: pp179.png
 duration: 00:53:25
 ---

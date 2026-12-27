@@ -8,6 +8,7 @@ episode: 168
 podcast: pointer168.mp3
 podcast_bytes: 24645810
 type: episode
+youtube: https://www.youtube.com/watch?v=S9nTopvkTGQ
 artwork: pp168.jpeg
 duration: 00:42:54
 ---

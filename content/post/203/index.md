@@ -8,6 +8,7 @@ episode: 203
 podcast: pointer203.mp3
 podcast_bytes: 15694806
 type: episode
+youtube: https://www.youtube.com/watch?v=najiUH_2tpw
 artwork: pp203.jpeg
 duration: 00:32:23
 ---

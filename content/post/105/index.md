@@ -8,6 +8,7 @@ episode: 105
 podcast: pointer105.mp3
 podcast_bytes: 12133748
 type: episode
+youtube: https://www.youtube.com/watch?v=qvXy6a8SoBI
 artwork: pp105.png
 duration: 00:24:13
 ---

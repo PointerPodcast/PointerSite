@@ -8,6 +8,7 @@ episode: 161
 podcast: pointer161.mp3
 podcast_bytes: 44975972
 type: episode
+youtube: https://www.youtube.com/watch?v=ZBbOu4Ejay0
 artwork: pp161.png
 duration: 01:32:59
 ---

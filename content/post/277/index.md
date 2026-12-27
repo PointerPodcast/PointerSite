@@ -8,6 +8,7 @@ episode: 277
 podcast: pointer277.mp3
 podcast_bytes: 29209812
 type: episode
+youtube: https://www.youtube.com/watch?v=mSbp0TWRguo
 artwork: pp277.png
 duration: 00:59:52
 ---

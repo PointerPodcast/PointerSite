@@ -8,6 +8,7 @@ episode: 144
 podcast: pointer144.mp3
 podcast_bytes: 22922568
 type: episode
+youtube: https://www.youtube.com/watch?v=w_k8_p43U98
 artwork: pp144.jpeg
 duration: 00:47:31
 ---

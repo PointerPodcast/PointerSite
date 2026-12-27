@@ -8,6 +8,7 @@ episode: 145
 podcast: pointer145.mp3
 podcast_bytes: 32906640
 type: episode
+youtube: https://www.youtube.com/watch?v=SMYkXrUzBsg
 artwork: pp145.png
 duration: 01:07:54
 ---

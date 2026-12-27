@@ -8,6 +8,7 @@ episode: 312
 podcast: pointer312.mp3
 podcast_bytes: 81034599
 type: episode
+youtube: https://www.youtube.com/watch?v=UcSaMzgIYvU
 artwork: pp312.jpeg
 duration: 00:56:16
 ---

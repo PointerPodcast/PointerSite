@@ -8,6 +8,7 @@ episode: 314
 podcast: pointer314.mp3
 podcast_bytes: 22121511
 type: episode
+youtube: https://www.youtube.com/watch?v=lge1xKsHxGM
 artwork: pp314.png
 duration: 00:45:56
 ---

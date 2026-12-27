@@ -8,6 +8,7 @@ episode: 200
 podcast: pointer200.mp3
 podcast_bytes: 31907424
 type: episode
+youtube: https://www.youtube.com/watch?v=SGaaBPfTuj8
 artwork: pp200.png
 duration: 01:05:33
 ---

@@ -8,6 +8,7 @@ episode: 114
 podcast: pointer114.mp3
 podcast_bytes: 20431242
 type: episode
+youtube: https://www.youtube.com/watch?v=B7b4H2h7sNQ
 artwork: pp114.png
 duration: 00:41:29
 ---

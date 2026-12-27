@@ -8,6 +8,7 @@ episode: 263
 podcast: pointer263.mp3
 podcast_bytes: 34196114
 type: episode
+youtube: https://www.youtube.com/watch?v=7LPYJTPS_qg
 artwork: pp263.jpeg
 duration: 01:10:47
 ---

@@ -8,6 +8,7 @@ episode: 137
 podcast: pointer137.mp3
 podcast_bytes: 29589566
 type: episode
+youtube: https://www.youtube.com/watch?v=TyaGjZzBwc0
 artwork: pp137.png
 duration: 01:01:25
 ---

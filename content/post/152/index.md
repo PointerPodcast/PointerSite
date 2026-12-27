@@ -8,6 +8,7 @@ episode: 152
 podcast: pointer152.mp3
 podcast_bytes: 25734088
 type: episode
+youtube: https://www.youtube.com/watch?v=cr1iTHkU98o
 artwork: pp152.jpeg
 duration: 00:53:03
 ---

@@ -8,6 +8,7 @@ episode: 125
 podcast: pointer125.mp3
 podcast_bytes: 23153656
 type: episode
+youtube: https://www.youtube.com/watch?v=2KqW3WAAuhs
 artwork: pp125.png
 duration: 00:47:13
 ---

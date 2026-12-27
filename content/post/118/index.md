@@ -8,6 +8,7 @@ episode: 118
 podcast: pointer118.mp3
 podcast_bytes: 29016171
 type: episode
+youtube: https://www.youtube.com/watch?v=HELfWHfNtnQ
 artwork: pp118.png
 duration: 00:59:21
 ---

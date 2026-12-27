@@ -8,6 +8,7 @@ episode: 139
 podcast: pointer139.mp3
 podcast_bytes: 28899690
 type: episode
+youtube: https://www.youtube.com/watch?v=HgyISed5G3E
 artwork: pp139.png
 duration: 00:59:41
 ---

@@ -8,6 +8,7 @@ episode: 131
 podcast: pointer131.mp3
 podcast_bytes: 28320527
 type: episode
+youtube: https://www.youtube.com/watch?v=p2hr7bt7xiU
 artwork: pp131.jpeg
 duration: 00:58:39
 ---

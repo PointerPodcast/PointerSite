@@ -8,6 +8,7 @@ episode: 134
 podcast: pointer134.mp3
 podcast_bytes: 31823746
 type: episode
+youtube: https://www.youtube.com/watch?v=zUwz_kTew08
 artwork: pp134.png
 duration: 01:05:41
 ---

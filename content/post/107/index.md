@@ -8,6 +8,7 @@ episode: 107
 podcast: pointer107.mp3
 podcast_bytes: 18530321
 type: episode
+youtube: https://www.youtube.com/watch?v=B34eaXQID8M
 artwork: pp107.jpeg
 duration: 00:38:18
 ---

@@ -8,6 +8,7 @@ episode: 101
 podcast: pointer101.mp3
 podcast_bytes: 20352719
 type: episode
+youtube: https://www.youtube.com/watch?v=tBfRvJDnfco
 artwork: pp101.jpeg
 duration: 00:42:08
 ---

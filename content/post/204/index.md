@@ -8,6 +8,7 @@ episode: 204
 podcast: pointer204.mp3
 podcast_bytes: 27540157
 type: episode
+youtube: https://www.youtube.com/watch?v=x_P-0quauc4
 artwork: pp204.png
 duration: 00:57:14
 ---

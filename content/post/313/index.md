@@ -8,6 +8,7 @@ episode: 313
 podcast: pointer313.mp3
 podcast_bytes: 20376526
 type: episode
+youtube: https://www.youtube.com/watch?v=eIJPllFzNb0
 artwork: pp313.png
 duration: 00:42:19
 ---

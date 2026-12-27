@@ -8,6 +8,7 @@ episode: 128
 podcast: pointer128.mp3
 podcast_bytes: 27663713
 type: episode
+youtube: https://www.youtube.com/watch?v=vZUfJFZb4Z8
 artwork: pp128.jpeg
 duration: 00:57:22
 ---

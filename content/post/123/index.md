@@ -8,6 +8,7 @@ episode: 123
 podcast: pointer123.mp3
 podcast_bytes: 37077709
 type: episode
+youtube: https://www.youtube.com/watch?v=qNMRoN1LXIM
 artwork: pp123.jpeg
 duration: 01:16:57
 ---
