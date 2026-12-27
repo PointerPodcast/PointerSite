@@ -258,6 +258,46 @@ def c6(site):
     return probs[:20]
 
 
+TEXT_BLOCK_RE = re.compile(r'<details class="pp-text">(.*?)</details>', re.S)
+TEXT_BODY_RE = re.compile(r'<div class="pp-text__body">(.*?)</div>', re.S)
+
+
+def c13(site):
+    """Every episode with a transcript has all of its text in the HTML, and no other page has any."""
+    waiting = {os.path.relpath(os.path.dirname(p), site)
+               for p in glob.glob(os.path.join(site, "p", "**", "transcript.json"), recursive=True)}
+    if not waiting:
+        return ["no published transcripts"]
+    probs = []
+    for rel, page in full_pages(site):
+        folder = os.path.dirname(rel)
+        blocks = TEXT_BLOCK_RE.findall(page)
+        if os.path.basename(rel) != "index.html" or folder not in waiting:
+            if blocks:
+                probs.append("%s: transcript text on a page that is not its episode" % rel)
+            continue
+        waiting.remove(folder)
+        body = TEXT_BODY_RE.search(blocks[0]) if len(blocks) == 1 else None
+        if not body:
+            probs.append("%s: expected the transcript text once" % rel)
+            continue
+        try:
+            with open(os.path.join(site, folder, "transcript.json"), encoding="utf-8") as f:
+                spoken = [text for _, text in json.load(f)]
+            expected = " ".join(spoken).split()
+        except (ValueError, TypeError):
+            continue  # C6 reports a malformed transcript
+        shown = re.sub(r"</?p>", " ", body.group(1))  # any other tag means unescaped text
+        if "<" in shown or html.unescape(shown).split() != expected:
+            probs.append("%s: the text in the page differs from transcript.json" % rel)
+        longest = max(spoken, key=len, default="")
+        if len(longest) >= 60 and any(longest in listing_text(rel, tag)
+                                      for tag in re.findall(r"<meta\b[^>]*>", page)):
+            probs.append("%s: transcript text in a meta tag" % rel)
+    probs += ["%s: transcript without an episode page" % folder for folder in waiting]
+    return sorted(probs)[:20]
+
+
 def full_pages(site):
     """(relative path, html) of every page built from the layouts.
 
@@ -380,6 +420,7 @@ def main():
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
     results.append(report("C11 unique titles and descriptions", meta_problems(site)))
     results.append(report("C6 episode transcripts", c6(site)))
+    results.append(report("C13 transcript text in the HTML", c13(site)))
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
     results.append(report("C9 mini player and navigation", c9(site)))

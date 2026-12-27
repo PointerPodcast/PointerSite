@@ -93,6 +93,14 @@ main.main:focus { outline: none; } /* focused after in-site navigation, not a co
 .pp-tx mark.is-on { background: var(--pp-accent); color: #fff; }
 .pp-tx__back { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); background: var(--pp-accent); border-color: var(--pp-accent); color: #fff; font-weight: 700; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
 
+/* ---------- transcript as text, below the episode notes (layouts/partials/transcript/text.html) ---------- */
+.pp-text { clear: both; margin: 0 var(--card-padding) var(--card-padding); padding-top: 14px; border-top: 1px solid var(--pp-line); color: var(--card-text-color-main); }
+.pp-text summary { padding: 6px 0; font-size: 1.6rem; font-weight: 700; cursor: pointer; }
+.pp-text summary:focus-visible { outline: 2px solid var(--pp-accent); outline-offset: 2px; }
+.pp-text__note { margin: 8px 0 0; font-size: 1.2rem; font-style: italic; color: var(--card-text-color-secondary); }
+.pp-text__body { max-width: 72ch; font-size: 1.6rem; line-height: 1.8; overflow-wrap: break-word; }
+.pp-text__body p { margin: 1em 0 0; }
+
 /* ---------- mini bar ---------- */
 .pp-mini {
   position: fixed; z-index: 900; left: var(--pp-left); right: 0; bottom: 0;
