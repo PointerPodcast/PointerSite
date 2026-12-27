@@ -84,8 +84,6 @@ EPISODES = {
     5: ('"Diretta."', "https://www.youtube.com/live/liveVideo_5?si=abc"),
     6: ('"Breve."', "https://youtu.be/shortVid-06?t=10"),
     7: (BLOCK, "https://www.youtube.com/watch?v=watchVid_07&t=5s"),
-    # Old episodes have descriptions that are only a line break.
-    8: ('"&nbsp; <br>\\n"', None),
 }
 
 
@@ -124,6 +122,27 @@ class PromotionTest(unittest.TestCase):
         self.assertIn("https://example.org/futura", built)
         self.assertNotIn("scaduta", built)
         self.assertNotIn("quotata", built)
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class BlankDescriptionTest(unittest.TestCase):
+    """Old episodes have descriptions that are only a line break."""
+
+    def test_it_has_no_heading(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            write(os.path.join(tmp, "content", "post", "1", "index.md"),
+                  '---\ntitle: "Pointer[1]: prova"\ndate: 2020-01-01\ntype: episode\n'
+                  'podcast: pointer1.mp3\ndescription: "&nbsp; <br>\\n"\n---\nNote.\n')
+            public = os.path.join(tmp, "public")
+            subprocess.run(
+                ["hugo", "--source", ROOT, "--contentDir", os.path.join(tmp, "content"),
+                 "--destination", public, "--noBuildLock", "--cacheDir", os.path.join(tmp, "cache")],
+                env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+                check=True, capture_output=True)
+            with open(os.path.join(public, "p", "pointer1-prova", "index.html"), encoding="utf-8") as handle:
+                built = handle.read()
+        self.assertNotIn('id="descrizione"', built)
+        self.assertIn('id="note-puntata"', built)
 
 
 @unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
@@ -213,10 +232,6 @@ class EpisodePagesTest(unittest.TestCase):
         self.assertEqual(self.sections(1), ["pp-listen", "note-puntata",
                                             "supporta-il-pointerpodcast", "i-nostri-contatti"])
         self.assertEqual(self.sections(3), ["descrizione", "pp-listen",
-                                            "supporta-il-pointerpodcast", "i-nostri-contatti"])
-
-    def test_a_blank_description_has_no_heading(self):
-        self.assertEqual(self.sections(8), ["pp-listen", "note-puntata",
                                             "supporta-il-pointerpodcast", "i-nostri-contatti"])
 
     def test_shared_links_and_the_product_of_the_episode(self):
