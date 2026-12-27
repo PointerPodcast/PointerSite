@@ -42,6 +42,9 @@ FOLDER_RE = re.compile(r"[a-z0-9][a-z0-9_-]{0,59}")
 AUDIO_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\.mp3")
 GUEST_SLUG_RE = re.compile(r"[a-z0-9_-]+")
 GUEST_IMAGE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_. -]*\.(png|jpe?g|webp)", re.I)
+# "[name](url) optional note", with or without a list marker.
+PRODUCT_RE = re.compile(r"(?:[-*+][ \t]+)?\[((?:[^\[\]]|\[[^\[\]]*\])+)\]"
+                        r"\([ \t]*(https?://(?:[^\s()]|\([^\s()]*\))+)[ \t]*\)(.*)")
 BOT = ["-c", "user.name=github-actions[bot]",
        "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
        "-c", "commit.gpgsign=false"]
@@ -179,12 +182,23 @@ def read_fields(form, root, probe):
         errors.append("Ospiti: una riga per ospite, nomecognome: nome_cognome.jpg, trovato: %s" % ce.code(line))
     values["guests"] = pairs
     values["notes"] = form["notes"]
-    values["product"] = form["product"]
+    values["product"] = []
+    for line in filter(None, (one_line(l) for l in form["product"].split("\n"))):
+        found = PRODUCT_RE.fullmatch(line)
+        if not found or "](" in found.group(3):
+            errors.append("Prodotto della settimana: un prodotto per riga, [nome](link), trovato: %s" %
+                          ce.code(line))
+            continue
+        name, url, note = (part.strip() for part in found.groups())
+        values["product"].append({"name": name, "url": url, "note": note})
     return values, errors, notes
 
 
-def render(values, archetype, number):
-    """The episode file, stamped for pull request `number`."""
+def render(values, number):
+    """The episode file, stamped for pull request `number`.
+
+    The body holds the notes only: the layouts add the listen links, support and contacts.
+    """
     quote = lambda value: json.dumps(value, ensure_ascii=False)  # a JSON string is valid YAML
     description = values["description"].split("\n")
     if len(description) == 1:
@@ -206,15 +220,13 @@ def render(values, archetype, number):
     if values["guests"]:
         lines.append("guests: [%s]" % ", ".join("{%s: %s}" % (quote(s), quote(i)) for s, i in values["guests"]))
 
-    body = ce.parse(archetype)[1]
-    product = values["product"]
-    body = re.sub(r"(?m)^(## Acquista il Prodotto della settimana)[ \t]*\n",
-                  lambda m: "%s\n\n%s\n\n" % (m.group(1), product) if product else "", body, count=1)
-    if values["notes"]:
-        body, found = re.subn(r"(?m)^# Note Puntata[ \t]*$",
-                              lambda m: "%s\n\n%s" % (m.group(0), values["notes"]), body, count=1)
-        if not found:
-            body += "\n# Note Puntata\n\n%s\n" % values["notes"]
+    if values["product"]:
+        lines.append("product:")
+        for product in values["product"]:
+            entry = ["%s: %s" % (key, quote(value)) for key, value in product.items() if value]
+            lines += ["  - " + entry[0]] + ["    " + line for line in entry[1:]]
+
+    body = "\n%s\n" % values["notes"] if values["notes"] else ""
     text = "---\n%s\n---\n%s" % ("\n".join(lines), body)
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
     return text.replace("---\n", "---\n# episode-form pr=%d sha256=%s\n" % (number, digest), 1)
@@ -334,7 +346,7 @@ def write_episode(root, form, number, base, probe):
     if errors:
         return None, errors, notes
 
-    text = render(values, ce.read(os.path.join(root, "archetypes", "episode.md")), number)
+    text = render(values, number)
     if source and source != destination:
         os.makedirs(os.path.join(root, "static", "artworks"), exist_ok=True)
         git(root, "mv", "-f", "--", source, destination)

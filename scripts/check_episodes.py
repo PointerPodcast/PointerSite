@@ -37,6 +37,15 @@ BLOCK_RE = re.compile(r"[|>][+-]?[1-9]?[+-]?")
 # The texts of archetypes/episode.md and of the readme example.
 PLACEHOLDERS = {"primo paragrafo", "secondo paragrafo", "terzo paragrafo",
                 "descrizione", "descrizione della puntata", "todo"}
+# What layouts/partials/episode/ adds to every page, from data/links.yaml and `product`:
+# an episode file holds only its own notes.
+STANDARD_HEADINGS = {"note puntata", "note della puntata", "supporta il pointerpodcast",
+                     "prodotto della settimana", "acquista il prodotto della settimana",
+                     "i nostri contatti", "lascia una recensione su spotify o apple podcast"}
+STANDARD_LINE_RE = re.compile(r"^\W*Unisciti al nostro gruppo Telegram per discutere della puntata"
+                              r"|\[Iscriviti ad Audible dal nostro link"
+                              r"|dalla nostra vetrina Amazon\]", re.I)
+PRODUCT_KEYS = ("name", "url", "note")
 
 
 def read(path):
@@ -95,9 +104,47 @@ def description_problem(text):
     return None
 
 
-def link_problems(body):
+def without_code(body):
     body = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", body, flags=re.S | re.M)
-    body = re.sub(r"`[^`\n]*`", "", body)
+    return re.sub(r"`[^`\n]*`", "", body)
+
+
+def structure_problems(body):
+    """Standard blocks copied into an episode file, which would show twice."""
+    problems = []
+    for line in without_code(body).splitlines():
+        heading = re.match(r"[ \t]{0,3}#{1,6}[ \t]+(.*)", line)
+        title = (heading.group(1) if heading else line).strip(" \t#*").rstrip(":").lower()
+        standard = title in STANDARD_HEADINGS and (heading or line.strip().endswith(":"))
+        if standard or STANDARD_LINE_RE.search(line):
+            problems.append("blocco standard da togliere, la pagina lo aggiunge da sola: %s" % line.strip())
+    return problems
+
+
+def product_problems(value):
+    """`product` is a list of name, url and an optional note, one "key: value" per line."""
+    if value in ("", "[]"):
+        return []
+    items = []
+    for line in value.split("\n"):
+        starts = line.startswith("- ") or line == "-"
+        text = line[1:].strip() if starts else line
+        if starts or not items:
+            items.append({})
+        if not text:
+            continue
+        found = KEY_RE.match(text)
+        if not found or found.group(1) not in PRODUCT_KEYS:
+            return ["product non leggibile, per ogni prodotto servono le righe name, url "
+                    "e (facoltativa) note: %s" % line]
+        items[-1][found.group(1)] = strip_comment(found.group(2).strip()).strip("\"'")
+    if all(item.get("name") and re.match(r"https?://", item.get("url", "")) for item in items):
+        return []
+    return ["product: ogni prodotto deve avere name e un url che inizia con http"]
+
+
+def link_problems(body):
+    body = without_code(body)
     problems = []
     for line in body.splitlines():
         for match in re.finditer(r"\]\[\s*https?:[^\]]*\]?", line):
@@ -234,7 +281,8 @@ def check_file(path, root=REPO_ROOT, probe=None):
             warnings.append("podcast_bytes è %d ma il file online è di %d byte" % (valid_size, remote_size))
 
     guest_errors, guest_warnings = guest_problems(fields.get("guests", ""), root)
-    return errors + guest_errors + link_problems(body), warnings + guest_warnings
+    errors += guest_errors + product_problems(fields.get("product", ""))
+    return errors + structure_problems(body) + link_problems(body), warnings + guest_warnings
 
 
 def all_episodes(root, folder=None):

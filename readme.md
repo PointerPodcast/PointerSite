@@ -84,10 +84,21 @@ type: episode
 artwork: pp315.png
 duration: 00:45:00
 youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO
+product:
+  - name: "Nome del prodotto"
+    url: "https://amzn.to/..."
 ---
+
+- [Un link di cui abbiamo parlato](https://example.org)
+
+### PointerPicks
+
+- [Un consiglio](https://example.org)
 ```
 
 - `description` si scrive con `description: |` e il testo nelle righe successive, rientrato di due spazi. Ogni riga è un paragrafo: non andare a capo a metà frase, e separare i paragrafi con una riga vuota. È solo testo (HTML e Markdown non vengono interpretati). I paragrafi compaiono nella pagina della puntata e nel feed RSS. I testi di esempio vanno sostituiti: il controllo episodi li rifiuta.
+- Sotto il front matter vanno solo le note della puntata. Il titolo "Note Puntata", i link per ascoltare, il blocco "Supporta il PointerPodcast" e i contatti li aggiunge il sito: copiarli nel file fa fallire il controllo episodi.
+- `product` (il prodotto della settimana) è facoltativo: toglierlo se non c'è. Ogni voce ha `name`, `url` e, se serve, `note`.
 - `youtube` è facoltativo: toglierlo se la puntata non è su YouTube. Sono accettati i link `watch?v=`, `youtu.be/` e `/live/`. Il video compare nella pagina della puntata; con un link di altro tipo i controlli falliscono. I link presenti nelle note della puntata non vengono usati.
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.
@@ -110,6 +121,18 @@ python3 scripts/check_episodes.py content/post/315/index.md
 ### 4. Merge
 
 Dopo il merge il workflow `pages.yml` compila il sito, lo pubblica su GitHub Pages e controlla che il sito risponda. L'esito si vede nella scheda Actions.
+
+## Link e testi comuni a tutte le puntate
+
+I link per ascoltare, i link Amazon, per le recensioni e i contatti, e il testo del blocco di supporto stanno in `data/links.yaml`: una modifica lì aggiorna tutte le pagine e il feed RSS. Per una promozione Amazon temporanea aggiungere una voce in `support.amazon`:
+
+```
+    - name: Nome della promozione
+      url: https://...
+      until: 2027-01-31
+```
+
+La voce si vede fino a quel giorno compreso e sparisce alla prima pubblicazione del sito successiva (non c'è una pubblicazione automatica alla scadenza: serve un merge o l'avvio manuale di `pages.yml`).
 
 ## Come creare un nuovo ospite
 
