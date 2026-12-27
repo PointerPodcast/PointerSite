@@ -558,7 +558,8 @@ def c17(site):
     """Episode pages and feed items have the standard parts once, and in order."""
     probs = []
     for rel, page in full_pages(site):
-        if 'data-pp-scope="card"' not in page:
+        # Only under p/: a player elsewhere does not make a page an episode page.
+        if not rel.startswith("p" + os.sep) or 'data-pp-scope="card"' not in page:
             continue
         last = 0
         for name, pattern, required in SECTIONS:

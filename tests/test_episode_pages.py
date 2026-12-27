@@ -96,6 +96,37 @@ def write(path, text):
 
 
 @unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class PromotionTest(unittest.TestCase):
+    """An entry of data/links.yaml with `until` disappears after that day."""
+
+    def test_end_date(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("layouts/partials/episode/support.html",):
+                os.makedirs(os.path.dirname(os.path.join(tmp, name)), exist_ok=True)
+                shutil.copy(os.path.join(ROOT, name), os.path.join(tmp, name))
+            with open(os.path.join(ROOT, "data", "links.yaml"), encoding="utf-8") as handle:
+                links = handle.read()
+            today = datetime.date.today()
+            added = "".join("    - name: %s\n      url: https://example.org/%s\n      until: %s\n"
+                            % (name, name, day) for name, day in (
+                                ("scaduta", today - datetime.timedelta(days=1)), ("oggi", today),
+                                ("futura", "2999-01-01"), ("quotata", '"2000-01-01"')))
+            write(os.path.join(tmp, "data", "links.yaml"),
+                  links.replace("\n  amazon:\n", "\n  amazon:\n" + added))
+            write(os.path.join(tmp, "hugo.toml"),
+                  'disableKinds = ["taxonomy", "term", "RSS", "sitemap"]\n')
+            write(os.path.join(tmp, "layouts", "index.html"), '{{ partial "episode/support.html" . }}')
+            subprocess.run(["hugo", "--source", tmp, "--cacheDir", os.path.join(tmp, "cache")],
+                           check=True, capture_output=True)
+            with open(os.path.join(tmp, "public", "index.html"), encoding="utf-8") as handle:
+                built = handle.read()
+        self.assertIn("https://example.org/oggi", built)
+        self.assertIn("https://example.org/futura", built)
+        self.assertNotIn("scaduta", built)
+        self.assertNotIn("quotata", built)
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
 class EpisodePagesTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -258,37 +289,6 @@ class EpisodePagesTest(unittest.TestCase):
             self.assertIn("L'inizio", value, tag)  # escaped once, not twice
             self.assertNotIn("<p>", value, tag)
         self.assertEqual(by_guid[f"{SITE}/p/pointer1-prova/"].findtext(ITUNES + "summary") or "", "")
-
-
-@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
-class PromotionTest(unittest.TestCase):
-    """An entry of data/links.yaml with `until` disappears after that day."""
-
-    def test_end_date(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            for name in ("layouts/partials/episode/support.html",):
-                os.makedirs(os.path.dirname(os.path.join(tmp, name)), exist_ok=True)
-                shutil.copy(os.path.join(ROOT, name), os.path.join(tmp, name))
-            with open(os.path.join(ROOT, "data", "links.yaml"), encoding="utf-8") as handle:
-                links = handle.read()
-            today = datetime.date.today()
-            added = "".join("    - name: %s\n      url: https://example.org/%s\n      until: %s\n"
-                            % (name, name, day) for name, day in (
-                                ("scaduta", today - datetime.timedelta(days=1)), ("oggi", today),
-                                ("futura", "2999-01-01"), ("quotata", '"2000-01-01"')))
-            write(os.path.join(tmp, "data", "links.yaml"),
-                  links.replace("\n  amazon:\n", "\n  amazon:\n" + added))
-            write(os.path.join(tmp, "hugo.toml"),
-                  'disableKinds = ["taxonomy", "term", "RSS", "sitemap"]\n')
-            write(os.path.join(tmp, "layouts", "index.html"), '{{ partial "episode/support.html" . }}')
-            subprocess.run(["hugo", "--source", tmp, "--cacheDir", os.path.join(tmp, "cache")],
-                           check=True, capture_output=True)
-            with open(os.path.join(tmp, "public", "index.html"), encoding="utf-8") as handle:
-                built = handle.read()
-        self.assertIn("https://example.org/oggi", built)
-        self.assertIn("https://example.org/futura", built)
-        self.assertNotIn("scaduta", built)
-        self.assertNotIn("quotata", built)
 
 
 if __name__ == "__main__":
