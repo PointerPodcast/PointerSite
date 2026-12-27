@@ -68,6 +68,43 @@ def c2(site):
     return probs
 
 
+# Our own show on other platforms. A link to one episode of it (Apple's ?i=…) is fine.
+OUR_SHOW = (
+    r"(?:open\.spotify\.com/(?:[\w-]+/)*show/3XmDzcZv4rCIx1VpWrbrkh"
+    r"|apple\.com/[^\s\"'<>?]*id1465505870(?![^\s\"'<>]*[?&;]i=)"
+    r"|music\.amazon\.[a-z.]+/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2(?!/episodes))")
+OUR_SHOW_RE = re.compile(OUR_SHOW, re.I)
+# "Ascoltaci su <link>" or a link on the whole phrase, but not "Ascoltaci e lascia una recensione su <link>".
+LISTEN_RE = re.compile(
+    r"(?:ascolta|ci trov)(?:(?!recension)[^<.])*<a\b[^>]*" + OUR_SHOW +
+    r"|" + OUR_SHOW + r"[^>]*>\s*(?:ascolta|ci trov)(?:(?!recension)[^<])*<", re.I)
+VIDEO_RE = re.compile(
+    r"<(?:video|embed|object)\b"
+    r"|<iframe\b[^>]*(?:youtube|youtu\.be|vimeo|dailymotion|twitch)", re.I)
+
+
+def feed_extras(site):
+    """The feed has no video embeds and no links to listen to our show elsewhere.
+
+    They are removed by layouts/partials/description/feed.html. Links to our show are
+    fine where the text under the same heading, or the heading, asks for a review.
+    """
+    try:
+        items = ET.parse(os.path.join(site, "index.xml")).getroot().findall("channel/item")
+    except (OSError, ET.ParseError):
+        return []  # C2 reports a missing or malformed feed
+    probs = []
+    for item in items:
+        for section in re.split(r"(?=<h[1-6])", item.findtext("description") or ""):
+            show = LISTEN_RE if re.search("recension", section, re.I) else OUR_SHOW_RE
+            for what, pattern in (("video embed", VIDEO_RE), ("link to listen elsewhere", show)):
+                found = pattern.search(section)
+                if found:
+                    probs.append("item '%s': %s in the feed: %s"
+                                 % (item.findtext("title"), what, found.group(0)[:120]))
+    return probs[:20]
+
+
 def c3(site):
     if not os.path.isfile(MANIFEST):
         return ["manifest not found: %s" % MANIFEST]
@@ -417,6 +454,7 @@ def main():
         print("Site dir unusable, skipping remaining checks.")
         return 1
     results.append(report("C2 feed index.xml", c2(site)))
+    results.append(report("C14 no website-only extras in the feed", feed_extras(site)))
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
