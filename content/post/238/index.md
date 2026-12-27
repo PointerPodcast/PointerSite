@@ -17,24 +17,8 @@ artwork: pp238.png
 duration: 01:05:06
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [200bn Weights of Responsibility](https://medium.com/@felixhill/200bn-weights-of-responsibility-da85a44a2c5e)
 - [On mental health, psychedelics and life](https://docs.google.com/document/d/1-jBoSEVlryiX1IaSzV4vKuihDfm_LgXUznvSpl1T1kg/edit?tab=t.0)
 - [Nvidia shrinks Grace-Blackwell Superchip to power $3K mini PC](https://www.theregister.com/2025/01/07/nvidia_project_digits_mini_pc/)
 - [Meta Now Lets Users Say Gay and Trans People Have ‘Mental Illness’](https://www.wired.com/story/meta-immigration-gender-policies-change/)
 - [Inside Meta’s dehumanizing new speech policies for trans people](https://www.platformer.news/meta-new-trans-guidelines-hate-speech/)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

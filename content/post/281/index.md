@@ -15,21 +15,10 @@ podcast_bytes: 26228896
 type: episode
 artwork: pp281.jpeg
 duration: 00:54:21
+product:
+  - name: "Build a Large Language Model from Scratch"
+    url: "https://amzn.to/45gT1KA"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [Build a Large Language Model from Scratch](https://amzn.to/45gT1KA)
-
-## Note Puntata
 
 - [Il tweet di Anthropic](https://x.com/anthropicai/status/2025997928242811253)
 - [Detecting and preventing distillation attacks](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)
@@ -37,13 +26,3 @@ duration: 00:54:21
 - [Evaluating [AGENTS.md](http://agents.md/): Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988)
 - [Exclusive: Anthropic Drops Flagship Safety Pledge](https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/)
 - [Exclusive: Hegseth gives Anthropic until Friday to back down on AI safeguards](https://www.axios.com/2026/02/24/anthropic-pentagon-claude-hegseth-dario)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

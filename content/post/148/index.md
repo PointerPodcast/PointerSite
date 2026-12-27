@@ -18,25 +18,11 @@ artwork: pp148.png
 duration: 00:58:45
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [L'algoritmo di Twitter](https://github.com/twitter/the-algorithm)
 -   [Ethereum Shangai](https://www.coindesk.com/tech/2023/04/12/ethereums-shanghai-upgrade-activates-starting-new-era-of-staking-withdrawals/)
 -   [Apple Watch Ultra](https://amzn.to/41o5nfw)
 
-## Promozioni
+### Promozioni
 
 -   [Pycon IT](https://pycon.it/en)
 -   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

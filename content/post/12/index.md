@@ -15,8 +15,6 @@ artwork: default.jpg
 duration: 01:10:58
 ---
 
-## Note della puntata
-
 <!-- wp:paragraph -->
 <p>I nuovi iPad Pro:<a href="https://www.saggiamente.com/2020/03/apple-presenta-i-nuovi-ipad-pro-con-magic-keyboard-e-trackpad/"> https://www.saggiamente.com/2020/03/apple-presenta-i-nuovi-ipad-pro-con-magic-keyboard-e-trackpad/</a></p>
 <!-- /wp:paragraph -->
@@ -68,13 +66,3 @@ duration: 01:10:58
 <!-- wp:paragraph -->
 <p>La nostra live su YouTube in cui spieghiamo come avviare un podcast: <a href="https://www.youtube.com/watch?v=OJnSmECEQPw">https://www.youtube.com/watch?v=OJnSmECEQPw</a></p>
 <!-- /wp:paragraph -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

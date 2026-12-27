@@ -17,21 +17,7 @@ artwork: pp113.jpeg
 duration: 00:39:23
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il tweet con i tool per scrivere in inglese](https://twitter.com/heyeaslo/status/1543776620460158976)
 - [DALL-E 2 che crea icone](https://twitter.com/0xCharlota/status/1543868135861805056)
 - [DALL·E 2, Explained: The Promise and Limitations of a Revolutionary AI](https://towardsdatascience.com/dall-e-2-explained-the-promise-and-limitations-of-a-revolutionary-ai-3faf691be220)
 - [dalle-flow](https://github.com/jina-ai/dalle-flow)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

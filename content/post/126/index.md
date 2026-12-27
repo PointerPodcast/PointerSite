@@ -18,22 +18,8 @@ artwork: pp126.jpeg
 duration: 01:16:11
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il blog di Mauro](https://www.intelligenzaetica.it/)
 - [Mauro su Linkedin](https://www.linkedin.com/in/maurobennici/)
 - [xkcd - Selection Bias](https://xkcd.com/2618/)
 - [La puntata su Explainable AI](https://pointerpodcast.it/p/pointer56-why-should-i-trust-you-con-cecilia-panigutti-e-mattia-setzu/)
 - [La puntata sui bias dell'AI](https://pointerpodcast.it/p/pointer94-anche-le-ai-hanno-dei-pregiudizi-con-marta-marchiori-manerba/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

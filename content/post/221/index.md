@@ -19,10 +19,6 @@ artwork: pp221.png
 duration: 01:15:24
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [fzf](https://github.com/junegunn/fzf)
 - [fxftab](https://github.com/Aloxaf/fzf-tab)
 - [Luca Baggi su Linkedin](https://www.linkedin.com/in/lucabaggi/)
@@ -30,12 +26,3 @@ duration: 01:15:24
 - [NixOS](https://nixos.org/)
 - [Nix](https://nixos.org/learn/)
 - [Il blog di Dario](https://dwarez.github.io/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -18,10 +18,6 @@ artwork: pp55.jpg
 duration: 00:47:30
 ---
 
-
-
-## Note della puntata
-
 - [AppStories](https://appstories.net/)
 - [L'articolo sulla vulnerabilità di KubeFlow](https://thehackernews.com/2021/06/crypto-mining-attacks-targeting.html)
 - [Null References: The Billion Dollar Mistake](https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/)
@@ -37,13 +33,3 @@ duration: 00:47:30
 - [Microsoft Q#](https://azure.microsoft.com/it-it/resources/development-kit/quantum-computing/)
 - [Google Cirq](https://quantumai.google/cirq)
 - [Seria A e NFT](https://it.cointelegraph.com/news/la-serie-a-lancia-i-suoi-nft)
-
-I nostri contatti:
-
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

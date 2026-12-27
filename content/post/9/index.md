@@ -12,8 +12,6 @@ artwork: default.jpg
 duration: 01:03:14
 ---
 
-## Note della puntata
-
 <!-- wp:paragraph -->
 <p><strong>Cuffie:</strong><br>- <a href="https://amzn.to/2DkEq3o">Bose Noise Cancelling Headphones 700</a><br>- <a href="https://amzn.to/2pXCNpk">Sony WH-1000XM3</a><br>- <a href="https://amzn.to/33tBU5G">Sennheiser HD 4.50</a><br>- <a href="https://amzn.to/2XPurML">Airpods Pro</a><br>- <a href="https://amzn.to/34osRUD">Airpods Classic</a><br>- <a href="https://amzn.to/2XNRBmZ">Sennheiser PXC 550</a><br>- <a href="https://amzn.to/34orO7j">Airpods Classic con ricarica wireless</a><br>- <a href="https://amzn.to/2KWYqgS">Xiaomi redmi </a><br>- <a href="https://amzn.to/35MKvSz">Bose QuietComfort 35 II</a></p>
 <!-- /wp:paragraph -->
@@ -29,13 +27,3 @@ duration: 01:03:14
 <!-- wp:paragraph -->
 <p><strong>Telefoni:</strong><br>- <a href="https://amzn.to/33nTVlR">Samsung Galaxy A50</a><br>-<a href="https://amzn.to/35BxjzB"> iPhone XR</a><br>- <a href="https://amzn.to/2OMhcbB">Xiaomi Mi A3</a></p>
 <!-- /wp:paragraph -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

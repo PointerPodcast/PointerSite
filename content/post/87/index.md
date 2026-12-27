@@ -17,10 +17,6 @@ artwork: pp87.jpeg
 duration: 00:48:32
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Declarative Machine Learning Systems](https://arxiv.org/abs/2107.08148)
 - [La repo di Ludwig su Github](https://github.com/ludwig-ai/ludwig)
 - [Il sito di Piero](https://w4nderlu.st/about)
@@ -28,13 +24,3 @@ duration: 00:48:32
 - [Piero Molino (Uber AI): Ludwig, a Code-Free Deep Learning Toolbox](https://www.youtube.com/watch?v=IzgxElN5jSA)
 - [Declarative Machine Learning with Ludwig feat. Piero Molino | Stanford MLSys Seminar Episode 13](https://www.youtube.com/watch?v=BTkl_qc0Plc)
 - [Piero Molino — The Secret Behind Building Successful Open Source Projects](https://www.youtube.com/watch?v=iSivXjQWg_c)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

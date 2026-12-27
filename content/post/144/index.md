@@ -18,10 +18,6 @@ artwork: pp144.jpeg
 duration: 00:47:31
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Plex](https://www.plex.tv/)
 -   [Sonarr](https://sonarr.tv/)
 -   [Radarr](https://radarr.video/)
@@ -29,20 +25,10 @@ duration: 00:47:31
 -   [How Tailscale Works](https://tailscale.com/blog/how-tailscale-works/)
 -   [Wireguard](https://www.wireguard.com/)
 
-## Promozioni
+### Promozioni
 
 -   [OS Day 2023](https://2023.osday.dev/)
 -   [Pycon IT](https://pycon.it/en)
 -   [Devfest Pisa 2023](https://devfest.gdgpisa.it/)
 -   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
 -   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

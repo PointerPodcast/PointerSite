@@ -18,20 +18,6 @@ artwork: pp114.png
 duration: 00:41:29
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [How AI could help make Wikipedia entries more accurate](https://tech.fb.com/artificial-intelligence/2022/07/how-ai-could-help-make-wikipedia-entries-more-accurate/)
 - [Il tweet di Meta AI riguardo a Sphere](https://twitter.com/MetaAI/status/1546485094134599680?s=20&t=AgAqTyRC91VAHraXjD4D3w)
 - [Meta launches Sphere, an AI knowledge tool based on open web content, used initially to verify citations on Wikipedia](https://techcrunch.com/2022/07/11/meta-launches-sphere-an-ai-knowledge-tool-based-on-open-web-content-used-initially-to-verify-citations-on-wikipedia/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

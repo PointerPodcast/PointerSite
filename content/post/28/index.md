@@ -15,19 +15,6 @@ artwork: default.jpg
 duration: 00:49:03
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://www.msc.sma.unipi.it">Il museo degli strumenti per il calcolo di Pisa</a></li><li><a href="https://www.msc.sma.unipi.it/mostra-hello-world/">La mostra Hello World a Pisa</a></li><li><a href="https://www.msc.sma.unipi.it/2020/05/msc360/">La visita in VR del museo degli strumenti per il calcolo </a></li></ul>
 <!-- /wp:list -->
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

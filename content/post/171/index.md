@@ -17,10 +17,6 @@ artwork: pp171.jpeg
 duration: 00:54:35
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il sito di Antonio realizzato con Rust Server Components](https://anto.pt/)
 - [Il blog post sui Rust Server Components](https://anto.pt/articles/rust-server-components)
 - [htmx](https://htmx.org/)
@@ -28,17 +24,6 @@ duration: 00:54:35
 - [Il talk di Dan Abramov nominato in puntata](https://www.youtube.com/watch?v=zMf_xeGPn6s)
 - [Xe Iaso](https://xeiaso.net/)
 
-## PointerPicks 
+### PointerPicks
 
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

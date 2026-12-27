@@ -13,8 +13,6 @@ artwork: pp47.jpg
 duration: 00:38:21
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://opensea.io/">OpenSea</a></li><li><a href="https://www.pboy-art.com/">Pboy-art</a></li><li><a href="https://decentraland.org/">Decentraland</a></li><li><a href="https://docs.openzeppelin.com/contracts/2.x/api/token/erc721">La documentazione di Open Zeppelin</a></li><li><a href="https://www.larvalabs.com/cryptopunks">CryptoPunks</a></li></ul>
 <!-- /wp:list -->
@@ -22,13 +20,3 @@ duration: 00:38:21
 <!-- wp:image {"id":643,"sizeSlug":"large"} -->
 <figure class="wp-block-image size-large"><img src="https://i2.wp.com/pointerpodcast.it/wp-content/uploads/2021/04/55kt0i.jpg?fit=780%2C780&amp;ssl=1" alt="" class="wp-image-643"/></figure>
 <!-- /wp:image -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

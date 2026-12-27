@@ -17,26 +17,10 @@ artwork: pp169.jpeg
 duration: 01:05:21
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Perché negli ultimi anni il numero di neo dottori di ricerca in Italia è in costante calo?](https://www.infodata.ilsole24ore.com/2022/11/26/perche-negli-ultimi-anni-il-numero-di-neo-dottori-di-ricerca-in-italia-e-in-costante-calo/)
 - [Ricerca, Solo lo 0,5% degli italiani ha il dottorato di ricerca, contro l’1,2 della media dell’Ue](https://www.panoramasanita.it/2022/02/16/ricerca-solo-lo-05-degli-italiani-ha-il-dottorato-di-ricerca-contro-l12-della-media-dellue/)
 - [Il dottorato di ricerca in Unione europea](https://www.openpolis.it/il-dottorato-di-ricerca-in-unione-europea/)
 
-
-## PointerPicks 
+### PointerPicks
 
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

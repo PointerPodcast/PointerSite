@@ -18,10 +18,6 @@ artwork: pp116.jpeg
 duration: 00:48:11
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Fuzzy Brains](https://www.fuzzybrains.org/it/)
 - [This article isn’t very good. How Product Leaders can better understand and live with Imposter Syndrome (Part 1)](https://www.kateleto.com/articles/imposter-syndrome)
 - [Breaking the cycle of self-doubt: 5 ways to stop feeling like an imposter (Part 2)](https://www.kateleto.com/articles/impostor-syndrome-2)
@@ -29,13 +25,3 @@ duration: 00:48:11
 - [Pensavo di essere io... invece è la Sindrome dell'Impostore. Come trasformare il senso di inadeguatezza nel nostro migliore alleato ](https://www.amazon.it/dp/885505466X/)
 - [The Imposter Cure: Hot to stop feeling like a fraud and escape the mind-trap of imposter syndrome](https://www.amazon.it/dp/1783253061)
 - [L’altra storia: quella delle computer girls](https://hellanetwork.com/2022/04/12/computer-girls/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

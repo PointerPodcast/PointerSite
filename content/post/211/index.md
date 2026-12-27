@@ -15,11 +15,15 @@ podcast_bytes: 27320744
 type: episode
 artwork: pp211.jpeg
 duration: 00:56:23
+product:
+  - name: "Pearls of Algorithm Engineering"
+    url: "https://amzn.to/47A4fbP"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [DMA ed Apple](https://indieweb.social/@stevestreza/112656039226675473)
 - [Apple’s new slogan should be “act different.”](https://ec.social-network.europa.eu/@EUCommission/112670868773681081)
@@ -27,19 +31,3 @@ duration: 00:56:23
 - [Perplexity AI Is Lying about Their User Agent](https://rknight.me/blog/perplexity-ai-is-lying-about-its-user-agent/ )
 - [Perplexity Is a Bullshit Machine](https://www.wired.com/story/perplexity-is-a-bullshit-machine/)
 - [OpenAI and Anthropic are ignoring an established rule that prevents bots scraping online content](https://www.businessinsider.com/openai-anthropic-ai-ignore-rule-scraping-web-contect-robotstxt)
-
-## Supporta il PointerPodcast
-
-- [Pearls of Algorithm Engineering](https://amzn.to/47A4fbP)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

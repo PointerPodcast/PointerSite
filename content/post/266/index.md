@@ -17,27 +17,17 @@ podcast_bytes: 23258434
 type: episode
 artwork: pp266.png
 duration: 00:47:28
+product:
+  - name: "Il vinile di the hives forever forever the hives"
+    url: "https://amzn.to/4ndYE2u"
 ---
-
-## Supporta il PointerPodcast
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [Il vinile di the hives forever forever the hives](https://amzn.to/4ndYE2u)
-
-## Note Puntata
 
 - [Open-Endedness is Essential for Artificial Superhuman Intelligence](https://arxiv.org/abs/2406.04268)
 - [Safety is Essential for Responsible Open-Ended Systems](https://arxiv.org/abs/2502.04512)
 - [Mathematical discoveries from program search with large language models](https://www.nature.com/articles/s41586-023-06924-6)
 - [Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games | Lex Fridman Podcast #475 ](https://www.youtube.com/watch?v=-HzgcbRXUK8&t=4755s)
 
-## PointerPicks
+### PointerPicks
 
 - [Il club dei delitti del giovedì - Netflix](https://www.youtube.com/watch?v=tejQkB4crWk)
 - [Il club dei delitti del giovedì - Il libro](https://amzn.to/4mJcf27)
@@ -46,14 +36,3 @@ duration: 00:47:28
 - [Tre camere a Manhattan](https://amzn.to/4mJcf27)
 - [The Hives](https://amzn.to/4ndYE2u)
 - [Babel](https://amzn.to/4gjFPZF)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

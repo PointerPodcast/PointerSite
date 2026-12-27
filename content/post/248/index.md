@@ -21,24 +21,9 @@ artwork: pp248.png
 duration: 00:58:05
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Docs su Github](https://github.com/suitenumerique/docs)
 - [Repebble](https://repebble.com/)
 - [Why We’re Bringing Pebble Back](https://ericmigi.com/blog/why-were-bringing-pebble-back)
 - [Apple restricts Pebble from being awesome with iPhones](https://ericmigi.com/blog/apple-restricts-pebble-from-being-awesome-with-iphones)
 - [Apple Is Losing Over $1 Billion per Year on Streaming Service, Has 45 Million Apple TV+ Subscribers (Report)](https://variety.com/2025/digital/news/apple-tv-plus-streaming-losses-1-billion-per-year-1236344052/)
 - [worldwithoutcaesars](https://worldwithoutcaesars.com/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

@@ -15,11 +15,13 @@ podcast_bytes: 23282977
 type: episode
 artwork: pp176.jpeg
 duration: 00:48:14
+product:
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [Call of Duty on iPhone 15 Pro - Instagram](https://www.instagram.com/reel/CxyvPgKv0Gu/?igshid=MzRlODBiNWFlZA%3D%3D)
 - [**Meta contributes new features to Python 3.12**](https://engineering.fb.com/2023/10/05/developer-tools/python-312-meta-new-features/)
@@ -30,22 +32,11 @@ duration: 00:48:14
 - [PEP 554](https://peps.python.org/pep-0554/)
 - [**[A Steering Council notice about PEP 703 (Making the Global Interpreter Lock Optional in CPython)](https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474)**](https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474/1)
 - [**PEP 703 – Making the Global Interpreter Lock Optional in CPython**]([https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474](https://peps.python.org/pep-0703/))
-## PointerPicks 
+
+### PointerPicks
 
 - [Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese ](https://amzn.to/3S7a5Nt)
 
-## Supporta il PointerPodcast
+### Promozioni
 
 - [Registrati a Codemotion Talent](https://bit.ly/3tnFi4q)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

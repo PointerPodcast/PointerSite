@@ -19,20 +19,7 @@ artwork: default.jpg
 duration: 00:48:55
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Firefox 130](https://www.mozilla.org/en-US/firefox/130.0/releasenotes/)
 - [Come disattivare l'AI in Firefox](https://meow.social/@Alkaris/113098734925394187#)
 - [Il post di Holly Alpine](https://www.linkedin.com/feed/update/urn:li:activity:7241468126763085825/)
 - [Microsoft’s Hypocrisy on AI](https://www.theatlantic.com/technology/archive/2024/09/microsoft-ai-oil-contracts/679804/?gift=lhL3dXSYCcu9vqTqEbg0OHfJiu_TRdq079IHN4QaSAE&utm_source=copy-link&utm_medium=social&utm_campaign=share)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

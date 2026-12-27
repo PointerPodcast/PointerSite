@@ -13,17 +13,6 @@ artwork: default.jpg
 duration: 00:54:44
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://github.com/dandavison/delta">A viewer for git and diff output</a></li><li><a href="https://www.technologyreview.com/2020/10/08/1009845/a-gpt-3-bot-posted-comments-on-reddit-for-a-week-and-no-one-noticed/">A GPT-3 bot posted comments on Reddit for a week and no one noticed</a></li><li><a href="https://www.digitalocean.com/community/tutorials/understanding-database-sharding">Sharding e Database</a></li><li><a href="https://cryptonomist.ch/2020/10/07/google-cloud-diventa-bp-eos/">Google Cloud diventa BP di EOS</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

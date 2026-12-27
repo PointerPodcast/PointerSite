@@ -12,21 +12,7 @@ artwork: C38DF23A-203D-4B8F-A283-0263A245D9AE.jpeg
 guests: [{"michmurabito": "mich_murabito.jpeg"}]
 duration: 01:04:20
 ---
+
  
- 
- 
- 
-## Note della puntata 
- 
+
 - [DevelopersLife su YouTube](https://www.youtube.com/channel/UCL4rgXTxbH_BAv7IOK4WGlA)
- 
- 
-I nostri contatti:
- 
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

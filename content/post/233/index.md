@@ -17,10 +17,6 @@ artwork: pp233.png
 duration: 00:53:46
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 Per unirti alla nostra leaderboard dell'Advent of Code usa il seguente codice: 283614-5723d02b
 
 - [GitHub Copilot code review in Visual Studio Code (public preview)](https://github.blog/changelog/2024-10-29-github-copilot-code-review-in-visual-studio-code-public-preview/)
@@ -31,12 +27,3 @@ Per unirti alla nostra leaderboard dell'Advent of Code usa il seguente codice: 2
 - [Programming DP](https://programming-dp.com/cover.html)
 - [30DaysOfFLCode](https://github.com/OpenMined/30DaysOfFLCode)
 - [Il post su Tetris e la Differential Privacy](https://www.linkedin.com/posts/aman-priyanshu_30daysofflcode-privacytech-gamedev-activity-7266609414902595584-qT2D/?utm_source=share&utm_medium=member_desktop)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

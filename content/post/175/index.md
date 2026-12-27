@@ -17,31 +17,21 @@ podcast_bytes: 22873219
 type: episode
 artwork: pp175.png
 duration: 00:46:58
+product:
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [Weights & Biases](https://wandb.ai/)
 - [La puntata sul caschetto di Stranger Things](https://pointerpodcast.it/p/pointer172-il-caschetto-di-stranger-things/)
 
-## PointerPicks 
+### PointerPicks
 
 - [Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese ](https://amzn.to/3S7a5Nt)
 
-## Supporta il PointerPodcast
+### Promozioni
 
 - [Registrati a Codemotion Talent](https://bit.ly/3tnFi4q)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

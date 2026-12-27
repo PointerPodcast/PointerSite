@@ -14,18 +14,6 @@ artwork: jaga.png
 duration: 00:54:54
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://lavoro.dev/">Lavoro.dev</a></li><li><a href="https://jagasantagostino.com/">Jagasantagostino.com</a></li><li><a href="https://milano.dev/">milano.dev</a></li><li><a href="https://www.linkedin.com/in/jagasantagostino/">Jaga su Linkedin</a></li><li><a href="https://twitter.com/kandros5591">Jaga su Twitter</a></li><li><a href="https://www.youtube.com/channel/UCVAHAo76wBuFEjnitE9I2xg/videos">Il canale YouTube di Jaga</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

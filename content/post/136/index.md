@@ -18,10 +18,6 @@ artwork: pp136.jpeg
 duration: 01:16:56
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Il sito di Lorenzo](https://404answernotfound.eu/)
 -   [Lorenzo su Github](https://github.com/404answernotfound)
 -   [Lorenzo su Linkedin](https://www.linkedin.com/in/lorenzopieri/)
@@ -45,13 +41,3 @@ duration: 01:16:56
 -   [nomadlife101.com](https://nomadlife101.com/)
 -   [How To Start Your Digital Nomad Journey – 6 Lessons Learned by an Experienced Nomad](https://thenomadescape.com/how-to-start-your-digital-nomad-journey/)
 -   [nomadstays.com](https://www.nomadstays.com/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -17,21 +17,12 @@ podcast_bytes: 29233935
 type: episode
 artwork: pp265.jpeg
 duration: 01:00:45
+product:
+  - name: "Nintendo Switch 2"
+    url: "https://amzn.to/46p6z7y"
+  - name: "Mario Kart World"
+    url: "https://amzn.to/45O0Msa"
 ---
-
-## Supporta il PointerPodcast
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [Nintendo Switch 2](https://amzn.to/46p6z7y)
-- [Mario Kart World](https://amzn.to/45O0Msa)
-
-## Note Puntata
 
 - [Deku Deals](https://www.dekudeals.com/)
 - [Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games | Lex Fridman Podcast #475](https://www.youtube.com/watch?v=-HzgcbRXUK8&t=3218s)
@@ -43,13 +34,3 @@ duration: 01:00:45
 - [Project only Memory](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#h_fb3ac52750)
 - [Mark Zuckerberg freezes AI hiring amid bubble fears](https://www.telegraph.co.uk/business/2025/08/21/zuckerberg-freezes-ai-hiring-amid-bubble-fears/)
 - [The warning signs the AI bubble is about to burst](https://www.telegraph.co.uk/business/2025/08/20/ai-report-triggering-panic-and-fear-on-wall-street/ )
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

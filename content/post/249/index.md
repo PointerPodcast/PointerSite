@@ -17,21 +17,8 @@ artwork: pp249.jpeg
 duration: 00:55:28
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Flower](https://flower.ai/)
 - [OpenAI declares AI race over training on copyrighted works isn’t fair use](https://arstechnica.com/tech-policy/2025/03/openai-urges-trump-either-settle-ai-copyright-debate-or-lose-ai-race-to-china/)
 - [How OpenAI's Ghibli frenzy took a dark turn real fast](https://www.businessinsider.com/openai-studio-ghibli-image-generator-copyright-debate-sam-altman-2025-3)
 - [Studio Ghibli has few legal options to stop OpenAI from ripping off its style](https://www.businessinsider.com/studio-ghibli-openai-chatgpt-image-feature-copyright-law-2025-3)
 - [AI models miss disease in Black and female patients](https://www.science.org/content/article/ai-models-miss-disease-black-female-patients)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

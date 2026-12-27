@@ -15,27 +15,15 @@ podcast_bytes: 26315535
 type: episode
 artwork: pp178.jpeg
 duration: 00:54:02
+product:
+  - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"
+    url: "https://amzn.to/3S7a5Nt"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [Announcing Grok](https://x.ai/)
 - [100,000 Transactions Per Second - TON Sets The World Record On Its First Performance Test](https://blog.ton.org/100000-transactions-per-second-ton-sets-the-world-record-on-its-first-performance-test)
-
-## Supporta il PointerPodcast
-
-- [Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese ](https://amzn.to/3S7a5Nt)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

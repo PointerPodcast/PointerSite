@@ -17,29 +17,9 @@ artwork: pp257.jpeg
 duration: 01:00:25
 ---
 
-
-
-## Supporta il PointerPodcast
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-
-## Note della puntata
-
 - [Zochi Publishes A* Paper](https://www.intology.ai/blog/zochi-acl?utm_source=www.therundown.ai&utm_medium=newsletter&utm_campaign=new-york-times-amazon-ink-ai-deal)
  - [Meet Carl: The First AI System To Produce Academically Peer-Reviewed Research](https://www.autoscience.ai/blog/meet-carl-the-first-ai-system-to-produce-academically-peer-reviewed-research)
 - [The AI Scientist Generates its First Peer-Reviewed Scientific Publication](https://sakana.ai/ai-scientist-first-publication/#fn:1)
 - [The AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)
 - [Academics accuse AI startups of co-opting peer review for publicity](https://techcrunch.com/2025/03/19/academics-accuse-ai-startups-of-co-opting-peer-review-for-publicity/)
 - [The AI Revolution Is Underhyped | Eric Schmidt | TED](https://www.youtube.com/watch?v=id4YRO7G0wE)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

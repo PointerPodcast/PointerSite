@@ -20,23 +20,9 @@ artwork: pp132.jpeg
 duration: 00:57:06
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Cosa ha mostrato Alessandro durante la registrazione?](https://hosting.pointerpodcast.it/images/neve.jpeg)
 -   [ChatGPT](https://openai.com/blog/chatgpt/)
 -   [Open AI Whisper](https://openai.com/blog/whisper/)
 -   [Uno spunto per la nostra idea di progetto Open Source](https://github.com/openai/whisper/discussions/98)
 -   [Un secondo spunto](https://github.com/m1guelpf/yt-whisper)
 -   [Membership Inference Attack](https://arxiv.org/abs/1610.05820)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

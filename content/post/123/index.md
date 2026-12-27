@@ -16,20 +16,6 @@ artwork: pp123.jpeg
 duration: 01:16:57
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Linkedin Learning](https://www.linkedin.com/learning/)
 - [Il libro di Emanuele](https://www.amazon.it/Mastering-Minimal-APIs-ASP-NET-Core/dp/1803237821/)
 - [Il sito di Emanuele](https://www.emanuelebartolesi.com/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -15,35 +15,13 @@ podcast_bytes: 32170394
 type: episode
 artwork: default.jpg
 duration: 00:44:42
+product:
+  - name: "MacBook Neo"
+    url: "https://amzn.to/4t4Z2Ul"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [MacBook Neo](https://amzn.to/4t4Z2Ul)
-
-## Note Puntata
 
 - [Bitwarden Doubled Their Price. I'd Already Left. Here's What You Missed.](https://blog.ppb1701.com/bitwarden-doubled-their-price-id-already-left-heres-what-you-missed)
 - [Self-Hosting Vaultwarden - Taking Back Password Management: Part 8 of “Building a Resilient Home Server” Series](https://blog.ppb1701.com/self-hosting-vaultwarden-taking-back-password-management-part-8-of-building-a-resilient-home-serve)
 - [The Quiet Renovation at Bitwarden](https://blog.ppb1701.com/the-quiet-renovation-at-bitwarden)
 - [Get your passwords out of BitWarden while you still can](https://www.osnews.com/story/145029/get-your-passwords-out-of-bitwarden-while-you-still-can/)
 - [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

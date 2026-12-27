@@ -13,20 +13,7 @@ artwork: default.jpg
 duration: 00:47:14
 ---
 
-## Note della puntata
-
 - [L'articolo sul quantum computing di Google](https://www.technologyreview.com/f/614416/google-researchers-have-reportedly-achieved-quantum-supremacy)
 - Gli articoli sulla privacy di Google li trovate [QUI](https://www.bloomberg.com/news/articles/2019-09-23/google-will-listen-to-your-conversations-again-but-ask-first) e [QUI](https://thehackernews.com/2019/09/google-calendar-search.html)
 - L'indagine di StackOverflow la trovate [QUA](https://www.jetbrains.com/lp/devecosystem-2019/)
 - [L'indagine di JetBrains](https://insights.stackoverflow.com/survey/2019")
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

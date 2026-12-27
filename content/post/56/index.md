@@ -21,14 +21,3 @@ guests: [{"ceciliapanigutti": "cecilia_panigutti.jpg"}, {"mattiasetzu": "mattia_
 artwork: pp56.jpg
 duration: 00:58:35
 ---
-
-
-I nostri contatti:
-
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

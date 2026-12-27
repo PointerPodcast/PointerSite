@@ -10,11 +10,8 @@ podcast_bytes: 37307180
 type: episode
 artwork: pp64.png
 duration: 01:16:39
---- 
+---
 
-
-## Note della puntata 
- 
 - [Unitevi al nostro gruppo Telegram per discutere della puntata e per sapere di più sui discorsi lasciati in sospeso...](https://t.me/pointerpodcastgruppo)
 - [myLibretto](https://play.google.com/store/apps/details?id=libretto.my.greco.com.mylibretto&hl=en&gl=US)
 - [Notability](https://www.gingerlabs.com/)
@@ -41,16 +38,3 @@ duration: 01:16:39
 - [La puntata con Nicola Corti](https://pointerpodcast.it/p/pointer35-kotlin-community-e-open-source-con-nicola-corti/)
 - [SuperHeroesValley](https://www.superheroesvalley.fun)
 - [La puntata in cui abbiamo parlato di SuperHeroesValley](https://pointerpodcast.it/p/pointer44-superheroes-valley-la-nostra-community/)
-
- 
- 
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

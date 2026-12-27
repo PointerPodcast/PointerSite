@@ -14,16 +14,5 @@ guests: [{"carloalessi": "carlo_alessi.jpg"}]
 artwork: default.jpg
 duration: 00:33:39
 ---
-## Note della puntata
 
 - Due interessanti articoli che parlano di FindMy: [Wired](https://www.wired.com/story/apple-find-my-cryptography-bluetooth/) e [Cryptographyengineering](https://blog.cryptographyengineering.com/2019/06/05/how-does-apple-privately-find-your-offline-devices/)
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

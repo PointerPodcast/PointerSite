@@ -19,24 +19,9 @@ artwork: pp241.png
 duration: 01:09:21
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Airbuddy](v2.airbuddy.app)
 - [Deepseek: The Quiet Giant Leading China’s AI Race](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas)
 - [DeepSeek: What the Headlines Miss](https://www.chinatalk.media/p/deepseek-what-the-headlines-miss)
 - [Open-R1: a fully open reproduction of DeepSeek-R1]([huggingface.co/blog/open-r1](http://huggingface.co/blog/open-r1))
 - [DeepSeek-R1 WebGPU](https://huggingface.co/spaces/webml-community/deepseek-r1-webgpu)
 - [Janus Pro WebGPU](https://huggingface.co/spaces/webml-community/janus-pro-webgpu)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

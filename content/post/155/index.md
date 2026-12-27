@@ -20,10 +20,6 @@ artwork: pp155.jpeg
 duration: 01:06:10
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Inside the flop that changed Apple forever](https://www.youtube.com/watch?v=pcYX-2uWwsk)
 -   [Lo spot della Pizza fatta dall’AI](https://www.youtube.com/watch?v=qSewd6Iaj6I)
 -   [Commander Keen 4 gameplay (PC Game, 1991)](https://www.youtube.com/watch?v=hsxdVlo8vSc)
@@ -33,16 +29,6 @@ duration: 01:06:10
 -   [Omniwrite](<[https://omniwrite.ai/](https://omniwrite.ai/)>)
 -   [Just Calm Down About GPT-4 Already](<[https://spectrum.ieee.org/gpt-4-calm-down](https://spectrum.ieee.org/gpt-4-calm-down)>)
 
-## Promozioni
+### Promozioni
 
 -   Codice sconto del 15% per la conferenza [React Native Heroes](https://reactnativeheroes.com/2023/) "RNH-PP-15"
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

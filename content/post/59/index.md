@@ -17,19 +17,5 @@ artwork: lucarestagno.jpg
 duration: 00:32:54
 ---
 
-## Note della puntata 
-
 - [Iterspace](https://www.iterspace.com/)
 - [Il profilo Twitter di Luca Restagno](https://twitter.com/ikoichi)
-
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

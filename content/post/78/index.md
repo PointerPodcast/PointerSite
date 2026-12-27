@@ -15,22 +15,7 @@ podcast_bytes: 27842220
 type: episode
 artwork: pp78.png
 duration: 00:57:23
---- 
-
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata 
+---
 
 - [Devmy](https://devmy.it/)
 - [Devmy su YouTube](https://www.youtube.com/c/Devmy)
-
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -17,26 +17,11 @@ artwork: pp170.jpeg
 duration: 01:05:18
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Gli articoli di Macstories sull'evento Apple](https://www.macstories.net/tag/september-2023-event/)
 - [Apple Spending Millions of Dollars a Day on Conversational AI](https://www.macrumors.com/2023/09/06/apple-conversational-ai-spending/)
 - [Il post riguardo a Linux su Desktop e gaming su iOS](https://elk.zone/mastodon.cloud/@osxreverser@mastodon.social/111053547856889795)
 - [Il video di get him back di Olivia Rodrigo girato con un iPhone 15 Pro](https://www.youtube.com/watch?v=ZsJ-BHohXRI)
 
-## PointerPicks 
+### PointerPicks
 
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

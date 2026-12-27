@@ -15,17 +15,6 @@ tags: ["Quantum Computing"]
 duration: 00:41:52
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://twitter.com/dventu">Davide Venturelli su Twitter</a></li><li><a href="https://www.linkedin.com/in/davideventurelli/">Davide Venturelli su Linkedin</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

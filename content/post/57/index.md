@@ -20,19 +20,7 @@ guests: [{"riccardocipolleschi": "riccardo_cipolleschi.jpg"}]
 artwork: pp57.jpg
 duration: 00:39:12
 ---
-## Note della puntata 
 
 - [Il blog di Riccardo](https://riccardocipolleschi.medium.com/)
 - [L'articolo sul NoCode che abbiamo citato durante la puntata](https://refactoring.fm/p/the-best-no-code-tools-you-should)
 - [Il profilo Linkedin di Riccardo](https://www.linkedin.com/in/riccardocip/)
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

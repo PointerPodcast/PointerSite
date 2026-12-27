@@ -17,18 +17,4 @@ artwork: pp58.jpg
 duration: 00:33:59
 ---
 
-
-## Note della puntata 
-
 - [Uno degli articoli scritti da Francesco](https://medium.com/androiddevelopers/tabletop-mode-on-foldable-devices-d091b3c500b1)
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

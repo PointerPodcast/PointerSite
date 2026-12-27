@@ -10,23 +10,8 @@ podcast_bytes: 13050538
 type: episode
 artwork: pp70.png
 duration: 00:26:06
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Juna su Medium](https://1littleendian.medium.com/)
 - [Juna su Twitter](https://twitter.com/1littleendian?lang=en)
 - [Mazes for Programmers: Code Your Own Twisty Little Passages](https://amzn.to/3DAtjjU)
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

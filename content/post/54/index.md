@@ -19,20 +19,6 @@ artwork: pp54.jpg
 duration: 00:41:51
 ---
 
-
-
-## Note della puntata
-
 - [Lo spatial audio adattato di iOS 15](https://twitter.com/bengeskin/status/1402153863579422722)
 - [Il video di Craig Federighi](https://www.youtube.com/watch?v=Mb18z3tEx-M)
 - [La lista delle sessioni della WWDC](https://developer.apple.com/wwdc21/sessions/)
-
-I nostri contatti:
-
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

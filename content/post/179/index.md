@@ -16,29 +16,17 @@ type: episode
 youtube: https://www.youtube.com/watch?v=uLOy-O2OiRE
 artwork: pp179.png
 duration: 00:53:25
+product:
+  - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"
+    url: "https://amzn.to/3S7a5Nt"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [A3Lab](http://acube.di.unipi.it/)
 - [Paolo Ferragina](https://pages.di.unipi.it/ferragina/)
 - [Pearls of Algorithm Engineering](https://amzn.to/47A4fbP)
 - [Ricerca: due docenti dell'Università di Pisa entrano nella storia dell'informatica ](https://www.rainews.it/articoli/2023/05/ricerca-due-docenti-delluniversita-di-pisa-entrano-nella-storia-dellinformatica--bffaa46f-0848-41eb-96f6-085732dc94e1.html)
-
-## Supporta il PointerPodcast
-
-- [Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese ](https://amzn.to/3S7a5Nt)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

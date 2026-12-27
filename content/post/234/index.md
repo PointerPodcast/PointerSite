@@ -17,10 +17,6 @@ artwork: pp234.png
 duration: 00:58:45
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 Per unirti alla nostra leaderboard dell'Advent of Code usa il seguente codice: 283614-5723d02b
 
 - [Il talk di Eric Wastl che spiega un po’ di retroscena](https://www.youtube.com/watch?v=uZ8DcbhojOw)
@@ -46,14 +42,3 @@ https://open.kattis.com/
 https://rosalind.info/problems/locations/
 https://www.adventofchess.com/
 https://www.janestreet.com/puzzles/
-
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -18,10 +18,6 @@ artwork: pp140.png
 duration: 00:56:12
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Web Day 2023](https://www.ugidotnet.org/web-day)
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it), grazie Andrea!
 -   [Flutter Heroes](https://flutterheroes.com/2023/)
@@ -31,13 +27,3 @@ duration: 00:56:12
 -   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
 -   [Il sito del Fosdem](https://fosdem.org/2023/)
 -   [Fritland](https://www.tripadvisor.com/Restaurant_Review-g188644-d1969224-Reviews-Fritland-Brussels.html)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

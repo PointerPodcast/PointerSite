@@ -12,10 +12,6 @@ artwork: pp86.png
 duration: 00:48:49
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Bitwarden Emergency Access](https://bitwarden.com/help/emergency-access/)
 - [Il problema di Letsencrypt](https://www.theregister.com/2022/01/26/lets_encrypt_certificates/)
 - [Waze con la voce dei personaggi famosi](https://www.conlavocedi.com/store/c4/voci-navigatore-waze-vip-personaggi-famosi)
@@ -23,13 +19,3 @@ duration: 00:48:49
 - [Reverse Engineering Wordle](https://www.theregister.com/2022/01/26/reverse_engineering_wordle/)
 - [Wordle 1/6](https://www.kaggle.com/benhamner/wordle-1-6)
 - [Quantum computing use cases are getting real—what you need to know](https://www.mckinsey.com/business-functions/mckinsey-digital/our-insights/quantum-computing-use-cases-are-getting-real-what-you-need-to-know)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

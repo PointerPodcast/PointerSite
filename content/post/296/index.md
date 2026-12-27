@@ -15,21 +15,10 @@ podcast_bytes: 17420952
 type: episode
 artwork: pp296.jpeg
 duration: 00:25:00
+product:
+  - name: "MacBook Neo"
+    url: "https://amzn.to/4t4Z2Ul"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [MacBook Neo](https://amzn.to/4t4Z2Ul)
-
-## Note Puntata
 
 - [Anthropic Rolls Out Public Version of Mythos Without Cybersecurity Capability](https://www.reuters.com/technology/anthropic-rolls-out-public-version-mythos-without-cybersecurity-capability-2026-06-09/)
 - [US Blocks Foreign Access to Anthropic's Most Advanced AI Models, Axios Reports](https://www.reuters.com/technology/us-blocks-foreign-access-anthropics-most-advanced-ai-models-axios-reports-2026-06-13/)
@@ -41,13 +30,3 @@ duration: 00:25:00
 - [Quantum Computing Stocks: IonQ, D-Wave](https://www.barrons.com/articles/quantum-computing-stocks-ionq-dwave-c5869b80)
 - [Embodied AI in Action: Insights from SAE World Congress 2026 on Safety, Trust, Robotics, and Real-World Deployment](https://arxiv.org/abs/2605.10653)
 - [Google May Work with Samsung to Make Key Component of Next-Gen Tensor Chip](https://timesofindia.indiatimes.com/technology/tech-news/google-may-work-with-samsung-to-make-key-component-of-next-gen-tensor-chip/articleshow/131691650.cms)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

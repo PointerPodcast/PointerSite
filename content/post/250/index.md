@@ -21,21 +21,8 @@ artwork: pp250.jpeg
 duration: 01:26:07
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Kit di pulizia 20 in 1](https://it.aliexpress.com/item/1005006327152867.html)
 - [Donkey Kong Bananza](https://www.youtube.com/watch?v=mIddsPkdX9U)
 - [MCP Servers](https://github.com/modelcontextprotocol/servers)
 - [Modelcontextprotocol](https://github.com/orgs/modelcontextprotocol/repositories?type=source)
 - [github-mcp-server is now available in public preview](https://github.blog/changelog/2025-04-04-github-mcp-server-public-preview/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

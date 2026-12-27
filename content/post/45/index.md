@@ -17,20 +17,6 @@ artwork: italiancoders.jpg
 duration: 00:47:39
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://italiancoders.it/">Il blog di ItalianCoders</a></li><li><a href="https://www.youtube.com/c/ItalianCoders">DevTalks</a></li><li><a href="http://s.italiancoders.it/discord">Server Discord di ItalianCoders</a></li><li><a href="https://t.me/joinchat/WNyfAAPISDWeZHHj">Gruppo Telegram di ItalianCoders</a></li></ul>
 <!-- /wp:list -->
-
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

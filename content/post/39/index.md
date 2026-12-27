@@ -14,17 +14,6 @@ tags: ["Quantum Computing"]
 duration: 00:41:49
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://aws.amazon.com/it/braket/">Amazon Braket</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

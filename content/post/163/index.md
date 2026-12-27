@@ -20,22 +20,8 @@ artwork: pp163.png
 duration: 01:37:04
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Effect-TS su Github](https://github.com/Effect-TS)
 -   [Il sito di Effect-TS ](https://www.effect.website/)
 -   [A bright future for Effect](https://dev.to/effect-ts/a-bright-future-for-effect-455m)
 -   [Il server Discord di Effect-TS](https://discord.com/invite/effect-ts)
 -   [Michael su Linkedin](https://www.linkedin.com/in/michael-arnaldi/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

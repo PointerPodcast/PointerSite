@@ -13,17 +13,13 @@ tags: ["Quantum Computing"]
 duration: 00:57:48
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Return to macos](<[https://appstories.net/episodes/326](https://appstories.net/episodes/326)>)
 -   [Paletro](<[https://appmakes.io/paletro](https://appmakes.io/paletro)>)
 -   [Pixel Perfect](<[https://github.com/cormiertyshawn895/PixelPerfect](https://github.com/cormiertyshawn895/PixelPerfect)>)
 -   [L’articolo di Alessandro sull’algoritmo di Grover](<[https://medium.com/towards-data-science/behind-oracles-grovers-algorithm-amplitude-amplification-46b928b46f1e](https://medium.com/towards-data-science/behind-oracles-grovers-algorithm-amplitude-amplification-46b928b46f1e)>)
 -   [Il sito segnalato da Alessandro per imparare quantum computer](https://q-ctrl.com/black-opal)
 
-## PointerPicks
+### PointerPicks
 
 Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 
@@ -35,17 +31,7 @@ Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 -   [Il rosmarino non capisce l'inverno](https://amzn.to/3H5kaUA)
 -   [Brevi interviste con uomini schifosi](https://amzn.to/3LltUfV)
 
-## Promozioni
+### Promozioni
 
 -   [Swift Heroes - codice sconto SH-PP-15 per il 15% di sconto sui biglietti](https://swiftheroes.com/2023/)
 -   [Pycon IT](https://pycon.it/en)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -20,28 +20,14 @@ artwork: pp146.jpeg
 duration: 01:11:58
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Dai FILM MUTI agli AVENGERS: La STORIA del GREEN SCREEN | QUESTO NON LO SAI ep. 1 di 5 | Slim Dogs](https://www.youtube.com/watch?v=QG53y5SLD1k)
 -   [Mastodon](https://mastodon.cloud/)
 -   [Luca su Mastodon](https://mastodon.cloud/@lucacorbucci)
 -   [PeerTube](https://joinpeertube.org/)
 -   [Elon Musk targets laid-off Twitter employee by claiming he used his disability as an excuse](https://www.nbcnews.com/tech/tech-news/elon-musk-takes-aim-twitter-employee-was-let-go-claims-no-actual-work-rcna73742)
 
-## Promozioni
+### Promozioni
 
 -   [Pycon IT](https://pycon.it/en)
 -   [Devfest Pisa 2023](https://devfest.gdgpisa.it/)
 -   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

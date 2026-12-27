@@ -17,10 +17,6 @@ artwork: pp117.png
 duration: 00:57:13
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Wait, How Did the 'Duck Hunt' Gun Work?](https://www.thrillist.com/news/nation/how-does-the-duck-hunt-gun-work-nintendo)
 - [Mainnet Merge Announcement](https://blog.ethereum.org/2022/08/24/mainnet-merge-announcement)
 - [Tornado Cash Developer's Arrest in the Netherlands Draws Community Protest](https://www.coindesk.com/policy/2022/08/21/arrest-of-tornado-cash-developer-draws-dutch-crypto-community-protest/)
@@ -29,13 +25,3 @@ duration: 00:57:13
 - [stable-diffusion-animation](https://replicate.com/andreasjansson/stable-diffusion-animation)
 - [Exploring 12 Million of the 2.3 Billion Images Used to Train Stable Diffusion’s Image Generator](https://waxy.org/2022/08/exploring-12-million-of-the-images-used-to-train-stable-diffusions-image-generator/)
 - [Using DOS games as init images](https://www.reddit.com/r/StableDiffusion/comments/x2wwxx/using_dos_games_as_init_images/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -20,20 +20,7 @@ artwork: remo.jpg
 duration: 00:33:26
 ---
 
-
-## Note della puntata
-
 - [Google Photos non è più totalmente gratuito](https://www.engadget.com/google-photos-free-unlimited-storage-end-date-133058166.html)
 - [SuperHeroesValley](https://www.superheroesvalley.fun/)
 - [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 - [MongoDB Community](https://developer.mongodb.com/community/forums/)
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
