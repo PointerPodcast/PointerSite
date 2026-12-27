@@ -1,6 +1,11 @@
 ---
 title: "Pointer[191]: Sappiamo essere molto convincenti"
-description: "🍟 Domenica 4 febbraio è stata la giornata conclusiva del Fosdem, la più grande conferenza europea sull'Open Source che si tiene ogni anno a Bruxelles. Anche quest' anno Eugenio e Luca hanno partecipato e ci raccontano quali sono state le loro impressioni e opinioni riguardo ai diversi talk che hanno seguito, senza tralasciare i momenti di divertimento e relax extra conferenza. 📲 Sappiamo essere molto convincenti: grazie ai preziosi suggerimenti di Eugenio e Luca, Alessandro si è convinto a passare al lato oscuro trasformandosi in un utente 100% Apple. Questa volta cosa avrà acquistato? 🍎 Spoiler: non si tratta di un Apple Visione Pro. Questo prodotto non è ancora disponibile in Italia ma, come certamente saprete, se ne sta parlando molto e il web è pieno di recensioni, video ironici e meme. Anche noi siamo molto incuriositi e ne abbiamo parlato non solo esaminandolo le reazioni dei recensori, ma considerando anche il fatto che sarà certamente necessaria una fase di accettazione sociale prima che questo device venga utilizzato in pubblico."
+description: |
+  🍟 Domenica 4 febbraio è stata la giornata conclusiva del Fosdem, la più grande conferenza europea sull'Open Source che si tiene ogni anno a Bruxelles. Anche quest' anno Eugenio e Luca hanno partecipato e ci raccontano quali sono state le loro impressioni e opinioni riguardo ai diversi talk che hanno seguito, senza tralasciare i momenti di divertimento e relax extra conferenza.
+
+  📲 Sappiamo essere molto convincenti: grazie ai preziosi suggerimenti di Eugenio e Luca, Alessandro si è convinto a passare al lato oscuro trasformandosi in un utente 100% Apple. Questa volta cosa avrà acquistato?
+
+  🍎 Spoiler: non si tratta di un Apple Visione Pro. Questo prodotto non è ancora disponibile in Italia ma, come certamente saprete, se ne sta parlando molto e il web è pieno di recensioni, video ironici e meme. Anche noi siamo molto incuriositi e ne abbiamo parlato non solo esaminandolo le reazioni dei recensori, ma considerando anche il fatto che sarà certamente necessaria una fase di accettazione sociale prima che questo device venga utilizzato in pubblico.
 date: 2024-02-09
 categories:
     - Podcast

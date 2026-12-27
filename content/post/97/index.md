@@ -8,6 +8,7 @@ episode: 97
 podcast: pointer97.mp3
 podcast_bytes: 44969186
 type: episode
+youtube: https://www.youtube.com/watch?v=hKCV6juWH2g
 artwork: pp97.jpeg
 duration: 01:33:24
 ---

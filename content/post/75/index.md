@@ -1,6 +1,11 @@
 ---
 title: "Pointer[75]: Prendo una DataPizza"
-description: "🍕Argomento di questo episodio del podcast è nuovamente la Pizza. Questa volta però è una DataPizza! 📻 DataPizza è una giovane community fondata da Pierpaolo ed Alessandro e rivolta agli appassionati di Data Science. 👨‍🔬 Nel corso della puntata abbiamo affrontato vari argomenti riguardanti principalmente il campo Data Science: percorso di studi consigliato, applicazioni pratiche di questa disciplina e del modo in cui si gestisce e si crea una community come DataPizza. Se vi va di approfondire l'argomento, magari davanti ad una pizza virtuale, trovate il link nel primo commento."
+description: |
+  🍕Argomento di questo episodio del podcast è nuovamente la Pizza. Questa volta però è una DataPizza!
+
+  📻 DataPizza è una giovane community fondata da Pierpaolo ed Alessandro e rivolta agli appassionati di Data Science.
+
+  👨‍🔬 Nel corso della puntata abbiamo affrontato vari argomenti riguardanti principalmente il campo Data Science: percorso di studi consigliato, applicazioni pratiche di questa disciplina e del modo in cui si gestisce e si crea una community come DataPizza. Se vi va di approfondire l'argomento, magari davanti ad una pizza virtuale, trovate il link nel primo commento.
 date: 2021-11-17
 categories:
   - Podcast

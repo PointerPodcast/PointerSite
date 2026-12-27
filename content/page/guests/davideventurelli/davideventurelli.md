@@ -8,6 +8,6 @@ layout: "guestPage"
 image: guest_images/davide_venturelli.jpg
 bio: "Senior Research Scientist @ NASA"
 episodes: 
-    " pointer[43] NASA + Quantum Computing con Davide Venturelli": "/p/pointer43-nasa-quantum-computing-con-davide-venturelli/"
+    " pointer[43] NASA + Quantum Computing con Davide Venturelli": "/p/pointer43-nasa--quantum-computing-con-davide-venturelli/"
 ---
 

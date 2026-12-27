@@ -8,6 +8,7 @@ episode: 104
 podcast: pointer104.mp3
 podcast_bytes: 11755631
 type: episode
+youtube: https://www.youtube.com/watch?v=1912iy4hrWI
 artwork: pp104.jpeg
 duration: 00:24:12
 ---

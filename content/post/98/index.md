@@ -8,6 +8,7 @@ episode: 98
 podcast: pointer98.mp3
 podcast_bytes: 41767691
 type: episode
+youtube: https://www.youtube.com/watch?v=tw0P3x9mJXM
 artwork: pp98.jpeg
 duration: 01:26:41
 ---

@@ -1,4 +1,4 @@
-"""JSON-LD structured data: check C14, made-up pages built with the real layouts, and the real site."""
+"""JSON-LD structured data: check C15, made-up pages built with the real layouts, and the real site."""
 
 import json
 import os
@@ -280,8 +280,8 @@ class RealSite(SchemaAssertions):
         for page in pages:
             self.only(page, "Person")
 
-    def test_check_c14_passes(self):
-        self.assertEqual(check_site.c14(str(self.site)), [])
+    def test_check_c15_passes(self):
+        self.assertEqual(check_site.c15(str(self.site)), [])
 
 
 def page(*blocks, card=False):
@@ -293,7 +293,7 @@ SERIES = '{"@type": "PodcastSeries"}'
 EPISODE = '{"@type": "PodcastEpisode"}'
 
 
-class CheckC14(unittest.TestCase):
+class CheckC15(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -310,7 +310,7 @@ class CheckC14(unittest.TestCase):
         path.write_text(text, encoding="utf-8")
 
     def check(self):
-        return check_site.c14(str(self.site))
+        return check_site.c15(str(self.site))
 
     def test_passes(self):
         self.assertEqual(self.check(), [])

@@ -257,6 +257,7 @@
     root.classList.add('pp-noscroll');
     $('.main-container').inert = true;
     renderMeta(overlay, ep);
+    $('.pp-overlay__art', overlay).alt = `Copertina della puntata ${ep.title}`;
     setTab('player');
     if (ep.transcript) createView($('.pp-overlay__tx', overlay), ep);
     render();

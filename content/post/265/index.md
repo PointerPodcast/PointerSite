@@ -1,6 +1,13 @@
 ---
 title: "Pointer[265]: Tanto hype per nulla"
-description: "Dopo una lunga pausa estiva torniamo con una puntata piena di novità e chiacchiere tech! 👾 Si parte con la Switch 2: un nuovo acquirente ci ha raccontato le sue prime impressioni sulla console Nintendo e ci ha suggerito anche un servizio utilissimo per tracciare l’uscita dei giochi e monitorare i cali di prezzo. 🌐 Alessandro invece ha condiviso le sue avventure con Perplexity (in puntata vi spieghiamo come ottenerlo gratis per un anno!) e ci ha aggiornato sui suoi test di browser con AI integrata, provando questa volta Comet. 🤖 Infine, un recap della lunga estate di OpenAI: tra il lancio di gpt-oss e l’arrivo di GPT-5 non sono mancate polemiche, ma anche nuove feature interessanti come l’ottimizzazione dei prompt e i project-only memory."
+description: |
+  Dopo una lunga pausa estiva torniamo con una puntata piena di novità e chiacchiere tech!
+
+  👾 Si parte con la Switch 2: un nuovo acquirente ci ha raccontato le sue prime impressioni sulla console Nintendo e ci ha suggerito anche un servizio utilissimo per tracciare l’uscita dei giochi e monitorare i cali di prezzo.
+
+  🌐 Alessandro invece ha condiviso le sue avventure con Perplexity (in puntata vi spieghiamo come ottenerlo gratis per un anno!) e ci ha aggiornato sui suoi test di browser con AI integrata, provando questa volta Comet.
+
+  🤖 Infine, un recap della lunga estate di OpenAI: tra il lancio di gpt-oss e l’arrivo di GPT-5 non sono mancate polemiche, ma anche nuove feature interessanti come l’ottimizzazione dei prompt e i project-only memory.
 date: 2025-08-30
 categories:
     - Podcast

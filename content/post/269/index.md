@@ -1,6 +1,11 @@
 ---
 title: "Pointer[269]: Conosciamo Polkadot (Parte 2)"
-description: "🌐 Dopo aver introdotto le basi di Polkadot nella scorsa puntata, continuiamo la nostra immersione in questo ecosistema insieme a Eugenio. Questa volta ci occuperemo degli aspetti più avanzati. 💰 Abbiamo parlato del ruolo del token DOT concentrandoci poi su XCMP, il protocollo di comunicazione cross-chain che consente alle parachain di dialogare tra loro in maniera sicura ed efficiente. ⚙️ Infine, abbiamo esplorato il runtime di Polkadot e il framework Substrate, strumenti chiave che permettono agli sviluppatori di creare e personalizzare nuove blockchain all’interno dell’ecosistema."
+description: |
+  🌐 Dopo aver introdotto le basi di Polkadot nella scorsa puntata, continuiamo la nostra immersione in questo ecosistema insieme a Eugenio. Questa volta ci occuperemo degli aspetti più avanzati.
+
+  💰 Abbiamo parlato del ruolo del token DOT concentrandoci poi su XCMP, il protocollo di comunicazione cross-chain che consente alle parachain di dialogare tra loro in maniera sicura ed efficiente.
+
+  ⚙️ Infine, abbiamo esplorato il runtime di Polkadot e il framework Substrate, strumenti chiave che permettono agli sviluppatori di creare e personalizzare nuove blockchain all’interno dell’ecosistema.
 date: 2025-09-28
 categories:
     - Podcast

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[85]: Retire in progress - con Mr Rip"
-description: "🤑 Noi del PointerPodcast siamo sempre alla ricerca di ospiti che possano essere di stimolo ai nostri ascoltatori trasmettendo voglia di imparare e crescere. Questa settimana è la volta di Mr Rip, software engineer molto attivo nella community dell'early retirement. 👨‍💻 Mr Rip ha un passato in Google, di recente si sta interessando al mondo della Blockchain e cosa più importante, ha riscoperto la sua passione per il coding, in particolare per la scrittura di smart contract in Solidity. Potete anche trovarlo su YouTube, Twitch e sul suo blog retireinprogress.com. 🤓 Troverete l'intervista con Mr Rip di grande interesse sia se puntate ad entrare in grandi aziende del settore informatico, sia se vi appassiona il campo della blockchain. Venite a conoscere Mr Rip!"
+description: |
+  🤑 Noi del PointerPodcast siamo sempre alla ricerca di ospiti che possano essere di stimolo ai nostri ascoltatori trasmettendo voglia di imparare e crescere. Questa settimana è la volta di Mr Rip, software engineer molto attivo nella community dell'early retirement.
+
+  👨‍💻 Mr Rip ha un passato in Google, di recente si sta interessando al mondo della Blockchain e cosa più importante, ha riscoperto la sua passione per il coding, in particolare per la scrittura di smart contract in Solidity. Potete anche trovarlo su YouTube, Twitch e sul suo blog retireinprogress.com.
+
+  🤓 Troverete l'intervista con Mr Rip di grande interesse sia se puntate ad entrare in grandi aziende del settore informatico, sia se vi appassiona il campo della blockchain. Venite a conoscere Mr Rip!
 date: 2022-01-26
 categories:
   - Podcast

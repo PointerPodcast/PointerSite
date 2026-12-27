@@ -1,0 +1,18 @@
+{{- /* <title>, og:title and twitter:title. */ -}}
+{{- $number := partial "seo/page-number.html" . -}}
+{{- $title := strings.FirstUpper .Title -}}
+{{- if eq .Kind "term" -}}
+  {{- $title = printf "%s: %s" (title .Data.Singular) $title -}}
+{{- end -}}
+{{- if .IsHome -}}
+  {{- $title = site.Params.seo.title -}}
+  {{- if gt $number 1 }}{{ $title = printf "%s, pagina %d" site.Title $number }}{{ end -}}
+{{- else -}}
+  {{- if gt $number 1 }}{{ $title = printf "%s, pagina %d" $title $number }}{{ end -}}
+  {{- /* The site name, when it fits. Episode titles stay as they are. */ -}}
+  {{- $full := printf "%s | %s" $title site.Title -}}
+  {{- if and (ne .Type "episode") (not (in $title site.Title)) (le (strings.RuneCount $full) 60) -}}
+    {{- $title = $full -}}
+  {{- end -}}
+{{- end -}}
+{{- return $title -}}

@@ -1,6 +1,11 @@
 ---
 title: "Pointer[149]: L'AI va regolamentata, non fermata"
-description: "💬 La puntata  di oggi del vostro podcast preferito è stata registrata e pubblicata  in condizioni un po' diverse dal solito, con Luca ed Eugenio che, partendo da una scaletta improvvisata, vi propongono una chiacchierata  interessante e ricca di spunti. 🍿 Non potevamo non partire con i PointerPicks: a noi piace molto parlare anche di musica, serie TV, libri, film oltre che di tecnologia! Siete d'accordo con noi? 🤖 Abbiamo poi affrontato due temi di grande attualità. Il primo è la lettera pubblicata qualche giorno fa riguardante la richiesta di sospendere per 6 mesi lo sviluppo dell'AI, il secondo è invece la WWDC 2023. Apple è arrivata ad un punto in cui iOS non può essere più innovato? Fateci sapere la vostra opinione su questi argomenti già molto dibattuti nella nostra PointerChat."
+description: |
+  💬 La puntata  di oggi del vostro podcast preferito è stata registrata e pubblicata  in condizioni un po' diverse dal solito, con Luca ed Eugenio che, partendo da una scaletta improvvisata, vi propongono una chiacchierata  interessante e ricca di spunti.
+
+  🍿 Non potevamo non partire con i PointerPicks: a noi piace molto parlare anche di musica, serie TV, libri, film oltre che di tecnologia! Siete d'accordo con noi?
+
+  🤖 Abbiamo poi affrontato due temi di grande attualità. Il primo è la lettera pubblicata qualche giorno fa riguardante la richiesta di sospendere per 6 mesi lo sviluppo dell'AI, il secondo è invece la WWDC 2023. Apple è arrivata ad un punto in cui iOS non può essere più innovato? Fateci sapere la vostra opinione su questi argomenti già molto dibattuti nella nostra PointerChat.
 date: 2023-04-22
 categories:
     - Podcast

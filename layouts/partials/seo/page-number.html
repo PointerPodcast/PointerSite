@@ -1,0 +1,15 @@
+{{- /* Page number of a paginated list, 1 elsewhere. The head is rendered before the
+       list template, so this has to paginate the same pages as that template. */ -}}
+{{- $number := 1 -}}
+{{- if .IsHome -}}
+  {{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections -}}
+  {{- $notHidden := where site.RegularPages "Params.hidden" "!=" true -}}
+  {{- $number = (.Paginate ($pages | intersect $notHidden)).PageNumber -}}
+{{- else if eq .Kind "term" -}}
+  {{- $number = (.Paginate (where .Pages "Params.hidden" "!=" true)).PageNumber -}}
+{{- else if in (slice "section" "taxonomy") .Kind -}}
+  {{- $pages := .Pages | complement .Sections -}}
+  {{- if not $pages }}{{ $pages = .Sections }}{{ end -}}
+  {{- $number = (.Paginate $pages).PageNumber -}}
+{{- end -}}
+{{- return $number -}}

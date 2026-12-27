@@ -9,6 +9,7 @@ import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from urllib.parse import unquote
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,6 +66,43 @@ def c2(site):
         if enc is not None and not (length.isdigit() and int(length) > 0):
             probs.append("item '%s' missing or zero enclosure length" % label)
     return probs
+
+
+# Our own show on other platforms. A link to one episode of it (Apple's ?i=…) is fine.
+OUR_SHOW = (
+    r"(?:open\.spotify\.com/(?:[\w-]+/)*show/3XmDzcZv4rCIx1VpWrbrkh"
+    r"|apple\.com/[^\s\"'<>?]*id1465505870(?![^\s\"'<>]*[?&;]i=)"
+    r"|music\.amazon\.[a-z.]+/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2(?!/episodes))")
+OUR_SHOW_RE = re.compile(OUR_SHOW, re.I)
+# "Ascoltaci su <link>" or a link on the whole phrase, but not "Ascoltaci e lascia una recensione su <link>".
+LISTEN_RE = re.compile(
+    r"(?:ascolta|ci trov)(?:(?!recension)[^<.])*<a\b[^>]*" + OUR_SHOW +
+    r"|" + OUR_SHOW + r"[^>]*>\s*(?:ascolta|ci trov)(?:(?!recension)[^<])*<", re.I)
+VIDEO_RE = re.compile(
+    r"<(?:video|embed|object)\b"
+    r"|<iframe\b[^>]*(?:youtube|youtu\.be|vimeo|dailymotion|twitch)", re.I)
+
+
+def feed_extras(site):
+    """The feed has no video embeds and no links to listen to our show elsewhere.
+
+    They are removed by layouts/partials/description/feed.html. Links to our show are
+    fine where the text under the same heading, or the heading, asks for a review.
+    """
+    try:
+        items = ET.parse(os.path.join(site, "index.xml")).getroot().findall("channel/item")
+    except (OSError, ET.ParseError):
+        return []  # C2 reports a missing or malformed feed
+    probs = []
+    for item in items:
+        for section in re.split(r"(?=<h[1-6])", item.findtext("description") or ""):
+            show = LISTEN_RE if re.search("recension", section, re.I) else OUR_SHOW_RE
+            for what, pattern in (("video embed", VIDEO_RE), ("link to listen elsewhere", show)):
+                found = pattern.search(section)
+                if found:
+                    probs.append("item '%s': %s in the feed: %s"
+                                 % (item.findtext("title"), what, found.group(0)[:120]))
+    return probs[:20]
 
 
 def c3(site):
@@ -152,6 +190,49 @@ def c5(site):
     return []
 
 
+class Head(HTMLParser):
+    """The <title> and the named <meta> tags of a page."""
+
+    def __init__(self, text):
+        super().__init__()
+        self.title, self.meta, self.in_title = "", {}, False
+        self.feed(text.split("<body", 1)[0])
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "title":
+            self.in_title = True
+        elif tag == "meta":
+            self.meta[attrs.get("name") or attrs.get("property")] = (attrs.get("content") or "").strip()
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
+
+
+def meta_problems(site):
+    """Every page has its own title and description, repeated in the og: and twitter: tags."""
+    probs = []
+    seen = {"title": {}, "description": {}}
+    for rel, text in sorted(full_pages(site)):
+        head = Head(text)
+        for what, value in (("title", head.title.strip()), ("description", head.meta.get("description", ""))):
+            if value:
+                seen[what].setdefault(value, []).append(rel)
+            else:
+                probs.append("%s: empty %s" % (rel, what))
+            probs += ["%s: %s:%s differs from the %s" % (rel, prefix, what, what)
+                      for prefix in ("og", "twitter") if head.meta.get("%s:%s" % (prefix, what), "") != value]
+    for what, values in seen.items():
+        probs += ["same %s %r on %d pages: %s" % (what, value, len(pages), ", ".join(pages[:4]))
+                  for value, pages in values.items() if len(pages) > 1]
+    return probs[:40]
+
+
 def front_matter(index_md):
     with open(index_md, encoding="utf-8") as f:
         parts = f.read().split("---")
@@ -214,6 +295,46 @@ def c6(site):
     return probs[:20]
 
 
+TEXT_BLOCK_RE = re.compile(r'<details class="pp-text">(.*?)</details>', re.S)
+TEXT_BODY_RE = re.compile(r'<div class="pp-text__body">(.*?)</div>', re.S)
+
+
+def c13(site):
+    """Every episode with a transcript has all of its text in the HTML, and no other page has any."""
+    waiting = {os.path.relpath(os.path.dirname(p), site)
+               for p in glob.glob(os.path.join(site, "p", "**", "transcript.json"), recursive=True)}
+    if not waiting:
+        return ["no published transcripts"]
+    probs = []
+    for rel, page in full_pages(site):
+        folder = os.path.dirname(rel)
+        blocks = TEXT_BLOCK_RE.findall(page)
+        if os.path.basename(rel) != "index.html" or folder not in waiting:
+            if blocks:
+                probs.append("%s: transcript text on a page that is not its episode" % rel)
+            continue
+        waiting.remove(folder)
+        body = TEXT_BODY_RE.search(blocks[0]) if len(blocks) == 1 else None
+        if not body:
+            probs.append("%s: expected the transcript text once" % rel)
+            continue
+        try:
+            with open(os.path.join(site, folder, "transcript.json"), encoding="utf-8") as f:
+                spoken = [text for _, text in json.load(f)]
+            expected = " ".join(spoken).split()
+        except (ValueError, TypeError):
+            continue  # C6 reports a malformed transcript
+        shown = re.sub(r"</?p>", " ", body.group(1))  # any other tag means unescaped text
+        if "<" in shown or html.unescape(shown).split() != expected:
+            probs.append("%s: the text in the page differs from transcript.json" % rel)
+        longest = max(spoken, key=len, default="")
+        if len(longest) >= 60 and any(longest in listing_text(rel, tag)
+                                      for tag in re.findall(r"<meta\b[^>]*>", page)):
+            probs.append("%s: transcript text in a meta tag" % rel)
+    probs += ["%s: transcript without an episode page" % folder for folder in waiting]
+    return sorted(probs)[:20]
+
+
 def full_pages(site):
     """(relative path, html) of every page built from the layouts.
 
@@ -255,6 +376,8 @@ def c7(site):
             probs.append("%s: expected one shared player" % rel)
         if html.count("plausible.js") != 1:
             probs.append("%s: expected the analytics script once" % rel)
+        if html.count("cloud.umami.is/script.js") != 1:
+            probs.append("%s: expected the Umami script once" % rel)
     if cards != episode_count():
         probs.insert(0, "%d posts have an mp3 but %d pages have a player" % (episode_count(), cards))
     return probs[:20]
@@ -300,6 +423,43 @@ def c9(site):
     return probs
 
 
+INVALID_YOUTUBE_RE = re.compile(r'data-invalid-youtube="?([^">]*)')
+
+
+def c10(site):
+    """Episodes whose `youtube` front matter the embed template could not read."""
+    problems = []
+    for dp, _, files in os.walk(site):
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            page = os.path.join(dp, fn)
+            with open(page, encoding="utf-8", errors="replace") as f:
+                for m in INVALID_YOUTUBE_RE.finditer(f.read()):
+                    problems.append("%s: not a YouTube video URL (watch?v=, youtu.be/ or /live/): %s"
+                                    % (os.path.relpath(page, site), m.group(1)))
+    return sorted(problems)
+
+
+class H1Counter(HTMLParser):
+    count = 0
+
+    def handle_starttag(self, tag, attrs):
+        self.count += tag == "h1"
+
+
+def check_h1(site):
+    """Every page built from the layouts has exactly one h1."""
+    probs = []
+    for rel, page in full_pages(site):
+        counter = H1Counter()
+        counter.feed(page)
+        if counter.count != 1:
+            probs.append("%s: %d h1 elements, expected 1" % (rel, counter.count))
+    probs.sort()
+    return probs[:20] + (["... %d more" % (len(probs) - 20)] if len(probs) > 20 else [])
+
+
 LD_JSON_RE = re.compile(r'''<script[^>]*\btype=["']?application/ld\+json["']?[^>]*>(.*?)</script>''', re.S | re.I)
 
 
@@ -313,7 +473,7 @@ def ld_json_problem(rel, page, wanted):
         return "%s: no %s JSON-LD" % (rel, wanted)
 
 
-def c14(site):
+def c15(site):
     """Structured data: PodcastSeries on the home, PodcastEpisode on every episode page."""
     probs = []
     episodes = 0
@@ -340,14 +500,19 @@ def main():
         print("Site dir unusable, skipping remaining checks.")
         return 1
     results.append(report("C2 feed index.xml", c2(site)))
+    results.append(report("C14 no website-only extras in the feed", feed_extras(site)))
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
+    results.append(report("C11 unique titles and descriptions", meta_problems(site)))
     results.append(report("C6 episode transcripts", c6(site)))
+    results.append(report("C13 transcript text in the HTML", c13(site)))
     results.append(report("C7 episode player", c7(site)))
     results.append(report("C8 transcript button", c8(site)))
     results.append(report("C9 mini player and navigation", c9(site)))
-    results.append(report("C14 structured data", c14(site)))
+    results.append(report("C10 episode YouTube links are valid", c10(site)))
+    results.append(report("C12 one h1 on every page", check_h1(site)))
+    results.append(report("C15 structured data", c15(site)))
     return 0 if all(results) else 1
 
 
