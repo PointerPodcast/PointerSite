@@ -26,6 +26,12 @@
         {{ end }}
         <button type="button" class="pp-btn pp-pill pp-solid" data-pp-action="overlay">Apri player <span aria-hidden="true">⤢</span></button>
         <a class="pp-btn pp-pill" href="{{ .RelPermalink }}">Vai alla puntata</a>
+        {{- /* Same rule as the video on the episode page (youtube/embed.html). */}}
+        {{ if and (eq .Type "episode") .Params.youtube }}
+          {{ if partial "youtube/id.html" .Params.youtube }}
+          <a class="pp-btn pp-pill" href="{{ .Params.youtube }}">Guarda su YouTube</a>
+          {{ end }}
+        {{ end }}
       </div>
 
       {{ if $tx }}
@@ -34,7 +40,7 @@
 
       {{ with .Params.description }}
       <div class="pp-description">
-        <p>{{ . }}</p>
+        {{ partial "description/paragraphs.html" . | safeHTML }}
       </div>
       {{ end }}
     </div>

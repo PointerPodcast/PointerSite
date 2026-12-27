@@ -44,7 +44,8 @@
 
     .pp-card--featured {
         display: grid;
-        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        // The player needs 340px, or the speed menu covers the skip forward button.
+        grid-template-columns: minmax(0, 2fr) minmax(340px, 3fr);
         gap: 0 var(--card-padding);
     }
 
@@ -98,7 +99,8 @@
         font-size: 1.75rem;
     }
 
-    @media (max-width: $on-phone) {
+    // Up to here the theme's side columns leave no room for artwork and player side by side.
+    @media (max-width: $on-tablet - 1) {
         .pp-card--featured {
             grid-template-columns: minmax(0, 1fr);
         }
@@ -109,7 +111,9 @@
             max-width: 320px;
             margin-bottom: 16px;
         }
+    }
 
+    @media (max-width: $on-phone) {
         &__title {
             font-size: 2.2rem;
         }

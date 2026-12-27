@@ -137,7 +137,7 @@ main.main:focus { outline: none; } /* focused after in-site navigation, not a co
 .pp-overlay { position: fixed; z-index: 1000; inset: 0; display: flex; flex-direction: column; background: var(--body-background); color: var(--card-text-color-main); }
 .pp-overlay__head { display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding: 12px 20px; }
 .pp-overlay__tabs { display: none; margin-right: auto; padding: 3px; border: 1px solid var(--pp-line); border-radius: 999px; }
-.pp-overlay__body { display: grid; flex: 1; grid-template-columns: minmax(320px, 2fr) 3fr; grid-template-rows: minmax(0, 1fr); gap: 32px; width: 100%; max-width: 1240px; min-height: 0; margin: 0 auto; padding: 0 28px 28px; }
+.pp-overlay__body { display: grid; flex: 1; grid-template-columns: minmax(380px, 2fr) 3fr; grid-template-rows: minmax(0, 1fr); gap: 32px; width: 100%; max-width: 1240px; min-height: 0; margin: 0 auto; padding: 0 28px 28px; }
 .pp-overlay__player { display: flex; flex-direction: column; align-items: center; justify-content: safe center; min-width: 0; min-height: 0; overflow-y: auto; text-align: center; }
 .pp-overlay .pp-overlay__art { display: block; flex-shrink: 0; width: min(100%, 340px, 40vh); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, .22); }
 .pp-overlay__title { margin-top: 18px; font-size: 2.2rem; font-weight: 700; line-height: 1.35; color: var(--card-text-color-main); }
@@ -188,6 +188,11 @@ main.main:focus { outline: none; } /* focused after in-site navigation, not a co
   .pp-overlay[data-tab="tx"] .pp-skip { width: 48px; height: 48px; min-height: 48px; }
   .pp-overlay[data-tab="tx"] .pp-skip__icon { width: 40px; height: 40px; }
   .pp-overlay .pp-buttons { column-gap: 12px; }
+}
+
+/* Very narrow phones: the speed menu goes below, or it covers the skip forward button. */
+@media (max-width: 389px) {
+  .pp-buttons .pp-rate { grid-column: 1 / -1; justify-self: center; margin-top: 6px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
