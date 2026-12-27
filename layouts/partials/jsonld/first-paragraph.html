@@ -1,0 +1,8 @@
+{{- /* The first paragraph of a front matter text, as plain text on one line. */ -}}
+{{- $result := "" -}}
+{{- range split (replaceRE `(?i)<br\s*/?>` "\n" (printf "%v" .)) "\n" -}}
+  {{- if not $result -}}
+    {{- $result = trim (replaceRE `[\s\x{00a0}]+` " " (htmlUnescape (plainify .))) " " -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

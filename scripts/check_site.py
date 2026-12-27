@@ -516,6 +516,34 @@ def check_h1(site):
     return probs[:20] + (["... %d more" % (len(probs) - 20)] if len(probs) > 20 else [])
 
 
+LD_JSON_RE = re.compile(r'''<script[^>]*\btype=["']?application/ld\+json["']?[^>]*>(.*?)</script>''', re.S | re.I)
+
+
+def ld_json_problem(rel, page, wanted):
+    """None if every JSON-LD block of the page parses and one of them has the wanted @type."""
+    try:
+        blocks = [json.loads(block) for block in LD_JSON_RE.findall(page)]
+    except ValueError as e:
+        return "%s: JSON-LD does not parse: %s" % (rel, e)
+    if not any(isinstance(block, dict) and block.get("@type") == wanted for block in blocks):
+        return "%s: no %s JSON-LD" % (rel, wanted)
+
+
+def c15(site):
+    """Structured data: PodcastSeries on the home, PodcastEpisode on every episode page."""
+    probs = []
+    episodes = 0
+    for rel, page in full_pages(site):
+        if rel == "index.html":
+            probs.append(ld_json_problem(rel, page, "PodcastSeries"))
+        elif 'data-pp-scope="card"' in page:
+            episodes += 1
+            probs.append(ld_json_problem(rel, page, "PodcastEpisode"))
+    if not episodes:
+        probs.append("no episode page found")
+    return sorted(p for p in probs if p)[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -541,6 +569,7 @@ def main():
     results.append(report("C9 mini player and navigation", c9(site)))
     results.append(report("C10 episode YouTube links are valid", c10(site)))
     results.append(report("C12 one h1 on every page", check_h1(site)))
+    results.append(report("C15 structured data", c15(site)))
     return 0 if all(results) else 1
 
 
