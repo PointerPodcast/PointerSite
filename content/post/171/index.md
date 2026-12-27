@@ -1,6 +1,11 @@
 ---
 title: "Pointer[171]: Rust Server Components - Con Antonio Pitasi"
-description: "🤓 Torna a trovarci al Pointer Podcast il nostro amico Antonio Pitasi, che è già stato con noi sia in veste di ospite che di conduttore. 👨🏻‍💻 Siamo tornati ad parlare di sviluppo frontend, concentrandoci in particolare su htmx, una delle librerie JavaScript di cui più si parla ultimamente e che Antonio ha utilizzato in un suo progetto personale. 🦀 Partendo dall'idea di rinnovare il suo sito web, Antonio ha sviluppato una libreria Rust chiamata appunto RSCx, Rust Server Components, un equivalente di T3-Stack ma scritto in Rust. Curiosi di saperne di più e di iniziare subito la riscrittura del vostro blog? Non vi resta che ascoltare la puntata di questa settimana!"
+description: |
+  🤓 Torna a trovarci al Pointer Podcast il nostro amico Antonio Pitasi, che è già stato con noi sia in veste di ospite che di conduttore.
+
+  👨🏻‍💻 Siamo tornati ad parlare di sviluppo frontend, concentrandoci in particolare su htmx, una delle librerie JavaScript di cui più si parla ultimamente e che Antonio ha utilizzato in un suo progetto personale.
+
+  🦀 Partendo dall'idea di rinnovare il suo sito web, Antonio ha sviluppato una libreria Rust chiamata appunto RSCx, Rust Server Components, un equivalente di T3-Stack ma scritto in Rust. Curiosi di saperne di più e di iniziare subito la riscrittura del vostro blog? Non vi resta che ascoltare la puntata di questa settimana!
 date: 2023-09-21
 categories:
     - Podcast

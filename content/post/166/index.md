@@ -1,6 +1,11 @@
 ---
 title: "Pointer[166]: PointerSummer ☀️"
-description: "🍉 Come da tradizione, anche durante il periodo delle vacanze estive il PointerPodcast è sempre qui a farvi compagnia. Per distrarci un po', ci siamo però concessi una puntata più leggera del solito, una di quelle che potete ascoltarvi sotto l'ombrellone per rilassarvi un po'. 🐙 Cominciamo raccontando l'esperienza di Alessandro alla Lipari Summer School. Sapete cos'è una Summer School e come si può partecipare? Alessandro è stato molto contento dell'esperienza, che gli ha fornito uno spunto interessante anche per il PointerPodcast. Presto ne saprete di più! ⛱️ La maggior parte della puntata è incentrata sui PointerPicks. Tutti e tre abbiamo dei consigli da darvi riguardo a libri, serie tv e album da ascoltare durante questa calda estate. Avete qualcosa da suggerirci anche voi? La PointerChat è qui anche per questo!"
+description: |
+  🍉 Come da tradizione, anche durante il periodo delle vacanze estive il PointerPodcast è sempre qui a farvi compagnia. Per distrarci un po', ci siamo però concessi una puntata più leggera del solito, una di quelle che potete ascoltarvi sotto l'ombrellone per rilassarvi un po'.
+
+  🐙 Cominciamo raccontando l'esperienza di Alessandro alla Lipari Summer School. Sapete cos'è una Summer School e come si può partecipare? Alessandro è stato molto contento dell'esperienza, che gli ha fornito uno spunto interessante anche per il PointerPodcast. Presto ne saprete di più!
+
+  ⛱️ La maggior parte della puntata è incentrata sui PointerPicks. Tutti e tre abbiamo dei consigli da darvi riguardo a libri, serie tv e album da ascoltare durante questa calda estate. Avete qualcosa da suggerirci anche voi? La PointerChat è qui anche per questo!
 date: 2023-08-17
 categories:
     - Podcast

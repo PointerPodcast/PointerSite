@@ -6,8 +6,18 @@ Usage: check_contrast.py SITE_DIR [--scheme light|dark] [--screenshots DIR] [--j
 Serves SITE_DIR on a free local port, opens the main kinds of page at desktop
 and 390px widths (on the home and an episode also with the player in use:
 transcript, mini bar, full-screen player), and measures the computed colour of every visible piece of
-text against the background behind it. Normal text needs 4.5:1, large text
-(24px, or 18.66px bold) 3:1. Text drawn over images is not measured.
+text (also ::before/::after text, placeholders and field values) against the
+background behind it. Normal text needs 4.5:1, large text (24px, or 18.66px
+bold) 3:1. It also fails when a page view has fewer than MIN_TEXTS texts, when a
+colour cannot be read, and when text is over an image or gradient, because that
+cannot be measured (the archive tiles are the one accepted exception).
+
+Not checked: the archive tiles; hover and focus states; SVG text, emoji, list
+markers and disabled controls; backgrounds drawn by anything other than the
+text's ancestors and pseudo-element (positioned boxes, box shadows, images on
+pseudo-elements, canvas, iframes); images in a position:fixed box behind text
+outside that box; filters, blend modes, text shadows and
+-webkit-text-fill-color; content that is only in an iframe or shadow root.
 
 Standard library only: Chrome is driven over --remote-debugging-pipe.
 Set CHROME_PATH if the browser is not found.
@@ -26,6 +36,7 @@ import sys
 import tempfile
 import threading
 import time
+from urllib.parse import quote
 
 VIEWPORTS = {"desktop": (1600, 900, False), "phone": (390, 844, True)}
 
@@ -33,13 +44,47 @@ PRODUCTION_URL = b"https://pointerpodcast.it"
 
 MAC_CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
+LOAD_TIMEOUT = 30
+
+# The barest page (the 404) has well over this: fewer means it was not really measured.
+MIN_TEXTS = 10
+
 MEASURE_JS = r"""
 (() => {
-  const parse = value => {
-    const n = (value.match(/[\d.]+/g) || [0, 0, 0, 0]).map(Number);
-    return [n[0], n[1], n[2], n.length > 3 ? n[3] : 1];
+  // A canvas does the compositing, so every CSS colour syntax works (rgb, oklch,
+  // color() from color-mix...). One it does not understand is an error.
+  const context = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const use = colour => {
+    context.fillStyle = '#000';
+    context.fillStyle = colour;
+    const first = context.fillStyle;
+    context.fillStyle = '#fff';
+    context.fillStyle = colour;
+    if (context.fillStyle !== first) throw new Error('cannot parse colour: ' + colour);
   };
-  const over = (top, bottom) => [0, 1, 2].map(i => top[i] * top[3] + bottom[i] * (1 - top[3]));
+  const cache = new Map();
+  const memo = (key, make) => {
+    if (!cache.has(key)) cache.set(key, make());
+    return cache.get(key);
+  };
+  const alphaOf = colour => memo('alpha ' + colour, () => {
+    context.clearRect(0, 0, 1, 1);
+    use(colour);
+    context.fillRect(0, 0, 1, 1);
+    return context.getImageData(0, 0, 1, 1).data[3] / 255;
+  });
+  // Layers are [colour, opacity], bottom first, over white.
+  const composite = layers => memo(JSON.stringify(layers), () => {
+    context.fillStyle = '#fff';
+    context.fillRect(0, 0, 1, 1);
+    for (const [colour, opacity] of layers) {
+      use(colour);
+      context.globalAlpha = opacity;
+      context.fillRect(0, 0, 1, 1);
+      context.globalAlpha = 1;
+    }
+    return Array.from(context.getImageData(0, 0, 1, 1).data.slice(0, 3));
+  });
   const luminance = rgb => {
     const [r, g, b] = rgb.map(v => {
       v /= 255;
@@ -51,38 +96,87 @@ MEASURE_JS = r"""
     const [x, y] = [luminance(a), luminance(b)];
     return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
   };
-  const hex = rgb => '#' + rgb.slice(0, 3).map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  const hex = rgb => '#' + rgb.map(v => v.toString(16).padStart(2, '0')).join('');
   const name = el => el.tagName.toLowerCase() +
     (el.id ? '#' + el.id : '') +
     [...el.classList].map(c => '.' + c).join('');
 
   const results = [];
-  let overImage = 0;
+  const unmeasured = [];
+  let tiles = 0;
 
-  const measure = (el, text, style) => {
-    const chain = [];
-    for (let node = el; node; node = node.parentElement) chain.unshift(node);
-    let background = [255, 255, 255];
+  const visible = el => {
+    if (!el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false;
+    const box = el.getBoundingClientRect();
+    return box.width > 1 && box.height > 1 && box.right > 0 && box.bottom + scrollY > 0;
+  };
+
+  // Is there an <img> or <video> under the text, inside the box that paints its background?
+  const media = [...document.querySelectorAll('img, video')].filter(visible)
+    .map(el => ({ el, box: el.getBoundingClientRect() }));
+  const pinned = el => {
+    while (el && getComputedStyle(el).position !== 'fixed') el = el.parentElement;
+    return el;
+  };
+  const overlap = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 2 &&
+    Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 2;
+  // What scrolling or clipping ancestors leave of a box.
+  const clip = (el, box) => {
+    let { left, top, right, bottom } = box;
+    for (let node = el; node && node !== document.body; node = node.parentElement) {
+      const s = getComputedStyle(node);
+      if (s.overflowX === 'visible' && s.overflowY === 'visible') continue;
+      const outer = node.getBoundingClientRect();
+      left = Math.max(left, outer.left);
+      top = Math.max(top, outer.top);
+      right = Math.min(right, outer.right);
+      bottom = Math.min(bottom, outer.bottom);
+    }
+    return { left, top, right, bottom };
+  };
+  const onMedia = (el, base, boxes) => media.some(({ el: image, box }) =>
+    base.contains(image) && boxes.some(b => overlap(b, box) && overlap(clip(el, b), box)) &&
+    pinned(image) === pinned(el));
+
+  const range = document.createRange();
+  const textBoxes = el => [...el.childNodes].filter(n => n.nodeType === Node.TEXT_NODE).flatMap(n => {
+    range.selectNodeContents(n);
+    return [...range.getClientRects()];
+  });
+
+  // `pseudo` is the style of the pseudo-element holding the text, if it is in one.
+  const measure = (el, text, pseudo, boxes) => {
+    const styles = [];
+    for (let node = el; node; node = node.parentElement) styles.unshift([node, getComputedStyle(node)]);
+    if (pseudo) styles.push([el, pseudo]);
+    let layers = [];
     let opacity = 1;
     let image = false;
-    for (const node of chain) {
-      const s = getComputedStyle(node);
+    let base = document.documentElement;
+    for (const [node, s] of styles) {
       if (s.backgroundImage !== 'none') image = true;
-      const colour = parse(s.backgroundColor);
-      if (colour[3] > 0) {
-        background = over(colour, background);
-        if (colour[3] === 1) image = s.backgroundImage !== 'none';
+      const alpha = alphaOf(s.backgroundColor);
+      if (alpha === 1) {
+        layers = [];
+        image = s.backgroundImage !== 'none';
+        base = node;
       }
+      if (alpha > 0) layers.push([s.backgroundColor, 1]);
       opacity *= Number(s.opacity);
     }
-    if (image || el.closest('.article-list--tile')) { overImage++; return; }
-    const fg = parse(style.color);
-    fg[3] *= opacity;
-    const shown = over(fg, background);
+    const element = (el.parentElement ? name(el.parentElement) + ' > ' : '') + name(el);
+    if (el.closest('.article-list--tile')) { tiles++; return; }
+    if (image || (media.length && onMedia(el, base, boxes()))) {
+      unmeasured.push({ element, text: text.slice(0, 50) });
+      return;
+    }
+    const style = pseudo || styles[styles.length - 1][1];
+    const background = composite(layers);
+    const shown = composite([...layers, [style.color, opacity]]);
     const size = parseFloat(style.fontSize);
     const large = size >= 24 || (size >= 18.66 && Number(style.fontWeight) >= 700);
     results.push({
-      element: (el.parentElement ? name(el.parentElement) + ' > ' : '') + name(el),
+      element,
       text: text.slice(0, 50),
       color: hex(shown),
       background: hex(background),
@@ -92,30 +186,45 @@ MEASURE_JS = r"""
     });
   };
 
-  const visible = el => {
-    if (!el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false;
-    const box = el.getBoundingClientRect();
-    return box.width > 1 && box.height > 1 && box.right > 0 && box.bottom + scrollY > 0;
-  };
+  // Emoji carry their own colours.
+  const readable = text => /[^\s\p{Extended_Pictographic}\p{Emoji_Component}\u200d\ufe0f]|[0-9]/u.test(text);
+  // Disabled controls are exempt (WCAG 1.4.3).
+  const exempt = el => el.closest('script, style, noscript, svg, progress, :disabled');
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   const seen = new Set();
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const el = node.parentElement;
     const text = node.textContent.replace(/\s+/g, ' ').trim();
-    // Emoji carry their own colours.
-    if (!text || !/[^\s\p{Extended_Pictographic}\p{Emoji_Component}\u200d\ufe0f]|[0-9]/u.test(text)) continue;
-    // Disabled controls are exempt (WCAG 1.4.3).
-    if (seen.has(el) || el.closest('script, style, noscript, svg, progress, :disabled') || !visible(el)) continue;
+    if (!readable(text) || seen.has(el) || exempt(el) || el.closest('textarea') || !visible(el)) continue;
     seen.add(el);
-    measure(el, text, getComputedStyle(el));
+    measure(el, text, null, () => textBoxes(el));
   }
-  for (const input of document.querySelectorAll('input[placeholder], textarea[placeholder]')) {
-    if (visible(input) && !input.value) {
-      measure(input, 'placeholder: ' + input.placeholder, getComputedStyle(input, '::placeholder'));
+
+  for (const el of document.body.querySelectorAll('*')) {
+    for (const which of ['::before', '::after']) {
+      const s = getComputedStyle(el, which);
+      if (s.content === 'none' || s.content === 'normal') continue;
+      const content = s.content.replace(/url\("(\\.|[^"\\])*"\)/g, '');
+      const text = (content.match(/"(\\.|[^"\\])*"/g) || []).map(q => q.slice(1, -1)).join('') +
+        (/counters?\(/.test(content) ? '0' : '');
+      if (!readable(text) || s.display === 'none' || s.visibility !== 'visible' || s.opacity === '0' ||
+          exempt(el) || !visible(el)) continue;
+      measure(el, which + ' ' + text, s, () => [el.getBoundingClientRect()]);
     }
   }
-  return { results, overImage };
+
+  for (const field of document.querySelectorAll('input, textarea, select')) {
+    if (/^(hidden|checkbox|radio|range|color|file|image)$/.test(field.type) || exempt(field) || !visible(field)) continue;
+    const boxes = () => [field.getBoundingClientRect()];
+    const value = field.tagName === 'SELECT' ? field.selectedOptions[0]?.text : field.value;
+    if (value) {
+      if (readable(value)) measure(field, 'value: ' + value, null, boxes);
+    } else if (field.placeholder) {
+      measure(field, 'placeholder: ' + field.placeholder, getComputedStyle(field, '::placeholder'), boxes);
+    }
+  }
+  return { results, unmeasured, tiles };
 })()
 """
 
@@ -295,7 +404,10 @@ def serve(directory):
 
 
 def default_pages(site):
-    """One or more pages of every kind, picking real episodes and guests."""
+    """One or more pages of every kind, picking real episodes and guests.
+
+    Values are URL paths, percent-encoded.
+    """
     pages = {"home": "/", "home-page-2": "/page/2/"}
     episodes = []
     for slug in os.listdir(os.path.join(site, "p")):
@@ -303,21 +415,27 @@ def default_pages(site):
         number = "".join(c for c in slug.split("-")[0] if c.isdigit())
         if os.path.exists(path) and number:
             episodes.append((int(number), slug))
-    if episodes:
-        pages["episode"] = f"/p/{max(episodes)[1]}/"
+    # The newest episode with a transcript, or the transcript colours go unchecked.
+    for _, slug in sorted(episodes, reverse=True):
+        with open(os.path.join(site, "p", slug, "index.html"), encoding="utf-8") as handle:
+            if 'data-pp-action="drawer"' in handle.read():
+                pages["episode"] = f"/p/{quote(slug)}/"
+                break
+    if episodes and "episode" not in pages:
+        raise RuntimeError("no episode has a transcript: its colours cannot be checked")
     # Show notes with markup that has its own colours.
     for markup in ("<code", "<pre", "<blockquote", "<table"):
         for _, slug in sorted(episodes, reverse=True):
             with open(os.path.join(site, "p", slug, "index.html"), encoding="utf-8") as handle:
                 if markup in handle.read():
-                    pages[f"episode-with-{markup[1:]}"] = f"/p/{slug}/"
+                    pages[f"episode-with-{markup[1:]}"] = f"/p/{quote(slug)}/"
                     break
     guests_dir = os.path.join(site, "guests")
     guests = sorted(d for d in os.listdir(guests_dir) if d != "page"
                     and os.path.isdir(os.path.join(guests_dir, d))) if os.path.isdir(guests_dir) else []
     if guests:
         pages["guests"] = "/guests/"
-        pages["guest"] = f"/guests/{guests[0]}/"
+        pages["guest"] = f"/guests/{quote(guests[0])}/"
     for name, url in [
         ("chi-siamo", "/chi-siamo/"), ("il-pointerpodcast", "/il-pointerpodcast/"),
         ("supportaci", "/supportaci/"), ("amazon", "/amazon/"), ("init", "/init/"),
@@ -358,10 +476,11 @@ class Page:
 
     def open(self, url):
         self.send("Page.navigate", {"url": url})
-        deadline = time.time() + 30
-        while time.time() < deadline:
-            if self.evaluate("location.href === %s && document.readyState === 'complete'" % json.dumps(url)):
-                break
+        deadline = time.monotonic() + LOAD_TIMEOUT
+        while not self.evaluate(
+                "location.href === %s && document.readyState === 'complete'" % json.dumps(url)):
+            if time.monotonic() >= deadline:
+                raise TimeoutError(f"{url} did not finish loading in {LOAD_TIMEOUT} s")
             time.sleep(0.1)
         self.evaluate("""(() => {
           const style = document.createElement('style');
@@ -388,7 +507,7 @@ class Page:
 
 
 def check(site, scheme="light", screenshots=None, pages=None):
-    """Return {"page viewport": {"results": [...], "overImage": n}}."""
+    """Return {"page viewport": {"results": [...], "unmeasured": [...], "tiles": n}}."""
     server = serve(site)
     base = f"http://127.0.0.1:{server.server_address[1]}"
     # Screenshots also need the player's icons, which Plyr loads from its CDN.
@@ -418,6 +537,7 @@ def check(site, scheme="light", screenshots=None, pages=None):
     finally:
         chrome.close()
         server.shutdown()
+        server.server_close()
     return report
 
 
@@ -435,6 +555,22 @@ def failures(report):
     return sorted(groups.values(), key=lambda g: g["ratio"])
 
 
+def problems(report):
+    """What makes the check itself unreliable: too few texts, or text it cannot measure."""
+    found = []
+    over_image = {}
+    for where, measured in report.items():
+        count = len(measured["results"])
+        if count < MIN_TEXTS:
+            found.append(f"{where}: only {count} texts measured (expected at least {MIN_TEXTS})")
+        for item in measured["unmeasured"]:
+            over_image.setdefault((item["element"], item["text"]), {})[where] = True
+    for (element, text), where in over_image.items():
+        found.append(f"text over an image or gradient cannot be measured: {element}  \"{text}\""
+                     f" [{', '.join(list(where)[:3])}{', ...' if len(where) > 3 else ''}]")
+    return found
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("site")
@@ -450,16 +586,21 @@ def main():
         with open(args.json, "w", encoding="utf-8") as handle:
             json.dump(report, handle, ensure_ascii=False, indent=1)
     total = sum(len(m["results"]) for m in report.values())
-    skipped = sum(m["overImage"] for m in report.values())
+    tiles = sum(m["tiles"] for m in report.values())
     bad = failures(report)
+    broken = problems(report)
+    for line in broken[:20]:
+        print(f"  {line}")
+    if len(broken) > 20:
+        print(f"  ... and {len(broken) - 20} more")
     for group in bad:
         print(f"  {group['ratio']:>5}:1 (needs {group['need']}) {group['color']} on {group['background']}"
               f"  {group['element']}  \"{group['text']}\"  x{group['count']}"
               f" [{', '.join(group['where'][:3])}{', ...' if len(group['where']) > 3 else ''}]")
-    print(f"{'FAIL' if bad else 'PASS'} contrast, {args.scheme} scheme: {len(report)} page views, "
+    print(f"{'FAIL' if bad or broken else 'PASS'} contrast, {args.scheme} scheme: {len(report)} page views, "
           f"{total} texts measured, {sum(g['count'] for g in bad)} below the minimum "
-          f"({len(bad)} distinct), {skipped} over images not measured")
-    return 1 if bad else 0
+          f"({len(bad)} distinct), {len(broken)} other problems, {tiles} archive tile texts not measured")
+    return 1 if bad or broken else 0
 
 
 if __name__ == "__main__":

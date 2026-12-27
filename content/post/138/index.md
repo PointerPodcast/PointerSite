@@ -1,6 +1,11 @@
 ---
 title: "Pointer[138]: Generatori di bias - con Federico Bianchi"
-description: "📷 Ultimamente avrete sicuramente sentito parlare di modelli generativi di immagini. Potrebbe quasi sembrare che funzionino quasi per magia, tuttavia presentano diversi problemi. Ne parliamo con Federico Bianchi, Postdoctctoral Researcher a Stanford. ⚠️ Questi modelli possono generare infinite immagini ma, considerando che possiamo scrivere infiniti prompt, è possibile che ci siano dei bias. Come possiamo individuarli ed eliminarli? Solitamente si agisce sui dati di training o sul modello? 📣 Il problema dei bias è estremamente importante, anche per le eventuali conseguenze che potrebbero verificarsi a seconda dell' uso che si può fare dei generatori di immagini. Con Federico abbiamo parlato di questo e di tanto altro, Se l'argomento vi incuriosisce non perdetevi la nostra intervista!"
+description: |
+  📷 Ultimamente avrete sicuramente sentito parlare di modelli generativi di immagini. Potrebbe quasi sembrare che funzionino quasi per magia, tuttavia presentano diversi problemi. Ne parliamo con Federico Bianchi, Postdoctctoral Researcher a Stanford.
+
+  ⚠️ Questi modelli possono generare infinite immagini ma, considerando che possiamo scrivere infiniti prompt, è possibile che ci siano dei bias. Come possiamo individuarli ed eliminarli? Solitamente si agisce sui dati di training o sul modello?
+
+  📣 Il problema dei bias è estremamente importante, anche per le eventuali conseguenze che potrebbero verificarsi a seconda dell' uso che si può fare dei generatori di immagini. Con Federico abbiamo parlato di questo e di tanto altro, Se l'argomento vi incuriosisce non perdetevi la nostra intervista!
 date: 2023-02-02
 categories:
     - Podcast

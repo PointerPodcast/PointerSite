@@ -1,6 +1,11 @@
 ---
 title: "Pointer[239]: Chi sono questi agenti?"
-description: "🎙️ Recentemente Zuckerberg ha partecipato al podcast di Joe Rogan. In questa occasione si sono toccati tanti temi 'caldi' come la disinformazione, l'AI e il lavoro del futuro e gli ultimi cambiamenti di Meta. Ne avete sentito parlare? Cosa ne pensate? 🤖 Il 2025 sarà l'anno degli agenti? Non possiamo saperlo, abbiamo però discusso del whitepaper recentemente rilasciato da Google e riguardante proprio questa tematica.  👾 Per concludere, finalmente possiamo parlare della Nintendo Switch 2 non più solo come un rumor! Nintendo ha infatti rilasciato il primo video promozionale della nuova console. Non conosciamo ancora troppi dettagli e infatti ci siamo lanciati andare a qualche speculazione sulle possibili novità!"
+description: |
+  🎙️ Recentemente Zuckerberg ha partecipato al podcast di Joe Rogan. In questa occasione si sono toccati tanti temi 'caldi' come la disinformazione, l'AI e il lavoro del futuro e gli ultimi cambiamenti di Meta. Ne avete sentito parlare? Cosa ne pensate?
+
+  🤖 Il 2025 sarà l'anno degli agenti? Non possiamo saperlo, abbiamo però discusso del whitepaper recentemente rilasciato da Google e riguardante proprio questa tematica.
+
+  👾 Per concludere, finalmente possiamo parlare della Nintendo Switch 2 non più solo come un rumor! Nintendo ha infatti rilasciato il primo video promozionale della nuova console. Non conosciamo ancora troppi dettagli e infatti ci siamo lanciati andare a qualche speculazione sulle possibili novità!
 date: 2025-01-19
 categories:
     - Podcast

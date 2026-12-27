@@ -1,6 +1,11 @@
 ---
 title: "Pointer[302]: I nostri setup agentici"
-description: "👜 Questa settimana prendiamo ispirazione dai video 'Cosa c'è nella mia borsa per le vacanze' e ve ne proponiamo una versione AI-centrica. ⌨️ Cominciamo presentandovi i nostri setup agentici: in questa prima parte ci siamo concentrati solo sui nostri setup per il codice, esaminando le harness che utilizziamo, le skill che sfruttiamo durante il lavoro e le varie estensioni. 🚀 Dalla nostra discussione si può capire ancora più chiaramente che non esistono setup perfetti in modo universale; ognuno ha il suo e lo evolve in modo da renderlo il più possibile alle proprie necessità e all'arrivo di nuovi modelli. E voi che setup utilizzate? Fatecelo sapere nella PointerChat!"
+description: |
+  👜 Questa settimana prendiamo ispirazione dai video 'Cosa c'è nella mia borsa per le vacanze' e ve ne proponiamo una versione AI-centrica.
+
+  ⌨️ Cominciamo presentandovi i nostri setup agentici: in questa prima parte ci siamo concentrati solo sui nostri setup per il codice, esaminando le harness che utilizziamo, le skill che sfruttiamo durante il lavoro e le varie estensioni.
+
+  🚀 Dalla nostra discussione si può capire ancora più chiaramente che non esistono setup perfetti in modo universale; ognuno ha il suo e lo evolve in modo da renderlo il più possibile alle proprie necessità e all'arrivo di nuovi modelli. E voi che setup utilizzate? Fatecelo sapere nella PointerChat!
 date: 2026-08-02
 categories:
     - Podcast

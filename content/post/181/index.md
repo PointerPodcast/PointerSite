@@ -1,6 +1,13 @@
 ---
 title: "Pointer[181]: Ton la Blockchain di Telegram"
-description: "⛓️ Oggi torniamo ad occuparci di uno dei grandi classici del PointerPodcast: Ton, la blockchain di Telegram. Probabilmente ricorderete che  questo progetto aveva attirato  la nostra attenzione poco tempo fa, quando era stato annunciato il numero record di transazioni al minuto supportate. 🤓 Vi avevamo promesso che avremmo affrontato ancora l'argomento, cercando di approfondire le nostre conoscenze in merito al progetto e ai suoi utilizzi. 🧠 Ci siamo rivolti ad Eugenio, il nostro esperto in materia di blockchain, che ci ha spiegato nel dettaglio sia il funzionamento di Ton, sia come funziona lo sviluppo di smart contract. 💬 In ultimo abbiamo pensato che potesse esssere interessante capire gli use case di Ton e come questo sia integrato all'interno di Telegram"
+description: |
+  ⛓️ Oggi torniamo ad occuparci di uno dei grandi classici del PointerPodcast: Ton, la blockchain di Telegram. Probabilmente ricorderete che  questo progetto aveva attirato  la nostra attenzione poco tempo fa, quando era stato annunciato il numero record di transazioni al minuto supportate.
+
+  🤓 Vi avevamo promesso che avremmo affrontato ancora l'argomento, cercando di approfondire le nostre conoscenze in merito al progetto e ai suoi utilizzi.
+
+  🧠 Ci siamo rivolti ad Eugenio, il nostro esperto in materia di blockchain, che ci ha spiegato nel dettaglio sia il funzionamento di Ton, sia come funziona lo sviluppo di smart contract.
+
+  💬 In ultimo abbiamo pensato che potesse esssere interessante capire gli use case di Ton e come questo sia integrato all'interno di Telegram
 date: 2023-12-01
 categories:
     - Podcast

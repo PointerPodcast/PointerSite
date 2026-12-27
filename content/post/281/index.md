@@ -1,6 +1,11 @@
 ---
 title: "Pointer[281]: The new Anthropic"
-description: "🇨🇳  La notizia della settimana è la polemica nata tra Anthropic e varie aziende Cinesi che sono state accusate di avere rubato risposte da Claude per allenare i loro modelli. Condividiamo i loro sentimenti, ma in questo momento siamo davanti alla Corte d'Assise e Anthropic è accusata di avere allenato i suoi modelli su milioni di libri. (Cit.) 🥷🏻 Nonostante il suo interesse verso lo sviluppo di un'AI etica, la stessa Anthropic è finita al centro delle polemiche per dei cambiamenti relativi ad alcune sue politiche sullo sviluppo dei modelli. Il tutto è successo mentre voci vorrebbero il Pentagono in forte pressing sull'azienda per fornire modelli privi di guardarail. ✍️🏻 Si parla ormai continuamente di file agents.md, molte sono i post in cui si propone il contesto definitivo da dare ai nostri agenti per farli diventare dei 10x developer. Ma questi file saranno davvero così utili? Alcuni ricercatori hanno dato una risposta a questa domanda spiegando come la qualità delle risposte degli agenti varia in base alla presenza del file agents.md."
+description: |
+  🇨🇳  La notizia della settimana è la polemica nata tra Anthropic e varie aziende Cinesi che sono state accusate di avere rubato risposte da Claude per allenare i loro modelli. Condividiamo i loro sentimenti, ma in questo momento siamo davanti alla Corte d'Assise e Anthropic è accusata di avere allenato i suoi modelli su milioni di libri. (Cit.)
+
+  🥷🏻 Nonostante il suo interesse verso lo sviluppo di un'AI etica, la stessa Anthropic è finita al centro delle polemiche per dei cambiamenti relativi ad alcune sue politiche sullo sviluppo dei modelli. Il tutto è successo mentre voci vorrebbero il Pentagono in forte pressing sull'azienda per fornire modelli privi di guardarail.
+
+  ✍️🏻 Si parla ormai continuamente di file agents.md, molte sono i post in cui si propone il contesto definitivo da dare ai nostri agenti per farli diventare dei 10x developer. Ma questi file saranno davvero così utili? Alcuni ricercatori hanno dato una risposta a questa domanda spiegando come la qualità delle risposte degli agenti varia in base alla presenza del file agents.md.
 date: 2026-02-27
 categories:
     - Podcast

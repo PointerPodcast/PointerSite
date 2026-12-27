@@ -1,6 +1,11 @@
 ---
 title: "Pointer[192]: Hash Table alla riscossa"
-description: "🍎 La scorsa settimana ci eravamo lasciati parlando di Apple Vision Pro, oggi riprendiamo il discorso analizzando alcune delle app più particolari attualmente disponibili. Rimanendo in tema Apple, è finalmente il momento di parlare di DMA, la nuova regolamentazione Europea a cui l'azienda si è dovuta adattare con iOS 17.4.🦊 Mozilla ha una nuova CEO ad interim che si è subito presentata con dei layoff andando a diminuire i finanziamenti ad alcuni servizi e rimettendo Firefox al centro dei piani dell'azienda. 🚄 In chiusura ci siamo dedicati ad un tema più tecnico ed algoritmico, discutendo di come alcuni ricercatori siano riusciti a trovare, in modo teorico, un bilanciamento ottimale tra lo storage dei dati in una hash map e il tempo di accesso. "
+description: |
+  🍎 La scorsa settimana ci eravamo lasciati parlando di Apple Vision Pro, oggi riprendiamo il discorso analizzando alcune delle app più particolari attualmente disponibili. Rimanendo in tema Apple, è finalmente il momento di parlare di DMA, la nuova regolamentazione Europea a cui l'azienda si è dovuta adattare con iOS 17.4.
+
+  🦊 Mozilla ha una nuova CEO ad interim che si è subito presentata con dei layoff andando a diminuire i finanziamenti ad alcuni servizi e rimettendo Firefox al centro dei piani dell'azienda.
+
+  🚄 In chiusura ci siamo dedicati ad un tema più tecnico ed algoritmico, discutendo di come alcuni ricercatori siano riusciti a trovare, in modo teorico, un bilanciamento ottimale tra lo storage dei dati in una hash map e il tempo di accesso.
 date: 2024-02-16
 categories:
     - Podcast

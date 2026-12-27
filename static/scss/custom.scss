@@ -27,4 +27,42 @@
     .pp-tx__search input::placeholder {
         color: var(--card-text-color-secondary);
     }
+
+    // A search match on a hovered line: the line's #555 on the pink mark is 4.39:1.
+    .pp-tx mark:not(.is-on) {
+        color: var(--card-text-color-main);
+    }
+}
+
+// Descriptions in paragraphs, on the home and on the episode page.
+.pp-description {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    p {
+        margin: 0 0 0.9em;
+    }
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+// On the episode page it sits where the one-line subtitle was, inside the player card.
+.article-subtitle.pp-description {
+    font-weight: normal;
+}
+
+// YouTube video on the episode page.
+.pp-youtube {
+    padding: var(--card-padding) var(--card-padding) 0;
+
+    iframe {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        border: 0;
+        border-radius: var(--card-border-radius);
+    }
 }

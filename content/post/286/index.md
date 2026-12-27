@@ -1,6 +1,11 @@
 ---
 title: "Pointer[286]: Un meta attacco"
-description: "👾 Apriamo la puntata con un argomento di spessore e un momento nostalgia: Pokemon Pokopia. Eugenio, che attualmente è molto preso dal gioco, come non accadeva da un po',  ha cercato di convincerci a provarlo. Ci sarà riuscito? 👊🏻 Il tema centrale della puntata è stato l'attacco subito da LiteLLM nei giorni scorsi. Abbiamo cercato di  capire come questo è avvenuto, quali sarebbero potute essere le conseguenze ma soprattuto come hanno fatto gli utenti a scoprire cosa stava succedendo. Questa volta è andata bene ed un errore degli attaccanti ha evitato il peggio. 💬 Chiudiamo parlando di OpenAI e Anthropic e di come questi giganti abbiamo deciso, più o meno spontaneamente, di utilizzare i servizi della startup ThroughLine. Questa permette di classificare gli utenti in base ad alcuni criteri di rischio. Ora la startup starebbe ampliando la sua offerta dando la possibilità di prevenire estremismi violenti."
+description: |
+  👾 Apriamo la puntata con un argomento di spessore e un momento nostalgia: Pokemon Pokopia. Eugenio, che attualmente è molto preso dal gioco, come non accadeva da un po',  ha cercato di convincerci a provarlo. Ci sarà riuscito?
+
+  👊🏻 Il tema centrale della puntata è stato l'attacco subito da LiteLLM nei giorni scorsi. Abbiamo cercato di  capire come questo è avvenuto, quali sarebbero potute essere le conseguenze ma soprattuto come hanno fatto gli utenti a scoprire cosa stava succedendo. Questa volta è andata bene ed un errore degli attaccanti ha evitato il peggio.
+
+  💬 Chiudiamo parlando di OpenAI e Anthropic e di come questi giganti abbiamo deciso, più o meno spontaneamente, di utilizzare i servizi della startup ThroughLine. Questa permette di classificare gli utenti in base ad alcuni criteri di rischio. Ora la startup starebbe ampliando la sua offerta dando la possibilità di prevenire estremismi violenti.
 date: 2026-04-04
 categories:
     - Podcast
