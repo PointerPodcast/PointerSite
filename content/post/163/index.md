@@ -18,6 +18,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=v6_jbgowF4A
 artwork: pp163.png
 duration: 01:37:04
+guests: [{"michaelarnaldi": ""}]
 ---
 
 -   [Effect-TS su Github](https://github.com/Effect-TS)

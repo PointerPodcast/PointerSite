@@ -15,6 +15,7 @@ podcast_bytes: 28285101
 type: episode
 artwork: pp90.jpeg
 duration: 00:58:37
+guests: [{"nicolapalmieri": ""}]
 ---
 
 - [Docety](https://docety.com/)

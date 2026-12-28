@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=cr1iTHkU98o
 artwork: pp152.jpeg
 duration: 00:53:03
+guests: [{"lorenzodefrancesco": ""}]
 ---
 
 -   [Lorenzo su Linkedin](https://www.linkedin.com/in/lorenzodefrancesco/)

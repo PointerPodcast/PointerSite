@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=9ZQYA7gsG3s
 artwork: pp95.jpeg
 duration: 01:21:24
+guests: [{"emanueladamiani": ""}]
 ---
 
 - [Il profilo Twitter di Emanuela](https://twitter.com/brassy?s=21)

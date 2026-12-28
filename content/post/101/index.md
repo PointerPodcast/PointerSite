@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=tBfRvJDnfco
 artwork: pp101.jpeg
 duration: 00:42:08
+guests: [{"davidemandelli": ""}]
 ---
 
 - [FakeFlix](https://github.com/Th3Wall/Fakeflix)

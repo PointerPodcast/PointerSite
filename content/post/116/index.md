@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=89g_GEx_ACE
 artwork: pp116.jpeg
 duration: 00:48:11
+guests: [{"ambratonon": ""}, {"fiorelladeluca": ""}, {"sabrinascoma": ""}]
 ---
 
 - [Fuzzy Brains](https://www.fuzzybrains.org/it/)

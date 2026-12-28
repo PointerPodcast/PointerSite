@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=JSgSxgaai8g
 artwork: pp94.jpeg
 duration: 00:32:32
+guests: [{"martamarchiorimanerba": ""}]
 ---
 
 - [Il profilo Twitter di Marta](https://twitter.com/marta_marchiori?s=21)

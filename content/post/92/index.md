@@ -15,6 +15,7 @@ podcast_bytes: 22045965
 type: episode
 artwork: pp92.jpeg
 duration: 00:45:39
+guests: [{"alexpagnoni": ""}]
 ---
 
 - [CTO Mastermind](https://www.ctomastermind.it/)

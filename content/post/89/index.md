@@ -15,6 +15,7 @@ podcast_bytes: 34094812
 type: episode
 artwork: pp89.jpeg
 duration: 01:10:37
+guests: [{"stefanoguidolotti": ""}, {"matteomanzi": ""}]
 ---
 
 - [Stardust su Youtube](https://www.youtube.com/channel/UCxkveBmMqeXPXLzFdsnA0bA)

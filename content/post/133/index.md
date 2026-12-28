@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=lc1P1s0hBOo
 artwork: pp133.png
 duration: 02:09:27
+guests: [{"marcofoco": ""}]
 ---
 
 -   [Il canale di Marco su Twitch](https://www.twitch.tv/panspinningkids)

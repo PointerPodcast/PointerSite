@@ -15,6 +15,7 @@ podcast_bytes: 30043513
 type: episode
 artwork: pp165.jpeg
 duration: 01:02:21
+guests: [{"sirionegri": ""}]
 ---
 
 -   [Proxmox](https://www.proxmox.com/en/)
