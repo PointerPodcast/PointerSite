@@ -138,6 +138,25 @@ class PartialTest(unittest.TestCase):
                 self.assertIn("l'indirizzo /7/ è già usato da static/7", output)
 
 
+class DuplicateNumberTest(unittest.TestCase):
+    """The episode check, which comments on the pull request, reports it before the build does."""
+
+    def errors(self, numbers, checked):
+        with tempfile.TemporaryDirectory() as root:
+            for folder, number in numbers.items():
+                write(os.path.join(root, "content", "post", folder, "index.md"), episode(number))
+            path = os.path.join(root, "content", "post", checked, "index.md")
+            return [e for e in check_episodes.check_file(path, root)[0] if "già usato" in e]
+
+    def test_the_same_number_in_two_folders(self):
+        self.assertEqual(self.errors({"7": 7, "8": '"07"'}, "8"),
+                         ["episode 7 è già usato da content/post/7/index.md: il link breve /7/ "
+                          "può portare a una sola puntata"])
+
+    def test_different_numbers(self):
+        self.assertEqual(self.errors({"7": 7, "8": 8, "bis": '"7-Bis"'}, "7"), [])
+
+
 class Card(HTMLParser):
     """The data-src of the player card of an episode page."""
 
