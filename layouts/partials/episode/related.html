@@ -1,0 +1,85 @@
+{{- /* "Puntate correlate": up to 5 other episodes. First those with a guest in common, then those
+       with a tag in common, then the nearest by number. The episode just before this one (the newest,
+       for the oldest) always has a place, so that every episode is linked from at least one page. */ -}}
+{{- if and (eq .Section "post") (eq .Type "episode") -}}
+{{- $index := partialCached "episode/related-index.html" . "all" -}}
+{{- $episodes := $index.episodes -}}
+{{- $count := len $episodes -}}
+{{- $self := index $index.positions .Path -}}
+
+{{- /* Guests and tags in common with each other episode. */ -}}
+{{- $found := newScratch -}}
+{{- range $term := (index $episodes $self).terms -}}
+  {{- $kind := index (split $term ":") 0 -}}
+  {{- range $i := index $index.sharing $term -}}
+    {{- if ne $i $self -}}
+      {{- $shared := index ($found.Get "shared" | default dict) (string $i) | default (dict "i" $i "guest" 0 "tag" 0) -}}
+      {{- $shared = merge $shared (dict $kind (add (index $shared $kind) 1)) -}}
+      {{- $found.SetInMap "shared" (string $i) $shared -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Guests before tags, then the most in common, then the nearest, then the older one. */ -}}
+{{- $ranked := slice -}}
+{{- range $found.Get "shared" -}}
+  {{- $tier := cond (gt .guest 0) 0 1 -}}
+  {{- $shared := cond (gt .guest 0) .guest .tag -}}
+  {{- $rank := printf "%d|%04d|%05d|%05d" $tier (sub 9999 $shared) (int (math.Abs (sub .i $self))) .i -}}
+  {{- $ranked = $ranked | append (dict "rank" $rank "i" .i) -}}
+{{- end -}}
+{{- $chosen := slice -}}
+{{- range sort $ranked "rank" -}}
+  {{- $chosen = $chosen | append .i -}}
+{{- end -}}
+
+{{- /* Fill up with the nearest episodes: one before, one after, two before, and so on. */ -}}
+{{- range $distance := seq $count -}}
+  {{- if ge (len $chosen) 5 -}}{{- break -}}{{- end -}}
+  {{- range $i := slice (sub $self $distance) (add $self $distance) -}}
+    {{- if and (ge $i 0) (lt $i $count) -}}
+      {{- if not (or (index $episodes $i).hidden (in $chosen $i)) -}}
+        {{- $chosen = $chosen | append $i -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $previous := -1 -}}
+{{- range $distance := seq $count -}}
+  {{- $i := mod (add (sub $self $distance) $count) $count -}}
+  {{- if and (ne $i $self) (not (index $episodes $i).hidden) -}}
+    {{- $previous = $i -}}
+    {{- break -}}
+  {{- end -}}
+{{- end -}}
+{{- $shown := first 5 $chosen -}}
+{{- if and (ge $previous 0) (not (in $shown $previous)) -}}
+  {{- $shown = first 4 $chosen | append $previous -}}
+{{- end -}}
+
+{{- with $shown }}
+<aside class="pp-related" aria-labelledby="puntate-correlate">
+    <h2 id="puntate-correlate">Puntate correlate</h2>
+    <ul>
+      {{- range . }}
+      {{- with (index $episodes .).page }}
+        <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+        </li>
+      {{- end }}
+      {{- end }}
+    </ul>
+</aside>
+<style>
+.pp-related { margin-top: var(--section-separation); background: var(--card-background); border-radius: var(--card-border-radius); box-shadow: var(--shadow-l1); padding: var(--small-card-padding); color: var(--card-text-color-main); }
+.pp-related h2 { font-size: 2rem; margin: 0 0 .5em; }
+.pp-related ul { list-style: none; margin: 0; padding: 0; }
+.pp-related li { padding: .8em 0; border-top: 1px solid var(--card-separator-color); font-size: 1.6rem; line-height: 1.4; overflow-wrap: anywhere; }
+.pp-related a { display: block; color: var(--card-text-color-main); text-decoration: none; }
+.pp-related a:hover, .pp-related a:focus-visible { text-decoration: underline; }
+.pp-related time { color: var(--card-text-color-secondary); font-size: 1.3rem; }
+</style>
+{{- end }}
+{{- end -}}
