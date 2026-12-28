@@ -182,7 +182,10 @@ guests: [{"nomecognome": "nome_cognome.jpg"},
 ```
 python3 -m unittest discover -s tests
 node --test tests/test_*.js
+python3 scripts/transcript_dates.py   # date delle trascrizioni per la sitemap
 hugo -d /tmp/pointer-site
 python3 scripts/check_site.py /tmp/pointer-site
 python3 scripts/check_contrast.py /tmp/pointer-site   # leggibilità del tema chiaro, anche col player in uso; serve Google Chrome
 ```
+
+Il `lastmod` della sitemap è la data dell'ultimo commit git di ogni pagina (o della sua trascrizione, se più recente): serve la storia completa del repository, non un clone parziale (`--depth`).

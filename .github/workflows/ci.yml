@@ -21,6 +21,8 @@ jobs:
         with:
           hugo-version: "0.164.0"
           extended: true
+      - name: Read the transcript dates from git (for the sitemap)
+        run: python3 scripts/transcript_dates.py
       - name: Clear old build output (public/ is tracked in git on master)
         run: rm -rf public
       - name: Build site

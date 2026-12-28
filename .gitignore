@@ -4,6 +4,8 @@ sync.sh
 *.DS_Store
 site/
 public/
+# Written before each build by scripts/transcript_dates.py.
+/data/transcript_lastmod.json
 .DS_Store
 .hugo_build.lock
 .tokensave/

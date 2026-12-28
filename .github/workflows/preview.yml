@@ -58,6 +58,8 @@ jobs:
             mkdir records
             while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
           fi
+      - name: Read the transcript dates from git (for the sitemap)
+        run: python3 scripts/transcript_dates.py
       - name: Clear old build output (public/ is tracked in git on master)
         run: rm -rf public
       - name: Build site
