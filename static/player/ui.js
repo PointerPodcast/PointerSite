@@ -59,6 +59,13 @@
     scope.classList.toggle('is-current', PP.isCurrent(ep));
     scope.classList.toggle('is-loading', playing && PP.audio.readyState < 3);
     $$('[data-pp-action="toggle"]', scope).forEach(b => b.setAttribute('aria-label', playing ? 'Pausa' : 'Riproduci'));
+    /* The buttons of the home list cards carry their state as text. */
+    $$('[data-pp="listen"]', scope).forEach(b => {
+      const label = playing ? 'Pausa' : 'Ascolta';
+      const text = playing ? label : '▶\uFE0E ' + label;
+      if (b.textContent !== text) b.textContent = text;
+      b.setAttribute('aria-label', `${label} “${ep.title}”`);
+    });
     $$('[data-pp="seek"]', scope).forEach(input => {
       if (dragging.has(input)) return;
       input.max = Math.max(1, Math.floor(duration));
@@ -373,8 +380,8 @@
   /* The page content was just replaced by the in-site navigation. */
   function showPage() {
     views = views.filter(v => v.el.isConnected);
-    const card = pageCard();
-    if (card) PP.refresh(epFrom(card));
+    /* The episode in the player may be the one of any card here, not only of the first. */
+    $$('[data-pp-scope="card"], [data-pp-scope="list"]').forEach(card => PP.refresh(epFrom(card)));
     watchCard();
     place();
     render();

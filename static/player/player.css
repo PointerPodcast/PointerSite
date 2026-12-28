@@ -66,8 +66,17 @@ main.main:focus { outline: none; } /* focused after in-site navigation, not a co
 .pp-drawer { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--pp-line); }
 .pp-drawer .pp-tx__scroll { height: min(46vh, 420px); }
 
-/* list pages: the card without a player */
-.pp-card--list .pp-card__art { flex-basis: 30%; max-width: none; }
+/* home list: the card without a player */
+.pp-card--list { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; column-gap: 20px; }
+.pp-card--list.has-art { grid-template-columns: 30% minmax(0, 1fr); grid-template-rows: auto 1fr; }
+.pp-card--list .pp-card__art { grid-row: span 2; align-self: start; max-width: none; }
+.pp-card--list .article-time { flex-wrap: wrap; }
+.pp-card__duration { margin-left: 14px; font-size: 1.4rem; }
+.pp-card__body { min-width: 0; }
+.pp-card--list .pp-card__desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; margin-top: 12px; line-height: 1.5; color: var(--card-text-color-secondary); overflow-wrap: anywhere; }
+.pp-card--list .pp-card__actions { align-items: flex-start; }
+.pp-card--list [data-pp="listen"] { min-width: 11ch; } /* same width for "Ascolta" and "Pausa" */
+.pp-card--list .pp-error { max-width: 30ch; }
 
 /* ---------- transcript ---------- */
 .pp-tx { position: relative; display: flex; flex-direction: column; min-height: 0; color: var(--card-text-color-main); text-align: left; }
@@ -155,6 +164,12 @@ main.main:focus { outline: none; } /* focused after in-site navigation, not a co
 @media (max-width: 812px) {
   .pp-card__head { gap: 14px; }
   .pp-card:not(.pp-card--list) .pp-card__art { flex-basis: 84px; max-width: 84px; }
+  /* description and buttons take the full width, under the artwork and title */
+  .pp-card--list { column-gap: 14px; }
+  .pp-card--list.has-art { grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: auto; }
+  .pp-card--list .pp-card__art { grid-row: auto; }
+  .pp-card--list .pp-card__body { grid-column: 1 / -1; }
+  .pp-card__duration { flex-basis: 100%; margin: 2px 0 0 35px; } /* under the date, past the clock */
   .pp-buttons { column-gap: 8px; }
   .pp-mini .pp-btn { padding: 0 9px; font-size: 1.2rem; }
   .pp-mini .pp-play, .pp-mini .pp-skip { padding: 0; }
