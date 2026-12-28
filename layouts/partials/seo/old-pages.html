@@ -1,0 +1,27 @@
+{{- /* GitHub Pages cannot redirect, so write a redirect page (like a Hugo alias) at every
+       page/N/ that a list had before it showed more entries per page, and no longer has.
+       Each one leads to the page that now holds the same entries. See data/old_pagination.toml. */ -}}
+{{- $list := . -}}
+{{- $paginator := .Paginator -}}
+{{- $old := hugo.Data.old_pagination -}}
+{{- $pages := index $old.pages .RelPermalink | default 0 | int -}}
+{{- if gt $pages $paginator.TotalPages -}}
+  {{- range $number := seq (add $paginator.TotalPages 1) $pages -}}
+    {{- $new := add (div (mul (sub $number 1) (int $old.size)) $paginator.PagerSize) 1 -}}
+    {{- $new = math.Min $new $paginator.TotalPages | int -}}
+    {{- $url := $list.Permalink -}}
+    {{- if gt $new 1 }}{{ $url = printf "%spage/%d/" $url $new }}{{ end -}}
+    {{- $html := printf `<!DOCTYPE html>
+<html lang="it-it">
+<head>
+<meta charset="utf-8">
+<title>%[1]s</title>
+<link rel="canonical" href="%[1]s">
+<meta http-equiv="refresh" content="0; url=%[1]s">
+</head>
+</html>
+` $url -}}
+    {{- $path := printf "%spage/%d/index.html" (strings.TrimPrefix "/" $list.RelPermalink) $number -}}
+    {{- (resources.FromString $path $html).Publish -}}
+  {{- end -}}
+{{- end -}}

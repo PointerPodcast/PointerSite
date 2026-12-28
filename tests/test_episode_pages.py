@@ -104,7 +104,9 @@ def build(tmp):
         ["hugo", "--source", ROOT, "--contentDir", os.path.join(tmp, "content"), "--destination", public,
          "--config", f"{ROOT}/config.toml,{override}", "--noBuildLock",
          "--cacheDir", os.path.join(tmp, "cache")],
-        env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+        # Small pages, so a few made-up episodes are enough to fill two.
+        env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources"),
+             "HUGO_PAGINATION_PAGERSIZE": "5"},
         check=True, capture_output=True)
     return public
 
@@ -153,7 +155,9 @@ class BlankDescriptionTest(unittest.TestCase):
             subprocess.run(
                 ["hugo", "--source", ROOT, "--contentDir", os.path.join(tmp, "content"),
                  "--destination", public, "--noBuildLock", "--cacheDir", os.path.join(tmp, "cache")],
-                env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+                # Small pages, so a few made-up episodes are enough to fill two.
+                env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources"),
+                     "HUGO_PAGINATION_PAGERSIZE": "5"},
                 check=True, capture_output=True)
             with open(os.path.join(public, "p", "pointer1-prova", "index.html"), encoding="utf-8") as handle:
                 built = handle.read()

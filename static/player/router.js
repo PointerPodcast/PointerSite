@@ -5,7 +5,7 @@
   'use strict';
   const TIMEOUT = 15000;
   const HEAD = 'meta[name="description"], meta[property^="og:"], meta[property^="article:"], ' +
-    'meta[name^="twitter:"], link[rel="canonical"], link[rel="alternate"]';
+    'meta[name^="twitter:"], link[rel="canonical"], link[rel="alternate"], link[rel="prev"], link[rel="next"]';
   const scrolls = new Map();
   const libraries = new Set(Array.from(document.scripts, s => s.src).filter(Boolean));
   let entry = (history.state && history.state.ppId) || 'start'; // of the current URL

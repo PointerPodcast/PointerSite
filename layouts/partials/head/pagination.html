@@ -1,0 +1,8 @@
+{{- /* rel=prev and rel=next of a paginated list, and the redirects from the pages it no longer has.
+       The paginator already exists here: seo/page-number.html has paginated the list. */ -}}
+{{- if in (slice "home" "section" "taxonomy" "term") .Kind -}}
+  {{- $paginator := .Paginator -}}
+  {{- with $paginator.Prev }}<link rel="prev" href="{{ .URL | absURL }}">{{ end -}}
+  {{- with $paginator.Next }}<link rel="next" href="{{ .URL | absURL }}">{{ end -}}
+  {{- partialCached "seo/old-pages.html" . .RelPermalink -}}
+{{- end -}}
