@@ -31,7 +31,9 @@ class ChannelTagsTest(unittest.TestCase):
                             os.path.join(d, "layouts", "partials", "episode"))
             shutil.copytree(os.path.join(ROOT, "data"), os.path.join(d, "data"))
             with open(os.path.join(ROOT, "config.toml"), encoding="utf-8") as f:
-                config = [line for line in f if not line.startswith("theme =")]
+                # The copy is not a git repository, where enableGitInfo makes Hugo stop.
+                config = [line for line in f
+                          if not line.startswith(("theme =", "enableGitInfo"))]
             with open(os.path.join(d, "config.toml"), "w", encoding="utf-8") as f:
                 f.writelines(config)
             for name in DURATIONS:
