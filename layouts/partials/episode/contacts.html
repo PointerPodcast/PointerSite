@@ -1,12 +1,12 @@
 {{- /* "I nostri contatti" (data/links.yaml). Call with (dict "icons" true) on the website;
        without it the contacts are text links, as podcast apps drop images. */ -}}
-<h2 id="i-nostri-contatti">{{ site.Data.links.contacts_title }}</h2>
+<h2 id="i-nostri-contatti">{{ hugo.Data.links.contacts_title }}</h2>
 {{- if .icons }}
 <ul class="pp-contacts">
-{{- range site.Data.links.contacts }}
+{{- range hugo.Data.links.contacts }}
 <li><a href="{{ .url }}" title="{{ .name }}"><img src="{{ .icon | relURL }}" alt="{{ .name }}" width="44" height="44" loading="lazy"></a></li>
 {{- end }}
 </ul>
 {{- else }}
-<p>{{ range $i, $c := site.Data.links.contacts }}{{ if $i }} · {{ end }}<a href="{{ $c.url }}">{{ $c.name }}</a>{{ end }}</p>
+<p>{{ range $i, $c := hugo.Data.links.contacts }}{{ if $i }} · {{ end }}<a href="{{ $c.url }}">{{ $c.name }}</a>{{ end }}</p>
 {{- end }}
