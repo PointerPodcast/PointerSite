@@ -86,7 +86,7 @@ duration: 00:45:00
 youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO
 product:
   - name: "Nome del prodotto"
-    url: "https://amzn.to/..."
+    url: "https://www.amazon.it/dp/CODICE_PRODOTTO?tag=pointerpodc09-21"
 ---
 
 - [Un link di cui abbiamo parlato](https://example.org)
@@ -97,6 +97,7 @@ product:
 ```
 
 - `description` si scrive con `description: |` e il testo nelle righe successive, rientrato di due spazi. Ogni riga è un paragrafo: non andare a capo a metà frase, e separare i paragrafi con una riga vuota. È solo testo (HTML e Markdown non vengono interpretati). I paragrafi compaiono nella pagina della puntata e nel feed RSS. I testi di esempio vanno sostituiti: il controllo episodi li rifiuta.
+- Ogni link Amazon deve avere `?tag=pointerpodc09-21` (o `&tag=...` se l'indirizzo ha già un `?`). I link brevi (`amzn.to`, `link.amazon`) nascondono il codice: si accettano solo quelli elencati in `scripts/amazon_short_links.txt`. Per controllare: `python3 scripts/check_amazon.py`.
 - Sotto il front matter vanno solo le note della puntata. Il titolo "Note Puntata", i link per ascoltare, il blocco "Supporta il PointerPodcast" e i contatti li aggiunge il sito: copiarli nel file fa fallire il controllo episodi.
 - `product` (il prodotto della settimana) è facoltativo: toglierlo se non c'è. Ogni voce ha `name`, `url` e, se serve, `note`.
 - `youtube` è facoltativo: toglierlo se la puntata non è su YouTube. Sono accettati i link `watch?v=`, `youtu.be/` e `/live/`. Il video compare nella pagina della puntata; con un link di altro tipo i controlli falliscono. I link presenti nelle note della puntata non vengono usati.

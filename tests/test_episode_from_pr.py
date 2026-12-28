@@ -148,11 +148,11 @@ class Writing(Base):
 
     def test_every_product_line_becomes_an_entry(self):
         lines = ('- [Libro [2a ed.]](https://example.org/a_(b)) con il codice "X: 1".\n\n'
-                 '[Cuffie](https://amzn.to/abc)')
+                 '[Cuffie](https://amzn.to/4cQOJww)')
         self.assertEqual(self.run_form(form(Prodotto_della_settimana=lines)), 0, self.comments)
         self.assertIn('\nproduct:\n  - name: "Libro [2a ed.]"\n    url: "https://example.org/a_(b)"\n'
                       '    note: "con il codice \\"X: 1\\"."\n'
-                      '  - name: "Cuffie"\n    url: "https://amzn.to/abc"\n---\n', self.read())
+                      '  - name: "Cuffie"\n    url: "https://amzn.to/4cQOJww"\n---\n', self.read())
 
     def test_a_product_that_is_not_a_link_is_refused(self):
         for line in ("Un libro", "https://example.org", "[Libro](javascript:alert(1))",

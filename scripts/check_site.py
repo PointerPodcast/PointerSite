@@ -14,6 +14,8 @@ from urllib.parse import unquote, urlsplit
 
 import check_links
 
+import check_amazon
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(REPO_ROOT, "tests", "published-paths.txt")
 ATTR_RE = re.compile(r'''\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)')''', re.I)
@@ -678,6 +680,19 @@ def c18(site):
     return probs[:20]
 
 
+def amazon_links(site):
+    """Every Amazon link of the pages and the feed carries the store ID (see check_amazon.py).
+
+    Old page copies that Hugo takes unchanged from static/ are not checked.
+    """
+    pages = []
+    for ext in ("html", "xml"):
+        pages += glob.glob(os.path.join(glob.escape(site), "**", "*." + ext), recursive=True)
+    copied = os.path.join(REPO_ROOT, "static")
+    return check_amazon.check_paths(
+        p for p in sorted(pages) if not os.path.isfile(os.path.join(copied, os.path.relpath(p, site))))[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -707,6 +722,7 @@ def main():
     results.append(report("C15 structured data", c15(site)))
     results.append(report("C17 episode page structure", c17(site)))
     results.append(report("C18 home list cards", c18(site)))
+    results.append(report("C19 Amazon links carry the store ID", amazon_links(site)))
     return 0 if all(results) else 1
 
 
