@@ -21,5 +21,5 @@ duration: 00:42:45
 
 - [La scrivania di Ikea](https://www.ikea.com/it/it/p/rodulf-scrivania-regolabile-in-altezza-grigio-bianco-s99326170/)
 - [Sedia ergonomica Ikea](https://www.ikea.com/it/it/p/eifred-sedia-con-appoggio-per-ginocchia-gunnared-nero-grigio-90527069/)
-- [La lampada Xiaomi](https://www.amazon.it/Xiaomi-Correzione-automatica-luminosità-Installazione/dp/B08S3P9M45/)
+- [La lampada Xiaomi](https://www.amazon.it/Xiaomi-Correzione-automatica-luminosità-Installazione/dp/B08S3P9M45/?tag=pointerpodc09-21)
 - [La puntata sulla tastiera di Eugenio](https://pointerpodcast.it/p/soft-pointer50-ottaedri-tastiere-splittate-e-big-sur/)

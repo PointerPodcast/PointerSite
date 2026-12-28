@@ -17,5 +17,5 @@ duration: 01:16:57
 ---
 
 - [Linkedin Learning](https://www.linkedin.com/learning/)
-- [Il libro di Emanuele](https://www.amazon.it/Mastering-Minimal-APIs-ASP-NET-Core/dp/1803237821/)
+- [Il libro di Emanuele](https://www.amazon.it/Mastering-Minimal-APIs-ASP-NET-Core/dp/1803237821/?tag=pointerpodc09-21)
 - [Il sito di Emanuele](https://www.emanuelebartolesi.com/)

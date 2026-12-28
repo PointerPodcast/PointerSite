@@ -17,7 +17,7 @@ artwork: pp280.png
 duration: 00:51:16
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 3 - Tranformers & Large Language Models](https://www.youtube.com/watch?v=Q5baLehv5So&t=2s)

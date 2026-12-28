@@ -17,7 +17,7 @@ artwork: pp268.jpeg
 duration: 00:36:30
 product:
   - name: "iPhone 17 Pro"
-    url: "https://amzn.to/3IbPMMc"
+    url: "https://www.amazon.it/dp/B0FQGPJCJK?tag=pointerpodc09-21"
 ---
 
 - [Polkadot](https://polkadot.network/)

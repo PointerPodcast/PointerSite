@@ -18,7 +18,7 @@ artwork: pp278.jpeg
 duration: 00:42:58
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Da Vinci Resolve](https://www.blackmagicdesign.com/it/products/davinciresolve)

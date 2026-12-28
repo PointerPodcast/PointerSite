@@ -25,5 +25,5 @@ duration: 01:26:57
 
 -   [Web Day 2023](https://www.ugidotnet.org/web-day)
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it), grazie Andrea!
--   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
--   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
+-   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://www.amazon.it/dp/B09Y4VZQ89?tag=pointerpodc09-21)
+-   [I miei stupidi intenti](https://www.amazon.it/dp/8838942307?tag=pointerpodc09-21)

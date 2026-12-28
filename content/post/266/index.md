@@ -19,7 +19,7 @@ artwork: pp266.png
 duration: 00:47:28
 product:
   - name: "Il vinile di the hives forever forever the hives"
-    url: "https://amzn.to/4ndYE2u"
+    url: "https://www.amazon.it/dp/B0F2TR49LW?tag=pointerpodc09-21"
 ---
 
 - [Open-Endedness is Essential for Artificial Superhuman Intelligence](https://arxiv.org/abs/2406.04268)
@@ -30,9 +30,9 @@ product:
 ### PointerPicks
 
 - [Il club dei delitti del giovedì - Netflix](https://www.youtube.com/watch?v=tejQkB4crWk)
-- [Il club dei delitti del giovedì - Il libro](https://amzn.to/4mJcf27)
-- [L’ordine del tempo - Carlo Rovelli](https://amzn.to/4mJcf27)
-- [I tre moschettieri](https://amzn.to/4mJcf27)
-- [Tre camere a Manhattan](https://amzn.to/4mJcf27)
-- [The Hives](https://amzn.to/4ndYE2u)
-- [Babel](https://amzn.to/4gjFPZF)
+- [Il club dei delitti del giovedì - Il libro](https://www.amazon.it/dp/8893905957?tag=pointerpodc09-21)
+- [L’ordine del tempo - Carlo Rovelli](https://www.amazon.it/dp/8893905957?tag=pointerpodc09-21)
+- [I tre moschettieri](https://www.amazon.it/dp/8893905957?tag=pointerpodc09-21)
+- [Tre camere a Manhattan](https://www.amazon.it/dp/8893905957?tag=pointerpodc09-21)
+- [The Hives](https://www.amazon.it/dp/B0F2TR49LW?tag=pointerpodc09-21)
+- [Babel](https://www.amazon.it/dp/0008501815?tag=pointerpodc09-21)

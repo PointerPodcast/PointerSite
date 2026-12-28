@@ -22,6 +22,6 @@ duration: 00:48:11
 - [This article isn’t very good. How Product Leaders can better understand and live with Imposter Syndrome (Part 1)](https://www.kateleto.com/articles/imposter-syndrome)
 - [Breaking the cycle of self-doubt: 5 ways to stop feeling like an imposter (Part 2)](https://www.kateleto.com/articles/impostor-syndrome-2)
 - [Sindrome dell'impostore - my life is a cartoon ](https://www.youtube.com/watch?v=r7j3UUbrc2s&feature=youtu.be)
-- [Pensavo di essere io... invece è la Sindrome dell'Impostore. Come trasformare il senso di inadeguatezza nel nostro migliore alleato ](https://www.amazon.it/dp/885505466X/)
-- [The Imposter Cure: Hot to stop feeling like a fraud and escape the mind-trap of imposter syndrome](https://www.amazon.it/dp/1783253061)
+- [Pensavo di essere io... invece è la Sindrome dell'Impostore. Come trasformare il senso di inadeguatezza nel nostro migliore alleato ](https://www.amazon.it/dp/885505466X/?tag=pointerpodc09-21)
+- [The Imposter Cure: Hot to stop feeling like a fraud and escape the mind-trap of imposter syndrome](https://www.amazon.it/dp/1783253061?tag=pointerpodc09-21)
 - [L’altra storia: quella delle computer girls](https://hellanetwork.com/2022/04/12/computer-girls/)

@@ -17,7 +17,7 @@ artwork: pp274.jpeg
 duration: 01:00:51
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"
-    url: "https://amzn.to/4b5TkeM"
+    url: "https://www.amazon.it/dp/8807848554?tag=pointerpodc09-21"
 ---
 
 - [Recursive Language Models - Paper](https://arxiv.org/abs/2512.24601)

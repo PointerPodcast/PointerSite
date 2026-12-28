@@ -17,7 +17,7 @@ artwork: pp268.jpeg
 duration: 00:46:24
 product:
   - name: "iPhone 17 Pro"
-    url: "https://amzn.to/3IbPMMc"
+    url: "https://www.amazon.it/dp/B0FQGPJCJK?tag=pointerpodc09-21"
 ---
 
 - [OSS Document Scanner](https://github.com/Akylas/OSS-DocumentScanner)

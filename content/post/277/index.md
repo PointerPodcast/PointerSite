@@ -18,7 +18,7 @@ artwork: pp277.png
 duration: 00:59:52
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Steipete](https://github.com/steipete)

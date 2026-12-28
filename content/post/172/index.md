@@ -23,5 +23,5 @@ duration: 00:43:51
 
 ### PointerPicks
 
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
+- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://www.amazon.it/dp/B0B3F7YSS7?tag=pointerpodc09-21)
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.

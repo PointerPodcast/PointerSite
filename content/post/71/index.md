@@ -14,4 +14,4 @@ artwork: pp71.png
 duration: 00:58:12
 ---
 
-- [Silicio - il libro di Federico Faggin](https://amzn.to/2Zo485i)
+- [Silicio - il libro di Federico Faggin](https://www.amazon.it/dp/8804712589?tag=pointerpodc09-21)

@@ -19,7 +19,7 @@ artwork: pp276.jpeg
 duration: 01:08:55
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Opus 4.5 is going to change everything](https://burkeholland.github.io/posts/opus-4-5-change-everything/)

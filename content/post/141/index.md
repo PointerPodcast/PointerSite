@@ -36,5 +36,5 @@ duration: 00:48:00
 -   [Flutter Heroes](https://flutterheroes.com/2023/)
     Il codice sconto per il 15% di sconto è: FH-PP-15
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it)
--   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
--   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
+-   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://www.amazon.it/dp/B09Y4VZQ89?tag=pointerpodc09-21)
+-   [I miei stupidi intenti](https://www.amazon.it/dp/8838942307?tag=pointerpodc09-21)

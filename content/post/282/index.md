@@ -12,7 +12,7 @@ artwork: default.jpg
 duration: 00:28:28
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Lenovo New ThinkPads Score 10/10 for Repairability](https://it.ifixit.com/News/115827/new-thinkpads-score-perfect-10-repairability)

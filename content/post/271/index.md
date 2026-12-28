@@ -17,7 +17,7 @@ artwork: pp271.jpeg
 duration: 00:40:47
 product:
   - name: "Mac Mini M4"
-    url: "https://amzn.to/4pAsU9E"
+    url: "https://www.amazon.it/dp/B0DLCVNDX7?tag=pointerpodc09-21"
 ---
 
 - [You and Your Research Agent: Lessons From Using Agents for Interpretability Research](https://www.goodfire.ai/blog/you-and-your-research-agent)

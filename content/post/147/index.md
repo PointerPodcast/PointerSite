@@ -21,4 +21,4 @@ duration: 01:03:42
 ### Promozioni
 
 -   [Pycon IT](https://pycon.it/en)
--   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
+-   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://www.amazon.it/dp/B09Y4VZQ89?tag=pointerpodc09-21)

@@ -35,4 +35,4 @@ duration: 01:25:24
 
 ### PointerPicks
 
--   [Respiro](https://www.amazon.it/Respiro-Ted-Chiang/dp/8855440977/)
+-   [Respiro](https://www.amazon.it/Respiro-Ted-Chiang/dp/8855440977/?tag=pointerpodc09-21)

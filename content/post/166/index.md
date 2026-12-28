@@ -26,4 +26,4 @@ duration: 00:39:53
 
 ### PointerPicks
 
-- [The Record - boygenius](https://amzn.to/3QFi57l)
+- [The Record - boygenius](https://www.amazon.it/dp/B0BSC7JV8M?tag=pointerpodc09-21)

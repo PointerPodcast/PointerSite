@@ -19,9 +19,9 @@ artwork: pp265.jpeg
 duration: 01:00:45
 product:
   - name: "Nintendo Switch 2"
-    url: "https://amzn.to/46p6z7y"
+    url: "https://www.amazon.it/dp/B0F2JCL3NZ?tag=pointerpodc09-21"
   - name: "Mario Kart World"
-    url: "https://amzn.to/45O0Msa"
+    url: "https://www.amazon.it/dp/B0F2N9YFPM?tag=pointerpodc09-21"
 ---
 
 - [Deku Deals](https://www.dekudeals.com/)

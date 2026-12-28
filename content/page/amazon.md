@@ -8,8 +8,8 @@ noindex: true
 
 Ecco una lista di prodotti che utilizziamo e consigliamo:
 
-- [Logitech MX Master 4](https://amzn.to/42UMV1h)
-- [Samsung Odyssey OLED G9](https://amzn.to/43zoV3X)
-- [Apple Magic Keyboard](https://amzn.to/3KWsHOH)
-- [Apple AirPods Pro 3](https://amzn.to/49ed4fl)
+- [Logitech MX Master 4](https://www.amazon.it/dp/B0FHHSZ8WM?tag=pointerpodc09-21)
+- [Samsung Odyssey OLED G9](https://www.amazon.it/dp/B0DCGCWZZF?tag=pointerpodc09-21)
+- [Apple Magic Keyboard](https://www.amazon.it/dp/B0DL6KLX3L?tag=pointerpodc09-21)
+- [Apple AirPods Pro 3](https://www.amazon.it/dp/B0FQF32239?tag=pointerpodc09-21)
 - [XIAOMI Smart Band 9 Active](https://amzn.to/44eWf0h)
