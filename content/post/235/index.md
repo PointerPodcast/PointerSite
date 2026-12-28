@@ -24,6 +24,6 @@ duration: 00:47:35
 - [Ilya Sutskever: "Sequence to sequence learning with neural networks: what a decade"](https://www.youtube.com/watch?v=1yvBqasHLZs)
 - [Most iPhone owners see little to no value in Apple Intelligence so far](https://9to5mac.com/2024/12/16/most-iphone-owners-see-little-to-no-value-in-apple-intelligence-so-far/)
 - [The Nintendo Switch 2 and its dock, as described by the mystery Reddit leaker](https://www.theverge.com/2024/12/18/24324483/nintendo-switch-2-leak-reddit-next-handheld)
-- [Amazon haul](https://www.amazon.com/b?node=122341379011&tag=pointerpodc09-21)
+- [Amazon haul](https://www.amazon.it/haul?tag=pointerpodc09-21)
 - [Il canale di Riccardo Palombo](https://t.me/riccardopalombo) 
 - [WOW! Recensione VIWOODS AiPAPER e confronto con REMARKABLE PAPER PRO](https://www.youtube.com/watch?v=byUx-p6yDyU)
