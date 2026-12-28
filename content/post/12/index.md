@@ -4,6 +4,8 @@ description: "Non è un pesce d'Aprile, torniamo oggi con una nuova puntata regi
 Si parla di nuovi iPad, dei Macbook Air, dei Huawei P40 e delle specifiche tecniche della PlayStation 5. <br>
 Un ampio spazio è poi dedicato alla discussione riguardante il Covid19 e il modo in cui la tecnologia può essere utile per sconfiggere questo virus."
 date: 2020-04-01
+aliases:
+  - "/post_old/12/"
 categories:
   - Podcast
 

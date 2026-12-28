@@ -2,6 +2,8 @@
 title: "Pointer[64]: Back to University"
 description: "Avete già ricevuto la vostra lettera per Hogwarts? Ormai siamo a Settembre, i tempi stringono! Intanto vi consigliamo di godervi gli ultimi giorni di relax in compagnia del PointerPodcast. Dopo la meritata pausa estiva, siamo di nuovo qui per voi con una puntata che riprende il tema dell’Università. Oggi però, anche grazie ai suggerimenti che abbiamo raccolto nei giorni scorsi, ampliamo il discorso: parleremo di applicazioni e servizi che abbiamo utilizzato durante gli studi e che magari potrebbero essere utili anche a voi. Abbiamo cercato di includere tutte le app più utili che abbiamo individuato e abbiamo usato anche noi, da quelle per la gestione dei pdf a quelle per prendere appunti, senza dimenticare ovviamente una sezione sugli editor di testo.Pensate che i nostri suggerimenti possano esservi utili? Naturalmente se ne avete altri o se volete approfondire le questioni lasciate in sospeso durante la puntata scriveteci nel nostro nuovo gruppo Telegram!"
 date: 2021-09-01
+aliases:
+  - "/post_old/64/"
 categories:
   - Podcast
 episode: 64

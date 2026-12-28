@@ -10,6 +10,8 @@ Entrambi attualmente lavorano nell'ambito dell'Explainable AI e ci hanno parlato
 Chissà se dopo aver ascoltato questo episodio anche voi vi chiederete perchè dovreste fidarvi di un modello di Machine Learning... 
 E chissà, magari potreste anche pensare che, tutto sommato, fare ricerca potrebbe essere più interessante di quanto avevate immaginato."
 date: 2021-06-23
+aliases:
+  - "/post_old/56/"
 categories:
   - Podcast
 

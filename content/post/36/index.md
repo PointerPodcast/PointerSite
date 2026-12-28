@@ -2,6 +2,8 @@
 title: "pointer[36] Ho Mobile, WhatsApp e Parler"
 description: "Puntata “casalinga” in cui parliamo del data breach di Ho mobile, dei problemi di Parler e della nuova privacy policy di WhatsApp."
 date: 2021-01-13
+aliases:
+  - "/post_old/36/"
 categories:
   - Podcast
 

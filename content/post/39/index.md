@@ -2,6 +2,8 @@
 title: "Pointer[39] AWS e Quantum Computing con Simone Severini"
 description: "Cos’è il quantum computing? Come si sta sviluppando questa tecnologia tra mondo accademico, startup e big companies? Quando vedremo un computer quantistico nelle nostre case? A queste e a molte altre domande ha risposto Simone Severini, Professore di Fisica dell’informazione alla UCL e direttore Quantum computing presso AWS"
 date: 2021-02-03
+aliases:
+  - "/post_old/39/"
 categories:
     - Podcast
 episode: 39

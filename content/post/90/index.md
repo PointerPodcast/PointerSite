@@ -7,6 +7,8 @@ description: |
 
   🤩 Come anticipato, Nicola è anche un imprenditore, fondatore della startup Docety che è una piattaforma di elearning. Noi l'abbiamo trovata estremamente interessante ed utile, dategli un'occhiata, potrebbe piacere anche a voi!
 date: 2022-03-02
+aliases:
+  - "/post_old/90/"
 categories:
   - Podcast
 episode: 90

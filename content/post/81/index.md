@@ -7,6 +7,8 @@ description: |
 
   🎁 Ed infine un tocco natalizio: cosa ha portato babbo natale ai nostri podcaster? È stato generoso, ha portato cose inutili, oppure ha capito cosa vuole un informatico? Il povero babbo natale avrà avuto intuito nel dare il regalo giusto al podcaster giusto? Curiosi? Beh apriamo i loro regali e vedremo!
 date: 2021-12-29
+aliases:
+  - "/post_old/81/"
 categories:
   - Podcast
 episode: 81

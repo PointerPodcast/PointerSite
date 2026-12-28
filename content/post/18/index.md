@@ -2,6 +2,8 @@
 title: "pointer[18]: Text Me"
 description: "Nella diciottesima puntata del PointerPodcast torniamo a parlare di Immuni, con un piccolo follow up, e di Zoom. Poi analizziamo le novità della PS5, della Blockchain di stato Cinese e vi spieghiamo un bug 0-day nel Sign-In-With-Apple."
 date: 2020-06-09
+aliases:
+  - "/post_old/18/"
 categories:
   - Podcast
 

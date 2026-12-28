@@ -2,6 +2,8 @@
 title: "pointer[7]: Fuga da Libra"
 description: "Nella puntata più lunga di sempre del PointerPodcast che poi è  anche l'ottava registriamo parliamo dell'evento Google, di uno smartphone dal design particolare, dei problemi che sta avendo Libra, dello streaming musicale su Blockchain, di HTTP3 e QUIC e di una vulnerabilità scovata in sudo."
 date: 2019-10-17
+aliases:
+  - "/post_old/7/"
 categories:
   - Podcast
 

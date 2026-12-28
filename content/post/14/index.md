@@ -2,6 +2,8 @@
 title: "pointer[14]: Uno Zoom sul Contact Tracing di Immuni"
 description: "Torniamo con una puntata ricchissima di contenuti, abbiamo parlato delle novità di Apple, che ha da poco presentato un nuovo MacBook Pro e ha dato indicazioni sulla WWDC 2020. Poi abbiamo analizzato alcuni problematiche che Zoom si è trovata a dover risolvere durante questo periodo di lockdown. Chiudiamo poi con un argomento purtroppo attuale, il contact tracing e l'app Immuni, abbiamo cercato di analizzare la situazione attuale spiegando come si sono mosse Apple e Google e come funziona il loro protocollo."
 date: 2020-05-07
+aliases:
+  - "/post_old/14/"
 categories:
   - Podcast
 

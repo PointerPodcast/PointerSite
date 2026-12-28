@@ -7,6 +7,8 @@ description: |
 
   🌐 Per concludere abbiamo ampliato il discorso cercando di capire quali sono le caratteristiche che attualmente un'azienda deve avere per attrarre talenti e, soprattutto, per farli rimanere. Siete attratti dalla carriera manageriale? Vorreste dedicarvi a qualcosa di diverso dalla scrittura di codice? Fatecelo sapere nei commenti!
 date: 2022-03-16
+aliases:
+  - "/post_old/92/"
 categories:
   - Podcast
 episode: 92

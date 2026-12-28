@@ -9,6 +9,8 @@ In ultimo non potevamo non parlare di come si creano contenuti online, con parti
 
 Insomma, vale davvero la pena di ascoltare un'intervista così interessante!"
 date: 2021-06-30
+aliases:
+  - "/post_old/57/"
 categories:
   - Podcast
 

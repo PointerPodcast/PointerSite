@@ -9,6 +9,8 @@ Con Diego abbiamo affrontato un tema importante: il gap che separa l'università
 
 Per farci capire meglio cosa intende,Diego ci ha raccontato di un suo amico istruttore di guida, che non insegna a persone come guidare un'auto ma insegna alle macchine a guidarsi da sole. Può sembrare strano vero?"
 date: 2021-05-19
+aliases:
+  - "/post_old/52/"
 categories:
   - Podcast
 

@@ -7,6 +7,8 @@ description: |
 
   Oltre ai vari follow-up, ognuno di noi questa volta tratterà un argomento che ha trovato particolarmente interessante e che condividerà con voi. E infine, per chiudere in bellezza, avremo anche un puntatore. Tranquilli niente spoiler! Semplicemente pensate allo sport più popolare che vi viene in mente e ad una delle tecnologie più in voga del momento di cui vi abbiamo già parlato. 👀
 date: 2021-06-16
+aliases:
+  - "/post_old/55/"
 categories:
   - Podcast
 

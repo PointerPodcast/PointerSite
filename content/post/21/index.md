@@ -2,6 +2,8 @@
 title: "pointer[21]: GPT-3 ha preparato questa puntata"
 description: "Ventunesima puntata del PointerPodcast, prima che viene rilasciata direttamente sulla nuova VPS che abbiamo preso su Contabo. <br>Come avrete capito già dal titolo in questa puntata parliamo di GPT-3, il nuovo Language Model di Open AI che tanto sta facendo parlare di se. Nel proseguo della puntata discutiamo di Tik Tok, dell'ennesimo problema di sicurezza trovato (e risolto) in Zoom e dell'Hack di Twitter."
 date: 2020-08-06
+aliases:
+  - "/post_old/21/"
 categories:
   - Podcast
 

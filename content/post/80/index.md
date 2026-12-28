@@ -9,6 +9,8 @@ description: |
 
   🙈 Oltre a raccontarci come è andata, Ale ci racconterà anche qualcosa di inedito sul suo modo di guardare i film. Curiosi eh? Beh, il PointerPodcast è proprio qui per voi!
 date: 2021-12-21
+aliases:
+  - "/post_old/80/"
 categories:
   - Podcast
 episode: 80

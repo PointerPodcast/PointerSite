@@ -2,6 +2,8 @@
 title: "pointer[23]: I like traffic light"
 description: "Nella puntata che segna l'arrivo di PointerPodcast su Twitch (https://www.twitch.tv/pointerpodcast) vi parliamo di Quantum Internet, dello Sharding di Ethereum, di database e di semafori smart."
 date: 2020-09-27
+aliases:
+  - "/post_old/23/"
 categories:
   - Podcast
 

@@ -9,6 +9,8 @@ description: |
 
   🌆 Ma qual è il futuro del Quantum Computing? Sarà una tecnologia accessibile e diffusa? Anche questi sono temi affrontati durante la nostra chiacchierata che come avrete capito, si è rivelata molto interessante.
 date: 2022-03-09
+aliases:
+  - "/post_old/91/"
 categories:
     - Podcast
 episode: 91

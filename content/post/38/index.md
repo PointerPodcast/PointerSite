@@ -2,6 +2,8 @@
 title: "pointer[38] Da Tumblr alla Ferrari con Mauro Coletto"
 description: "Da sempre due dei nostri argomenti preferiti sono: data science e machine learning, non potevamo quindi non invitare Mauro Coletto, business intelligence presso Ferrari. Con Mauro abbiamo parlato del suo percorso universitario, dell’importanza dell’interdisciplinarità e del dottorato, che lo ha portato a Tumblr a fare ricerca sul porno nei social network. Abbiamo infine parlato del ruolo del data scientist, del futuro della data science e del suo ruolo in Ferrari. Qual è la vostra visione della data science nei prossimi anni?"
 date: 2021-01-27
+aliases:
+  - "/post_old/38/"
 categories:
   - Podcast
 episode: 38

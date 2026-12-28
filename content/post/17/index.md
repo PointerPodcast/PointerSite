@@ -2,6 +2,8 @@
 title: "pointer[17]: Apriamo giovani menti a nuovi mondi - con Antonio Pitasi"
 description: "Durante la diciassettesima puntata del PointerPodcast abbiamo deciso di invitare Antonio Pitasi, un nostro collega dell'università che attualmente lavora per Netxtworks. Durante questa chiacchierata abbiamo toccato molti punti interessanti, senza voler spoilerare troppo vi possiamo dire che abbiamo parlato di Vim e di tastiere meccaniche"
 date: 2020-06-02
+aliases:
+  - "/post_old/17/"
 categories:
   - Podcast
 

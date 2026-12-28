@@ -2,6 +2,8 @@
 title: "pointer[37]: Università, Lavoro, Università con Priscilla Raucci"
 description: "Nuovo super ospite per la nuova puntata del PointerPodcast! Con Priscilla Raucci abbiamo parlato di come ti cambia la mentalità quando fai un'esperienza lavorativa all'estero e poi torni tra i banchi di scuola. Voi che cosa avete fatto o avete intenzione di fare dopo la triennale?"
 date: 2021-01-20
+aliases:
+  - "/post_old/37/"
 categories:
   - Podcast
 

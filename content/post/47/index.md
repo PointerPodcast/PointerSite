@@ -2,6 +2,8 @@
 title: "pointer[47]: Che cosa sono questi NFT?"
 description: "Nelle ultime settimane sui social non si fa altro che parlare di NFT.  Chi siamo noi per non cavalcare l'onda e spiegarvi, in una puntata a tema, cosa sono e come vengono utilizzati? La quarantasettesima puntata del PointerPodcast sarà quindi un po' diversa dal solito: prima di registrare, Luca, non sapeva nulla di NFT. Farà quindi qualche domanda sul tema ad Alessandro ed Eugenio e poi insieme cercheremo di discuterne un po'"
 date: 2021-04-14
+aliases:
+  - "/post_old/47/"
 categories:
   - Podcast
 

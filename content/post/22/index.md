@@ -2,6 +2,8 @@
 title: "pointer[22]: Linkami una Tesla"
 description: "Torniamo dopo la pausa estiva con una puntata meno tecnica in cui analizziamo le novità delle conferenze Sony, Apple e Neuralink."
 date: 2020-08-19
+aliases:
+  - "/post_old/22/"
 categories:
   - Podcast
 

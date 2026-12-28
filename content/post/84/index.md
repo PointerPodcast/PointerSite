@@ -7,6 +7,8 @@ description: |
 
   🏃 Riccardo si è dimostrato estremamente disponibile a parlare con noi di come si è avvicinato al mondo dell'informatica, della sua attività lavorativa, del suo rapporto con il pubblico, dei podcast che gestisce, di alcuni suoi progetti futuri e non solo... Sperando che ascoltare Riccardo sia un piacere per voi così come lo è stato per noi, vi lasciamo il link alla puntata:
 date: 2022-01-19
+aliases:
+  - "/post_old/84/"
 categories:
   - Podcast
 episode: 84

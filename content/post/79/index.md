@@ -7,6 +7,8 @@ description: |
 
   🤯  Ovviamente, durante l'intervista, non potevamo farci mancare riferimenti alla tecnologia come i tanto chiacchierati NFT e il Metaverso. Questa è solo una minima parte degli argomenti di cui abbiamo discusso, del resto parlando con due creativi non poteva essere altrimenti! Vi sentite un po' creativi anche voi? Non vi resta che ascoltarci!
 date: 2021-12-15
+aliases:
+  - "/post_old/79/"
 categories:
   - Podcast
 episode: 79

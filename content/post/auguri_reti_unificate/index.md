@@ -2,6 +2,8 @@
 title: "Auguri di Buon Natale a Reti Unificate"
 description: "In questo video, augurandovi buone festa, abbiamo provato a raccontarvi come sarebbe (secondo noi) un mondo senza alcune comodità frutto della condivisione di altre persone. Solo per ricordarci che “insieme siamo migliori”."
 date: 2020-12-24
+aliases:
+  - "/post_old/auguri_reti_unificate/"
 categories:
   - Podcast
 

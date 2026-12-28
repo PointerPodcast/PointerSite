@@ -2,6 +2,8 @@
 title: "pointer[48]: Lavoro.dev con Jaga Santagostino"
 description: "'Cerchiamo uno junior con esperienza per azienda leader nel settore'. Se avete o se state cercando lavoro nel campo informatico in Italia, con buona probabilità vi sarete  imbattuti in annunci di questo tipo, Linkedin ne è pieno. Un annuncio impostato in questo modo non è utile nè per chi sta cercando lavoro nè per l'azienda. L'ospite della quarantottesima puntata del PointerPodcast sta lavorando ad un progetto chiamato lavoro.dev che ha lo scopo di risolvere questo problema. Si, avete indovinato, questa settimana abbiamo avuto modo di scambiare quattro chiacchiere con Jaga Santagostino che ci ha spiegato come funziona lavoro.dev e quali sono gli obiettivi del progetto."
 date: 2021-04-21
+aliases:
+  - "/post_old/48/"
 categories:
   - Podcast
 

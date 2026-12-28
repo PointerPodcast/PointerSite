@@ -2,6 +2,8 @@
 title: "pointer[33]: La Mela di Alessandro"
 description: "Puntata Rilassata. Alessandro, utente Android da sempre, prova Apple. Nella puntata ci racconta delle sue prime impressioni. Vi aggiorneremo anche riguardo a due significativi avvenimenti: l'outage di Google e AlphaFold di DeepMind."
 date: 2020-12-23
+aliases:
+  - "/post_old/33/"
 categories:
   - Podcast
 

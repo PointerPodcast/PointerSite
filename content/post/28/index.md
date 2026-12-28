@@ -2,6 +2,8 @@
 title: "pointer[28]: Pisa e la rivoluzione dell'informatica con il Prof. Poloni"
 description: "Chi ci segue sa che noi del PointerPodcast siamo (o siamo stati) studenti di Informatica all'Università di Pisa.In questa 28° puntata abbiamo avuto il piacere di intervistare un nostro Professore, il Prof. Poloni docente al Dipartimento di Informatica dell'Università di Pisa. Con lui abbiamo parlato della storia dell'informatica (con una particolare attenzione a cosa è successo a Pisa nel corso degli anni), del museo degli strumenti per il calcolo, della mostra Hello World e delle possibilità innovazioni tecnologiche del futuro."
 date: 2020-11-11
+aliases:
+  - "/post_old/28/"
 categories:
   - Podcast
 

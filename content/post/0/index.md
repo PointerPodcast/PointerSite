@@ -2,6 +2,8 @@
 title: "pointer[0]: Init"
 description:
 date: 2019-05-14
+aliases:
+  - "/post_old/0/"
 categories:
   - Podcast
 

@@ -2,6 +2,8 @@
 title: "pointer[24]: Un caricatore, grazie!"
 description: "Torna il PointerPodcast! Oltre a fare qualche precisazione sugli argomenti trattati nella puntata precedente, Luca, Eugenio e Alessandro discutono di Google Cloud che è ufficialmente BP di EOS chiudendo poi con qualche opinione sui nuovi iPhone (come avrete probabilmente intuito dal titolo di questa puntata)."
 date: 2020-10-17
+aliases:
+  - "/post_old/24/"
 categories:
   - Podcast
 

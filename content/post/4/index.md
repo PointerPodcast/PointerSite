@@ -3,6 +3,8 @@ title: "pointer[4]: Guest Star"
 description: "Abbiamo il primo ospite in una puntata del PointerPodcast, si tratta di Carlo, un nostro collega che negli ultimi anni ha passato almeno 20 mesi all'estero tra Erasmus e tirocinio.
 Parliamo poi di Libra, la nuova criptovaluta di Facebook e della crittografia che è stata utilizzata da Apple in FindMy."
 date: 2019-06-24
+aliases:
+  - "/post_old/4/"
 categories:
   - Podcast
 

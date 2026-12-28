@@ -75,7 +75,7 @@ class BuiltSite(unittest.TestCase):
     def test_deep_pagination_is_hidden_on_every_list(self):
         deep = [p for p in self.site.glob("**/page/*/index.html")
                 if p.parent.name.isdigit() and int(p.parent.name) > 1
-                and not (ROOT / "static" / p.relative_to(self.site)).is_file()]
+                and "<body" in p.read_text(encoding="utf-8")]  # not a redirect stub
         lists = {p.parent.parent.parent.relative_to(self.site).as_posix() for p in deep}
         for name in (".", "post", "page", "categories/podcast", "tags/quantum-computing"):
             self.assertIn(name, lists)

@@ -7,6 +7,8 @@ description: |
 
   🎹 Voi come avete organizzato le vostre postazioni? Utilizzate una standing desk? Una sedia ergonomica? Avete una piantina che vi fa compagnia o una rubber duck con cui debuggare il codice? Fatecelo sapere nella PointerChat!
 date: 2022-03-23
+aliases:
+  - "/post_old/93/"
 categories:
   - Podcast
 episode: 93

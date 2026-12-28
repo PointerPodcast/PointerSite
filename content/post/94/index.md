@@ -7,6 +7,8 @@ description: |
 
   📣 Fortunatamente ci sono in atto studi per cercare di ridurre al minimo eventuali discriminazioni create da questi algoritmi. E voi, avete paura che un pregiudizio di una AI possa essere discriminatorio nei vostri confronti? Fatecelo sapere nella nostra PointerChat.
 date: 2022-03-30
+aliases:
+  - "/post_old/94/"
 categories:
   - Podcast
 episode: 94

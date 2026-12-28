@@ -2,6 +2,8 @@
 title: "pointer[8]: Dall'america alla Cina passando per Milano"
 description: "Ottava puntata del PointerPodcast, dietro ai microfoni siamo sempre in tre, Alessandro, Eugenio e Luca."
 date: 2019-11-14
+aliases:
+  - "/post_old/8/"
 categories:
   - Podcast
 

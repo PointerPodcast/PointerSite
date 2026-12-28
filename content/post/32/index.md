@@ -2,6 +2,8 @@
 title: 'pointer[32]: Gli "artisti" del phishing con Andrea Draghetti'
 description: "Nella trentaduesima puntata del PointerPodcast parliamo finalmente di sicurezza informatica intervistando Andrea Draghetti. Andrea ci ha parlato della storia del phising, dei vettori preferiti dagli attaccanti per estorcere denaro agli attaccati e di come proteggerci. Non potevamo poi non concludere la puntata con una domanda sui Mac con Apple Silicon..."
 date: 2020-12-14
+aliases:
+  - "/post_old/32/"
 categories:
   - Podcast
 

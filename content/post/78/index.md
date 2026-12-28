@@ -7,6 +7,8 @@ description: |
 
   🔗 Una delle cose che ci ha colpito è il legame di Francesco con la sua terra d'origine, la Sicilia, tanto da decidere di fondare proprio lì la sua azienda. Basta spoiler, se siamo riusciti a farvi venire un po' di curiosità non avete altro da fare che ascoltare la puntata di oggi!
 date: 2021-12-09
+aliases:
+  - "/post_old/78/"
 categories:
   - Podcast
 episode: 78

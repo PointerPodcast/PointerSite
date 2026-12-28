@@ -9,6 +9,8 @@ Potevamo non ricambiare? E quindi per la puntata numero 60 facciamo una 'pausa c
 Javier,Daniel, David e Beppe ci hanno parlato del loro percorso,dei loro studi, del loro lavoro , di come si sono incontrati  di come è nato il canale e di come sono arrivati ad essere quello che sono oggi. 
 Ma non solo: quanto è importante secondo voi in ambito lavorativo e non solo,la capacità di interagire e relazionarsi con gli altri,di adattarsi a contesti diversi e affrontare situazioni impreviste? E come si affronta un burnout? Ecco, questa è solo una parte di quello che potrete ascoltare in questa puntata diversa dal comune e con ospiti diversi dal comune!"
 date: 2021-07-21
+aliases:
+  - "/post_old/60/"
 categories:
   - Podcast
 episode: 60

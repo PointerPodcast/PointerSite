@@ -2,6 +2,8 @@
 title: "Pointer[63]: Guida galattica per futuri Informatici"
 description: "La sessantatreesima puntata del PointerPodcast ha una novità: dopo quasi due anni dall'ultima volta, Luca, Eugenio ed Alessandro si ritrovano tutti e tre a registrare nella stessa stanza! Questa settimana vi proponiamo il racconto della nostra esperienza universitaria, dal motivo che ci ha spinti, giovani matricole inesperte, a scegliere un corso di studi in Informatica, passando per le difficoltà e le soddisfazioni che abbiamo ottenuto. L'idea è quella di fornire alle matricole, a chi ha iniziato da poco questo percorso di studi o a chi pensa di farlo in futuro, una guida pratica per avere idee più chiare su cosa aspettarsi. In ultimo vi proponiamo una carrellata di consigli che avremmo voluto ricevere anche noi e che invece giriamo a voi augurandovi il meglio per il vostro percorso."
 date: 2021-08-11
+aliases:
+  - "/post_old/63/"
 categories:
   - Podcast
 episode: 63

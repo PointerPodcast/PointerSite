@@ -7,6 +7,8 @@ description: |
 
   🤓 Se siete interessati al mondo del Machine Learning e in particolare al Natural Language Processing, questa è la puntata che fa per voi. Non perdetevela!
 date: 2021-11-24
+aliases:
+  - "/post_old/76/"
 categories:
   - Podcast
 episode: 76

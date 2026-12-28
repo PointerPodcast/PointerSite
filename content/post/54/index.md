@@ -8,6 +8,8 @@ Sperando di rendere l'episodio ancora più interessante,  non ci siamo limitati 
 
 E voi che ne pensate? Vi sono piaciute le novità presentate da Apple?"
 date: 2021-06-09
+aliases:
+  - "/post_old/54/"
 categories:
   - Podcast
 

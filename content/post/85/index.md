@@ -7,6 +7,8 @@ description: |
 
   🤓 Troverete l'intervista con Mr Rip di grande interesse sia se puntate ad entrare in grandi aziende del settore informatico, sia se vi appassiona il campo della blockchain. Venite a conoscere Mr Rip!
 date: 2022-01-26
+aliases:
+  - "/post_old/85/"
 categories:
   - Podcast
 episode: 85

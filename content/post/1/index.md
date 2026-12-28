@@ -2,6 +2,8 @@
 title: "pointer[1]: Scontro tra titani"
 description:
 date: 2019-05-23
+aliases:
+  - "/post_old/1/"
 categories:
   - Podcast
 

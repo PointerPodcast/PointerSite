@@ -2,6 +2,8 @@
 title: "pointer[11]: Come bugo e Morgan"
 description: "Dopo la pausa causata dalla sessione d'esami torniamo con una nuova puntata."
 date: 2020-02-19
+aliases:
+  - "/post_old/11/"
 categories:
   - Podcast
 

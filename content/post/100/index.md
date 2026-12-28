@@ -7,6 +7,8 @@ description: |
 
   🥂 Abbiamo cercato di rispondere a tutte le domande e speriamo di essere riusciti a soddisfare le vostre curiosità. Ci rimane solo da ringraziarvi ancora una volta per il supporto che ci date giorno per giorno e speriamo di fare in modo che il nostro progetto di podcast possa continuare a crescere.
 date: 2022-05-12
+aliases:
+  - "/post_old/100/"
 categories:
   - Podcast
 episode: 100

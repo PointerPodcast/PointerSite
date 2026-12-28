@@ -7,6 +7,8 @@ description: |
 
   👴 Venite con noi a fare un giro nel Metaverso? Volete qualche suggerimento su come gestire le password? Allora ascoltate la nostra ultima puntata!
 date: 2022-01-13
+aliases:
+  - "/post_old/83/"
 categories:
   - Podcast
 episode: 83

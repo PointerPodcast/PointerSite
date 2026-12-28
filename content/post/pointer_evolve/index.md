@@ -2,6 +2,8 @@
 title: "Il PointerPodcast si evolve!"
 description:
 date: 2021-01-01
+aliases:
+  - "/post_old/pointer_evolve/"
 categories:
   - Podcast
 

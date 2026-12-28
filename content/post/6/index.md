@@ -2,6 +2,8 @@
 title: "pointer[6]: 401 Unauthorized"
 description: "In questo nuovo episodio del pointerPodcast parliamo degli eventi tecnologici degli ultimi giorni concentrandoci in particolare sulla presentazione della nuova gamma di dispositivi Amazon Echo e sui nuovi device di casa Microsoft.Si parla inoltre della vulnerabilità trovata nella bootRoom di tutti gli iPhone compresi tra il 4 e l'X che consentirà di eseguire il jailbreak senza possibilità di patch da parte di Apple. Si chiude con l'ormai consolidato 'Angolo della blockchain' con alcune notizie riguardanti Libra. Potete ascoltare la puntata su Spotify, su iTunes e sul nostro sito."
 date: 2019-10-10
+aliases:
+  - "/post_old/6/"
 categories:
   - Podcast
 

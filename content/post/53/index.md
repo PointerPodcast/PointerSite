@@ -9,6 +9,8 @@ description: |
 
   Insomma, possiamo dire che è stata una chiacchierata interessante su argomenti non troppo conosciuti che Remo è comunque riuscito a spiegare in modo tale da renderli comprensibili e affascinanti.
 date: 2021-06-03
+aliases:
+  - "/post_old/53/"
 categories:
   - Podcast
 episode: 53
