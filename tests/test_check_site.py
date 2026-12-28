@@ -149,5 +149,61 @@ class HomePlayerCheckTest(unittest.TestCase):
         self.assertIn("index.html", " ".join(check_site.c8(str(self.site))))
 
 
+def scoped(scope, url="/p/uno/", src="https://x/uno.mp3", transcript=""):
+    return ('<div data-pp-scope="%s" data-url="%s" data-src="%s" data-title="Uno" data-art="/a.png" '
+            'data-duration="00:10:00"%s>' % (scope, url, src, transcript))
+
+
+def list_card(**kwargs):
+    return ('<article><div class="pp-card pp-card--list">%s<span>Durata 00:10:00</span>'
+            '<button data-pp-action="toggle"></button></div>'
+            '<a class="pp-btn pp-card__open" href="/p/uno/">Apri</a></div></article>'
+            % scoped("list", **kwargs))
+
+
+class HomeListCardTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.site = Path(tmp.name)
+        self.write("p/uno", scoped("card") + "</div>")
+
+    def write(self, folder, body):
+        (self.site / folder).mkdir(parents=True, exist_ok=True)
+        (self.site / folder / "index.html").write_text("<body>%s</body>" % body, encoding="utf-8")
+
+    def problems(self, body, folder="page/2"):
+        self.write(folder, body)
+        return check_site.c18(str(self.site))
+
+    def test_a_card_that_plays_and_opens_its_episode(self):
+        self.assertEqual(self.problems(list_card()), [])
+
+    def test_cards_that_are_wrong(self):
+        good = list_card()
+        for body in ('<article><div class="pp-card pp-card--list"></div></article>',
+                     list_card(src="https://x/due.mp3"),
+                     list_card(transcript=' data-transcript="/p/uno/transcript.json"'),
+                     good.replace('<button data-pp-action="toggle"></button>', ""),
+                     good.replace("Durata 00:10:00", ""),
+                     good.replace("</article>", '<a href="/p/uno/#note-puntata">Note</a></article>')):
+            with self.subTest(body):
+                self.assertTrue(self.problems(body))
+
+    def test_a_post_without_audio_has_no_play_button(self):
+        self.write("p/testo", "<p>x</p>")
+        text = ('<article><div class="pp-card pp-card--list"></div>'
+                '<a class="pp-card__open" href="/p/testo/">Apri</a></article>')
+        self.assertEqual(self.problems(list_card() + text), [])
+
+    def test_the_transcript_button_check_reads_only_the_episode_card(self):
+        self.write("p/uno", scoped("card") + "</div>")
+        self.write("p/due", scoped("card", url="/p/due/", transcript=' data-transcript="/p/due/transcript.json"')
+                   + '<button data-pp-action="drawer"></button></div>')
+        (self.site / "p" / "due" / "transcript.json").write_text("[]", encoding="utf-8")
+        self.write("", scoped("card") +"</div>" + list_card(transcript=' data-transcript="/p/due/transcript.json"'))
+        self.assertEqual(check_site.c8(str(self.site)), [])
+
+
 if __name__ == "__main__":
     unittest.main()

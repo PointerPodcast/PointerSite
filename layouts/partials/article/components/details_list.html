@@ -1,18 +1,38 @@
-{{- /* Cards on list pages: artwork, title and date. The player lives on the episode page. */ -}}
+{{- /* Cards in the home list: artwork, title, date, duration and two lines of description.
+      "Ascolta" plays the episode in the shared bottom player: the data attributes are the same as
+      on its own page (article/components/details.html). There is no player in the card. */ -}}
 <div class="article-details pp-details">
-  <div class="pp-card pp-card--list">
-    <div class="pp-card__head">
-      {{ with .Params.artwork }}<a href="{{ $.RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ printf "/artworks/%s" . | relURL }}" alt="" loading="lazy"></a>{{ end }}
-      <div class="pp-card__meta">
-        <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
-        {{- if not .Date.IsZero -}}
-        <footer class="article-time">
-          {{ partial "helper/icon" "clock" }}
-          <time class="article-time--published">
-            {{- .Date.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") -}}
-          </time>
-        </footer>
-        {{- end -}}
+  <div class="pp-card pp-card--list{{ if .Params.artwork }} has-art{{ end }}">
+    {{ with .Params.artwork }}<a href="{{ $.RelPermalink }}" class="pp-card__art" tabindex="-1" aria-hidden="true"><img src="{{ printf "/artworks/%s" . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+    <div class="pp-card__meta">
+      <h2 class="article-title"><a href="{{ .RelPermalink }}">{{- .Title -}}</a></h2>
+      {{- if or (not .Date.IsZero) .Params.duration }}
+      <footer class="article-time">
+        {{ if not .Date.IsZero }}
+        {{ partial "helper/icon" "clock" }}
+        <time class="article-time--published" datetime="{{ .Date.Format "2006-01-02" }}">
+          {{- .Date.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") -}}
+        </time>
+        {{ end }}
+        {{ with .Params.duration }}<span class="pp-card__duration">Durata {{ . }}</span>{{ end }}
+      </footer>
+      {{- end }}
+    </div>
+
+    <div class="pp-card__body">
+      {{ with partial "description/line.html" .Params.description }}
+      <p class="pp-card__desc">{{ . }}</p>
+      {{ end }}
+      <div class="pp-card__actions">
+        {{ if .Params.podcast }}
+        {{- $art := "/images/logo_puntata.png" -}}
+        {{- with .Params.artwork }}{{ $art = printf "/artworks/%s" . }}{{ end }}
+        <div data-pp-scope="list" data-url="{{ .RelPermalink }}" data-src="{{ .Site.Params.podcast.hosting }}{{ .Params.podcast }}" data-title="{{ .Title }}" data-art="{{ $art | relURL }}" data-duration="{{ .Params.duration }}"{{ if .Resources.GetMatch "transcript.json" }} data-transcript="{{ .RelPermalink }}transcript.json"{{ end }}>
+          <button type="button" class="pp-btn pp-pill" data-pp-action="toggle" data-pp="listen" aria-label="Ascolta “{{ .Title }}”">▶&#xFE0E; Ascolta</button>
+          <p class="pp-error" data-pp="error" role="alert" hidden>Non riesco a caricare l'audio. Controlla la connessione e riprova.</p>
+        </div>
+        {{ end }}
+        <a class="pp-btn pp-pill pp-card__open" href="{{ .RelPermalink }}">Apri puntata <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>

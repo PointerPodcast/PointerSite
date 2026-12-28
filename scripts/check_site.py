@@ -452,10 +452,12 @@ def c8(site):
         if 'data-pp-scope="card"' not in html:
             continue
         # The episode the card plays: on the home it is not the folder of the page.
-        page = re.search(r'data-url="([^"]*)"', html)
+        card = CARD_TAG_RE.search(html)
+        card = card.group(0) if card else ""
+        page = re.search(r'data-url="([^"]*)"', card)
         folder = os.path.join(site, unquote(page.group(1)).strip("/")) if page \
             else os.path.dirname(os.path.join(site, rel))
-        url = re.search(r'data-transcript="([^"]*)"', html)
+        url = re.search(r'data-transcript="([^"]*)"', card)
         button = 'data-pp-action="drawer"' in html
         if os.path.isfile(os.path.join(folder, "transcript.json")):
             with_button += 1
@@ -592,6 +594,59 @@ def c17(site):
     return sorted(probs)[:20]
 
 
+HOME_PAGE_RE = re.compile(r"^(?:page[/\\]\d+[/\\])?index\.html$")
+CARD_TAG_RE = re.compile(r'<div\b[^>]*\bdata-pp-scope="card"[^>]*>')
+
+
+def attr(tag, name):
+    found = re.search(r'\b%s="([^"]*)"' % name, tag)
+    return html.unescape(found.group(1)) if found else ""
+
+
+def c18(site):
+    """Home list cards (every page of the list): each opens its post and, if that post is an
+    episode, plays that episode in the shared player. They link nowhere else."""
+    pages = dict(full_pages(site))
+    probs = []
+    players = 0
+    for rel, page in sorted(pages.items()):
+        if not HOME_PAGE_RE.match(rel):
+            continue
+        for card in re.findall(r"<article\b.*?</article>", page, re.S):
+            if "pp-card--list" not in card:
+                continue
+            opens = [attr(tag, "href") for tag in re.findall(r"<a\b[^>]*>", card)
+                     if "pp-card__open" in attr(tag, "class").split()]
+            if len(opens) != 1:
+                probs.append("%s: a card with %d buttons to open the post" % (rel, len(opens)))
+                continue
+            url = opens[0]
+            where = "%s: card for %s" % (rel, url)
+            if any(attr(tag, "href") != url for tag in re.findall(r"<a\b[^>]*>", card)):
+                probs.append("%s links somewhere else" % where)
+            target = pages.get(os.path.join(unquote(url).strip("/"), "index.html"), "")
+            episode = CARD_TAG_RE.search(target)
+            scope = re.search(r'<div\b[^>]*\bdata-pp-scope="list"[^>]*>', card)
+            buttons = card.count('data-pp-action="toggle"')
+            if not episode:
+                if scope or buttons:
+                    probs.append("%s: play button but no episode" % where)
+                continue
+            if not scope or buttons != 1:
+                probs.append("%s: expected one play button, found %d" % (where, buttons))
+                continue
+            players += 1
+            for name in ("data-url", "data-src", "data-title", "data-art", "data-duration", "data-transcript"):
+                if attr(scope.group(0), name) != attr(episode.group(0), name):
+                    probs.append("%s: %s differs from the episode page" % (where, name))
+            duration = attr(scope.group(0), "data-duration")
+            if duration and "Durata %s" % duration not in html.unescape(card):
+                probs.append("%s: duration not shown" % where)
+    if not players:
+        probs.append("no home list card can play an episode")
+    return probs[:20]
+
+
 def main():
     if len(sys.argv) != 2:
         print("usage: check_site.py <built-site-dir>")
@@ -619,6 +674,7 @@ def main():
     results.append(report("C12 one h1 on every page", check_h1(site)))
     results.append(report("C15 structured data", c15(site)))
     results.append(report("C17 episode page structure", c17(site)))
+    results.append(report("C18 home list cards", c18(site)))
     return 0 if all(results) else 1
 
 
