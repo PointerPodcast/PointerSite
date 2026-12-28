@@ -3,6 +3,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -103,7 +104,13 @@ class BuiltSite(unittest.TestCase):
                 self.assertEqual(len(self.problems(name, '<a href="https://amzn.to/abc">x</a>')), 1)
 
     def test_pages_copied_from_static_are_left_alone(self):
-        self.assertEqual(self.problems("post_old/9/index.html", '<a href="https://amzn.to/abc">x</a>'), [])
+        # A made-up repository, so the test does not depend on which old copies static/ still holds.
+        with tempfile.TemporaryDirectory() as repo:
+            os.makedirs(os.path.join(repo, "static", "old"))
+            with open(os.path.join(repo, "static", "old", "index.html"), "w", encoding="utf-8") as f:
+                f.write("old")
+            with mock.patch.object(check_site, "REPO_ROOT", repo):
+                self.assertEqual(self.problems("old/index.html", '<a href="https://amzn.to/abc">x</a>'), [])
 
 
 if __name__ == "__main__":
