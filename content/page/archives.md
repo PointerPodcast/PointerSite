@@ -29,6 +29,7 @@ layout: "archives"
 slug: "archives"
 menu:
   main:
+    name: Archivio
     weight: -70
     pre: archives
 ---
