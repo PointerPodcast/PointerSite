@@ -1,0 +1,28 @@
+{{ define "main" }}
+    {{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+    {{ $notHidden := where .Site.RegularPages "Params.hidden" "!=" true }}
+    {{ $filtered := ($pages | intersect $notHidden) }}
+    {{ $pag := .Paginate ($filtered) }}
+
+    {{/* The newest episode is featured on the first page, however many newer posts have no audio,
+         and left out of the list. */}}
+    {{ $featured := first 1 (where $filtered "Params.podcast" "!=" nil) }}
+    {{ if not $pag.HasPrev }}
+        {{ range $featured }}
+            {{ partial "home/featured.html" . }}
+        {{ end }}
+    {{ end }}
+
+    <section class="article-list">
+        {{ range complement $featured $pag.Pages }}
+            {{ partial "article-list/default" . }}
+        {{ end }}
+    </section>
+
+    {{- partial "pagination.html" . -}}
+    {{- partial "footer/footer" . -}}
+{{ end }}
+
+{{ define "right-sidebar" }}
+    {{ partial "sidebar/right.html" . }}
+{{ end }}

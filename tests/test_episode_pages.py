@@ -10,6 +10,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -91,6 +92,21 @@ def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(text)
+
+
+def build(tmp):
+    """Build the site with the content in tmp/content; return the output folder."""
+    os.makedirs(os.path.join(tmp, "static"))
+    override = os.path.join(tmp, "override.toml")
+    write(override, f"staticDir = '{tmp}/static'\n")
+    public = os.path.join(tmp, "public")
+    subprocess.run(
+        ["hugo", "--source", ROOT, "--contentDir", os.path.join(tmp, "content"), "--destination", public,
+         "--config", f"{ROOT}/config.toml,{override}", "--noBuildLock",
+         "--cacheDir", os.path.join(tmp, "cache")],
+        env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+        check=True, capture_output=True)
+    return public
 
 
 @unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
@@ -175,16 +191,7 @@ class EpisodePagesTest(unittest.TestCase):
         write(os.path.join(content, "page", "guests", "ada", "ada.md"),
               '---\ntitle: "Ada"\ntype: guests\nslug: guests/ada\nlayout: guestPage\n'
               'youtube: https://www.youtube.com/@ada\n---\n')
-        os.makedirs(os.path.join(tmp, "static"))
-        override = os.path.join(tmp, "override.toml")
-        write(override, f"staticDir = '{tmp}/static'\n")
-        cls.public = os.path.join(tmp, "public")
-        subprocess.run(
-            ["hugo", "--source", ROOT, "--contentDir", content, "--destination", cls.public,
-             "--config", f"{ROOT}/config.toml,{override}", "--noBuildLock",
-             "--cacheDir", os.path.join(tmp, "cache")],
-            env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
-            check=True, capture_output=True)
+        cls.public = build(tmp)
 
     @classmethod
     def tearDownClass(cls):
@@ -192,6 +199,60 @@ class EpisodePagesTest(unittest.TestCase):
 
     def page(self, *parts):
         return Tree(os.path.join(self.public, *parts, "index.html")).root
+
+    def titles(self, node):
+        return [h.text for h in node.find("h2", "article-title")]
+
+    # Home
+
+    def test_newest_episode_is_featured_on_the_first_page(self):
+        (featured,) = self.page().find(cls="pp-featured")
+        self.assertEqual(featured.find(cls="pp-featured__title")[0].text, "Pointer[7]: prova")
+        self.assertIn("00:45:07", featured.text)
+        self.assertEqual(self.paragraphs(featured), PARAGRAPHS)
+        self.assertEqual(featured.find("b"), [])
+        self.assertEqual(featured.find("img")[0].attrs["src"], "/artworks/pp7.png")
+        links = {a.attrs["href"]: a.text for a in featured.find("a")}
+        self.assertIn("/p/pointer7-prova/", links)
+        self.assertIn("Vai alla puntata", links.values())
+        self.assertEqual(links.get("https://www.youtube.com/watch?v=watchVid_07&t=5s"), "Guarda su YouTube")
+
+    def test_featured_episode_uses_the_shared_player(self):
+        (featured,) = self.page().find(cls="pp-featured")
+        (card,) = featured.find(cls="pp-card")
+        (episode,) = self.page("p", "pointer7-prova").find(cls="pp-card")
+        # Same data as on the episode page, so the player treats them as one episode.
+        for name in ("data-pp-scope", "data-url", "data-src", "data-title", "data-art",
+                     "data-duration", "data-transcript"):
+            self.assertEqual(card.attrs.get(name), episode.attrs.get(name), name)
+        self.assertEqual(card.attrs["data-pp-scope"], "card")
+        self.assertTrue(card.attrs["data-src"].endswith(".r2.dev/pointer7.mp3"))
+        actions = {b.attrs.get("data-pp-action") for b in card.find("button")}
+        self.assertEqual(actions, {"back", "toggle", "fwd", "drawer", "overlay"})
+        (drawer,) = card.find(cls="pp-drawer")
+        self.assertIn("hidden", drawer.attrs)
+        self.assertEqual([a.attrs.get("id") for a in self.page().find("audio")], ["pp-audio"])
+
+    def test_the_home_has_one_player_and_only_on_the_first_page(self):
+        def cards(page):
+            return [n for n in page.walk() if n.attrs.get("data-pp-scope") == "card"]
+        self.assertEqual(len(cards(self.page())), 1)
+        self.assertEqual(cards(self.page("page", "2")), [])
+
+    def test_player_checks_accept_the_featured_player(self):
+        with mock.patch.object(check_site, "REPO_ROOT", self.tmp.name):
+            self.assertEqual(check_site.c7(self.public), [])
+            self.assertEqual(check_site.c8(self.public), [])
+            self.assertEqual(check_site.c9(self.public), [])
+
+    def test_featured_episode_is_listed_once_and_nothing_is_lost(self):
+        first, second = self.page(), self.page("page", "2")
+        (listing,) = first.find("section", "article-list")
+        self.assertEqual(self.titles(listing),
+                         ["Notizia"] + [f"Pointer[{n}]: prova" for n in (6, 5, 4)])
+        self.assertEqual(self.titles(first).count("Pointer[7]: prova"), 0)
+        self.assertEqual(self.titles(second), [f"Pointer[{n}]: prova" for n in (3, 2, 1)])
+        self.assertEqual(second.find(cls="pp-featured"), [])
 
     # YouTube
 
@@ -304,6 +365,47 @@ class EpisodePagesTest(unittest.TestCase):
             self.assertIn("L'inizio", value, tag)  # escaped once, not twice
             self.assertNotIn("<p>", value, tag)
         self.assertEqual(by_guid[f"{SITE}/p/pointer1-prova/"].findtext(ITUNES + "summary") or "", "")
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class FeaturedEpisodeTest(unittest.TestCase):
+    """The home when the newest posts have no audio, and featured episodes without a video."""
+
+    def site(self, youtube=None, newer_posts=0):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        posts = os.path.join(tmp.name, "content", "post")
+        for number in (1, 2):
+            link = f"youtube: {youtube}\n" if youtube and number == 2 else ""
+            write(os.path.join(posts, str(number), "index.md"),
+                  f'---\ntitle: "Pointer[{number}]: prova"\ndate: 2020-01-0{number}\ntype: episode\n'
+                  f"podcast: pointer{number}.mp3\npodcast_bytes: 100\n{link}---\nNote.\n")
+        for number in range(1, newer_posts + 1):
+            write(os.path.join(posts, f"news{number}", "index.md"),
+                  f'---\ntitle: "Notizia {number}"\ndate: 2020-02-0{number}\n---\nTesto.\n')
+        return tmp.name, build(tmp.name)
+
+    def test_featured_even_after_a_full_page_of_posts_without_audio(self):
+        for newer in (5, 6):
+            with self.subTest(newer=newer):
+                root, public = self.site(newer_posts=newer)
+                first = Tree(os.path.join(public, "index.html")).root
+                second = Tree(os.path.join(public, "page", "2", "index.html")).root
+                (featured,) = first.find(cls="pp-featured")
+                self.assertEqual(featured.find(cls="pp-featured__title")[0].text, "Pointer[2]: prova")
+                self.assertEqual(second.find(cls="pp-featured"), [])
+                listed = [h.text for page in (first, second) for h in page.find("h2", "article-title")]
+                self.assertEqual(listed, [f"Notizia {n}" for n in range(newer, 0, -1)] + ["Pointer[1]: prova"])
+                with mock.patch.object(check_site, "REPO_ROOT", root):
+                    self.assertEqual(check_site.c7(public), [])
+
+    def test_no_youtube_button_or_description_without_them(self):
+        for youtube in (None, "https://vimeo.com/12345678901", "https://www.youtube.com/@pointerpodcast"):
+            with self.subTest(youtube=youtube):
+                _, public = self.site(youtube=youtube)
+                (featured,) = Tree(os.path.join(public, "index.html")).root.find(cls="pp-featured")
+                self.assertNotIn("YouTube", featured.text)
+                self.assertEqual(featured.find(cls="pp-description"), [])
 
 
 if __name__ == "__main__":
