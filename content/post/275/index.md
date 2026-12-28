@@ -19,7 +19,7 @@ artwork: pp275.jpeg
 duration: 00:42:51
 product:
   - name: "Build a Large Language Model from Scratch"
-    url: "https://amzn.to/45gT1KA"
+    url: "https://www.amazon.it/dp/1633437167?tag=pointerpodc09-21"
 ---
 
 - [Post-training 101](https://tokens-for-thoughts.notion.site/post-training-101#262b8b68a46d808b8c8ddc2f1634ed81)

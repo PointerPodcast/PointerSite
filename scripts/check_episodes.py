@@ -19,6 +19,7 @@ import sys
 import urllib.parse
 import urllib.request
 
+import check_amazon
 import check_links
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -248,10 +249,11 @@ def check_file(path, root=REPO_ROOT, probe=None):
     if fields is None:
         return ["front matter mancante (blocco tra due righe ---)"], []
 
+    amazon_errors = check_amazon.problems(without_code(read(path)))
     folder = os.path.basename(os.path.dirname(os.path.abspath(path)))
     numbered = folder.isdigit()
     if not numbered and fields.get("type") == "post" and not fields.get("podcast"):
-        return link_problems(body), ["non è un episodio (type: post), controllati solo i link"]
+        return link_problems(body) + amazon_errors, ["non è un episodio (type: post), controllati solo i link"]
 
     errors, warnings = [], []
     for name in REQUIRED:
@@ -320,7 +322,8 @@ def check_file(path, root=REPO_ROOT, probe=None):
 
     guest_errors, guest_warnings = guest_problems(fields.get("guests", ""), root)
     errors += guest_errors + product_problems(fields.get("product", ""))
-    return errors + structure_problems(body) + link_problems(body), warnings + guest_warnings
+    errors += structure_problems(body) + link_problems(body) + amazon_errors
+    return errors, warnings + guest_warnings
 
 
 def all_episodes(root, folder=None):

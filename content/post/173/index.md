@@ -32,13 +32,13 @@ duration: 01:15:15
 - [World Mental Health AMA - Iniziativa di Lorenzo e Roberto in vista del 10 Ottobre](https://docs.google.com/forms/d/e/1FAIpQLSc6qEGkJU1GaS9ynHCbL24yY41tBGP-U1XSiF-yX9IE2F8Myg/viewform)
 - [Managing My Mental Health - La pagina Notion citata da Lorenzo](https://lifeiswhat.notion.site/Managing-Mental-Health-adb0fb63a8144951b304bfb3bb7ed482)
 - [Le basi - Il podcast del post](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cuc3ByZWFrZXIuY29tL3Nob3cvNTY2MDI0Ni9lcGlzb2Rlcy9mZWVk)
-- [Pensieri Lenti e veloci](https://amzn.to/46gfXbm)
-- [Perché nessuno me l'ha detto prima? Strumenti per gestire gli alti e bassi della vita](https://amzn.to/3F2zMXz)
+- [Pensieri Lenti e veloci](https://www.amazon.it/dp/8804736127?tag=pointerpodc09-21)
+- [Perché nessuno me l'ha detto prima? Strumenti per gestire gli alti e bassi della vita](https://www.amazon.it/dp/B0BWJZW5HC?tag=pointerpodc09-21)
 - [Struthless - Il canale YouTube citato da Lorenzo](https://www.youtube.com/@struthless)
 - [kelset.dev - Il sito web di Lorenzo](https://kelset.dev/)
 - [Roberto su Twitter](https://twitter.com/empijei)
 
 ### PointerPicks
 
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
+- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://www.amazon.it/dp/B0B3F7YSS7?tag=pointerpodc09-21)
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.

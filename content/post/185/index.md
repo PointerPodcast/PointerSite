@@ -17,9 +17,9 @@ artwork: pp185.png
 duration: 01:13:46
 product:
   - name: "Pearls of Algorithm Engineering"
-    url: "https://amzn.to/47A4fbP"
+    url: "https://www.amazon.it/dp/1009123289?tag=pointerpodc09-21"
   - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
-    url: "https://amzn.to/3RASY6c"
+    url: "https://www.amazon.it/dp/B0B3F7YSS7?tag=pointerpodc09-21"
   - name: "Quantum Information Science - Il libro di Riccardo"
     url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
     note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
@@ -36,9 +36,9 @@ Podcast:
 
 Libri:
 
-- [Extreme Programming Explained di Kent Back](https://amzn.to/3tKMZlI)
-- [The Pragmatic Programmer](https://amzn.to/3RJa3t4) 
-- [Test-Driven Development by Example](https://amzn.to/3H0Eu9f)
+- [Extreme Programming Explained di Kent Back](https://www.amazon.it/dp/B00N1ZN6C0?tag=pointerpodc09-21)
+- [The Pragmatic Programmer](https://www.amazon.it/dp/0135957052?tag=pointerpodc09-21) 
+- [Test-Driven Development by Example](https://www.amazon.it/dp/B095SQ9WP4?tag=pointerpodc09-21)
 
 Account X:
 - [Martin Fowler](https://twitter.com/martinfowler)

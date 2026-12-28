@@ -17,11 +17,11 @@ artwork: pp267.jpeg
 duration: 00:31:47
 product:
   - name: "iPhone 17 Pro"
-    url: "https://amzn.to/3IbPMMc"
+    url: "https://www.amazon.it/dp/B0FQGPJCJK?tag=pointerpodc09-21"
   - name: "iPhone Air"
-    url: "https://amzn.to/4psxA1G"
+    url: "https://www.amazon.it/dp/B0FQG97MKK?tag=pointerpodc09-21"
   - name: "iPhone 17"
-    url: "https://amzn.to/4pl0IaY"
+    url: "https://www.amazon.it/dp/B0FQFJRZNZ?tag=pointerpodc09-21"
 ---
 
 - [Cos'è un attacco alla supply chain?](https://www.cloudflare.com/it-it/learning/security/what-is-a-supply-chain-attack/)

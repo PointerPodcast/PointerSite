@@ -20,9 +20,9 @@ duration: 00:58:45
 
 -   [L'algoritmo di Twitter](https://github.com/twitter/the-algorithm)
 -   [Ethereum Shangai](https://www.coindesk.com/tech/2023/04/12/ethereums-shanghai-upgrade-activates-starting-new-era-of-staking-withdrawals/)
--   [Apple Watch Ultra](https://amzn.to/41o5nfw)
+-   [Apple Watch Ultra](https://www.amazon.it/dp/B0BDHR54XS?tag=pointerpodc09-21)
 
 ### Promozioni
 
 -   [Pycon IT](https://pycon.it/en)
--   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
+-   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://www.amazon.it/dp/B09Y4VZQ89?tag=pointerpodc09-21)

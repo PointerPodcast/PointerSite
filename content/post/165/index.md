@@ -23,4 +23,4 @@ duration: 01:02:21
 
 ### PointerPicks
 
-- [Raspberry Pi 4](https://amzn.to/3KBaVgQ)
+- [Raspberry Pi 4](https://www.amazon.it/dp/B07TD42S27?tag=pointerpodc09-21)

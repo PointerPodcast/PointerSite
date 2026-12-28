@@ -30,5 +30,5 @@ duration: 00:47:31
 -   [OS Day 2023](https://2023.osday.dev/)
 -   [Pycon IT](https://pycon.it/en)
 -   [Devfest Pisa 2023](https://devfest.gdgpisa.it/)
--   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
--   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
+-   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://www.amazon.it/dp/B09Y4VZQ89?tag=pointerpodc09-21)
+-   [I miei stupidi intenti](https://www.amazon.it/dp/8838942307?tag=pointerpodc09-21)

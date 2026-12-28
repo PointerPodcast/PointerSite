@@ -23,5 +23,5 @@ duration: 00:46:01
 ---
 
 - [La repo del nuovo sito del PointerPodcast](https://github.com/PointerPodcast/PointerSite)
-- [Microfono Rode](https://www.amazon.it/Rode-NT-USB-Microfono-Condensatore-Compatibile/dp/B00KQPGRRE/)
-- [Microfono Blue Yeti](https://www.amazon.it/Blue-Yeti-USB-Microphone-Slate/dp/B072PR6W8P/)
+- [Microfono Rode](https://www.amazon.it/Rode-NT-USB-Microfono-Condensatore-Compatibile/dp/B00KQPGRRE/?tag=pointerpodc09-21)
+- [Microfono Blue Yeti](https://www.amazon.it/Blue-Yeti-USB-Microphone-Slate/dp/B072PR6W8P/?tag=pointerpodc09-21)

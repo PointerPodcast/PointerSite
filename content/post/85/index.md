@@ -23,5 +23,5 @@ duration: 00:53:31
 - [Retire in Progress](https://retireinprogress.com/)
 - [Il canale Twitch di Mr.Rip](https://www.twitch.tv/retireinprogress)
 - [My first impressions of web3](https://moxie.org/2022/01/07/web3-first-impressions.html)
-- [Tools of Titans](https://www.amazon.it/Tools-titans-Tim-Ferriss/dp/1328683788/)
-- [Terraforming Mars](https://www.amazon.it/Ghenos-Games-TRMR-Terraforming-Mars/dp/B06XVJ5YRR/)
+- [Tools of Titans](https://www.amazon.it/Tools-titans-Tim-Ferriss/dp/1328683788/?tag=pointerpodc09-21)
+- [Terraforming Mars](https://www.amazon.it/Ghenos-Games-TRMR-Terraforming-Mars/dp/B06XVJ5YRR/?tag=pointerpodc09-21)

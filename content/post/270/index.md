@@ -19,14 +19,14 @@ artwork: pp270.jpeg
 duration: 00:55:04
 product:
   - name: "Mac Mini M4"
-    url: "https://amzn.to/4pAsU9E"
+    url: "https://www.amazon.it/dp/B0DLCVNDX7?tag=pointerpodc09-21"
 ---
 
 - [Immich](https://immich.app/)
 - [Home assistant](https://www.home-assistant.io/)
 - [UTM per Mac](https://mac.getutm.app/)
-- [SONOFF ZigBee 3.0 USB Dongle Plus](https://amzn.to/4iAUtNb)
-- [UGREEN Cavo OTG](https://amzn.to/3Y7Ogip)
-- [Zigbee sensore di temperatura](https://amzn.to/447xa7V)
+- [SONOFF ZigBee 3.0 USB Dongle Plus](https://www.amazon.it/dp/B09KXTCMSC?tag=pointerpodc09-21)
+- [UGREEN Cavo OTG](https://www.amazon.it/dp/B0872VN39L?tag=pointerpodc09-21)
+- [Zigbee sensore di temperatura](https://www.amazon.it/dp/B0BWJHHK89?tag=pointerpodc09-21)
 - [Quantum Festival](https://quantumfestival.it/)
 - [elf.ornaio](https://www.instagram.com/elf.ornaio/)

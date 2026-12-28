@@ -23,9 +23,9 @@ duration: 00:22:00
 
 Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 
--   [Yoga](https://amzn.to/3N4SoeE)
--   [Il rosmarino non capisce l'inverno](https://amzn.to/3H5kaUA)
--   [Brevi interviste con uomini schifosi](https://amzn.to/3LltUfV)
+-   [Yoga](https://www.amazon.it/dp/8845935752?tag=pointerpodc09-21)
+-   [Il rosmarino non capisce l'inverno](https://www.amazon.it/dp/B0B3GPKP77?tag=pointerpodc09-21)
+-   [Brevi interviste con uomini schifosi](https://www.amazon.it/dp/8806231308?tag=pointerpodc09-21)
 
 ### Promozioni
 

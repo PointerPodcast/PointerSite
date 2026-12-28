@@ -16,7 +16,7 @@ duration: 00:38:26
 ---
 
 - [Mythic Quest](https://tv.apple.com/it/show/mythic-quest/umc.cmc.1nfdfd5zlk05fo1bwwetzldy3)
-- [Everybody Lies](https://www.amazon.it/dp/0062390856)
+- [Everybody Lies](https://www.amazon.it/dp/0062390856?tag=pointerpodc09-21)
 - [Everybody lies: how Google search reveals our darkest secrets](https://www.theguardian.com/technology/2017/jul/09/everybody-lies-how-google-reveals-darkest-secrets-seth-stephens-davidowitz)
 - [Open SSH e algoritmi post quantum](https://www.zdnet.com/article/openssh-now-defaults-to-protecting-against-quantum-computer-attacks/)
 - [DALL-E 2](https://www.theverge.com/2022/4/6/23012123/openai-clip-dalle-2-ai-text-to-image-generator-testing)

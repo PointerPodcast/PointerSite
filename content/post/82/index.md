@@ -20,4 +20,4 @@ duration: 00:49:51
 ---
 
 - [La puntata sugli NFT](https://pointerpodcast.it/p/pointer47-che-cosa-sono-questi-nft/)
-- [Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction](https://www.amazon.it/Bitcoin-Cryptocurrency-Technologies-Comprehensive-Introduction/dp/0691171696/)
+- [Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction](https://www.amazon.it/Bitcoin-Cryptocurrency-Technologies-Comprehensive-Introduction/dp/0691171696/?tag=pointerpodc09-21)

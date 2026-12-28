@@ -19,7 +19,7 @@ artwork: pp273.jpeg
 duration: 01:08:00
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"
-    url: "https://amzn.to/4b5TkeM"
+    url: "https://www.amazon.it/dp/8807848554?tag=pointerpodc09-21"
 ---
 
 - [The Nature of Explanation](https://www.google.com/books/edition/The_Nature_of_Explanation/wT04AAAAIAAJ?hl=en)

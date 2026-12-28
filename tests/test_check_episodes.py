@@ -112,7 +112,7 @@ class Structure(Base):
 
     def test_product_list(self):
         good = ('\n  - name: "Libro: il ritorno"\n    url: "https://example.org/#x"\n    note: "sconto #1"\n'
-                '  - name: Cuffie\n    url: https://amzn.to/abc')
+                '  - name: Cuffie\n    url: https://amzn.to/4cQOJww')
         for value in (None, "[]", good, '\n- name: Libro\n  url: https://example.org'):
             with self.subTest(value):
                 self.assertEqual(self.check(product=value), ("", ""))

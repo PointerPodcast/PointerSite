@@ -19,7 +19,7 @@ artwork: pp81.jpeg
 duration: 00:39:07
 ---
 
-- [La custodia che abbiamo comprato per il Macbook Pro](https://amzn.to/32GG27t)
-- [La Lampada della Xiaomi](https://amzn.to/3qxF1a5)
-- [Everybody Lies](https://amzn.to/3qB0hM2)
-- [Kindle su Amazon](https://amzn.to/3EArqUj)
+- [La custodia che abbiamo comprato per il Macbook Pro](https://www.amazon.it/dp/B08YRG42HW?tag=pointerpodc09-21)
+- [La Lampada della Xiaomi](https://www.amazon.it/dp/B08S3P9M45?tag=pointerpodc09-21)
+- [Everybody Lies](https://www.amazon.it/dp/0062390856?tag=pointerpodc09-21)
+- [Kindle su Amazon](https://www.amazon.it/dp/B08N3TCP2F?tag=pointerpodc09-21)

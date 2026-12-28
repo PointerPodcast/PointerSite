@@ -16,4 +16,4 @@ duration: 00:26:06
 
 - [Juna su Medium](https://1littleendian.medium.com/)
 - [Juna su Twitter](https://twitter.com/1littleendian?lang=en)
-- [Mazes for Programmers: Code Your Own Twisty Little Passages](https://amzn.to/3DAtjjU)
+- [Mazes for Programmers: Code Your Own Twisty Little Passages](https://www.amazon.it/dp/1680500554?tag=pointerpodc09-21)

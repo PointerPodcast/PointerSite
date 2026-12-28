@@ -31,6 +31,6 @@ duration: 01:32:59
 -   [La vignetta sull'open source e il Nebraska](https://xkcd.com/2347/)
 -   [Is rustfmt abandoned? Will it ever format `let ... else` syntax?](https://www.reddit.com/r/rust/comments/13zxww8/is_rustfmt_abandoned_will_it_ever_format_let_else/)
 -   [A Comprehensive Analysis of the GPL Issues With the Red Hat Enterprise Linux (RHEL) Business Model](https://sfconservancy.org/blog/2023/jun/23/rhel-gpl-analysis/)
--   [Working in Public: The Making and Maintenance of Open Source Software](https://www.amazon.com/Working-Public-Making-Maintenance-Software/dp/0578675862)
+-   [Working in Public: The Making and Maintenance of Open Source Software](https://www.amazon.it/dp/0578675862?tag=pointerpodc09-21)
 -   [The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/)
--   [Hacking Capitalism: Modeling, Humans, Computers, and Money.](https://www.amazon.it/Hacking-Capitalism-Modeling-Computers-English-ebook/dp/B0BG696331/)
+-   [Hacking Capitalism: Modeling, Humans, Computers, and Money.](https://www.amazon.it/Hacking-Capitalism-Modeling-Computers-English-ebook/dp/B0BG696331/?tag=pointerpodc09-21)

@@ -18,9 +18,9 @@ artwork: pp202.jpeg
 duration: 01:00:10
 product:
   - name: "Pearls of Algorithm Engineering"
-    url: "https://amzn.to/47A4fbP"
+    url: "https://www.amazon.it/dp/1009123289?tag=pointerpodc09-21"
   - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
-    url: "https://amzn.to/3RASY6c"
+    url: "https://www.amazon.it/dp/B0B3F7YSS7?tag=pointerpodc09-21"
   - name: "Quantum Information Science - Il libro di Riccardo"
     url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
     note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."

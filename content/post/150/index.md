@@ -24,12 +24,12 @@ duration: 00:57:48
 Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 
 -   Air - La storia del grande salto
--   [Elvis di Baustelle](https://amzn.to/3AjB6D1)
--   [Stereo Mind Games](https://amzn.to/3LlG4FA)
+-   [Elvis di Baustelle](https://www.amazon.it/dp/B0BY7BCZB9?tag=pointerpodc09-21)
+-   [Stereo Mind Games](https://www.amazon.it/dp/B0BRZ4J8NY?tag=pointerpodc09-21)
 -   [Motel Chronicles](https://www.42records.it/prodotto/clementi_nuccini_motel_chronicles/)
--   [Yoga](https://amzn.to/3N4SoeE)
--   [Il rosmarino non capisce l'inverno](https://amzn.to/3H5kaUA)
--   [Brevi interviste con uomini schifosi](https://amzn.to/3LltUfV)
+-   [Yoga](https://www.amazon.it/dp/8845935752?tag=pointerpodc09-21)
+-   [Il rosmarino non capisce l'inverno](https://www.amazon.it/dp/B0B3GPKP77?tag=pointerpodc09-21)
+-   [Brevi interviste con uomini schifosi](https://www.amazon.it/dp/8806231308?tag=pointerpodc09-21)
 
 ### Promozioni
 

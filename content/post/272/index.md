@@ -19,5 +19,5 @@ artwork: pp272.png
 duration: 00:24:09
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"
-    url: "https://amzn.to/4b5TkeM"
+    url: "https://www.amazon.it/dp/8807848554?tag=pointerpodc09-21"
 ---

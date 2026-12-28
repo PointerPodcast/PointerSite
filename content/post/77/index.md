@@ -20,7 +20,7 @@ duration: 01:13:36
 ---
 
 - [Krabs](https://github.com/micheleriva/krabs)
-- [Il libro di Michele è preordinabile su Amazon](https://amzn.to/3Es8isJ)
+- [Il libro di Michele è preordinabile su Amazon](https://www.amazon.it/dp/180107349X?tag=pointerpodc09-21)
 - [Michele su Github](https://github.com/micheleriva)
 - [Il sito web di Michele](https://www.micheleriva.it/)
 - [Il podcast di Michele](https://www.inference-podcast.com/)
