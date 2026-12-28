@@ -1,6 +1,6 @@
 {{- /* The support section of a page: plain headings, text and lists, the same on the website
        and in the feed. Links and texts are in data/links.yaml; the product is the page's own. */ -}}
-{{- $s := site.Data.links.support -}}
+{{- $s := hugo.Data.links.support -}}
 {{- $today := now.Format "2006-01-02" -}}
 {{- $amazon := slice -}}
 {{- range $s.amazon -}}

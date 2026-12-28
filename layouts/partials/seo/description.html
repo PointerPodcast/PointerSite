@@ -12,7 +12,7 @@
   {{- if gt $number 1 -}}
     {{- $text = printf "Gli episodi del PointerPodcast, podcast italiano di tecnologia, informatica e AI: pagina %d." $number -}}
   {{- end -}}
-{{- else if .IsNode -}}
+{{- else if .IsBranch -}}
   {{- $text = default (printf "Tutti i contenuti della sezione %s sul PointerPodcast" .Title) $text -}}
   {{- if gt $number 1 }}{{ $text = printf "%s, pagina %d" $text $number }}{{ end -}}
 {{- else if not $text -}}

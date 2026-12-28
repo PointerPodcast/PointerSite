@@ -1,6 +1,6 @@
 {{- /* The Telegram button and "Ascoltaci anche su" (data/links.yaml). Website only:
        never add this to layouts/rss.xml. */ -}}
-{{- $links := site.Data.links -}}
+{{- $links := hugo.Data.links -}}
 <div class="pp-listen">
 <a class="pp-telegram" href="{{ $links.telegram.url }}">
 <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2.5 11.2 20.9 3.6c.9-.3 1.7.3 1.4 1.7l-3.1 14.6c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .4-1.6z"/></svg>
