@@ -1,0 +1,25 @@
+{{- /* Copy of themes/hugo-theme-stack-podcast/layouts/_default/baseof.html.
+       The only change: .Site.Language.Locale replaces the deprecated
+       .Site.LanguageCode. Keep the rest identical to the theme file. */ -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+
+<head>
+    {{- partial "head/head.html" . -}}
+    {{- block "head" . -}}{{ end }}
+</head>
+
+<body class="{{ block `body-class` . }}{{ end }}">
+    {{- partial "head/colorScheme" . -}}
+    <div
+        class="container main-container flex on-phone--column {{ if .Site.Params.widgets.enabled }}extended{{ else }}compact{{ end }} {{ block `container-class` . }}{{end}}">
+        {{ partial "sidebar/left.html" . }}
+        <main class="main full-width">
+            {{- block "main" . }}{{- end }}
+        </main>
+        {{- block "right-sidebar" . -}}{{ end }}
+    </div>
+    {{ partial "footer/include.html" . }}
+</body>
+
+</html>
