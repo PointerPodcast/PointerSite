@@ -12,20 +12,6 @@ artwork: pp110.png
 duration: 00:50:58
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il sito di Roberto](https://empijei.science/)
 - [I talk di Roberto](https://empijei.science/talks.html)
 - [Roberto su Github](https://github.com/empijei)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

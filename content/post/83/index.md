@@ -17,22 +17,8 @@ artwork: pp83.jpeg
 duration: 00:41:51
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Come Bitwarden gestisce i dati](https://bitwarden.com/help/article/vault-data/)
 - [Il server Bitwarden scritto in Rust](https://github.com/dani-garcia/vaultwarden)
 - [Il post di Linkedin citato in puntata](https://www.linkedin.com/posts/ashleydudarenok_china-ecommerce-marketingdigital-activity-6884874837945307136-iWXw/)
 - [Il brevetto Disney](https://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&u=%2Fnetahtml%2FPTO%2Fsearch-adv.htm&r=1&f=G&l=50&d=PTXT&p=1&S1=11210843&OS=11210843&RS=11210843)
 - [Il negozio Samsung nel Metaverso](https://play.decentraland.org/?island=I9ip3&position=103,76&realm=unicorn)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

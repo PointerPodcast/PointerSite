@@ -23,19 +23,4 @@ artwork: pp247.png
 duration: 00:59:45
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Understanding the SSH Encryption and Connection Process](https://www.digitalocean.com/community/tutorials/understanding-the-ssh-encryption-and-connection-process)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

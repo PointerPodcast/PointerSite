@@ -17,21 +17,7 @@ artwork: pp227.png
 duration: 00:47:19
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Apple Music’s latest feature lets artists create dedicated playlists for concerts and tours](https://techcrunch.com/2024/10/17/apple-music-latest-feature-lets-artists-create-playlists-for-concerts-tours/)
 - [Meta partners with Hollywood's Blumhouse to test out its AI movie generation model](https://www.reuters.com/technology/artificial-intelligence/meta-partners-with-hollywoods-blumhouse-test-out-its-ai-movie-generation-model-2024-10-17/)
 - [Microsoft chooses infamous nuclear site for AI power](https://www.bbc.com/news/articles/cx25v2d7zexo.amp)
 - [Google Nuclear Power](https://www.wsj.com/business/energy-oil/google-nuclear-power-artificial-intelligence-87966624)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -18,10 +18,6 @@ artwork: pp99.png
 duration: 01:05:21
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Vincenzo Lomonaco](https://www.vincenzolomonaco.com/)
 - [Continual AI](https://www.continualai.org/)
 - [Avalanche](https://github.com/ContinualAI/avalanche)
@@ -29,13 +25,3 @@ duration: 01:05:21
 - [Continual AI su YouTube](https://www.youtube.com/c/ContinualAI)
 - [Continual AI su Twitter](https://twitter.com/ContinualAI)
 - [Continual Learning Course](https://www.youtube.com/watch?v=z9DDg2CJjeE&list=PLm6QXeaB-XkBfM5RgQP6wCR7Jegdg51Px)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

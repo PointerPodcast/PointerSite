@@ -14,18 +14,6 @@ artwork: nicolacorti.jpg
 duration: 01:54:04
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://kotlinlang.org/docs/koans.html">KotlinKoans</a> </li><li><a href="https://www.youtube.com/watch?v=UH6YVv9js3s">Il talk di Hadi Hariri "Mouseless Driven Development by Hadi Hariri"</a></li><li><a href="https://twitter.com/cortinico">Nicola su Twitter</a></li><li><a href="https://github.com/cortinico">Nicola su Github</a></li><li><a href="https://ncorti.com">Il sito di Nicola</a></li><li><a href="https://thebakery.dev">Il podcast di Nicola</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

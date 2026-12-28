@@ -20,19 +20,6 @@ artwork: default.jpg
 duration: 00:46:01
 ---
 
-## Note della puntata
-
 - [La repo del nuovo sito del PointerPodcast](https://github.com/PointerPodcast/PointerSite)
 - [Microfono Rode](https://www.amazon.it/Rode-NT-USB-Microfono-Condensatore-Compatibile/dp/B00KQPGRRE/)
 - [Microfono Blue Yeti](https://www.amazon.it/Blue-Yeti-USB-Microphone-Slate/dp/B072PR6W8P/)
-
-Ascolta la puntata su [Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870) o [Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh).
-
-I nostri contatti:
-
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

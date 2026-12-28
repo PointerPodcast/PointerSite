@@ -27,6 +27,9 @@ class ChannelTagsTest(unittest.TestCase):
             shutil.copy(os.path.join(ROOT, "layouts", "rss.xml"), os.path.join(d, "layouts"))
             shutil.copytree(os.path.join(ROOT, "layouts", "partials", "description"),
                             os.path.join(d, "layouts", "partials", "description"))
+            shutil.copytree(os.path.join(ROOT, "layouts", "partials", "episode"),
+                            os.path.join(d, "layouts", "partials", "episode"))
+            shutil.copytree(os.path.join(ROOT, "data"), os.path.join(d, "data"))
             with open(os.path.join(ROOT, "config.toml"), encoding="utf-8") as f:
                 config = [line for line in f if not line.startswith("theme =")]
             with open(os.path.join(d, "config.toml"), "w", encoding="utf-8") as f:

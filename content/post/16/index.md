@@ -13,16 +13,6 @@ artwork: default.jpg
 duration: 00:54:05
 ---
 
-## Note della puntata
 <!-- wp:list -->
 <ul><li>L'annuncio della <a href="https://telegra.ph/What-Was-TON-And-Why-It-Is-Over-05-12">chiusura del progetto TON di Telegram</a></li><li><a href="https://openai.com/blog/jukebox/">Jukebox</a></li><li>È stata pubblicata <a href="https://github.com/immuni-app/immuni-documentation">la documentazione ufficiale di Immuni</a></li><li><a href="https://ipfs.io">IPFS</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

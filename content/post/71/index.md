@@ -10,22 +10,6 @@ podcast_bytes: 28438796
 type: episode
 artwork: pp71.png
 duration: 00:58:12
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Silicio - il libro di Federico Faggin](https://amzn.to/2Zo485i)
-
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

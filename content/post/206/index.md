@@ -16,12 +16,16 @@ type: episode
 youtube: https://www.youtube.com/watch?v=D3UFDT2eVt4
 artwork: pp206.png
 duration: 00:51:48
+product:
+  - name: "Pearls of Algorithm Engineering"
+    url: "https://amzn.to/47A4fbP"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
- 
 - [Autogen su Github](https://github.com/microsoft/autogen)
 - [Il post Reddit su Arc](https://www.reddit.com/r/ArtificialInteligence/comments/1cpbh1s/ilya_sutskever_if_you_really_learn_all_of_these/)
 - [The Forged Apple Employee Badge](https://cabel.com/2024/05/16/the-forged-apple-employee-badge/)
@@ -30,19 +34,3 @@ duration: 00:51:48
 - [Rust Exercises](https://rust-exercises.com/)
 - [AUTOGEN: ENABLING NEXT-GEN LLM APPLICATIONS VIA MULTI-AGENT CONVERSATION](https://openreview.net/pdf?id=uAjxFFing2)
 - [One man unicorn](https://fortune.com/2024/02/04/sam-altman-one-person-unicorn-silicon-valley-founder-myth/)
-
-## Supporta il PointerPodcast
-
-- [Pearls of Algorithm Engineering](https://amzn.to/47A4fbP)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

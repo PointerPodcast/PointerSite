@@ -15,36 +15,16 @@ podcast_bytes: 15325824
 type: episode
 artwork: pp267.jpeg
 duration: 00:31:47
+product:
+  - name: "iPhone 17 Pro"
+    url: "https://amzn.to/3IbPMMc"
+  - name: "iPhone Air"
+    url: "https://amzn.to/4psxA1G"
+  - name: "iPhone 17"
+    url: "https://amzn.to/4pl0IaY"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [iPhone 17 Pro](https://amzn.to/3IbPMMc)
-- [iPhone Air](https://amzn.to/4psxA1G)
-- [iPhone 17](https://amzn.to/4pl0IaY)
-
-## Note Puntata
 
 - [Cos'è un attacco alla supply chain?](https://www.cloudflare.com/it-it/learning/security/what-is-a-supply-chain-attack/)
 - [Anatomy of a Billion-Download NPM Supply-Chain Attack**](**https://jdstaerk.substack.com/p/we-just-found-malicious-code-in-the**)**
 - [npm debug and chalk packages compromised**](**https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised**)**
 - [We all dodged a bullet](https://xeiaso.net/notes/2025/we-dodged-a-bullet/)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

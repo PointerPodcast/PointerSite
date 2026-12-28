@@ -18,19 +18,5 @@ artwork: pp137.png
 duration: 01:01:25
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Caterina su Linkedin](https://www.linkedin.com/in/caterinavisco/)
 - I divulgatori citati in puntata sono: [Beatrice mautino](https://www.instagram.com/divagatrice/?hl=en), [Dario bressanini](https://www.instagram.com/dario.bressanini/?hl=en), [Anna Meldolesi](https://crispr.blog/about/), [Roberta Villa](https://www.instagram.com/robivil/?hl=en), [Cristina Da Rold](https://twitter.com/cristinadarold), Silvia Bencivelli, Andrea Capocci, [Emanuele Menietti](https://www.ilpost.it/podcasts/ci-vuole-una-scienza/), Antonio Scalari.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

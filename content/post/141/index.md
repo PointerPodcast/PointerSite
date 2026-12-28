@@ -18,10 +18,6 @@ artwork: pp141.png
 duration: 00:48:00
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Strawberry Graph QL - Sito Web](https://strawberry.rocks/)
 -   [Strawberry Graph QL - Github](https://github.com/strawberry-graphql/strawberry)
 -   [Python Software Foundation Fellow Members for Q4 2019](https://pyfound.blogspot.com/2020/01/python-software-foundation-fellow.html)
@@ -33,7 +29,7 @@ duration: 00:48:00
 -   [Introduzione a GraphQL (Tutorial di Apollo)](https://www.apollographql.com/tutorials/)
 -   [GraphQL.org](https://graphql.org/)
 
-## Promozioni
+### Promozioni
 
 -   [Web Day 2023](https://www.ugidotnet.org/web-day)
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it), grazie Andrea!
@@ -42,13 +38,3 @@ duration: 00:48:00
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it)
 -   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
 -   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

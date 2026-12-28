@@ -17,7 +17,12 @@ artwork: pp256.jpeg
 duration: 00:44:27
 ---
 
-## Questa puntata del PointerPodcast è stata resa possibile da:
+- [Meet AlphaEvolve, the Google AI that writes its own code—and just saved millions in computing costs](https://venturebeat.com/ai/meet-alphaevolve-the-google-ai-that-writes-its-own-code-and-just-saved-millions-in-computing-costs/)
+- [Open Alpha Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve)
+- [Emergence of Language in the Developing Brain](https://ai.meta.com/research/publications/emergence-of-language-in-the-developing-brain/)
+- [Gemini Diffusion](https://deepmind.google/models/gemini-diffusion/)
+
+### Questa puntata del PointerPodcast è stata resa possibile da:
 
 PointerPodcast è partner di AI Conf 2025, la conferenza organizzata da Improove che dal 2019 racconta l’AI in Italia.
 
@@ -25,29 +30,4 @@ AI Conf 2025 si terrà il 25 Giugno a Milano presso il Talent Garden Calabiana.
 
 Il programma è già online e ce n’è per tutti i gusti! Trovate sia talk tecnici su agenti, MCP, quantizzazione sia talk riguardanti l’etica, la sostenibilità e regolamentazione dell’AI.
 
-
-I biglietti per partecipare sono disponibili [QUI](https://www.aiconf.it/#tickets), i prezzi partono da 89€ ma per gli ascoltatori del podcast abbiamo a disposizione 3 biglieti gratuiti (scriveteci per riceverli) ed un codice sconto del 20% da utilizzare in fase di acquisto: P-POINTER25. 
-
-
-## Supporta il PointerPodcast
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-
-## Note della puntata
-
-- [Meet AlphaEvolve, the Google AI that writes its own code—and just saved millions in computing costs](https://venturebeat.com/ai/meet-alphaevolve-the-google-ai-that-writes-its-own-code-and-just-saved-millions-in-computing-costs/)
-- [Open Alpha Evolve](https://github.com/shyamsaktawat/OpenAlpha_Evolve)
-- [Emergence of Language in the Developing Brain](https://ai.meta.com/research/publications/emergence-of-language-in-the-developing-brain/)
-- [Gemini Diffusion](https://deepmind.google/models/gemini-diffusion/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
+I biglietti per partecipare sono disponibili [QUI](https://www.aiconf.it/#tickets), i prezzi partono da 89€ ma per gli ascoltatori del podcast abbiamo a disposizione 3 biglieti gratuiti (scriveteci per riceverli) ed un codice sconto del 20% da utilizzare in fase di acquisto: P-POINTER25.

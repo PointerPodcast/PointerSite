@@ -15,23 +15,8 @@ podcast_bytes: 35434514
 type: episode
 artwork: pp74.png
 duration: 01:12:52
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Il sito di Schrödinger Hat](https://www.schrodinger-hat.it/)
 - [Il canale YouTube di Schrödinger Hat](https://www.youtube.com/channel/UC1QLLgrGrPmlaFhS0orykCA)
 - [OpenCollective](https://opencollective.com/schrodinger-hat)
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

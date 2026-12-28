@@ -13,21 +13,7 @@ artwork: pp97.jpeg
 duration: 01:33:24
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [CloudChampions](https://www.youtube.com/c/CloudChampions/videos)
 - [UgiDotNet](https://www.ugidotnet.org/)
 - [Managed Designs](https://www.manageddesigns.it/)
 - [Andrea su Linkedin](https://www.linkedin.com/in/andysal/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

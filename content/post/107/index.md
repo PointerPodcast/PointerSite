@@ -18,20 +18,6 @@ artwork: pp107.jpeg
 duration: 00:38:18
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Parla l'ingegnere di Google convinto di aver trovato un'intelligenza artificiale senziente](https://www.wired.it/article/intelligenza-artificiale-senziente-lamda-google-blake-lemoine-intervista//)
 - [Is LaMDA Sentient? — an Interview](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)
 - [LaMDA: our breakthrough conversation technology](https://blog.google/technology/ai/lamda/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -10,23 +10,8 @@ podcast_bytes: 75778384
 type: episode
 artwork: pp63.jpg
 duration: 00:52:16
---- 
+---
 
-
-## Note della puntata 
- 
 - [SuperHeroesValley](https://www.superheroesvalley.fun)
 - [GitHub per studenti](https://www.superheroesvalley.fun)
 - [La puntata in cui abbiamo parlato di SuperHeroesValley](https://pointerpodcast.it/p/pointer44-superheroes-valley-la-nostra-community/)
-
- 
- 
-I nostri contatti:
- 
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

@@ -14,19 +14,6 @@ artwork: pp46.jpg
 duration: 00:40:33
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://github.com/federico-terzi/espanso">Espanso su GitHub</a></li><li><a href="https://twitter.com/terzi_federico">Federico su Twitter</a></li><li><a href="https://federicoterzi.com/">Il sito web di Federico</a></li><li><a href="https://www.youtube.com/channel/UCLXAviTgz5MuJrR_rbLGNWg">Federico su YouTube</a></li><li><a href="https://www.rust-lang.org/">Rust</a></li></ul>
 <!-- /wp:list -->
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

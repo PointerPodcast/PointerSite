@@ -21,24 +21,9 @@ artwork: pp246.jpeg
 duration: 00:47:47
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Mozilla Firefox gets Smart with AI-Powered Tab Grouping](https://windowsreport.com/mozilla-firefox-gets-smart-with-ai-powered-tab-grouping/)
 - [An update on our Terms of Use](https://blog.mozilla.org/en/products/firefox/update-on-terms-of-use/)
 - [Mozilla is already revising its new Firefox terms to clarify how it handles user data](https://www.theverge.com/news/622080/mozilla-revising-firefox-terms-of-use-data)
 - [OpenAI reportedly plans to charge up to $20,000 a month for specialized AI ‘agents’](https://techcrunch.com/2025/03/05/openai-reportedly-plans-to-charge-up-to-20000-a-month-for-specialized-ai-agents/ )
 - [OpenAI announces GPT-4.5, warns it’s not a frontier AI model](https://www.theverge.com/news/620021/openai-gpt-4-5-orion-ai-model-release)
 - [GPT-4.5: "Not a frontier model"?](https://www.interconnects.ai/p/gpt-45-not-a-frontier-model )
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

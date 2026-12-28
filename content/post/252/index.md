@@ -21,10 +21,6 @@ artwork: pp252.png
 duration: 00:52:45
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [[D] Google just released a new generation of TPUs. Who actually uses TPUs in production?](https://www.reddit.com/r/MachineLearning/comments/1k0fg57/d_google_just_released_a_new_generation_of_tpus/)
 - [Google TRC program](https://sites.research.google/trc/about/)
 - [Ironwood: The first Google TPU for the age of inference](https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/)
@@ -36,12 +32,3 @@ duration: 00:52:45
 - [OpenAI updated its safety framework—but no longer sees mass manipulation and disinformation as a critical risk](https://fortune.com/2025/04/16/openai-safety-framework-manipulation-deception-critical-risk/)
 - [AI chatbots might be better at swaying conspiracy theorists than humans](https://arstechnica.com/science/2024/09/study-conversations-with-ai-chatbots-can-reduce-belief-in-conspiracy-theories/)
 - [BitNet b1.58 2B4T Technical Report](https://arxiv.org/pdf/2504.12285)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

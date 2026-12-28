@@ -17,22 +17,8 @@ artwork: pp89.jpeg
 duration: 01:10:37
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Stardust su Youtube](https://www.youtube.com/channel/UCxkveBmMqeXPXLzFdsnA0bA)
 - [Stardust su Apple Podcast](https://podcasts.apple.com/us/podcast/stardust-podcast/id1610918573)
 - [Stardust su Spotify](https://open.spotify.com/show/5sEto8EKtIeEC4QkgBYmPi)
 - [Matteo su Linkedin](https://www.linkedin.com/in/matteomanzi00seinfeldwasright/)
 - [Stefano su Linkedin](https://www.linkedin.com/in/stefano-guidolotti/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

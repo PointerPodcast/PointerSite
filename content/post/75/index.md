@@ -15,23 +15,8 @@ podcast_bytes: 25290011
 type: episode
 artwork: pp75.png
 duration: 00:51:40
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [DataPizza su Instagram](https://www.instagram.com/datapizza)
 - [DataPizza su Telegram](https://t.me/datapizza)
 - [DataPizza su Linkedin](https://www.linkedin.com/company/datapizza/)
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

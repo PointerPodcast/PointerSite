@@ -24,10 +24,6 @@ artwork: pp162.png
 duration: 01:25:24
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Sarah Silverman is suing OpenAI and Meta for copyright infringement](https://www.theverge.com/2023/7/9/23788741/sarah-silverman-openai-meta-chatgpt-llama-copyright-infringement-chatbots-artificial-intelligence-ai)
 -   [Announcing the first Machine Unlearning Challenge](https://ai.googleblog.com/2023/06/announcing-first-machine-unlearning.html)
 -   [Fruit Of The Poisonous LLaMA?](https://shkspr.mobi/blog/2023/07/fruit-of-the-poisonous-llama/)
@@ -37,16 +33,6 @@ duration: 01:25:24
 -   [L'analisi dell'app di Threads](https://www.emergetools.com/deep-dives/threads)
 -   [You’re So Vain, You Probably Think This App Is About You: On Meta and Mastodon](https://tracks.ranea.org/post/722507935765397504/youre-so-vain-you-probably-think-this-app-is)
 
-## PointerPicks
+### PointerPicks
 
 -   [Respiro](https://www.amazon.it/Respiro-Ted-Chiang/dp/8855440977/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

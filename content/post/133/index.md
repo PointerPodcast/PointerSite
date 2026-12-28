@@ -18,20 +18,6 @@ artwork: pp133.png
 duration: 02:09:27
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Il canale di Marco su Twitch](https://www.twitch.tv/panspinningkids)
 -   [Pouet.net](https://www.pouet.net/)
 -   [Situational Leadership](https://situational.com/situational-leadership/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

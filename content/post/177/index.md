@@ -15,31 +15,21 @@ podcast_bytes: 26035918
 type: episode
 artwork: pp177.jpeg
 duration: 00:53:36
+product:
+  - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"
+    url: "https://amzn.to/3S7a5Nt"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [Episode 2 - PEP 703: Removing the GIL](https://podcasts.apple.com/us/podcast/episode-2-pep-703-removing-the-gil/id1712665877?i=1000633105270)
 - [Google Brain cofounder says Big Tech companies are inflating fears about the risks of AI wiping out humanity because they want to dominate the market](https://www.businessinsider.com/andrew-ng-google-brain-big-tech-ai-risks-2023-10)
 - [Joint Statement on AI Safety and Openness](https://open.mozilla.org/letter/)
 - [Getting started with Llama](https://ai.meta.com/llama/get-started/)
 
+### Promozioni
 
-## Supporta il PointerPodcast
-
-- [Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese ](https://amzn.to/3S7a5Nt)
 - [Registrati a Codemotion Talent](https://bit.ly/3tnFi4q)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

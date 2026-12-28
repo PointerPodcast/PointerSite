@@ -17,21 +17,10 @@ podcast_bytes: 26607398
 type: episode
 artwork: pp270.jpeg
 duration: 00:55:04
+product:
+  - name: "Mac Mini M4"
+    url: "https://amzn.to/4pAsU9E"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [Mac Mini M4](https://amzn.to/4pAsU9E)
-
-## Note Puntata
 
 - [Immich](https://immich.app/)
 - [Home assistant](https://www.home-assistant.io/)
@@ -41,13 +30,3 @@ duration: 00:55:04
 - [Zigbee sensore di temperatura**](**https://amzn.to/447xa7V**)**
 - [Quantum Festival](https://quantumfestival.it/)
 - [elf.ornaio](https://www.instagram.com/elf.ornaio/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

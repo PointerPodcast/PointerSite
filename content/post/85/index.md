@@ -17,23 +17,9 @@ artwork: pp85.jpeg
 duration: 00:53:31
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il canale Youtube di Mr.Rip](https://www.youtube.com/c/MrRipYT)
 - [Retire in Progress](https://retireinprogress.com/)
 - [Il canale Twitch di Mr.Rip](https://www.twitch.tv/retireinprogress)
 - [My first impressions of web3](https://moxie.org/2022/01/07/web3-first-impressions.html)
 - [Tools of Titans](https://www.amazon.it/Tools-titans-Tim-Ferriss/dp/1328683788/)
 - [Terraforming Mars](https://www.amazon.it/Ghenos-Games-TRMR-Terraforming-Mars/dp/B06XVJ5YRR/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

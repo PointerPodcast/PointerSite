@@ -17,20 +17,6 @@ artwork: pp217.png
 duration: 00:44:23
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [OpenAI on verge of bankruptcy & heading for $5 billion in losses: Report](https://www.dexerto.com/tech/openai-on-verge-of-bankruptcy-heading-for-5-billion-in-losses-report-2839622/)
 - [Investors Are Suddenly Getting Very Concerned That AI Isn't Making Any Serious Money](https://futurism.com/investors-concerned-ai-making-money)
 - [Who is winning the generative AI war? Accenture.](https://sherwood.news/business/generative-ai-consulting-war-block-trading-a24-creative-economy/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

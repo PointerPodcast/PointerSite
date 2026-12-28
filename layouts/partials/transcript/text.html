@@ -1,5 +1,6 @@
-{{- /* The whole transcript as text in the episode page, for search engines and readers. The synced
-      player does not use it: it loads transcript.json on demand. Start times are left out. */ -}}
+{{- /* The whole transcript as text in the episode page, for search engines. It is not shown: the
+      "Trascrizione" button under the player opens the synced one, which loads transcript.json on
+      demand. Start times are left out. */ -}}
 {{- with .Resources.GetMatch "transcript.json" -}}
   {{- $paragraphs := slice -}}
   {{- $paragraph := "" -}}
@@ -13,11 +14,9 @@
     {{- end -}}
   {{- end -}}
   {{- with $paragraph }}{{ $paragraphs = $paragraphs | append . }}{{ end -}}
-<details class="pp-text">
-  <summary>Leggi la trascrizione</summary>
-  <p class="pp-text__note">Trascrizione automatica</p>
+<div class="pp-text" hidden>
   <div class="pp-text__body">
 {{ range $paragraphs }}<p>{{ . }}</p>
 {{ end }}  </div>
-</details>
+</div>
 {{- end -}}

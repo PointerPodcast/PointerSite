@@ -14,18 +14,6 @@ artwork: default.jpg
 duration: 01:21:57
 ---
 
-
-## Note della puntata
 <!-- wp:list -->
 <ul><li><a href="https://urlscan.io">Urlscan.io</a></li><li><a href="https://elearnsecurity.com">Elearnsecurity</a></li><li><a href="https://www.offensive-security.com">Offensive Security&nbsp;</a></li><li><a href="https://phishing.army">Phishing.army</a></li><li><a href="https://www.andreadraghetti.it">andreadraghetti.it</a></li><li><a href="https://twitter.com/AndreaDraghetti">Andrea su Twitter</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

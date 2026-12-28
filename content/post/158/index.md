@@ -17,23 +17,9 @@ artwork: pp158.jpeg
 duration: 01:07:46
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Vision Pro](https://www.apple.com/apple-vision-pro/)
 -   [Introducing Apple Vision Pro: Apple’s first spatial computer ](https://www.apple.com/newsroom/2023/06/introducing-apple-vision-pro/)
 -   [Vision Pro SDK](https://developer.apple.com/visionos/)
 -   [Le prime impressioni di Mkbhd](https://www.youtube.com/watch?v=OFvXuyITwBI)
 -   [Le prime impressioni di Federico Viticci](https://appstories.net/posts/federicos-experience-with-apple-vision-pro)
 -   [Upgrade - la puntata sul Vision Pro](https://www.relay.fm/upgrade/463)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

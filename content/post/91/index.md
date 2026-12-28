@@ -20,20 +20,6 @@ tags: ["Quantum Computing"]
 duration: 00:27:33
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Enrico Prati](https://www.fisi.polimi.it/it/personale/prati)
 -   [Quantum compiling by deep reinforcement learning](https://www.nature.com/articles/s42005-021-00684-3)
 -   [Cnr Milano, il computer quantistico italiano batte Google: lo studio pubblicato su Nature](https://www.corriere.it/tecnologia/21_agosto_17/cnr-milano-computer-quantistico-italiano-batte-google-studio-pubblicato-nature-5f2ee1c8-ff5d-11eb-afac-f8935f82f718.shtml)
-
-I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

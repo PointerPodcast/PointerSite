@@ -14,20 +14,6 @@ artwork: dianabernabei.jpg
 duration: 01:03:44
 ---
 
-
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://www.instagram.com/_dianacodes/">_dianacodes su Instagram</a></li><li><a href="https://www.dianabernabei.com">Il sito web di Diana</a></li><li><a href="https://dribbble.com/_dianacodes">Diana su Dribble</a></li></ul>
 <!-- /wp:list -->
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

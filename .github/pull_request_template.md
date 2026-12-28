@@ -58,10 +58,11 @@ Qui lascia vuoto se hai caricato una sola immagine, altrimenti scrivi il nome de
 <!-- Solo per le puntate speciali, ad esempio 299_bis: lascia vuoto il numero e scrivi il titolo per intero. -->
 
 ## Note puntata
-<!-- Link e note in Markdown. Telegram, link di supporto e contatti vengono aggiunti da soli. -->
+<!-- Solo i link e le note di questa puntata, in Markdown; per le sotto-sezioni (PointerPicks, Promozioni) usa ###.
+     Titolo "Note Puntata", Telegram, link per ascoltare, supporto e contatti vengono aggiunti da soli. -->
 
 ## Prodotto della settimana
-<!-- Facoltativo: uno o più link in Markdown. -->
+<!-- Facoltativo: un prodotto per riga, [Nome del prodotto](https://...), con un'eventuale nota dopo il link. -->
 
 ## Checklist
 - [ ] File mp3 caricato su Cloudflare R2

@@ -18,10 +18,6 @@ artwork: pp151.jpeg
 duration: 01:04:09
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Il podcast di Nicola](https://thebakery.dev/)
 -   [Il sito di Nicola](https://ncorti.com/)
 -   [La nostra puntata a tema Fosdem](https://pointerpodcast.it/p/pointer140-vi-raccontiamo-il-fosdem/)
@@ -30,7 +26,7 @@ duration: 01:04:09
 -   [Il sito della Dev Room di Kotlin](https://kotlin-fosdem.github.io/)
 -   [Fosdem Fringe](https://fosdem.org/2023/fringe/)
 
-## PointerPicks
+### PointerPicks
 
 Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 
@@ -38,17 +34,7 @@ Acquistando su Amazon dai seguenti link supporterai il PointerPodcast.
 -   [Il rosmarino non capisce l'inverno](https://amzn.to/3H5kaUA)
 -   [Brevi interviste con uomini schifosi](https://amzn.to/3LltUfV)
 
-## Promozioni
+### Promozioni
 
 -   [Swift Heroes - codice sconto SH-PP-15 per il 15% di sconto sui biglietti](https://swiftheroes.com/2023/)
 -   [Pycon IT](https://pycon.it/en)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

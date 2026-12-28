@@ -15,22 +15,8 @@ podcast_bytes: 19046847
 type: episode
 artwork: pp76.png
 duration: 00:38:38
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Language Models are Few-shot Multilingual Learners](https://arxiv.org/abs/2109.07684)
 - [Andrea Madotto su Linkedin](https://www.linkedin.com/in/andrea-madotto-899b1386/)
 - [Il sito di Andrea Madotto](https://andreamad8.github.io/)
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

@@ -20,11 +20,6 @@ artwork: pp173.jpeg
 duration: 01:15:15
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
-
 - [Mental health - WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 - [World Mental Health Report](https://iris.who.int/bitstream/handle/10665/356115/9789240050860-eng.pdf?sequence=1)
 - [Mental health of adolescents](https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health)
@@ -43,18 +38,7 @@ duration: 01:15:15
 - [kelset.dev - Il sito web di Lorenzo](https://kelset.dev/)
 - [Roberto su Twitter](https://twitter.com/empijei)
 
-## PointerPicks 
+### PointerPicks
 
 - [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

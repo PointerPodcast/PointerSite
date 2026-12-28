@@ -1,0 +1,42 @@
+{{- /* The support section of a page: plain headings, text and lists, the same on the website
+       and in the feed. Links and texts are in data/links.yaml; the product is the page's own. */ -}}
+{{- $s := site.Data.links.support -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $amazon := slice -}}
+{{- range $s.amazon -}}
+  {{- /* An entry with `until` is left out once that day has passed. */ -}}
+  {{- if or (not .until) (ge ((time.AsTime .until).Format "2006-01-02") $today) -}}
+    {{- $amazon = $amazon | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $products := slice -}}
+{{- with .Params.product -}}
+  {{- if reflect.IsSlice . }}{{ $products = . }}{{ else }}{{ $products = slice . }}{{ end -}}
+{{- end -}}
+<h2 id="supporta-il-pointerpodcast">{{ $s.title }}</h2>
+<p><strong>{{ $s.amazon_title }}</strong> {{ $s.amazon_note }}</p>
+<ul>
+{{- range $amazon }}
+<li><a href="{{ .url }}">{{ .name }}</a></li>
+{{- end }}
+</ul>
+{{- if eq (len $products) 1 }}
+{{- with index $products 0 }}
+<p><strong>{{ $s.product_title }}:</strong> <a href="{{ .url }}">{{ .name }}</a>{{ with .note }} {{ . }}{{ end }}</p>
+{{- end }}
+{{- else if $products }}
+<p><strong>{{ $s.product_title }}</strong></p>
+<ul>
+{{- range $products }}
+<li><a href="{{ .url }}">{{ .name }}</a>{{ with .note }} {{ . }}{{ end }}</li>
+{{- end }}
+</ul>
+{{- end }}
+<p><strong>{{ $s.reviews_title }}</strong></p>
+<ul>
+{{- range $s.reviews }}
+<li><a href="{{ .url }}">{{ .name }}</a></li>
+{{- end }}
+</ul>
+<p><a href="{{ $s.more.url }}">{{ $s.more.name }}</a></p>
+<p><em>{{ $s.disclosure }}</em></p>

@@ -23,10 +23,6 @@ artwork: pp243.png
 duration: 01:08:55
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Sapienza NLP](https://nlp.uniroma1.it/)
 - [Announcing Minerva-7B: try it now!](https://nlp.uniroma1.it/posts/34)
 - [Minerva LLMs: The First Family of Large Language Models Trained from Scratch on Italian Data](https://iris.uniroma1.it/handle/11573/1728121)
@@ -35,14 +31,3 @@ duration: 01:08:55
 - [Minerva LLMs su HuggingFace](https://huggingface.co/collections/sapienzanlp/minerva-llms-661e6011828fe67de4fe7961)
 - [Sapienza NLP su HuggingFace](https://huggingface.co/sapienzanlp)
 - [Simone su Linkedin](https://www.linkedin.com/in/simone-conia/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

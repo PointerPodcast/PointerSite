@@ -18,10 +18,6 @@ artwork: pp161.png
 duration: 01:32:59
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Rust Foundation](https://foundation.rust-lang.org/info/become-a-member/)
 -   [Rust-Lang Governance](https://www.rust-lang.org/governance)
 -   [Il work group di Vincenzo](https://www.rust-lang.org/governance/wgs/wg-async)
@@ -38,13 +34,3 @@ duration: 01:32:59
 -   [Working in Public: The Making and Maintenance of Open Source Software](https://www.amazon.com/Working-Public-Making-Maintenance-Software/dp/0578675862)
 -   [The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/)
 -   [Hacking Capitalism: Modeling, Humans, Computers, and Money.](https://www.amazon.it/Hacking-Capitalism-Modeling-Computers-English-ebook/dp/B0BG696331/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

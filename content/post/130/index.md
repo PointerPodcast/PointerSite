@@ -16,22 +16,8 @@ artwork: pp130.jpeg
 duration: 00:59:12
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il canale YouTube di Piero](https://www.youtube.com/@PieroSavastano)
 - [Piero su Instagram](https://www.instagram.com/piero.savastano)
 - [Piero su Tik Tok](https://www.tiktok.com/@piero.savastano)
 - [Corsi avanzati del Pollo Watzlawick:](https://pollo-watzlawick.teachable.com/courses)
 - [La community di Piero su Discord](https://discord.com/invite/enna2ckeRz)
-
-## I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

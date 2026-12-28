@@ -18,26 +18,12 @@ artwork: pp142.jpeg
 duration: 01:26:57
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Il sito web di Gian](https://www.giansegato.com/)
 -   [Replit](https://replit.com/)
 
-## Promozioni
+### Promozioni
 
 -   [Web Day 2023](https://www.ugidotnet.org/web-day)
     I due biglietti gratuiti li trovate nella [PointerChat](https://chat.pointerpodcast.it), grazie Andrea!
 -   [Nella terra dei qubit. La fisica quantistica e i confini dell'informatica](https://amzn.to/3lIVYzI)
 -   [I miei stupidi intenti](https://amzn.to/3kdgN5L)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

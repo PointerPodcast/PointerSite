@@ -10,9 +10,8 @@ podcast_bytes: 4823697
 duration: 00:09:04
 type: episode
 artwork: retiunificate.jpg
+youtube: https://www.youtube.com/watch?v=UoAD5OAWKcA
 ---
-
-<p><iframe src="https://www.youtube.com/embed/UoAD5OAWKcA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></p>
 
 <!-- wp:paragraph -->
 <p></p>
@@ -29,5 +28,3 @@ artwork: retiunificate.jpg
 <!-- wp:paragraph -->
 <p>Credits Song:<br>Sneaky Snitch by Kevin MacLeod<br>Lakey Inspired - Better Days<br>Slynk-Doctor Momentum</p>
 <!-- /wp:paragraph -->
-
-

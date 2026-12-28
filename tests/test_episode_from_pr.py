@@ -121,10 +121,9 @@ class Writing(Base):
         self.assertEqual(fields["podcast"], "pointer315.mp3")
         self.assertEqual(fields["podcast_bytes"], "1234")
         self.assertEqual(fields["artwork"], "pp315.png")
-        self.assertIn("# Note Puntata\n\n- [un link](https://example.org)\n\n## Data\n", body)
-        self.assertIn("# Supporta il PointerPodcast", body)
-        self.assertNotIn("Prodotto della settimana", body)
-        self.assertNotIn("Checklist", body)
+        # The notes only: player, listen links, support and contacts come from the layouts.
+        self.assertEqual(body, "\n- [un link](https://example.org)\n\n## Data\n\nun titolo nelle note\n")
+        self.assertNotIn("product", fields)
         self.assertFalse(self.exists("cover.png"))
         self.assertTrue(self.exists("static/artworks/pp315.png"))
         self.assertEqual(self.pushed(), self.git("rev-parse", "HEAD"))
@@ -143,8 +142,31 @@ class Writing(Base):
         text = self.read()
         self.assertIn('guests: [{"mariorossi": "mario_rossi.jpg"}]', text)
         self.assertIn('    - "Podcast"\n    - "Libri"\n', text)
-        self.assertIn("## Acquista il Prodotto della settimana\n\n- [Libro]", text)
+        self.assertIn('\nproduct:\n  - name: "Libro"\n    url: "https://example.org"\n---\n', text)
+        self.assertNotIn("Libro", ce.parse(text)[1])
         self.assertIn("podcast: speciale.mp3\npodcast_bytes: 99\n", text)
+
+    def test_every_product_line_becomes_an_entry(self):
+        lines = ('- [Libro [2a ed.]](https://example.org/a_(b)) con il codice "X: 1".\n\n'
+                 '[Cuffie](https://amzn.to/abc)')
+        self.assertEqual(self.run_form(form(Prodotto_della_settimana=lines)), 0, self.comments)
+        self.assertIn('\nproduct:\n  - name: "Libro [2a ed.]"\n    url: "https://example.org/a_(b)"\n'
+                      '    note: "con il codice \\"X: 1\\"."\n'
+                      '  - name: "Cuffie"\n    url: "https://amzn.to/abc"\n---\n', self.read())
+
+    def test_a_product_that_is_not_a_link_is_refused(self):
+        for line in ("Un libro", "https://example.org", "[Libro](javascript:alert(1))",
+                     "[Uno](https://a.example) e [due](https://b.example)"):
+            with self.subTest(line):
+                self.assert_refused(form(Prodotto_della_settimana=line), "Prodotto della settimana")
+
+    def test_no_notes_leaves_an_empty_body(self):
+        self.assertEqual(self.run_form(form(Note_puntata="")), 0, self.comments)
+        self.assertEqual(ce.parse(self.read())[1].strip(), "")
+
+    def test_a_standard_block_pasted_in_the_notes_is_reported(self):
+        self.assertEqual(self.run_form(form(Note_puntata="# Supporta il PointerPodcast\n\n- x")), 1)
+        self.assertIn("Supporta il PointerPodcast", self.comments[-1])
 
     def test_second_run_without_changes_does_not_commit(self):
         self.run_form(form())
@@ -329,11 +351,13 @@ class HugoReadsTheFile(unittest.TestCase):
                       "<b>grassetto</b> \\n", "\U0001F916 emoji \ufeff fine"]
         values = {"title": "t", "description": "\n\n".join(paragraphs), "date": "2020-01-02",
                   "categories": ["Podcast"], "number": "315", "podcast": "a.mp3", "podcast_bytes": "1",
-                  "artwork": "pp315.png", "duration": "00:00:01", "guests": [], "notes": "", "product": ""}
-        text = ef.render(values, ce.read(os.path.join(ROOT, "archetypes", "episode.md")), 7)
+                  "artwork": "pp315.png", "duration": "00:00:01", "guests": [], "notes": "",
+                  "product": [{"name": p, "url": "https://example.org", "note": p} for p in paragraphs]}
+        text = ef.render(values, 7)
         with tempfile.TemporaryDirectory() as tmp:
             for name, content in (("hugo.toml", 'disableKinds = ["taxonomy", "term", "RSS", "sitemap"]\n'),
-                                  ("layouts/_default/single.html", "{{ jsonify .Params.description }}"),
+                                  ("layouts/_default/single.html",
+                                   "{{ jsonify (slice .Params.description .Params.product) }}"),
                                   ("layouts/_default/list.html", ""),
                                   ("content/post/315.md", text)):
                 path = os.path.join(tmp, name)
@@ -344,7 +368,8 @@ class HugoReadsTheFile(unittest.TestCase):
                            check=True, capture_output=True)
             with open(os.path.join(tmp, "public", "post", "315", "index.html"), encoding="utf-8") as f:
                 built = json.loads(f.read())
-        self.assertEqual(built.rstrip("\n"), values["description"])
+        self.assertEqual(built[0].rstrip("\n"), values["description"])
+        self.assertEqual(built[1], values["product"])
 
 
 class Template(unittest.TestCase):

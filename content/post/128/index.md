@@ -18,10 +18,6 @@ artwork: pp128.jpeg
 duration: 00:57:22
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Prisma](https://www.prisma.io/)
 - [Marco su Linkedin](https://www.linkedin.com/in/marcoieni/)
 - [Rust Lang IT](https://t.me/rustlang_it)
@@ -29,13 +25,3 @@ duration: 00:57:22
 - [This week in rust](https://this-week-in-rust.org/)
 - [Rustacean Station](https://rustacean-station.org/)
 - [I would never use an ORM - Matteo Collina | NodeConf EU 2022](https://www.youtube.com/watch?v=atABji4xqiI)
-
-## I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

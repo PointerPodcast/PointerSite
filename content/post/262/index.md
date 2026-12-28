@@ -19,16 +19,6 @@ artwork: default.jpg
 duration: 01:02:05
 ---
 
-
-
-## Supporta il PointerPodcast
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-
-## Note della puntata
-
 - [Google Says AI Agent Thwarted Exploitation of Critical Vulnerability](https://www.securityweek.com/google-says-ai-agent-thwarted-exploitation-of-critical-vulnerability/)
 - [A summer of security: empowering cyber defenders with AI](https://blog.google/technology/safety-security/cybersecurity-updates-summer-2025/)
 - [CVE-2025-6965 Detail](https://nvd.nist.gov/vuln/detail/CVE-2025-6965)
@@ -36,13 +26,3 @@ duration: 01:02:05
 - ['Positive review only': Researchers hide AI prompts in papers](https://asia.nikkei.com/Business/Technology/Artificial-intelligence/Positive-review-only-Researchers-hide-AI-prompts-in-papers)
 - [Il confronto fatto su X](https://x.com/jonLorraine9/status/1858592201799852115)
 - [It's On Like - La maglia di Donkey Kong](https://cottonbureau.com/p/E9VH65/shirt/its-on-like#/20621326/tee-men-premium-lightweight-vintage-black-tri-blend-s)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

@@ -13,8 +13,6 @@ artwork: default.jpg
 duration: 01:18:37
 ---
 
-## Note della puntata
-
 <ul>
  	<li>Il nuovo <a href="https://www.theverge.com/2019/10/8/20905525/andy-rubin-elongated-phone-essential-android">smartphone di Essential</a></li>
  	<li>L'articolo di <a href="https://www.wired.it/internet/web/2019/10/01/internet-http3-chrome-firefox/">Wired in cui si parla di QUIC e di HTTP3</a></li>
@@ -24,14 +22,3 @@ duration: 01:18:37
  	<li>L'articolo di <a href="https://www.theverge.com/2019/10/9/20905384/audius-blockchain-music-streaming-service-copyright-infringement-piracy?utm_campaign=theverge&amp;utm_content=chorus&amp;utm_medium=social&amp;utm_source=twitter">The Verge</a> in cui si parla dello streaming musicale su Blockchain</li>
  	<li><a href="https://thehackernews.com/2019/10/linux-sudo-run-as-root-flaw.html">La vulnerabilità di Sudo</a></li>
 </ul>
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

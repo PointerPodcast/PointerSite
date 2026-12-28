@@ -15,11 +15,15 @@ podcast_bytes: 23870490
 type: episode
 artwork: pp208.jpeg
 duration: 00:49:36
+product:
+  - name: "Pearls of Algorithm Engineering"
+    url: "https://amzn.to/47A4fbP"
+  - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"
+    url: "https://amzn.to/3RASY6c"
+  - name: "Quantum Information Science - Il libro di Riccardo"
+    url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
+    note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
-
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
 
 - [Faster and Smaller Whisper: A Deep Dive into Quantization and Torch Compilation](https://mobiusml.github.io/whisper-static-cache-blog/) 
 - [optimise-my-whisper](https://github.com/Vaibhavs10/optimise-my-whisper)
@@ -30,19 +34,3 @@ duration: 00:49:36
 - [Extracting Concepts from GPT-4](https://openai.com/index/extracting-concepts-from-gpt-4/)
 - [Hidden bar](https://github.com/dwarvesf/hidden)
 - [Bartender acquistata da un nuovo sviluppatore](https://9to5mac.com/2024/06/04/bartender-acquired-unknown-developer/)
-
-## Supporta il PointerPodcast
-
-- [Pearls of Algorithm Engineering](https://amzn.to/47A4fbP)
-- [EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast](https://amzn.to/3RASY6c)
-- [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

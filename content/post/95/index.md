@@ -18,19 +18,5 @@ artwork: pp95.jpeg
 duration: 01:21:24
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il profilo Twitter di Emanuela](https://twitter.com/brassy?s=21)
 - [Quando Pixar eliminò Toy Story 2](https://twitter.com/chrisalbon/status/1493680061307752454?s=21)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

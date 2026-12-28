@@ -19,19 +19,6 @@ artwork: pp218.jpeg
 duration: 00:36:22
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [ffmpeg.wasm](https://ffmpegwasm.netlify.app/)
 - [ffmpeg.wasm - Github](https://github.com/ffmpegwasm/ffmpeg.wasm)
 - [Calculating the Cost of a Google Deepmind Paper](https://152334h.github.io/blog/scaling-exponents/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

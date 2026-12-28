@@ -10,23 +10,8 @@ podcast_bytes: 25017694
 type: episode
 artwork: pp66.png
 duration: 00:51:01
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Pizza Keyboards su Instagram](https://www.instagram.com/pizzakeyboards/)
 - [Il sito di Pizza Keyboards](https://keyboards.pizza/)
 - [Pizza Keybords su Tik Tok](https://vm.tiktok.com/ZMRxxx23S/)
- 
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

@@ -17,22 +17,9 @@ artwork: default.jpg
 duration: 01:06:56
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [This scientist treated her own cancer with viruses she grew in the lab](https://www.nature.com/articles/d41586-024-03647-0?utm_source=tldrnewsletter)
 - [Spotify Offline Backup](https://newsroom.spotify.com/2024-10-03/offline-backup-keeps-the-music-going-when-your-connection-goes-missing/)
 - [Maybe Bluesky has "won"](https://anderegg.ca/2024/11/15/maybe-bluesky-has-won)
 - [La spiegazione di Dan Abramov](https://bsky.app/profile/danabra.mov/post/3l7oxg72zd22t)
 - [Digging into Bluesky DMs](https://anderegg.ca/2024/05/23/digging-into-bluesky-dms)
 - [How to self-host all of Bluesky except the AppView (for now)](https://alice.bsky.sh/post/3laega7icmi2q)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

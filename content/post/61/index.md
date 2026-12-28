@@ -15,11 +15,6 @@ artwork: artwork_pp61.jpg
 duration: 00:56:11
 ---
 
-
-
-
-## Note della puntata 
-
 - [Github Copilot](https://github.com/features/copilot)
 - [The next big thing? Quantum computing’s potential impact on chemicals ](https://www.mckinsey.com/industries/chemicals/our-insights/the-next-big-thing-quantum-computings-potential-impact-on-chemicals)
 - [London Mainnet Announcement](https://blog.ethereum.org/2021/07/15/london-mainnet-announcement/)
@@ -29,14 +24,3 @@ duration: 00:56:11
 - [Uber's Crazy YOLO App Rewrite, From the Front Seat](https://blog.pragmaticengineer.com/uber-app-rewrite-yolo/)
 - [Benefits of NetNewsWire’s Threading Model](https://inessential.com/2021/03/21/benefits_of_netnewswires_threading_model)
 - [How NetNewsWire Handles Threading](https://inessential.com/2021/03/20/how_netnewswire_handles_threading)
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

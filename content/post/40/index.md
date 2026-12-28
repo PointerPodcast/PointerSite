@@ -15,18 +15,6 @@ artwork: lucapappalardo.jpg
 duration: 00:50:27
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://ieeexplore.ieee.org/abstract/document/6753914">"Engine Matters": A First Large Scale Data Driven Study on Cyclists' Performance</a></li><li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0201264">Effective injury forecasting in soccer with GPS training data and machine learning</a></li><li><a href="https://www.youtube.com/channel/UCf-CmCf7AWgeHLt062o74cQ">DataFC</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

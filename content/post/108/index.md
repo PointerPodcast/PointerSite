@@ -13,22 +13,8 @@ artwork: pp108.jpeg
 duration: 00:43:56
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Django](https://github.com/django/django)
 - [Paolo su Twitter](https://twitter.com/pauloxnet?lang=en)
 - [Il sito web di Paolo](https://www.paulox.net/)
 - [Il talk di Paolo al Pycon DE](https://www.paulox.net/2022/04/11/pycon-de-2022/)
 - [The PyCon Italia 2022 multiplicity](https://www.paulox.net/2022/07/04/the-pycon-italia-2022-multiplicity/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

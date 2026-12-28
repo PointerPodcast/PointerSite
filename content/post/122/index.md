@@ -18,10 +18,6 @@ artwork: pp122.png
 duration: 00:58:53
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Il sito di Lorenzo](https://kelset.dev/)
 - [La nuova architettura di React](https://reactnative.dev/docs/next/the-new-architecture/landing-page)
 - [La "vecchia" architettura di React](https://reactnative.dev/architecture/overview)
@@ -29,14 +25,3 @@ duration: 00:58:53
 - [IO App su Github](https://github.com/pagopa/io-app)
 - [.NET Multi-platform App UI](https://dotnet.microsoft.com/en-us/apps/maui)
 - [NativeBase](https://nativebase.io/)
-
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

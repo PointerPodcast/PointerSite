@@ -15,6 +15,51 @@ spec.loader.exec_module(check_site)
 LINE = "Un'intervista lunga abbastanza da superare la soglia: \"A & B\" <ecco>, c'è tutto."
 
 
+H2 = '<h2 id="%s">x</h2>'
+DESCRIPTION, NOTES, SUPPORT, CONTACTS = (H2 % i for i in (
+    "descrizione", "note-puntata", "supporta-il-pointerpodcast", "i-nostri-contatti"))
+LISTEN = '<div class="pp-listen"></div>'
+
+
+class StructureCheckTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.site = Path(tmp.name)
+
+    def problems(self, page=None, feed=None):
+        page = "".join([DESCRIPTION, LISTEN, NOTES, SUPPORT, CONTACTS]) if page is None else page
+        feed = "<p>x</p>" + SUPPORT + CONTACTS if feed is None else feed
+        (self.site / "p" / "uno").mkdir(parents=True, exist_ok=True)
+        (self.site / "p" / "uno" / "index.html").write_text(
+            '<body><div data-pp-scope="card"></div>%s</body>' % page, encoding="utf-8")
+        (self.site / "index.xml").write_text(
+            "<rss><channel><item><title>Uno</title><description>%s</description></item></channel></rss>"
+            % html.escape(feed), encoding="utf-8")
+        return check_site.c17(str(self.site))
+
+    def test_the_expected_structure(self):
+        self.assertEqual(self.problems(), [])
+        self.assertEqual(self.problems(page=LISTEN + SUPPORT + CONTACTS), [])  # no description, no notes
+
+    def test_missing_repeated_or_misplaced_sections(self):
+        for page in (LISTEN + CONTACTS, LISTEN + SUPPORT, SUPPORT + CONTACTS,
+                     LISTEN + SUPPORT + SUPPORT + CONTACTS, LISTEN + CONTACTS + SUPPORT,
+                     NOTES + LISTEN + SUPPORT + CONTACTS):
+            with self.subTest(page):
+                self.assertTrue(self.problems(page=page))
+
+    def test_a_player_outside_p_is_not_an_episode_page(self):
+        (self.site / "index.html").write_text('<body><div data-pp-scope="card"></div></body>', encoding="utf-8")
+        self.assertEqual(self.problems(), [])
+
+    def test_the_feed(self):
+        for feed in ("<p>x</p>", SUPPORT + SUPPORT + CONTACTS, LISTEN + SUPPORT + CONTACTS,
+                     "<p>Ascoltaci anche su</p>" + SUPPORT + CONTACTS):
+            with self.subTest(feed):
+                self.assertTrue(self.problems(feed=feed))
+
+
 class TranscriptCheckTest(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()

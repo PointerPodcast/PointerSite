@@ -17,10 +17,6 @@ artwork: pp239.jpeg
 duration: 00:55:15
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Agents - Whitepaper](https://www.kaggle.com/whitepaper-agents)
 - [La nostra intervista ad Antonio Gulli](https://pointerpodcast.it/p/pointer49-dallunipi-a-google-con-antonio-gulli/)
 - [The people should own the town square](https://blog.joinmastodon.org/2025/01/the-people-should-own-the-town-square/)
@@ -37,14 +33,3 @@ I comandi da eseguire
 
 Per controllare se ci sono stati dei "Wake Requests":
 - pmset -g log | grep "Wake Requests”
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

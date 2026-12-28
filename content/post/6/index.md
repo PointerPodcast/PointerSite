@@ -13,18 +13,6 @@ artwork: default.jpg
 duration: 00:46:54
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li>Trovate qua tutte le informazioni necessarie per partecipare <a href="https://hacktoberfest.digitalocean.com">all'Hacktoberfest</a> <a href="https://hacktoberfest.digitalocean.com">2019</a></li><li>La nuova vulnerabilità trovata nei dispositivi iOS</li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

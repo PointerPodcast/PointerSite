@@ -23,20 +23,4 @@ artwork: pp60.jpg
 duration: 01:11:03
 ---
 
-
-
-
-## Note della puntata 
-
 - [Pausa caffè](https://www.twitch.tv/pausa_caffe)
-
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

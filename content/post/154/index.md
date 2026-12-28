@@ -18,26 +18,12 @@ artwork: pp154.png
 duration: 01:10:04
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 -   [Federico su Linkedin](https://www.linkedin.com/in/federico-paolinelli-2374954/)
 -   [Federico su Twitter](https://twitter.com/fedepaol?lang=en)
 -   [Metallb](https://metallb.universe.tf/)
 -   [La repo di Metallb](https://github.com/metallb/metallb)
 -   [I talk di Federico al Fosdem](https://fosdem.org/2023/schedule/speaker/federico_paolinelli/)
 
-## Promozioni
+### Promozioni
 
 -   [Pycon IT](https://pycon.it/en)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

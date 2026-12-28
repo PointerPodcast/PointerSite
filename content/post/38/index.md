@@ -13,17 +13,6 @@ artwork: maurocoletto.jpg
 duration: 00:55:28
 ---
 
-## Note della puntata
-
 <!-- wp:list -->
 <ul><li><a href="https://arxiv.org/abs/1612.08157">Pornography consumption in Social Media</a></li><li><a href="https://ojs.aaai.org/index.php/ICWSM/article/view/14949">A Motif-Based Approach for Identifying Controversy</a></li><li><a href="https://www.semanticscholar.org/paper/Automatic-controversy-detection-in-social-media%3A-A-Coletto-Garimella/7d3586850ab8059eb75437996bbe23b6ff60b356">Automatic controversy detection in social media: A content-independent motif-based approach</a></li><li><a href="https://cdi.eu/it/">CDI</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

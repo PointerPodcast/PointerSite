@@ -17,19 +17,5 @@ artwork: pp82.png
 duration: 00:49:51
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [La puntata sugli NFT](https://pointerpodcast.it/p/pointer47-che-cosa-sono-questi-nft/)
 - [Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction](https://www.amazon.it/Bitcoin-Cryptocurrency-Technologies-Comprehensive-Introduction/dp/0691171696/)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

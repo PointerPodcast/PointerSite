@@ -13,18 +13,7 @@ guests: [{"priscillaraucci": "priscilla_raucci.jpg"}]
 artwork: prisci.jpg
 duration: 01:05:17
 ---
-## Note della puntata
 
 <!-- wp:list -->
 <ul><li><a href="https://www.hacking-creativity.com">Hacking Creativity</a></li><li><a href="https://www.dacostaacosta.net/podcast/">Da costa a costa</a></li><li><a href="https://www.treccani.it/vocabolario/retaggio_%28Sinonimi-e-Contrari%29/">Il retaggio culturale</a></li></ul>
 <!-- /wp:list -->
-
-I nostri contatti:
-
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
-

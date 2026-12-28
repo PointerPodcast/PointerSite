@@ -17,19 +17,6 @@ artwork: pp230.png
 duration: 00:49:30
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [**Apple found a way to monetize Apple Intelligence without even charging for it**](https://www.nature.com/articles/d41586-024-03647-0?utm_source=tldrnewsletter)
 - [M4 Mac mini's efficiency is incredible](https://www.jeffgeerling.com/blog/2024/m4-mac-minis-efficiency-incredible)
 - [The promise and perils of synthetic data](https://techcrunch.com/2024/10/13/the-promise-and-perils-of-synthetic-data/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

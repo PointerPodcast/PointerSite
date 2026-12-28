@@ -15,23 +15,8 @@ podcast_bytes: 27849425
 type: episode
 artwork: pp79.png
 duration: 00:57:15
---- 
-
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata 
+---
 
 - [Hacking Creativity](https://www.hacking-creativity.com/)
 - [Domani mi interrogano in felicità](https://www.youtube.com/watch?v=3kF1C8av9uE)
 - [Coinbase: Brian Armstrong](https://www.npr.org/2021/11/12/1055432035/coinbase-brian-armstrong?t=1639578433353)
-
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

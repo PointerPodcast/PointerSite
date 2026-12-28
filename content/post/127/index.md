@@ -18,10 +18,6 @@ artwork: pp127.jpeg
 duration: 01:33:10
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [La connessione tra Debian e Toy Story ](https://dev.to/andyli/what-s-the-connection-between-debian-and-toy-story-1dmg)
 - [Europe prepares to rewrite the rules of the Internet ](https://arstechnica.com/tech-policy/2022/10/europe-prepares-to-rewrite-the-rules-of-the-internet/)
 - [EU Digital Markets Act: Apple dovrà permettere app store alternativi EU Digital Markets Act](https://www.cwi.it/attualita/norme-e-regolamenti/eu-digital-markets-act-apple-app-store-alternativi-151621)
@@ -37,13 +33,3 @@ duration: 01:33:10
 - [Episode 130: Fostering an Internal Python Community & Managing the 3.11 Release](https://realpython.com/podcasts/rpp/130/)
 - [Python 3.11 Release Episode - Talk Python Live Stream](https://www.youtube.com/watch?v=Iak-6AsMLsU)
 - [How Python 3.11 is becoming faster](https://medium.com/aiguys/how-python-3-11-is-becoming-faster-b2455c1bc555)
-
-## I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

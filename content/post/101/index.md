@@ -18,20 +18,6 @@ artwork: pp101.jpeg
 duration: 00:42:08
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [FakeFlix](https://github.com/Th3Wall/Fakeflix)
 - [MoodFlix](https://blog.th3wall.codes/moodflix-your-mood-our-suggestions)
 - [Davide Mandelli su Github](https://github.com/Th3Wall)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

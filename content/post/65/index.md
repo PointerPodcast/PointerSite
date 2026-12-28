@@ -10,12 +10,8 @@ podcast_bytes: 30852819
 type: episode
 artwork: pp65.png
 duration: 01:03:15
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [A Novel Quantum Algorithm for Protein-Folding: Paving the Way Toward Resolving One of the Biggest Mysteries in Biology With Quantum Computers](https://medium.com/qiskit/a-novel-quantum-algorithm-for-protein-folding-paving-the-way-toward-resolving-one-of-the-biggest-861112139ff0)
 - [Il whitepaper di Apple su CSAM](https://www.apple.com/child-safety/pdf/CSAM_Detection_Technical_Summary.pdf)
 - [L'implementazione di NeuralHash rilasciata su GitHub](https://github.com/AsuharietYgvar/AppleNeuralHash2ONNX) 
@@ -23,15 +19,3 @@ duration: 01:03:15
 - [The Apple Client-Side Scanning System](https://www.lawfareblog.com/apple-client-side-scanning-system)
 - [La puntata con Vincenzo di Nicola](https://pointerpodcast.it/p/pointer26-blockchain-startup-e-voto-digitale-con-vincenzo-di-nicola/) 
 - [La puntata riguardante SuperHeroes Valley](https://pointerpodcast.it/p/pointer44-superheroes-valley-la-nostra-community/)
-
- 
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

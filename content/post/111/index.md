@@ -13,20 +13,6 @@ artwork: pp111.jpeg
 duration: 00:43:03
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Veggero su Twitter](https://twitter.com/veggero)
 - [Il canale YouTube di Niccolò](https://www.youtube.com/c/Niccol%C3%B2Ve/videos)
 - [Il talk di Niccolò al Pycon](https://www.youtube.com/watch?v=0by86nMo7OI&list=PLFxkG856NgEEyrtSOG5HaGZMs-uZG4Xer&index=10)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

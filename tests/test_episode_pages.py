@@ -1,5 +1,6 @@
 """Build the real layouts and theme with made-up content and read the result."""
 
+import datetime
 import os
 import re
 import shutil
@@ -93,6 +94,58 @@ def write(path, text):
 
 
 @unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class PromotionTest(unittest.TestCase):
+    """An entry of data/links.yaml with `until` disappears after that day."""
+
+    def test_end_date(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("layouts/partials/episode/support.html",):
+                os.makedirs(os.path.dirname(os.path.join(tmp, name)), exist_ok=True)
+                shutil.copy(os.path.join(ROOT, name), os.path.join(tmp, name))
+            with open(os.path.join(ROOT, "data", "links.yaml"), encoding="utf-8") as handle:
+                links = handle.read()
+            today = datetime.date.today()
+            added = "".join("    - name: %s\n      url: https://example.org/%s\n      until: %s\n"
+                            % (name, name, day) for name, day in (
+                                ("scaduta", today - datetime.timedelta(days=1)), ("oggi", today),
+                                ("futura", "2999-01-01"), ("quotata", '"2000-01-01"')))
+            write(os.path.join(tmp, "data", "links.yaml"),
+                  links.replace("\n  amazon:\n", "\n  amazon:\n" + added))
+            write(os.path.join(tmp, "hugo.toml"),
+                  'disableKinds = ["taxonomy", "term", "RSS", "sitemap"]\n')
+            write(os.path.join(tmp, "layouts", "index.html"), '{{ partial "episode/support.html" . }}')
+            subprocess.run(["hugo", "--source", tmp, "--cacheDir", os.path.join(tmp, "cache")],
+                           check=True, capture_output=True)
+            with open(os.path.join(tmp, "public", "index.html"), encoding="utf-8") as handle:
+                built = handle.read()
+        self.assertIn("https://example.org/oggi", built)
+        self.assertIn("https://example.org/futura", built)
+        self.assertNotIn("scaduta", built)
+        self.assertNotIn("quotata", built)
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
+class BlankDescriptionTest(unittest.TestCase):
+    """Old episodes have descriptions that are only a line break."""
+
+    def test_it_has_no_heading(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            write(os.path.join(tmp, "content", "post", "1", "index.md"),
+                  '---\ntitle: "Pointer[1]: prova"\ndate: 2020-01-01\ntype: episode\n'
+                  'podcast: pointer1.mp3\ndescription: "&nbsp; <br>\\n"\n---\nNote.\n')
+            public = os.path.join(tmp, "public")
+            subprocess.run(
+                ["hugo", "--source", ROOT, "--contentDir", os.path.join(tmp, "content"),
+                 "--destination", public, "--noBuildLock", "--cacheDir", os.path.join(tmp, "cache")],
+                env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+                check=True, capture_output=True)
+            with open(os.path.join(public, "p", "pointer1-prova", "index.html"), encoding="utf-8") as handle:
+                built = handle.read()
+        self.assertNotIn('id="descrizione"', built)
+        self.assertIn('id="note-puntata"', built)
+
+
+@unittest.skipUnless(shutil.which("hugo"), "hugo is not installed")
 class EpisodePagesTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -107,8 +160,14 @@ class EpisodePagesTest(unittest.TestCase):
                 lines.append("description: " + description.rstrip("\n"))
             if youtube:
                 lines.append(f"youtube: {youtube}")
+            if number == 7:
+                lines += ["product:", '  - name: "Libro"', '    url: "https://example.org/libro"',
+                          '    note: "con sconto."']
+            if number == 6:
+                lines += ["product:", "  - name: Uno", "    url: https://example.org/1",
+                          "  - name: Due", "    url: https://example.org/2"]
             write(os.path.join(content, "post", str(number), "index.md"),
-                  "\n".join(lines) + "\n---\nNote della puntata.\n")
+                  "\n".join(lines) + "\n---\n" + ("" if number == 3 else "Note della puntata.\n"))
         write(os.path.join(content, "post", "7", "transcript.json"), '[[0, "Ciao a tutti."]]')
         # A newer post that is not an episode, and a guest with a YouTube channel.
         write(os.path.join(content, "post", "news", "index.md"),
@@ -158,6 +217,45 @@ class EpisodePagesTest(unittest.TestCase):
     def paragraphs(self, node):
         (description,) = node.find(cls="pp-description")
         return [p.text for p in description.find("p")]
+
+    # Page structure (data/links.yaml and layouts/partials/episode/)
+
+    def sections(self, number):
+        """The parts of the episode page, in the order they are in."""
+        (body,) = self.page("p", f"pointer{number}-prova").find(cls="pp-episode")
+        return [n.attrs.get("id") or n.attrs["class"] for n in body.walk()
+                if n.tag == "h2" or "pp-listen" in (n.attrs.get("class") or "").split()]
+
+    def test_order_of_the_page(self):
+        self.assertEqual(self.sections(7), ["descrizione", "pp-listen", "note-puntata", "video",
+                                            "supporta-il-pointerpodcast", "i-nostri-contatti"])
+        self.assertEqual(self.sections(1), ["pp-listen", "note-puntata",
+                                            "supporta-il-pointerpodcast", "i-nostri-contatti"])
+        self.assertEqual(self.sections(3), ["descrizione", "pp-listen",
+                                            "supporta-il-pointerpodcast", "i-nostri-contatti"])
+
+    def test_shared_links_and_the_product_of_the_episode(self):
+        def hrefs(number):
+            return [a.attrs.get("href") for a in self.page("p", f"pointer{number}-prova").find("a")]
+        for number in EPISODES:
+            for url in ("https://amzn.to/3V9YYXo", "https://pointerpodcast.it/supportaci/",
+                        "https://t.me/pointerpodcastgruppo", "https://castamatic.com/itunes/1465505870",
+                        "mailto:info@pointerpodcast.it"):
+                self.assertIn(url, hrefs(number))
+        self.assertIn("https://example.org/libro", hrefs(7))
+        self.assertIn("https://example.org/2", hrefs(6))
+        self.assertIn("Prodotto della settimana", self.page("p", "pointer7-prova").text)
+        self.assertNotIn("Prodotto della settimana", self.page("p", "pointer5-prova").text)
+
+    def test_feed_has_the_plain_blocks_only(self):
+        for item in ET.parse(os.path.join(self.public, "index.xml")).findall("channel/item"):
+            description = item.findtext("description")
+            self.assertEqual(description.count('id="supporta-il-pointerpodcast"'), 1)
+            self.assertIn('<a href="https://amzn.to/3V9YYXo">', description)
+            self.assertIn('<a href="mailto:info@pointerpodcast.it">Email</a>', description)
+            for extra in ("Ascoltaci anche su", "pp-listen", "castamatic", "<img", "<svg", "<iframe", "&lt;h2"):
+                self.assertNotIn(extra, description)
+        self.assertEqual(check_site.c17(self.public), [])
 
     # Descriptions
 

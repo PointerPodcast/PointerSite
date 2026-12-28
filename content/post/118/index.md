@@ -18,21 +18,7 @@ artwork: pp118.png
 duration: 00:59:21
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Zero To Production In Rust](https://www.zero2prod.com/index.html?country=Italy&discount_code=VAT20)
 - [Rust](https://www.rust-lang.org/)
 - [Luca su Linkedin](https://www.linkedin.com/in/luca-palmieri/?locale=en_US)
 - [Luca su Twitter](https://twitter.com/algo_luca?lang=en)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

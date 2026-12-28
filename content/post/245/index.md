@@ -21,22 +21,6 @@ artwork: pp245.png
 duration: 00:36:59
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [FAQ on Microsoft’s topological qubit thing](https://scottaaronson.blog/?p=8669)
 - [Microsoft claims quantum-computing breakthrough — but some physicists are sceptical](https://www.nature.com/articles/d41586-025-00527-z)
 - [Microsoft Says It Has Created a New State of Matter to Power Quantum Computers](www.nytimes.com/2025/02/19/technology/microsoft-quantum-computing-topological-qubit.html)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

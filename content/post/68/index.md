@@ -10,26 +10,10 @@ podcast_bytes: 21485333
 type: episode
 artwork: pp68.png
 duration: 00:43:45
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Il seminario di Jacopo a Stanford](https://www.youtube.com/watch?v=Ndxpo4PeEms)
 - [Il Tedx di Jacopo](https://www.youtube.com/watch?v=kzC5Kf_G37A)
 - [Snowflake](https://www.snowflake.com/)
 - [Metaflow](https://metaflow.org/)
 - [Jacopo su Linkedin](https://www.linkedin.com/in/jacopotagliabue/)
-
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

@@ -1,4 +1,7 @@
 import io
+import pathlib
+import io
+import contextlib
 import os
 import subprocess
 import sys
@@ -87,6 +90,46 @@ class DescriptionAndVideo(Base):
                                          "archetypes", "episode.md"))
         fields = ce.parse(archetype)[0]
         self.assertTrue(ce.description_problem(fields["description"]))
+
+
+class Structure(Base):
+    """Episode files hold the notes and `product`; the layouts add everything else."""
+
+    def test_blocks_that_the_layouts_add_are_refused(self):
+        for block in ("# Note Puntata", "## Supporta il PointerPodcast", "## Acquista il Prodotto della settimana",
+                      "### Prodotto della settimana", "## I nostri contatti:", "I nostri contatti:",
+                      "**Unisciti al nostro gruppo Telegram per discutere della puntata**: "
+                      "[https://t.me/pointerpodcastgruppo](https://t.me/pointerpodcastgruppo)",
+                      "- [Iscriviti ad Audible dal nostro link per 1 mese](https://amzn.to/4xWsNtI)",
+                      "- [Fai acquisti partendo dalla nostra vetrina Amazon](https://amzn.to/3V9YYXo)"):
+            with self.subTest(block):
+                self.assertIn("da togliere", self.check(body="- nota\n\n%s\n" % block)[0])
+
+    def test_ordinary_notes_are_accepted(self):
+        body = ("- [Unitevi al nostro gruppo Telegram](https://t.me/pointerpodcastgruppo)\n\n"
+                "### PointerPicks\n\n- [Contatti utili](https://example.org)\n\n```\n# Note Puntata\n```\n")
+        self.assertEqual(self.check(body=body), ("", ""))
+
+    def test_product_list(self):
+        good = ('\n  - name: "Libro: il ritorno"\n    url: "https://example.org/#x"\n    note: "sconto #1"\n'
+                '  - name: Cuffie\n    url: https://amzn.to/abc')
+        for value in (None, "[]", good, '\n- name: Libro\n  url: https://example.org'):
+            with self.subTest(value):
+                self.assertEqual(self.check(product=value), ("", ""))
+
+    def test_a_product_the_page_cannot_show_is_refused(self):
+        for value in ("https://example.org", "Libro", "\n  - name: Libro", "\n  - url: https://example.org",
+                      "\n  - name: Libro\n    url: example.org", "\n  - name: Libro\n    link: https://a.example",
+                      '\n  - "[Libro](https://example.org)"'):
+            with self.subTest(value):
+                self.assertIn("product", self.check(product=value)[0])
+
+    def test_the_archetype_has_no_standard_block(self):
+        archetype = ce.read(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                         "archetypes", "episode.md"))
+        fields, body = ce.parse(archetype)
+        self.assertEqual(body.strip(), "")
+        self.assertNotIn("product", fields)
 
 
 class Fields(Base):
@@ -250,6 +293,32 @@ class CommandLine(Base):
 
     def test_no_files(self):
         self.assertEqual(self.run_main()[0], 0)
+
+    def test_an_old_episode_without_description_only_warns(self):
+        def git(*args):
+            subprocess.run(["git", "-C", self.root, "-c", "user.name=t", "-c", "user.email=t@example.com",
+                            "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)
+
+        def write(folder, text):
+            path = pathlib.Path(self.root, "content", "post", folder, "index.md")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+
+        git("init", "-q")
+        write("1", "---\ntitle: a\ndescription:\n---\n")
+        write("2", "---\ntitle: b\ndescription: testo\n---\n")
+        git("add", "-A")
+        git("commit", "-qm", "base")
+        write("1", "---\ntitle: a2\ndescription:\n---\n")
+        write("2", "---\ntitle: b2\ndescription:\n---\n")
+        write("3", "---\ntitle: c\ndescription:\n---\n")
+        git("add", "-A")
+        git("commit", "-qm", "change")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            ce.main(["--changed-since", "HEAD^1", "--offline", "--root", self.root])
+        lines = [line for line in out.getvalue().splitlines() if "description" in line]
+        self.assertEqual([line.split()[0] for line in lines], ["WARN", "ERROR", "ERROR"])
 
     def test_changed_files_from_git(self):
         def git(*args):

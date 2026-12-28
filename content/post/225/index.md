@@ -19,22 +19,8 @@ artwork: pp225.png
 duration: 00:41:56
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Firefox tracks you with “privacy preserving” feature](https://noyb.eu/en/firefox-tracks-you-privacy-preserving-feature )
 - [Don’t believe the hype: AGI is far from inevitable](https://www.ru.nl/en/research/research-news/dont-believe-the-hype-agi-is-far-from-inevitable)
 - [Reclaiming AI as a Theoretical Tool for Cognitive Science](https://link.springer.com/article/10.1007/s42113-024-00217-5)
 - [MacStories Unwind: Federico’s New Year Surprise ](https://www.macstories.net/news/macstories-unwind-federicos-new-year-surprise/)
 - [NPC: Next Portable Console ](https://www.macstories.net/npc/)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

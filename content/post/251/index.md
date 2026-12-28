@@ -17,11 +17,6 @@ artwork: default.jpg
 duration: 01:16:53
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
-
 - [MCP GO Sdk](https://github.com/orgs/modelcontextprotocol/discussions/224#discussioncomment-12730162)
 - [MCP Security Notification: Tool Poisoning Attacks](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks)
 - [La verità su MCP (Model Context Protocol)]([www.youtube.com/watch?v=r5lpvA5R7AA](http://www.youtube.com/watch?v=r5lpvA5R7AA))
@@ -31,12 +26,3 @@ duration: 01:16:53
 - [AI 2027 - Summary](https://ai-2027.com/summary)
 - [Compute Forecast](https://ai-2027.com/research/compute-forecast)
 - [The 2025 AI Index Report](https://hai-production.s3.amazonaws.com/files/hai_ai_index_report_2025.pdf)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)

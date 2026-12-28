@@ -10,12 +10,8 @@ podcast_bytes: 17572953
 type: episode
 artwork: pp67.jpg
 duration: 00:35:39
---- 
+---
 
-
-## Note della puntata 
- 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
 - [Il profilo Github di Filippo](https://github.com/neysofu)
 - [Spacesmash](https://spacemesh.io)
 - [Cryptocurrencies jobs](https://cryptocurrencyjobs.co/)
@@ -24,15 +20,3 @@ duration: 00:35:39
 - [Rust for rusteceans](https://nostarch.com/rust-rustaceans)
 - [Rust in action](https://www.manning.com/books/rust-in-action)
 - [RustConf](https://rustconf.com/)
-
-
-I nostri contatti:
- 
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)
- 

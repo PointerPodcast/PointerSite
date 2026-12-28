@@ -16,21 +16,10 @@ type: episode
 youtube: https://www.youtube.com/watch?v=B2WdPyyC57k
 artwork: pp278.jpeg
 duration: 00:42:58
+product:
+  - name: "Build a Large Language Model from Scratch"
+    url: "https://amzn.to/45gT1KA"
 ---
-
-## Supporta il PointerPodcast
-
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
--   [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
--   [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-- Acquista il prodotto della settimana o parti da uno dei link qui sotto per fare acquisti su Amazon!
-
-## Prodotto della settimana
-
-- [Build a Large Language Model from Scratch](https://amzn.to/45gT1KA)
-
-## Note Puntata
 
 - [Da Vinci Resolve](https://www.blackmagicdesign.com/it/products/davinciresolve)
 - [AutoSubs](https://tom-moroney.com/auto-subs/)
@@ -39,14 +28,3 @@ duration: 00:42:58
 - [OpenClaw](https://openclaw.ai/)
 - [One of Europe’s largest universities knocked offline for days after cyberattack](https://techcrunch.com/2026/02/05/one-of-europes-largest-universities-knocked-offline-for-days-after-cyberattack/)
 - [Technical report di Kimi K2.5](https://arxiv.org/abs/2602.02276)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

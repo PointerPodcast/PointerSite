@@ -13,23 +13,9 @@ artwork: pp96.jpeg
 duration: 00:38:26
 ---
 
-- [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [Mythic Quest](https://tv.apple.com/it/show/mythic-quest/umc.cmc.1nfdfd5zlk05fo1bwwetzldy3)
 - [Everybody Lies](https://www.amazon.it/dp/0062390856)
 - [Everybody lies: how Google search reveals our darkest secrets](https://www.theguardian.com/technology/2017/jul/09/everybody-lies-how-google-reveals-darkest-secrets-seth-stephens-davidowitz)
 - [Open SSH e algoritmi post quantum](https://www.zdnet.com/article/openssh-now-defaults-to-protecting-against-quantum-computer-attacks/)
 - [DALL-E 2](https://www.theverge.com/2022/4/6/23012123/openai-clip-dalle-2-ai-text-to-image-generator-testing)
 - [Green AI](https://cacm.acm.org/magazines/2020/12/248800-green-ai/fulltext)
-
-I nostri contatti:
-
-- [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
-- [Canale Telegram](https://t.me/PointerPodcast)
-- [Instagram](https://www.instagram.com/pointerpodcast/)
-- [Facebook](https://www.facebook.com/pointerPodcast/)
-- [Twitter](https://twitter.com/PointerPodcast)
-- [Mail](mailto:info@pointerpodcast.it)
-- [Twitch](https://www.twitch.tv/pointerpodcast)

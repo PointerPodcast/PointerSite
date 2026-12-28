@@ -23,24 +23,9 @@ artwork: pp242.png
 duration: 01:00:15
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [We’re building a new static type checker for Python, from scratch, in Rust.](https://x.com/charliermarsh/status/1884651482009477368 )
 - [Google owner drops promise not to use AI for weapons](https://www.theguardian.com/technology/2025/feb/05/google-owner-drops-promise-not-to-use-ai-for-weapons)
 - [Deep Fake Detector by Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/deep-fake-detector/)
 - [Fakespot](https://www.fakespot.com/dfd)
 - [Euro LLM 9B](https://huggingface.co/blog/eurollm-team/eurollm-9b)
 - [Open Euro LLM](https://openeurollm.eu/)
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
-
-

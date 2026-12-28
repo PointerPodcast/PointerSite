@@ -24,35 +24,13 @@ artwork: pp{{ .File.ContentBaseName }}.png
 duration:
 # Solo con ospiti, togliere il # e compilare:
 # guests: [{"nomecognome": "nome_cognome.jpg"}]
+# Prodotto della settimana (facoltativo): togliere i # e compilare, una voce "- name" per prodotto.
+# note è un testo facoltativo dopo il link.
+# product:
+#   - name: "Nome del prodotto"
+#     url: "https://..."
+#     note: ""
+# Sotto la seconda riga --- vanno solo le note della puntata, in Markdown (sotto-sezioni con ###).
+# Titolo "Note Puntata", link per ascoltare, blocco di supporto e contatti li aggiunge il sito
+# (vedi data/links.yaml).
 ---
-
-**Unisciti al nostro gruppo Telegram per discutere della puntata**: [https://t.me/pointerpodcastgruppo](https://t.me/pointerpodcastgruppo)
-
-# Note Puntata
-
-# Supporta il PointerPodcast
-
-- [Fai acquisti partendo dalla nostra vetrina Amazon](https://amzn.to/3V9YYXo)
-- [Iscriviti ad Audible dal nostro link](https://amzn.to/4xWsNtI)
-- [Iscriviti a Kindle+ dal nostro link](https://link.amazon/A09Rq9L26)
-- [Iscriviti ad Amazon Music Unlimited dal nostro link](https://link.amazon/A0iInEXMJ)
-- [Iscriviti ad Amazon Prime dal nostro link](https://link.amazon/B097fElWl)
-- [Sei uno studente? Iscriviti a Prime Student dal nostro link](https://link.amazon/B0hLxighl)
-- [La nostra pagina supportaci](https://pointerpodcast.it/supportaci/)
-
-### Lascia una recensione su Spotify o Apple Podcast
-
-- [Lascia una recensione su Spotify](https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh)
-- [Lascia una recensione su Apple Podcast](https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870)
-
-## Acquista il Prodotto della settimana
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [LinkedIn](https://www.linkedin.com/company/pointerpodcast/)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
--   [YouTube](https://www.youtube.com/@pointerpodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)

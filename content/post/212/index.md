@@ -17,22 +17,7 @@ artwork: default.jpg
 duration: 00:52:24
 ---
 
--   [Unitevi al nostro gruppo Telegram per discutere della puntata](https://t.me/pointerpodcastgruppo)
-
-## Note della puntata
-
 - [La risposta di Perplexity](https://rknight.me/blog/perplexity-ai-robotstxt-and-other-questions/)
 - [Micropython su uno smartwatch da 3$](https://www.youtube.com/watch?v=sv58aPvIonw)
 - [Chrome is adding `window.ai` — a Gemini Nano AI model right inside your browser.](https://x.com/rauchg/status/1806385778064564622)
 - [**window.ai - Everything about the new Chrome AI feature**](https://afficone.com/blog/window-ai-new-chrome-feature-api/)
-
-
-## I nostri contatti:
-
--   [Gruppo Telegram](https://t.me/pointerpodcastgruppo)
--   [Canale Telegram](https://t.me/PointerPodcast)
--   [Instagram](https://www.instagram.com/pointerpodcast/)
--   [Facebook](https://www.facebook.com/pointerPodcast/)
--   [Twitter](https://twitter.com/PointerPodcast)
--   [Mail](mailto:info@pointerpodcast.it)
--   [Twitch](https://www.twitch.tv/pointerpodcast)
