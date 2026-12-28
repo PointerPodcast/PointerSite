@@ -19,7 +19,7 @@ duration: 01:16:53
 
 - [MCP GO Sdk](https://github.com/orgs/modelcontextprotocol/discussions/224#discussioncomment-12730162)
 - [MCP Security Notification: Tool Poisoning Attacks](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks)
-- [La verità su MCP (Model Context Protocol)]([www.youtube.com/watch?v=r5lpvA5R7AA](http://www.youtube.com/watch?v=r5lpvA5R7AA))
+- [La verità su MCP (Model Context Protocol)](https://www.youtube.com/watch?v=r5lpvA5R7AA)
 - [WhatsApp MCP Exploited: Exfiltrating your message history via MCP](https://invariantlabs.ai/blog/whatsapp-mcp-exploited)
 - [AI 2027](https://ai-2027.com/race)
 - [What 2026 looks like**](https://www.lesswrong.com/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like)

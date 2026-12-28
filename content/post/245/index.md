@@ -23,4 +23,4 @@ duration: 00:36:59
 
 - [FAQ on Microsoft’s topological qubit thing](https://scottaaronson.blog/?p=8669)
 - [Microsoft claims quantum-computing breakthrough — but some physicists are sceptical](https://www.nature.com/articles/d41586-025-00527-z)
-- [Microsoft Says It Has Created a New State of Matter to Power Quantum Computers](www.nytimes.com/2025/02/19/technology/microsoft-quantum-computing-topological-qubit.html)
+- [Microsoft Says It Has Created a New State of Matter to Power Quantum Computers](https://www.nytimes.com/2025/02/19/technology/microsoft-quantum-computing-topological-qubit.html)

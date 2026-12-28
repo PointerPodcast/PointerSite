@@ -25,5 +25,5 @@ product:
     note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
 ---
 
-- [Scalable Extraction of Training Data from (Production) Language Models](Scalable Extraction of Training Data from (Production) Language Models)
+- Scalable Extraction of Training Data from (Production) Language Models
 - [Scalable Extraction of Training Data from (Production) Language Models (Paper Explained)](https://www.youtube.com/watch?v=KwpeuqT69fw)

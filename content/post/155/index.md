@@ -26,8 +26,8 @@ duration: 01:06:10
 -   [The Making of Prince of Persia](https://www.goodreads.com/en/book/show/52824295)
 -   [PlayHoodqGames](https://www.youtube.com/@PlayHoodGames)
 -   [Lo spot della Pizza fatta dall’AI](https://www.youtube.com/watch?v=qSewd6Iaj6I)
--   [Omniwrite](<[https://omniwrite.ai/](https://omniwrite.ai/)>)
--   [Just Calm Down About GPT-4 Already](<[https://spectrum.ieee.org/gpt-4-calm-down](https://spectrum.ieee.org/gpt-4-calm-down)>)
+-   [Omniwrite](https://omniwrite.ai/)
+-   [Just Calm Down About GPT-4 Already](https://spectrum.ieee.org/gpt-4-calm-down)
 
 ### Promozioni
 

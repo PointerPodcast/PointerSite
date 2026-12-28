@@ -25,6 +25,6 @@ product:
 ---
 
 - [Cos'è un attacco alla supply chain?](https://www.cloudflare.com/it-it/learning/security/what-is-a-supply-chain-attack/)
-- [Anatomy of a Billion-Download NPM Supply-Chain Attack**](**https://jdstaerk.substack.com/p/we-just-found-malicious-code-in-the**)**
-- [npm debug and chalk packages compromised**](**https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised**)**
+- [Anatomy of a Billion-Download NPM Supply-Chain Attack](https://jdstaerk.substack.com/p/we-just-found-malicious-code-in-the)
+- [npm debug and chalk packages compromised](https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised)
 - [We all dodged a bullet](https://xeiaso.net/notes/2025/we-dodged-a-bullet/)

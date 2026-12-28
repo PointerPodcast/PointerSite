@@ -22,5 +22,5 @@ product:
 ---
 
 - [GPT Zero](https://gptzero.me)
-- [Openrouter.ai](Openrouter.ai)
+- [Openrouter.ai](https://openrouter.ai)
 - [When your use of AI for summary didn't come out right. A published Elsevier research paper](https://www.reddit.com/r/MachineLearning/comments/1bhn918/d_when_your_use_of_ai_for_summary_didnt_come_out/)

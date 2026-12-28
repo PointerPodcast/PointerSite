@@ -17,7 +17,7 @@ artwork: default.jpg
 duration: 00:48:02
 ---
 
-- [How NotebookLM Was Made](**https://www.latent.space/p/notebooklm**)
+- [How NotebookLM Was Made](https://www.latent.space/p/notebooklm)
 - [smollm](https://github.com/huggingface/smollm)
 - [Pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)
 - [Can A.I. Be Blamed for a Teen’s Suicide?](https://www.nytimes.com/2024/10/23/technology/characterai-lawsuit-teen-suicide.html)

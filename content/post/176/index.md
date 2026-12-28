@@ -31,7 +31,7 @@ product:
 - [**Real Multithreading is Coming to Python - Learn How You Can Use It Now**](https://martinheinz.dev/blog/97)
 - [PEP 554](https://peps.python.org/pep-0554/)
 - [**[A Steering Council notice about PEP 703 (Making the Global Interpreter Lock Optional in CPython)](https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474)**](https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474/1)
-- [**PEP 703 – Making the Global Interpreter Lock Optional in CPython**]([https://discuss.python.org/t/a-steering-council-notice-about-pep-703-making-the-global-interpreter-lock-optional-in-cpython/30474](https://peps.python.org/pep-0703/))
+- [**PEP 703 – Making the Global Interpreter Lock Optional in CPython**](https://peps.python.org/pep-0703/)
 
 ### PointerPicks
 

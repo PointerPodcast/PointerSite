@@ -19,4 +19,4 @@ duration: 00:47:13
 ---
 
 - [Il sito di Superhero valley](https://superherovalley.fun)
-- [Il discord di Superhero Valley](discord.superherovalley.fun)
+- [Il discord di Superhero Valley](https://discord.superherovalley.fun)
