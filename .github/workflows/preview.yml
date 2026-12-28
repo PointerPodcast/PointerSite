@@ -25,6 +25,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
+          # The whole history: each page's lastmod is its last commit.
+          fetch-depth: 0
           persist-credentials: false
       - uses: peaceiris/actions-hugo@v3
         with:
@@ -56,6 +58,8 @@ jobs:
             mkdir records
             while read -r name size; do truncate -s "$size" "records/$name"; done < tests/records-sizes.txt
           fi
+      - name: Read the transcript dates from git (for the sitemap)
+        run: python3 scripts/transcript_dates.py
       - name: Clear old build output (public/ is tracked in git on master)
         run: rm -rf public
       - name: Build site

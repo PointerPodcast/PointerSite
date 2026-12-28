@@ -6,6 +6,8 @@ title = "PointerPodcast"
 defaultContentLanguage = "it"
 assetDir = "static"
 enableRobotsTXT = true
+# Lastmod comes from the last git commit of each page, so builds need the full history.
+enableGitInfo = true
 
 
 [permalinks]
