@@ -159,7 +159,9 @@ class TemplateTest(unittest.TestCase):
             ["hugo", "--source", ROOT, "--contentDir", content, "--destination", cls.public,
              "--config", "%s/config.toml,%s" % (ROOT, override), "--noBuildLock",
              "--cacheDir", os.path.join(tmp, "cache")],
-            env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources")},
+            # Small pages, so a few made-up episodes are enough to fill two.
+            env={**os.environ, "HUGO_RESOURCEDIR": os.path.join(tmp, "resources"),
+                 "HUGO_PAGINATION_PAGERSIZE": "5"},
             check=True, capture_output=True)
 
     @classmethod

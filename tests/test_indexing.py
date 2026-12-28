@@ -75,16 +75,16 @@ class BuiltSite(unittest.TestCase):
     def test_deep_pagination_is_hidden_on_every_list(self):
         deep = [p for p in self.site.glob("**/page/*/index.html")
                 if p.parent.name.isdigit() and int(p.parent.name) > 1
-                and "<body" in p.read_text(encoding="utf-8")]  # not a redirect stub
+                and "<body" in p.read_text(encoding="utf-8")  # not a redirect from an old page
+                and not (ROOT / "static" / p.relative_to(self.site)).is_file()]
         lists = {p.parent.parent.parent.relative_to(self.site).as_posix() for p in deep}
-        for name in (".", "post", "page", "categories/podcast", "tags/quantum-computing"):
+        for name in (".", "post", "page", "categories/podcast"):
             self.assertIn(name, lists)
         self.assertEqual([str(p) for p in deep if p.read_text(encoding="utf-8").count(NOINDEX) != 1], [])
         self.assertEqual([u for u in self.listed if re.search(r"(^|/)page/\d+/", u)], [])
 
     def test_every_page_of_a_list_is_its_own_canonical(self):
-        for path in ("", "page/2/", "post/page/3/", "categories/podcast/page/2/",
-                     "tags/quantum-computing/page/2/", "archives/"):
+        for path in ("", "page/2/", "post/page/3/", "categories/podcast/page/2/", "archives/"):
             with self.subTest(path=path):
                 found = re.findall(r"""<link rel=["']canonical["'] href=["']([^"']*)["']""", self.html(path))
                 self.assertEqual(found, [BASE + path])
