@@ -13,10 +13,10 @@ tags: ["Quantum Computing"]
 duration: 00:57:48
 ---
 
--   [Return to macos](<[https://appstories.net/episodes/326](https://appstories.net/episodes/326)>)
--   [Paletro](<[https://appmakes.io/paletro](https://appmakes.io/paletro)>)
--   [Pixel Perfect](<[https://github.com/cormiertyshawn895/PixelPerfect](https://github.com/cormiertyshawn895/PixelPerfect)>)
--   [L’articolo di Alessandro sull’algoritmo di Grover](<[https://medium.com/towards-data-science/behind-oracles-grovers-algorithm-amplitude-amplification-46b928b46f1e](https://medium.com/towards-data-science/behind-oracles-grovers-algorithm-amplitude-amplification-46b928b46f1e)>)
+-   [Return to macos](https://appstories.net/episodes/326)
+-   [Paletro](https://appmakes.io/paletro)
+-   [Pixel Perfect](https://github.com/cormiertyshawn895/PixelPerfect)
+-   [L’articolo di Alessandro sull’algoritmo di Grover](https://medium.com/towards-data-science/behind-oracles-grovers-algorithm-amplitude-amplification-46b928b46f1e)
 -   [Il sito segnalato da Alessandro per imparare quantum computer](https://q-ctrl.com/black-opal)
 
 ### PointerPicks

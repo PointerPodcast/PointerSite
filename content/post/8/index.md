@@ -18,5 +18,5 @@ In questa puntata abbiamo parlato dei seguenti argomenti:</p>
 <li>Il Jailbreak di iOS 13: <a href="http://iokit.racing/oneweirdtrick.pdf" title="queste sono le slide del talk di Luca Todesco">queste sono le slide del talk di Luca Todesco</a></li>
 <li>Per il download di checkra1n <a href="https://checkra.in">il sito di riferimento è il seguente</a></li>
 <li>La recensione delle Airpods Pro di Marques Brownlee la trovate <a href="https://www.youtube.com/watch?v=cG8PXdTlDag">qui</a> </li>
-<li><a href="http://https://haveibeenpwned.com" title="Have I been Pwned">Have I been Pwned</a> è il sito che vi permette di controllare se la vostra mail è coinvolta in furto di dati</li>
+<li><a href="https://haveibeenpwned.com" title="Have I been Pwned">Have I been Pwned</a> è il sito che vi permette di controllare se la vostra mail è coinvolta in furto di dati</li>
 </ul>

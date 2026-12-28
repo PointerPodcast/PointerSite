@@ -27,6 +27,6 @@ product:
 - [An AI Agent Published a Hit Piece on Me](https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/)
 - [La PR aperta dall’agente](https://github.com/matplotlib/matplotlib/pull/31132)
 - [Introducing Markdown for Agents](https://blog.cloudflare.com/markdown-for-agents/)
-- [Markdown for Agents]([https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents](https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents/))
+- [Markdown for Agents](https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents/)
 - [Giving users choice with Cloudflare’s new Content Signals Policy](https://blog.cloudflare.com/content-signals-policy/)
 - [OpenAI Is Making the Mistakes Facebook Made. I Quit.](https://www.nytimes.com/2026/02/11/opinion/openai-ads-chatgpt.html)

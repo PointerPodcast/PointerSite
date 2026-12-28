@@ -19,9 +19,9 @@ artwork: pp241.png
 duration: 01:09:21
 ---
 
-- [Airbuddy](v2.airbuddy.app)
+- [Airbuddy](https://v2.airbuddy.app)
 - [Deepseek: The Quiet Giant Leading China’s AI Race](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas)
 - [DeepSeek: What the Headlines Miss](https://www.chinatalk.media/p/deepseek-what-the-headlines-miss)
-- [Open-R1: a fully open reproduction of DeepSeek-R1]([huggingface.co/blog/open-r1](http://huggingface.co/blog/open-r1))
+- [Open-R1: a fully open reproduction of DeepSeek-R1](https://huggingface.co/blog/open-r1)
 - [DeepSeek-R1 WebGPU](https://huggingface.co/spaces/webml-community/deepseek-r1-webgpu)
 - [Janus Pro WebGPU](https://huggingface.co/spaces/webml-community/janus-pro-webgpu)

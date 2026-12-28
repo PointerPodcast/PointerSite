@@ -25,7 +25,7 @@ duration: 00:47:30
 - [Il post (meno approfondito) che parla della null safety di Dart](https://dart.dev/null-safety)
 - [Il codelab sulla null safety di Dart](https://dart.dev/codelabs/null-safety)
 - [Flutter 101 Podcast](https://flutter101.dev/)
-- [quantum.country](quantum.country)
+- [quantum.country](https://quantum.country)
 - [L'articolo di Alessandro sulla visualizzazione della computazione quantistica](https://towardsdatascience.com/visualizing-quantum-computation-7f2c911b0a63)
 - [Quantum Computing for Computer Scientists](https://www.amazon.it/dp/B00AHTN5NS/ref=cm_sw_em_r_mt_dp_2V20KE1KPS91X1Y729RJ)
 - [Quantum Computing since Democritus](https://www.amazon.it/dp/0521199565/ref=cm_sw_em_r_mt_dp_KC94S3YTQERF19XRB72)

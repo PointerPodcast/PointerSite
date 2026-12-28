@@ -23,7 +23,7 @@ product:
 ---
 
 - [The Nature of Explanation](https://www.google.com/books/edition/The_Nature_of_Explanation/wT04AAAAIAAJ?hl=en)
-- [What are AI ‘world models,’ and why do they matter?]([techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/](http://techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/))
+- [What are AI ‘world models,’ and why do they matter?](https://techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/)
 - [World Models, an Old Idea in AI, Mount a Comeback](https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902/)
 - [World models paper](https://arxiv.org/pdf/1803.10122)
 - [A Path Towards Autonomous Machine Intelligence](https://openreview.net/pdf?id=BZ5a1r-kVsf)

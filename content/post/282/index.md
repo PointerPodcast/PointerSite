@@ -15,5 +15,5 @@ product:
     url: "https://amzn.to/45gT1KA"
 ---
 
-- [Lenovo New ThinkPads Score 10/10 for Repairability]([https://it.ifixit.com/News/115827/new-thinkpads-score-perfect-10-repairability](https://it.ifixit.com/News/115827/new-thinkpads-score-perfect-10-repairability))
+- [Lenovo New ThinkPads Score 10/10 for Repairability](https://it.ifixit.com/News/115827/new-thinkpads-score-perfect-10-repairability)
 - [Omarchy](https://omarchy.org/)
