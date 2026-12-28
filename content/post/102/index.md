@@ -10,6 +10,11 @@ date: 2022-05-25
 categories:
   - Podcast
 episode: 102
+slug: pointer102-read-it-later-never
+# The page moved: the old address redirects here and stays the feed guid.
+aliases:
+  - "/p/pointer102-read-it-l̶a̶t̶e̶r̶-never/"
+feed_guid: "https://pointerpodcast.it/p/pointer102-read-it-l%CC%B6a%CC%B6t%CC%B6e%CC%B6r%CC%B6-never/"
 podcast: pointer102.mp3
 podcast_bytes: 21744983
 type: episode

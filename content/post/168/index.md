@@ -10,6 +10,8 @@ date: 2023-08-30
 categories:
     - Podcast
 episode: 168
+aliases:
+  - "/p/pointer168-scrivere-un-libro-scientifico-con-manenti/"
 podcast: pointer168.mp3
 podcast_bytes: 24645810
 type: episode
