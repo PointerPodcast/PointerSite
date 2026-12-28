@@ -2,6 +2,8 @@
 title: "pointer[30]: GPT-3 è il nuovo Nolan"
 description: "Puntata a cifra tonda, siamo arrivati finalmente a 30 ed è un traguardo importante per noi in questo 2020 che si sta per concludere. Anche per questa puntata siamo solamente noi tre e discutiamo di GPT-3, di Apple Silicon, di Tesla, di Satispay, di Shortcuts e di Neural Networks. Insomma, la classica puntata che comincia con 'Oggi finiamo presto che non abbiamo molto da raccontare' e che poi dura più di un'ora. Buon ascolto!"
 date: 2020-12-01
+aliases:
+  - "/post_old/30/"
 categories:
   - Podcast
 

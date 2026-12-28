@@ -1,6 +1,8 @@
 ---
 title: "PointerPodcast 2021 Wrapped"
 date: 2021-12-30
+aliases:
+  - "/post_old/christmas_2022/"
 categories:
   - Posts
 type: post

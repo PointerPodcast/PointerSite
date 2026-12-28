@@ -9,6 +9,8 @@ description: |
 
   📺 Se frequentate Twitch lo avete forse già incontrato. Durante la puntata Emanuele ci ha raccontato come è diventato un Twitcher e cosa fa durante le sue live.
 date: 2021-11-03
+aliases:
+  - "/post_old/73/"
 categories:
   - Podcast
 episode: 73

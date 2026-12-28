@@ -2,6 +2,8 @@
 title: "pointer[15]: Il Contact Tracing in Italia - con Michele Sciabarrà"
 description: "Un anno fa usciva la prima puntata del PointerPodcast. A distanza di un anno molte cose sono cambiate, sia per noi sia per il resto del mondo. La pandemia che stiamo vivendo ci ha portato a parlare già nelle puntata 14 del Contact Tracing, oggi però abbiamo voluto dare una lettura differente a questo argomento. Proprio per questa ragione abbiamo deciso di intervistare Michele Sciabarrà, creatore della community NoiOpen con cui abbiamo parlato di Contact Tracing, di community, di open source e di Immuni."
 date: 2020-05-14
+aliases:
+  - "/post_old/15/"
 categories:
   - Podcast
 

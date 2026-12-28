@@ -7,6 +7,8 @@ description: |
 
   🎙 Nel tempo libero Matteo e Stefano approfondiscono la loro passione per lo spazio nel podcast Stardust in cui intervistano esperti del settore e ricercatori. Viaggiate con noi tra le stelle!
 date: 2022-02-23
+aliases:
+  - "/post_old/89/"
 categories:
   - Podcast
 episode: 89

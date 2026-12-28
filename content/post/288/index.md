@@ -7,6 +7,8 @@ description: |
 
   🤯 Molto interessante è il meccanismo alla base di SSD. Il modello non ha bisogno di supervisione umana diretta dal momento che impara da sé stesso. Separando token 'Lock' e token 'fork' SSD riesce a rendere il modello più o meno stabile a seconda delle necessità.
 date: 2026-04-17
+aliases:
+  - "/p/pointer288/"
 categories:
     - Podcast
 episode: 288

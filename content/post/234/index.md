@@ -7,6 +7,8 @@ description: |
 
   ❄️ Durante la nostra chiacchierata abbiamo parlato di aspetti più tecnici, come linguaggi e pattern da usare, ma abbiamo concentrato la nostra attenzione anche su un altro aspetto: l'importanza di saper chiedere aiuto quando ci si accorge di non riuscire a superare un ostacolo da solo. E voi siete alle prese con l'Advent Of Code?
 date: 2024-12-13
+aliases:
+  - "/p/pointer224-advent-of-code-grandmaster-con-andrea-manzini/"
 categories:
     - Podcast
 episode: 234

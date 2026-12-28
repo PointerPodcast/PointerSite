@@ -2,6 +2,8 @@
 title: "Pointer[96]: I costi dell'Intelligenza Artificiale"
 description: "In attesa di raggiungere il traguardo delle 100 puntate del PointerPodcast, oggi vi proponiamo una chiacchierata tra noi, senza ospiti. Non abbiamo seguito una scaletta predefinita e abbiamo anche inserito dei suggerimenti un po' meno tecnologici. Per cominciare abbiamo parlato un po' di un libro che ci è molto piaciuto e di alcune serie TV che potrebbero interessare gli appassionati di tecnologia. Dopo questa breve parentesi, abbiamo discusso di OpenSSH, che ha da poco introdotto degli algoritmi Post Quantum. Per chiudere, non potevamo evitare di parlare di Machine Learning e lo abbiamo fatto occupandoci di  due macro argomenti. Il primo è DALLE-E2,il nuovo modello di Open AI di cui si parla molto ultimamente; il secondo invece è inerente al consumo di energia e alla produzione di CO2 dovuta al training delle reti neurali."
 date: 2022-04-13
+aliases:
+  - "/post_old/96/"
 categories:
   - Podcast
 episode: 96

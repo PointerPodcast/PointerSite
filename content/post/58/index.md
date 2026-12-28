@@ -6,6 +6,8 @@ Francesco ci ha raccontato nel dettaglio in cosa consiste il suo lavoro, di cosa
 Inoltre Francesco è stato speaker in molte conferenze, questo ci ha fornito uno spunto per parlare di community e di quanto questo tipo di eventi sia stato utile per la sua carriera.
 "
 date: 2021-07-07
+aliases:
+  - "/post_old/58/"
 categories:
   - Podcast
 episode: 58

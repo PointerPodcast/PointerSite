@@ -2,6 +2,8 @@
 title: "pointer[31]: Due ore con GitBar"
 description: "Dopo il gemellaggio podcastico di questa estate abbiamo deciso di ricambiare l'invito di Mauro di GitBar e di ospitarlo a casa PointerPodcast. Non riusciamo a riassumere in queste poche righe tutti gli argomenti che abbiamo toccato durante questa puntata che, come avrete capito anche dal titolo, è piuttosto lunga. Non vi resta che ascoltarla...."
 date: 2020-12-07
+aliases:
+  - "/post_old/31/"
 categories:
   - Podcast
 

@@ -7,6 +7,8 @@ description: |
 
   🇺🇸 Prima di concludere la puntata abbiamo affrontato un tema meno tecnico cercando di capire quali sono le differenze tra il mondo delle startup in USA e in Italia.
 date: 2022-02-09
+aliases:
+  - "/post_old/87/"
 categories:
   - Podcast
 episode: 87

@@ -2,6 +2,8 @@
 title: "pointer[3]: Mac Pro, l'impero colpisce ancora"
 description:
 date: 2019-06-23
+aliases:
+  - "/post_old/3/"
 categories:
   - Podcast
 

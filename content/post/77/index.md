@@ -7,6 +7,8 @@ description: |
 
   ⌛Sul finale dell'episodio abbiamo scoperto qual è 'la cosa più nerd in cui un uomo può impelagarsi'. Siete curiosi di sapere cos'è? Non vi resta che ascoltare la settantasettesima puntata del PointerPodcast
 date: 2021-12-01
+aliases:
+  - "/post_old/77/"
 categories:
   - Podcast
 episode: 77

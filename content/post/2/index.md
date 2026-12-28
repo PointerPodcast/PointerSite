@@ -2,6 +2,8 @@
 title: "pointer[2]: Quantum computer, Telegram e Blockchain"
 description:
 date: 2019-05-29
+aliases:
+  - "/post_old/2/"
 categories:
   - Podcast
 

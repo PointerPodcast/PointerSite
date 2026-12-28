@@ -2,6 +2,8 @@
 title: "pointer[9]: Holiday Gift Guide"
 description: "Si torna nel passato con il motorola Razr, parliamo poi di un nuovo ransomware e terminiamo la puntata coi nostri consigli per gli acquisti natalizi."
 date: 2019-11-27
+aliases:
+  - "/post_old/9/"
 categories:
   - Podcast
 episode: 9

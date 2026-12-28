@@ -2,6 +2,8 @@
 title: "pointer[19]: Quanti millilitri di acqua ci sono in un bicchiere?"
 description: "In questa puntata celebriamo l'ingresso di Alessandro nel mondo Apple, parliamo della WWDC 2020 dando le nostre opinioni sulle novità presentate e ragioniamo sui problemi di privacy dell'applicazione Tik Tok."
 date: 2020-07-04
+aliases:
+  - "/post_old/19/"
 categories:
   - Podcast
 

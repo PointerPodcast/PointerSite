@@ -5,6 +5,8 @@ Non male per un progetto nato in una serata di Maggio passata tra amici, sopratt
 Per festeggiare la “cifra tonda”, vi proponiamo un episodio in famiglia e che ci riporta un po’ alle origini.
 Alessandro, Eugenio e Luca discutono di argomenti un po’ da nerd: ottaedri che segnano come viene investito il tempo, tastiere meccaniche assemblate in casa e macOS Big Sur."
 date: 2021-05-05
+aliases:
+  - "/post_old/50/"
 categories:
   - Podcast
 

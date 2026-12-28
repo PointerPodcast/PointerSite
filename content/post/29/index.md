@@ -2,6 +2,8 @@
 title: "pointer[29]: M1 piace anche a me"
 description: "Dopo qualche settimana, torniamo solo noi tre senza ospiti! Abbiamo parlato dei nuovi Mac con processore M1. Cosa cambia per l'utente rispetto alla precedente generazione?&nbsp; Oltre a parlare delle caratteristiche tecniche, diamo anche una nostra personalissima opinione su questo cambio di architettura e quali sono le attuali cricità ed opportunità."
 date: 2020-11-22
+aliases:
+  - "/post_old/29/"
 categories:
   - Podcast
 

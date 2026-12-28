@@ -2,6 +2,8 @@
 title: "pointer[16]: Undo Ton"
 description: "In questa sedicesima puntata del PointerPodcast abbiamo parlato, come successo nelle puntate scorse, di Immuni. Poi ci siamo concentrati sulla chiusura del progetto TON, di Jukebox e di IPFS."
 date: 2020-05-25
+aliases:
+  - "/post_old/16/"
 categories:
   - Podcast
 

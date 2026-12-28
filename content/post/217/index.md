@@ -7,6 +7,8 @@ description: |
 
   🥇 Sempre in tema di startup in procinto di fallire, avete sentito parlare di 'Friend' ? Una bellissima AI-collana da 99$, pensata per farvi compagnia, che di sicuro vince la medaglia d'oro per il gadget più inutile e il drama più avvincente dell' ultimo periodo
 date: 2024-08-09
+aliases:
+  - "/p/pointer217-hai-un-amico-in-me/"
 categories:
     - Podcast
 episode: 217

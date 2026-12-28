@@ -2,6 +2,8 @@
 title: "pointer[10]: Caro Babbo Natale, voglio le ruote del Mac Pro"
 description: "Siamo finalmente in doppia cifra, oggi si parla del nuovo Mac Pro e delle sue costosissime ruote, di MacBook Pro, di Facebook e della nuova XBox Serie X."
 date: 2019-12-20
+aliases:
+  - "/post_old/10/"
 categories:
   - Podcast
 

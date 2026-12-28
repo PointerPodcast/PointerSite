@@ -6,6 +6,8 @@ E' con noi Luca Restagno, sviluppatore web che lavora in Svizzera presso LastMin
 
 Come avrete intuito, lavoro in Svizzera, sviluppo di side project e personal branding sono i temi principali di questa puntata, se volete saperne di più non vi resta che ascoltare l'intervista."
 date: 2021-07-14
+aliases:
+  - "/post_old/59/"
 categories:
   - Podcast
 episode: 59

@@ -2,6 +2,8 @@
 title: "pointer[13]: Ma docker cos'è?"
 description: "In questa puntata del Pointer Podcast abbiamo un ospite. Si tratta di Aldo D'Aquino, studente magistrale di informatica che ci parla di Docker."
 date: 2020-04-17
+aliases:
+  - "/post_old/13/"
 categories:
   - Podcast
 

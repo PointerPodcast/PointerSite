@@ -10,6 +10,8 @@ I tre amici e il podcast sono cresciuti insieme: gli interessi si sono ampliati,
 Tutto questo semplicemente per ringraziare i nostri fedeli ascoltatori, promettendo nuove puntate ricche di stimoli e novità e sperando che il nostro pubblico possa, nel tempo, diventare sempre più numeroso.
 Buon compleanno PointerPodcast!"
 date: 2021-05-14
+aliases:
+  - "/post_old/51/"
 categories:
   - Podcast
 episode: 51

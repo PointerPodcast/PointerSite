@@ -5,6 +5,8 @@ description: |
 
   Siete curiosi di sapere se GitHub Copilot potrà risolvere i vostri esercizi di LeetCode? Non vi resta che ascoltare la puntata per scoprirlo 🤪
 date: 2021-07-29
+aliases:
+  - "/post_old/61/"
 categories:
   - Podcast
 episode: 61

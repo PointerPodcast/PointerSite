@@ -7,6 +7,8 @@ description: |
 
   🤔 Queste due classi di problemi sono separate, quindi P!=NP oppure sono uguali quindi P==NP? Questa è la domanda da un milione di dollari, ma siamo sicuri che se trovassimo una risposta il mondo digitale che conosciamo collasserebbe?
 date: 2026-12-06
+aliases:
+  - "/p/pointer313-classi-di-complessità/"
 categories:
     - Podcast
 episode: 313

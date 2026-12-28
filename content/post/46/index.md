@@ -2,6 +2,8 @@
 title: "pointer[46]: Espanso, Rust e Open Source con Federico Terzi"
 description: "Quarantaseiesima puntata del PointerPodcast. Questa volta il nostro ospite è Federico Terzi, Frontend Developer presso MusixMatch e sviluppatore di Espanso. Nel corso dell'intervista abbiamo parlato di Espanso e della community nata per supportare il progetto. Naturalmente non è mancata una discussione su Rust,il linguaggio principale usato durante lo sviluppo di Espanso."
 date: 2021-04-07 
+aliases:
+  - "/post_old/46/"
 categories:
   - Podcast
 

@@ -7,6 +7,8 @@ description: |
 
   🔗 Avrete capito che la Blockchain è stata la protagonista della puntata. Curiosi di saperne di più? Non dovete fare altro che ascoltare la nostra ottantaduesima puntata e poi darci la vostra opinione nella PointerChat (chat.pointerpodcast.it).
 date: 2022-01-05
+aliases:
+  - "/post_old/82/"
 categories:
   - Podcast
 episode: 82

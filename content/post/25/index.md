@@ -2,6 +2,8 @@
 title: "pointer[25]: Federico Mattei e Michele Grossi, IBM Quantum Ambassador"
 description: "Nella puntata 25 del PointerPodcast abbiamo avuto l'onore e il piacere di poter intervistare e scambiare quattro chiacchiere con Federico Mattei e Michele Grossi, due IBM Quantum Ambassador."
 date: 2020-10-26
+aliases:
+  - "/post_old/25/"
 categories:
     - Podcast
 

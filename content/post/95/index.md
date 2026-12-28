@@ -7,6 +7,8 @@ description: |
 
   🎨 Con Emanuela abbiamo cercato di capire di cosa si occupa un UX designer e qual è la differenza con un UI designer. Uno degli aspetti che ci ha incuriosito di più è stato anche cercare di comprendere quanto l'opinione e i feedback degli utenti possano condizionare la creazione di una interfaccia. Ascoltate l'intervista ad Emanuela sui nostri canali!
 date: 2022-04-06
+aliases:
+  - "/post_old/95/"
 categories:
   - Podcast
 episode: 95

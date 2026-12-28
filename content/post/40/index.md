@@ -2,6 +2,8 @@
 title: "pointer[40]: Soccer Analytics con il Prof. Luca Pappalardo"
 description: "Puntata a cifra tonda per il PointerPodcast che raggiunge quota 40. Quest'oggi abbiamo avuto il piacere di intervistare il Professor Luca Pappalardo. Con lui abbiamo parlato di soccer analysis, di come gli algoritmi possono arrivare a prevedere gli infortuni o aiutare a schierare una formazione, dell’importanza della data science nelle grandi squadre calcistiche e di molto altro ancora."
 date: 2021-02-10
+aliases:
+  - "/post_old/40/"
 categories:
   - Podcast
 

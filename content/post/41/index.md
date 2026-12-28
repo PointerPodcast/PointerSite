@@ -2,6 +2,8 @@
 title: "pointer[41]: WTM, Community ed UI con Diana Bernabei"
 description: "Super ospite per la nuova puntata del PointerPodcast, abbiamo avuto il piacere di fare quattro chiacchiere con Diana Bernabei, sviluppatrice front-end e WTM Ambassador. Se volete approfondire il tema delle community, di come sono cambiate le conferenze con la pandemia, di personal branding e di user interface, non perdetevi questa nuova puntata."
 date: 2021-02-17
+aliases:
+  - "/post_old/41/"
 categories:
   - Podcast
 

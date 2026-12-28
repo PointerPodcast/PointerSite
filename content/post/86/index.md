@@ -2,6 +2,8 @@
 title: "Pointer[86]: Ci giochi a Wordle?"
 description: "Per introdurre questa nuova puntata vogliamo per prima cosa ringraziare i nostri ascoltatori della PointerChat che nei giorni scorsi ci hanno segnalato un problema al nostro sito. Abbiamo provveduto a risolverlo e in puntata vi spiegheremo come. Grazie :D Abbiamo parlato poi di alcuni esperimenti che Luca ed Alessandro hanno fatto con i loro dispositivi Apple. Alessandro, che è più incosciente, ha già installato la beta del nuovo macOS e iOS e ha provato Universal Control; Luca che al contrario è più prudente, ci racconta di come usare AirPlay per inviare video, musica e foto dall'iPhone al mac controllando la riproduzione anche dall'Apple Watch. Per concludere, una nota divertente: siete stati già catturati da Wordle? Sapete che può dare assuefazione? Per chi ancora non lo sapesse stiamo parlando di un gioco con le parole che sta spopolando online e per il quale sono stati già pubblicati vari articoli che spiegano come 'barare' e indovinare la parola del giorno. Volete provarci senza barare?"
 date: 2022-02-02
+aliases:
+  - "/post_old/86/"
 categories:
   - Podcast
 episode: 86

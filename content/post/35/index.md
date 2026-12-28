@@ -2,6 +2,8 @@
 title: "pointer[35]: Kotlin, community e Open Source con Nicola Corti"
 description: "Il nuovo anno inizia col botto! In questa nuova puntata del PointerPodcast abbiamo avuto il piacere di intervistare Nicola Corti, Google Developer Expert per Kotlin. Nicola ci ha parlato di Kotlin, dell’open source, della sua esperienza nelle community e di cosa significa essere un GDE."
 date: 2021-01-06
+aliases:
+  - "/post_old/35/"
 categories:
   - Podcast
 

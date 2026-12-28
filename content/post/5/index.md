@@ -2,6 +2,8 @@
 title: "pointer[5]: Guess who's back"
 description: "Torniamo in diretta (su instagram) e in differita (su Spotify, iTunes e Google) per parlare delle ultime novità del mondo tech. In questa sesta puntata, che in realtà, contando da 0 è la quinta parliamo come sempre di Quantum Computing, di Google e della privacy, poi analizziamo le varia risposte alle interviste svolte da StackOverflow. Concludiamo l'episodio parlando dei nostri subreddit preferiti."
 date: 2019-09-23
+aliases:
+  - "/post_old/5/"
 categories:
   - Podcast
 

@@ -9,6 +9,8 @@ description: |
 
   🔎 Durante l'intervista Raffaele ci ha spiegato in cosa consiste il suo lavoro, qual è il rapporto che si instaura tra startup e VC, cos'è un round di investimento e di quanto sia importante avere un team su cui sai di poter contare.
 date: 2021-10-27
+aliases:
+  - "/post_old/72/"
 categories:
   - Podcast
 episode: 72

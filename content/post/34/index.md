@@ -2,6 +2,8 @@
 title: "pointer[34]: La storia del nostro 2020"
 description: "Ultima puntata dell'anno del PointerPodcast. In questa puntata parliamo dei nostri buoni propositi per il nuovo anno, e ci guardiamo indietro per fare un resoconto dell'anno che sta finendo."
 date: 2020-12-30
+aliases:
+  - "/post_old/34/"
 categories:
   - Podcast
 

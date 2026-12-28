@@ -7,6 +7,8 @@ description: |
 
   🏔️ Siete curiosi di sapere qualcosa in più riguardo al Continua Learning? Volete conoscere meglio cosa c'è dietro Avalanche, quali sono i progetti futuri e come contribuire al progetto? Allora non perdetevi la novantanovesima puntata del PointerPodcast!
 date: 2022-05-04
+aliases:
+  - "/post_old/99/"
 categories:
   - Podcast
 episode: 99

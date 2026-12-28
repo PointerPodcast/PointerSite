@@ -2,6 +2,8 @@
 title: "pointer[26]: Blockchain, Startup e voto digitale con Vincenzo Di Nicola"
 description: "Dopo aver parlato in molte puntate della Blockchain abbiamo deciso di invitare un ospite d'eccezione, si tratta di Vincenzo di Nicola, CEO di Conio che ci ha accompagnato con il suo entusiasmo in una puntata davvero interessante. Con lui abbiamo parlato della sua avventura americana, della startup Conio, della Blockchain e del voto digitale."
 date: 2020-10-30
+aliases:
+  - "/post_old/26/"
 categories:
   - Podcast
 

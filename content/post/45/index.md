@@ -2,6 +2,8 @@
 title: "pointer[45]: Quattro chiacchiere con ItalianCoders"
 description: "Torniamo di nuovo nel mondo delle community. Questa volta abbiamo avuto l'opportunità di intervistare Paolo Rizzello, Emanuel Tesoriello, Giacomo Cerquone e Giorgio Boa, amministratori di ItalianCoders, una delle principali community di sviluppatori in Italia con oltre 1000 partecipanti all'interno del gruppo Discord. Con loro abbiamo parlato di come è nato ItalianCoders, come si gestisce una community così grande e, soprattutto, quanto questa passione li ha aiutati nel loro lavoro."
 date: 2021-03-31
+aliases:
+  - "/post_old/45/"
 categories:
   - Podcast
 

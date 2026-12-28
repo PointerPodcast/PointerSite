@@ -7,6 +7,8 @@ description: |
 
   🙀È stata una chiacchierata piacevole e divertente e se ascoltate attentamente troverete anche qualche spoiler per i progetti futuri di Schrödinger Hat 👀.
 date: 2021-11-10
+aliases:
+  - "/post_old/74/"
 categories:
   - Podcast
 episode: 74
