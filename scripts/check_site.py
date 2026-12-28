@@ -10,7 +10,9 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
+
+import check_links
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(REPO_ROOT, "tests", "published-paths.txt")
@@ -177,6 +179,35 @@ def c4(site):
                ["  " + b for b in broken[:200]] + \
                (["  ... %d more" % (len(broken) - 200)] if len(broken) > 200 else [])
     return []
+
+
+class Links(HTMLParser):
+    """Every href and src of a page."""
+
+    def __init__(self, text):
+        super().__init__()
+        self.urls = []
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        self.urls += [value for name, value in attrs if name in ("href", "src") and value is not None]
+
+
+def proper_links(site):
+    """Every link has a proper web address, and full links to our own site lead to a built file."""
+    probs = []
+    for rel, page in full_pages(site):
+        for url in Links(page).urls:
+            if url.startswith("data:"):
+                continue
+            problem = check_links.url_problem(url)
+            if not problem and urlsplit(url).hostname in check_links.OUR_HOSTS:
+                target = os.path.join(site, unquote(urlsplit(url).path).lstrip("/"))
+                if not (exists_nfc_tolerant(target) or exists_nfc_tolerant(os.path.join(target, "index.html"))):
+                    problem = "pagina o file che non esiste"
+            if problem:
+                probs.append("%s: %s: %s" % (rel, problem, url))
+    return sorted(probs)[:50]
 
 
 def c5(site):
@@ -662,6 +693,7 @@ def main():
     results.append(report("C14 no website-only extras in the feed", feed_extras(site)))
     results.append(report("C3 manifest paths exist", c3(site)))
     results.append(report("C4 internal links resolve", c4(site)))
+    results.append(report("C19 links have a proper address", proper_links(site)))
     results.append(report("C16 sitemap and noindex agree", c16(site)))
     results.append(report("C5 CNAME is pointerpodcast.it", c5(site)))
     results.append(report("C11 unique titles and descriptions", meta_problems(site)))

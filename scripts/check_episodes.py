@@ -19,6 +19,8 @@ import sys
 import urllib.parse
 import urllib.request
 
+import check_links
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MISSING_DESCRIPTION = "campo obbligatorio mancante o vuoto: description"
 REQUIRED = ("title", "description", "date", "categories", "episode",
@@ -159,7 +161,42 @@ def link_problems(body):
                 problems.append("link senza parentesi di chiusura: %s" % line[match.start():])
             elif line[match.end():end - 1].strip() in ("", "<>"):
                 problems.append("link con destinazione vuota: %s" % line.strip())
+            elif not is_image(line, match.start()):
+                problems += address_problems(destination(line[match.end():end - 1]))
+            else:
+                url = destination(line[match.end():end - 1])
+                if "://" in url:  # a relative path is a picture next to the episode
+                    problems += address_problems(url)
+        definition = re.match(r"[ \t]{0,3}\[[^\]^]+\]:[ \t]*(<[^>]*>|\S+)", line)
+        for url in HREF_RE.findall(line) + ([destination(definition.group(1))] if definition else []):
+            problems += address_problems(url)
     return problems
+
+
+HREF_RE = re.compile(r"""<a\b[^>]*?\bhref\s*=\s*["']([^"']*)["']""", re.I)
+
+
+def destination(inside):
+    """The address in "(<url>)" or '(url "title")'."""
+    inside = inside.strip()
+    if inside.startswith("<") and ">" in inside:
+        return inside[1:inside.index(">")]
+    return re.sub(r"""\s+(?:"[^"]*"|'[^']*')$""", "", inside)
+
+
+def is_image(line, end):
+    """Whether the "]" at position end closes the text of a picture."""
+    depth = 0
+    for i in range(end, -1, -1):
+        depth += {"]": 1, "[": -1}.get(line[i], 0)
+        if not depth:
+            return line[i - 1:i] == "!"
+    return False
+
+
+def address_problems(url):
+    problem = check_links.url_problem(url)
+    return ["%s: %s" % (problem, url)] if problem else []
 
 
 def plain_name(name):
