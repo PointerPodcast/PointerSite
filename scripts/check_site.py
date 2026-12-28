@@ -722,7 +722,7 @@ def main():
     results.append(report("C15 structured data", c15(site)))
     results.append(report("C17 episode page structure", c17(site)))
     results.append(report("C18 home list cards", c18(site)))
-    results.append(report("C19 Amazon links carry the store ID", amazon_links(site)))
+    results.append(report("C20 Amazon links carry the store ID", amazon_links(site)))
     return 0 if all(results) else 1
 
 
