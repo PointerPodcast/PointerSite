@@ -123,6 +123,10 @@ python3 scripts/check_episodes.py content/post/315/index.md
 
 Dopo il merge il workflow `pages.yml` compila il sito, lo pubblica su GitHub Pages e controlla che il sito risponda. L'esito si vede nella scheda Actions.
 
+### Link brevi
+
+Ogni puntata con un numero nel campo `episode` ha anche l'indirizzo breve `pointerpodcast.it/<numero>/` (per esempio `pointerpodcast.it/315`), che porta alla pagina della puntata. Lo crea la build, non serve fare niente. Le puntate senza un numero intero (come la 299-Bis) non ce l'hanno. Due puntate con lo stesso numero, oppure un numero uguale all'indirizzo di una pagina o di un file in `static/`, fanno fallire la build.
+
 ## Link e testi comuni a tutte le puntate
 
 I link per ascoltare, i link Amazon, per le recensioni e i contatti, e il testo del blocco di supporto stanno in `data/links.yaml`: una modifica lì aggiorna tutte le pagine e il feed RSS. Per una promozione Amazon temporanea aggiungere una voce in `support.amazon`:
