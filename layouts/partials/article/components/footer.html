@@ -7,16 +7,17 @@
         {{ range $key, $value := . }}
             {{ $image := false }}
             {{ if $value }}{{ $image = resources.Get (print "guest_images/" $value) }}{{ end }}
-            {{ $name := $key }}
-            {{ with index $.Site.Data.guests $key }}{{ $name = .Name }}{{ end }}
             {{ if $image}}
             <a href="/guests/{{ $key }}">
                 <figure  style="float: left">
+                    {{ $name := $key }}
+                    {{ with index $.Site.Data.guests $key }}{{ $name = .Name }}{{ end }}
                     <img src="{{ $image.Permalink }}" alt="{{ $name }}" style="border-radius: 50%; width: 90px; height: 90px;">
                 </figure>
                 </a>
             {{ else if not $value }}
             {{- /* No photo yet: the name is the link. */ -}}
+            {{- $name := $key }}{{ with index hugo.Data.guests $key }}{{ $name = .Name }}{{ end -}}
             <a href="/guests/{{ $key }}" style="display: inline-block; margin-right: 16px;">{{ $name }}</a>
             {{ end }}
         {{ end }}
