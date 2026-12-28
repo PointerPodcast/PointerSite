@@ -10,6 +10,11 @@ date: 2023-08-17
 categories:
     - Podcast
 episode: 166
+slug: pointer166-pointersummer
+# The page moved: the old address redirects here and stays the feed guid.
+aliases:
+  - "/p/pointer166-pointersummer-️/"
+feed_guid: "https://pointerpodcast.it/p/pointer166-pointersummer-%EF%B8%8F/"
 podcast: pointer166.mp3
 podcast_bytes: 19263733
 type: episode
