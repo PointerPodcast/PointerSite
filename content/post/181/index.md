@@ -16,6 +16,7 @@ podcast: pointer181.mp3
 podcast_bytes: 25875139
 type: episode
 artwork: pp181.png
+tags: ["Blockchain e criptovalute"]
 duration: 00:52:58
 product:
   - name: "Pearls of Algorithm Engineering"

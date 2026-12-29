@@ -16,6 +16,7 @@ podcast: pointer85.mp3
 podcast_bytes: 25806468
 type: episode
 artwork: pp85.jpeg
+tags: ["Carriera e lavoro", "Blockchain e criptovalute", "Big tech"]
 duration: 00:53:31
 ---
 

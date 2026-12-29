@@ -15,6 +15,7 @@ podcast: pointer50.mp3
 podcast_bytes: 55095341
 type: episode
 artwork: pp50.jpg
+tags: ["Strumenti e produttività", "Hardware e dispositivi"]
 duration: 00:37:55
 ---
 

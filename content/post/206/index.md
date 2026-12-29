@@ -15,6 +15,7 @@ podcast_bytes: 25372323
 type: episode
 youtube: https://www.youtube.com/watch?v=D3UFDT2eVt4
 artwork: pp206.png
+tags: ["Agenti AI", "LLM e AI generativa", "Strumenti e produttività"]
 duration: 00:51:48
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -12,6 +12,7 @@ podcast: Pointer18.mp3
 podcast_bytes: 75143609
 type: episode
 artwork: default.jpg
+tags: ["Privacy", "Blockchain e criptovalute", "Cybersecurity", "Gaming"]
 duration: 00:52:15
 ---
 

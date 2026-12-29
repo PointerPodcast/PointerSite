@@ -16,6 +16,7 @@ podcast: pointer241.mp3
 podcast_bytes: 33792641
 type: episode
 artwork: pp241.png
+tags: ["LLM e AI generativa", "Carriera e lavoro", "Open source"]
 duration: 01:09:21
 ---
 

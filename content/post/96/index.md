@@ -12,6 +12,7 @@ podcast_bytes: 18617835
 type: episode
 youtube: https://www.youtube.com/watch?v=Db2lmkZbENc
 artwork: pp96.jpeg
+tags: ["Machine Learning e Data Science", "Etica e regolamentazione", "Quantum Computing", "Serie TV, libri e musica"]
 duration: 00:38:26
 ---
 

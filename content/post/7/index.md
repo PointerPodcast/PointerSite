@@ -12,6 +12,7 @@ podcast: Pointer07.mp3
 podcast_bytes: 113070615
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Big tech", "Blockchain e criptovalute", "Sviluppo web e mobile"]
 duration: 01:18:37
 ---
 

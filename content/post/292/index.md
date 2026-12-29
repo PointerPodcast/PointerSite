@@ -14,6 +14,7 @@ podcast: pointer292.mp3
 podcast_bytes: 31119427
 type: episode
 artwork: pp292.jpeg
+tags: ["LLM e AI generativa", "Carriera e lavoro", "Serie TV, libri e musica"]
 duration: 01:03:46
 product:
   - name: "MacBook Neo"

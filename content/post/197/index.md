@@ -10,6 +10,7 @@ podcast: pointer197.mp3
 podcast_bytes: 27512469
 type: episode
 artwork: pp197.jpeg
+tags: ["LLM e AI generativa", "Università e ricerca", "Blockchain e criptovalute"]
 duration: 00:57:01
 product:
   - name: "Pearls of Algorithm Engineering"

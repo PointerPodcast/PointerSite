@@ -17,6 +17,7 @@ podcast_bytes: 28832181
 type: episode
 youtube: https://www.youtube.com/watch?v=-GNYeQxoAUE
 artwork: pp196.png
+tags: ["Università e ricerca", "Cybersecurity"]
 duration: 00:59:20
 product:
   - name: "Pearls of Algorithm Engineering"

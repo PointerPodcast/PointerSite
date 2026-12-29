@@ -14,6 +14,7 @@ podcast: pointer172.mp3
 podcast_bytes: 21346418
 type: episode
 artwork: pp172.jpeg
+tags: ["Hardware e dispositivi", "Scienza e innovazione", "Università e ricerca"]
 duration: 00:43:51
 ---
 

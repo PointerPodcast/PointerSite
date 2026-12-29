@@ -14,6 +14,7 @@ podcast: pointer240.mp3
 podcast_bytes: 26623745
 type: episode
 artwork: pp240.png
+tags: ["LLM e AI generativa", "Agenti AI", "Etica e regolamentazione", "Blockchain e criptovalute"]
 duration: 00:54:24
 ---
 

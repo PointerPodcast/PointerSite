@@ -16,6 +16,7 @@ podcast_bytes: 49465722
 type: episode
 guests: [{"francescoromano": "francesco_romano.jpg"}]
 artwork: pp58.jpg
+tags: ["Carriera e lavoro", "Community ed eventi"]
 duration: 00:33:59
 ---
 

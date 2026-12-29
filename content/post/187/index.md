@@ -14,6 +14,7 @@ podcast: pointer187.mp3
 podcast_bytes: 25326473
 type: episode
 artwork: pp187.png
+tags: ["Strumenti e produttività", "Hardware e dispositivi", "Serie TV, libri e musica"]
 duration: 00:52:03
 product:
   - name: "Pearls of Algorithm Engineering"

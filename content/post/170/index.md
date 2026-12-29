@@ -14,6 +14,7 @@ podcast: pointer170.mp3
 podcast_bytes: 31866876
 type: episode
 artwork: pp170.jpeg
+tags: ["Hardware e dispositivi", "Big tech"]
 duration: 01:05:18
 ---
 

@@ -17,6 +17,7 @@ podcast_bytes: 24645810
 type: episode
 youtube: https://www.youtube.com/watch?v=S9nTopvkTGQ
 artwork: pp168.jpeg
+tags: ["Quantum Computing", "Università e ricerca", "Serie TV, libri e musica"]
 duration: 00:42:54
 ---
 

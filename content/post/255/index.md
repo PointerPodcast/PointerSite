@@ -14,5 +14,6 @@ podcast: pointer255.mp3
 podcast_bytes: 32641025
 type: episode
 artwork: pointer255.jpeg
+tags: ["Hardware e dispositivi", "Quantum Computing", "LLM e AI generativa"]
 duration: 01:06:57
 ---

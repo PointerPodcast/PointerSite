@@ -12,6 +12,7 @@ podcast: Pointer16.mp3
 podcast_bytes: 77779712
 type: episode
 artwork: default.jpg
+tags: ["Blockchain e criptovalute", "Privacy", "Machine Learning e Data Science"]
 duration: 00:54:05
 ---
 

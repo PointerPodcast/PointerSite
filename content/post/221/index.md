@@ -16,6 +16,7 @@ podcast: pointer221.mp3
 podcast_bytes: 36684615
 type: episode
 artwork: pp221.png
+tags: ["Linux e self-hosting", "Strumenti e produttività"]
 duration: 01:15:24
 ---
 

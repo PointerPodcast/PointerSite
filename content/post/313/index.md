@@ -17,6 +17,7 @@ podcast_bytes: 20376526
 type: episode
 youtube: https://www.youtube.com/watch?v=eIJPllFzNb0
 artwork: pp313.png
+tags: ["Scienza e innovazione", "Quantum Computing", "Università e ricerca"]
 duration: 00:42:19
 product:
   - name: "Samsung Odyssey OLED G9"

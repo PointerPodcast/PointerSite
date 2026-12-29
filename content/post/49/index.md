@@ -13,5 +13,6 @@ podcast_bytes: 46050280
 type: episode
 guests: [{ "antoniogulli": "antonio_gulli.jpg" }]
 artwork: gulli.jpg
+tags: ["Carriera e lavoro", "Startup e imprenditoria", "Big tech", "Università e ricerca"]
 duration: 00:31:37
 ---

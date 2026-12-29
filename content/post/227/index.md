@@ -14,6 +14,7 @@ podcast: pointer227.mp3
 podcast_bytes: 23220260
 type: episode
 artwork: pp227.png
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Strumenti e produttività", "Serie TV, libri e musica"]
 duration: 00:47:19
 ---
 

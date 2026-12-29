@@ -13,6 +13,7 @@ podcast_bytes: 37077709
 type: episode
 youtube: https://www.youtube.com/watch?v=qNMRoN1LXIM
 artwork: pp123.jpeg
+tags: ["Carriera e lavoro", "Strumenti e produttività"]
 duration: 01:16:57
 ---
 

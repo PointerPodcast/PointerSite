@@ -16,6 +16,7 @@ podcast: pointer266.mp3
 podcast_bytes: 23258434
 type: episode
 artwork: pp266.png
+tags: ["LLM e AI generativa", "Serie TV, libri e musica"]
 duration: 00:47:28
 product:
   - name: "Il vinile di the hives forever forever the hives"

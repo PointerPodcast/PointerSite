@@ -13,6 +13,7 @@ podcast_bytes: 31100543
 type: episode
 guests: [{"dianabernabei": "diana_bernabei.jpg"}]
 artwork: dianabernabei.jpg
+tags: ["Community ed eventi", "Sviluppo web e mobile", "Carriera e lavoro"]
 duration: 01:03:44
 ---
 

@@ -20,6 +20,7 @@ podcast_bytes: 21744983
 type: episode
 youtube: https://www.youtube.com/watch?v=_MAMkaNhI3c
 artwork: pp102.jpeg
+tags: ["Strumenti e produttività", "Blockchain e criptovalute", "Quantum Computing", "Serie TV, libri e musica"]
 duration: 00:45:03
 ---
 

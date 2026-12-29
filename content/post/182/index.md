@@ -14,6 +14,7 @@ podcast: pointer182.mp3
 podcast_bytes: 24145686
 type: episode
 artwork: pp182.jpeg
+tags: ["LLM e AI generativa", "Privacy", "Cybersecurity"]
 duration: 00:49:30
 product:
   - name: "Pearls of Algorithm Engineering"

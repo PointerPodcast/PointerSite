@@ -16,6 +16,7 @@ podcast: pointer272.mp3
 podcast_bytes: 12107005
 type: episode
 artwork: pp272.png
+tags: ["Serie TV, libri e musica"]
 duration: 00:24:09
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"

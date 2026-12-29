@@ -14,6 +14,7 @@ podcast: pointer267.mp3
 podcast_bytes: 15325824
 type: episode
 artwork: pp267.jpeg
+tags: ["Cybersecurity", "Blockchain e criptovalute", "Sviluppo web e mobile"]
 duration: 00:31:47
 product:
   - name: "iPhone 17 Pro"

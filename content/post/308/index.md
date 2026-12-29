@@ -15,6 +15,7 @@ podcast_bytes: 20180544
 type: episode
 youtube: https://www.youtube.com/watch?v=Y-BMZQUK0Jg
 artwork: pp308.png
+tags: ["LLM e AI generativa", "Cybersecurity"]
 duration: 00:41:03
 product:
   - name: "Samsung Odyssey OLED G9"

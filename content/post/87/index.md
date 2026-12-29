@@ -16,6 +16,7 @@ podcast: pointer87.mp3
 podcast_bytes: 23412639
 type: episode
 artwork: pp87.jpeg
+tags: ["Machine Learning e Data Science", "Open source", "Startup e imprenditoria"]
 duration: 00:48:32
 ---
 

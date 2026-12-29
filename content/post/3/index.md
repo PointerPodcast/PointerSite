@@ -12,5 +12,6 @@ podcast: Pointer03.mp3
 podcast_bytes: 69648581
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Big tech", "Blockchain e criptovalute", "Quantum Computing"]
 duration: 00:48:21
 ---

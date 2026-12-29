@@ -18,6 +18,7 @@ podcast: pointer235.mp3
 podcast_bytes: 23347841
 type: episode
 artwork: pp235.png
+tags: ["LLM e AI generativa", "Hardware e dispositivi", "Gaming", "Serie TV, libri e musica"]
 duration: 00:47:35
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer271.mp3
 podcast_bytes: 19771445
 type: episode
 artwork: pp271.jpeg
+tags: ["Agenti AI", "Università e ricerca", "Etica e regolamentazione", "Machine Learning e Data Science"]
 duration: 00:40:47
 product:
   - name: "Mac Mini M4"

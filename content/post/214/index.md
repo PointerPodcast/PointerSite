@@ -14,6 +14,7 @@ podcast: pointer214.mp3
 podcast_bytes: 31293465
 type: episode
 artwork: pp214.jpeg
+tags: ["Blockchain e criptovalute", "Community ed eventi", "Privacy"]
 duration: 01:04:18
 ---
 

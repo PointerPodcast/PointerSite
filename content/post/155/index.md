@@ -17,6 +17,7 @@ podcast_bytes: 31866936
 type: episode
 youtube: https://www.youtube.com/watch?v=fqa1xdzmvGc
 artwork: pp155.jpeg
+tags: ["LLM e AI generativa", "Serie TV, libri e musica", "Strumenti e produttività"]
 duration: 01:06:10
 ---
 

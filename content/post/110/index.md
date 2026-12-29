@@ -9,6 +9,7 @@ podcast: pointer110.mp3
 podcast_bytes: 24937992
 type: episode
 artwork: pp110.png
+tags: ["Linguaggi di programmazione", "Cybersecurity", "Carriera e lavoro", "Big tech"]
 duration: 00:50:58
 ---
 

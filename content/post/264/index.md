@@ -14,6 +14,7 @@ podcast: pointer264.mp3
 podcast_bytes: 27691265
 type: episode
 artwork: pp264.jpeg
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Privacy"]
 duration: 00:56:38
 ---
 

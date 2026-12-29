@@ -15,6 +15,7 @@ podcast_bytes: 22121511
 type: episode
 youtube: https://www.youtube.com/watch?v=lge1xKsHxGM
 artwork: pp314.png
+tags: ["LLM e AI generativa", "Machine Learning e Data Science", "Università e ricerca"]
 duration: 00:45:56
 product:
   - name: "Samsung Odyssey OLED G9"

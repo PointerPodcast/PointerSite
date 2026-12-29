@@ -9,7 +9,7 @@ podcast: pointer150.mp3
 podcast_bytes: 27865235
 type: episode
 artwork: pp150.png
-tags: ["Quantum Computing"]
+tags: ["Quantum Computing", "Serie TV, libri e musica"]
 duration: 00:57:48
 ---
 

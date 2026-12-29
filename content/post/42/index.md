@@ -12,5 +12,6 @@ podcast: pointer42.mp3
 podcast_bytes: 38272040
 type: episode
 artwork: pp42.png
+tags: ["Cybersecurity", "Scienza e innovazione", "Blockchain e criptovalute"]
 duration: 00:26:14
 ---

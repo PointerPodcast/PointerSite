@@ -15,6 +15,7 @@ podcast_bytes: 44975972
 type: episode
 youtube: https://www.youtube.com/watch?v=ZBbOu4Ejay0
 artwork: pp161.png
+tags: ["Open source", "Big tech", "Linguaggi di programmazione"]
 duration: 01:32:59
 ---
 

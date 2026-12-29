@@ -16,6 +16,7 @@ podcast: pointer75.mp3
 podcast_bytes: 25290011
 type: episode
 artwork: pp75.png
+tags: ["Machine Learning e Data Science", "Community ed eventi"]
 duration: 00:51:40
 ---
 

@@ -11,6 +11,7 @@ podcast: pointer68.mp3
 podcast_bytes: 21485333
 type: episode
 artwork: pp68.png
+tags: ["Startup e imprenditoria", "Machine Learning e Data Science"]
 duration: 00:43:45
 ---
 

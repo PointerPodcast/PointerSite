@@ -13,6 +13,7 @@ podcast_bytes: 58891023
 type: episode
 guests: [{"federicoterzi": "federico_terzi.jpg"}]
 artwork: pp46.jpg
+tags: ["Open source", "Linguaggi di programmazione", "Strumenti e produttività"]
 duration: 00:40:33
 ---
 

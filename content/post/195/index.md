@@ -14,6 +14,7 @@ podcast: pointer195.mp3
 podcast_bytes: 21478023
 type: episode
 artwork: pp195.jpeg
+tags: ["LLM e AI generativa", "Quantum Computing", "Big tech", "Gaming"]
 duration: 00:44:30
 product:
   - name: "Pearls of Algorithm Engineering"

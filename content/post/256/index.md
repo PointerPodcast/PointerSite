@@ -14,6 +14,7 @@ podcast: pointer256.mp3
 podcast_bytes: 21847553
 type: episode
 artwork: pp256.jpeg
+tags: ["LLM e AI generativa", "Big tech", "Scienza e innovazione", "Agenti AI"]
 duration: 00:44:27
 ---
 

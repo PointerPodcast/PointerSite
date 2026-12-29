@@ -16,6 +16,7 @@ podcast: pointer215.mp3
 podcast_bytes: 27769639
 type: episode
 artwork: pp215.png
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Cybersecurity", "Open source"]
 duration: 00:56:48
 ---
 

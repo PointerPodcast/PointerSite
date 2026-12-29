@@ -14,5 +14,6 @@ podcast: pointer112.mp3
 podcast_bytes: 19107794
 type: episode
 artwork: pp112.png
+tags: ["Serie TV, libri e musica", "Gaming", "Strumenti e produttività"]
 duration: 00:38:43
 ---

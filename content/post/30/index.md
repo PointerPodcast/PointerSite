@@ -12,6 +12,7 @@ podcast: pointer30.mp3
 podcast_bytes: 99215213
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Strumenti e produttività", "Machine Learning e Data Science", "Hardware e dispositivi"]
 duration: 01:08:33
 ---
 

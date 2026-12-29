@@ -12,6 +12,7 @@ podcast: Pointer19.mp3
 podcast_bytes: 90037755
 type: episode
 artwork: default.jpg
+tags: ["Big tech", "Hardware e dispositivi", "Privacy"]
 duration: 01:02:36
 ---
 

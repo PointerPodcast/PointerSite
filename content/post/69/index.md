@@ -11,6 +11,7 @@ podcast: pointer69.mp3
 podcast_bytes: 25427602
 type: episode
 artwork: pp69.png
+tags: ["Blockchain e criptovalute", "Open source", "Carriera e lavoro"]
 duration: 00:51:59
 ---
 

@@ -1,0 +1,11 @@
+{{- /* One public page for each topic of data/topics.json, at /tags/<slug>/. */ -}}
+{{- range hugo.Data.topics }}
+  {{- $page := dict "kind" "term" "path" .name "title" .name "url" (printf "/tags/%s/" .slug)
+      "description" .description "params" (dict "description" .description) }}
+  {{- /* Hugo's RSS template always writes the whole podcast feed, so a new topic gets
+         no feed of its own. /tags/quantum-computing/index.xml was already published. */ -}}
+  {{- if ne .slug "quantum-computing" }}
+    {{- $page = merge $page (dict "outputs" (slice "html")) }}
+  {{- end }}
+  {{- $.AddPage $page }}
+{{- end }}

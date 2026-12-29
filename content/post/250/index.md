@@ -18,6 +18,7 @@ podcast: pointer250.mp3
 podcast_bytes: 41709212
 type: episode
 artwork: pp250.jpeg
+tags: ["Gaming", "Agenti AI", "LLM e AI generativa"]
 duration: 01:26:07
 ---
 

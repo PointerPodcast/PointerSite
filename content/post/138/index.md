@@ -14,6 +14,7 @@ podcast: pointer138.mp3
 podcast_bytes: 17839121
 type: episode
 artwork: pp138.png
+tags: ["Etica e regolamentazione", "LLM e AI generativa", "Machine Learning e Data Science"]
 duration: 00:36:54
 ---
 

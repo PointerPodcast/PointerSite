@@ -13,6 +13,7 @@ podcast_bytes: 56740437
 type: episode
 guests: [{"michelesciabarra": "michele_sciabarra.jpg"}]
 artwork: default.jpg
+tags: ["Privacy", "Community ed eventi", "Open source"]
 duration: 00:39:26
 ---
 

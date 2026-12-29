@@ -16,6 +16,7 @@ podcast: pointer74.mp3
 podcast_bytes: 35434514
 type: episode
 artwork: pp74.png
+tags: ["Open source", "Community ed eventi", "Strumenti e produttività", "Linux e self-hosting"]
 duration: 01:12:52
 ---
 

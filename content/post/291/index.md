@@ -12,6 +12,7 @@ podcast: pointer291.mp3
 podcast_bytes: 43763653
 type: episode
 artwork: pp291.png
+tags: ["LLM e AI generativa"]
 duration: 00:30:05
 product:
   - name: "MacBook Neo"

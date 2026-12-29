@@ -15,6 +15,7 @@ podcast_bytes: 41861501
 type: episode
 youtube: https://www.youtube.com/watch?v=FBnWz7mUOUY
 artwork: pp142.jpeg
+tags: ["Startup e imprenditoria", "Carriera e lavoro", "Strumenti e produttività"]
 duration: 01:26:57
 ---
 

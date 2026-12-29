@@ -14,6 +14,7 @@ podcast: pointer232.mp3
 podcast_bytes: 28201085
 type: episode
 artwork: pp232.png
+tags: ["Quantum Computing", "LLM e AI generativa", "Hardware e dispositivi", "Etica e regolamentazione"]
 duration: 00:58:02
 ---
 

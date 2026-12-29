@@ -14,6 +14,7 @@ podcast: pointer149.mp3
 podcast_bytes: 34269277
 type: episode
 artwork: pp149.png
+tags: ["Etica e regolamentazione", "LLM e AI generativa", "Serie TV, libri e musica", "Big tech"]
 duration: 01:10:53
 ---
 
