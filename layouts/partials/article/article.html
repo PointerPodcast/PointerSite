@@ -1,11 +1,13 @@
 {{- /* Copy of themes/hugo-theme-stack-podcast/layouts/partials/article/article.html.
-       The only change: the related episodes after the article. */ -}}
+       The changes: the related episodes after the article, and no footer on episode pages,
+       which show their guests above the description (partials/episode/about.html). */ -}}
 <article class="{{ if .Params.image }}has-image {{ end }}main-article">
     {{ partial "article/components/header" . }}
 
     {{ partial "article/components/content" . }}
 
-    {{ partial "article/components/footer" . }}
+    {{- /* The footer also adds the transcript text, which an episode still needs. */ -}}
+    {{ if eq .Section "post" }}{{ partial "transcript/text.html" . }}{{ else }}{{ partial "article/components/footer" . }}{{ end }}
 
    
 </article>
