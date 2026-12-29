@@ -106,7 +106,7 @@ podcast: Ostile0.mp3
 podcast_bytes: 10
 duration: 01:08:09
 youtube: https://www.youtube.com/watch?feature=shared&v=abcdefghijk
-guests: [{"antonio_gulli": "antonio_gulli.jpg"}, {"nessuno": "nessuno.jpg"}]
+guests: [{"antoniogulli": "antonio_gulli.jpg"}, {"nessuno": "nessuno.jpg"}]
 ---
 ''',
     "post/scarna/index.md": '''---

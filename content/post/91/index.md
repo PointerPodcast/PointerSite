@@ -20,6 +20,7 @@ type: episode
 artwork: pp91.jpeg
 tags: ["Quantum Computing", "Università e ricerca", "Machine Learning e Data Science"]
 duration: 00:27:33
+guests: [{"enricoprati": ""}]
 ---
 
 -   [Enrico Prati](https://www.fisi.polimi.it/it/personale/prati)

@@ -12,6 +12,7 @@ youtube: https://www.youtube.com/watch?v=3u4L92QxZyw
 artwork: pp106.jpeg
 tags: ["Quantum Computing", "Università e ricerca", "Carriera e lavoro"]
 duration: 00:23:13
+guests: [{"silviazorzetti": ""}]
 ---
 
 -   [FermiLab](https://www.fnal.gov/)

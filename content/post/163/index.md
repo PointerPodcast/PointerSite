@@ -19,6 +19,7 @@ youtube: https://www.youtube.com/watch?v=v6_jbgowF4A
 artwork: pp163.png
 tags: ["Linguaggi di programmazione", "Open source", "Sviluppo web e mobile"]
 duration: 01:37:04
+guests: [{"michaelarnaldi": ""}]
 ---
 
 -   [Effect-TS su Github](https://github.com/Effect-TS)

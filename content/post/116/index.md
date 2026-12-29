@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=89g_GEx_ACE
 artwork: pp116.jpeg
 tags: ["Carriera e lavoro", "Community ed eventi"]
 duration: 00:48:11
+guests: [{"ambratonon": ""}, {"fiorelladeluca": ""}, {"sabrinascoma": ""}]
 ---
 
 - [Fuzzy Brains](https://www.fuzzybrains.org/it/)

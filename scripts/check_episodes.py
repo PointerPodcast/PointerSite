@@ -215,7 +215,9 @@ def guest_problems(value, root):
             errors.append("guests: manca la pagina dell'ospite in content/page/guests/%s/" % slug)
         elif not os.path.isfile(os.path.join(root, "data", "guests", slug + ".json")):
             warnings.append("guests: manca data/guests/%s.json (l'ospite non compare nell'elenco)" % slug)
-        if not plain_name(image) or not os.path.isfile(os.path.join(root, "static", "guest_images", image)):
+        if not image:  # no approved photo yet: the site shows the name instead
+            warnings.append("guests: %s è senza foto" % slug)
+        elif not plain_name(image) or not os.path.isfile(os.path.join(root, "static", "guest_images", image)):
             errors.append("guests: manca l'immagine static/guest_images/%s" % image)
     return errors, warnings
 

@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=cr1iTHkU98o
 artwork: pp152.jpeg
 tags: ["Carriera e lavoro", "Startup e imprenditoria"]
 duration: 00:53:03
+guests: [{"lorenzodefrancesco": ""}]
 ---
 
 -   [Lorenzo su Linkedin](https://www.linkedin.com/in/lorenzodefrancesco/)

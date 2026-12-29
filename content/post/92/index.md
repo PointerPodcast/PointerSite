@@ -18,6 +18,7 @@ type: episode
 artwork: pp92.jpeg
 tags: ["Carriera e lavoro", "Startup e imprenditoria"]
 duration: 00:45:39
+guests: [{"alexpagnoni": ""}]
 ---
 
 - [CTO Mastermind](https://www.ctomastermind.it/)

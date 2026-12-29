@@ -19,6 +19,7 @@ youtube: https://www.youtube.com/watch?v=JSgSxgaai8g
 artwork: pp94.jpeg
 tags: ["Etica e regolamentazione", "Machine Learning e Data Science", "Università e ricerca"]
 duration: 00:32:32
+guests: [{"martamarchiorimanerba": ""}]
 ---
 
 - [Il profilo Twitter di Marta](https://twitter.com/marta_marchiori?s=21)

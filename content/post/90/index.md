@@ -18,6 +18,7 @@ type: episode
 artwork: pp90.jpeg
 tags: ["Startup e imprenditoria", "Carriera e lavoro", "Blockchain e criptovalute"]
 duration: 00:58:37
+guests: [{"nicolapalmieri": ""}]
 ---
 
 - [Docety](https://docety.com/)

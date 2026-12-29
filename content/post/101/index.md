@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=tBfRvJDnfco
 artwork: pp101.jpeg
 tags: ["Sviluppo web e mobile", "Open source", "Carriera e lavoro"]
 duration: 00:42:08
+guests: [{"davidemandelli": ""}]
 ---
 
 - [FakeFlix](https://github.com/Th3Wall/Fakeflix)

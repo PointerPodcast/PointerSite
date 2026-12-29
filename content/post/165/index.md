@@ -16,6 +16,7 @@ type: episode
 artwork: pp165.jpeg
 tags: ["Linux e self-hosting", "Carriera e lavoro", "Hardware e dispositivi"]
 duration: 01:02:21
+guests: [{"sirionegri": ""}]
 ---
 
 -   [Proxmox](https://www.proxmox.com/en/)
