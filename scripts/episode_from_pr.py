@@ -31,7 +31,8 @@ HEADINGS = {
     "numero episodio": "number", "titolo": "title", "descrizione": "description",
     "video youtube": "youtube",
     "data": "date", "durata": "duration", "copertina": "cover", "file audio": "podcast",
-    "dimensione in byte": "podcast_bytes", "categorie": "categories", "ospiti": "guests",
+    "dimensione in byte": "podcast_bytes", "categorie": "categories",
+    "argomenti": "topics", "ospiti": "guests",
     "cartella": "folder", "note puntata": "notes", "prodotto della settimana": "product",
     "checklist": "checklist",
 }
@@ -42,6 +43,8 @@ FOLDER_RE = re.compile(r"[a-z0-9][a-z0-9_-]{0,59}")
 AUDIO_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\.mp3")
 GUEST_SLUG_RE = re.compile(r"[a-z0-9_-]+")
 GUEST_IMAGE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_. -]*\.(png|jpe?g|webp)", re.I)
+# A line of the "Argomenti" list: "- [x] name".
+TOPIC_RE = re.compile(r"(?:[-*+] ?)?\[ ?([xX]?) ?\] ?(.*)")
 # "[name](url) optional note", with or without a list marker.
 PRODUCT_RE = re.compile(r"(?:[-*+][ \t]+)?\[((?:[^\[\]]|\[[^\[\]]*\])+)\]"
                         r"\([ \t]*(https?://(?:[^\s()]|\([^\s()]*\))+)[ \t]*\)(.*)")
@@ -85,6 +88,24 @@ def paragraphs(text):
     for YAML), so nothing can get out of the indented block the text is written in.
     """
     return "\n\n".join(filter(None, (one_line(line) for line in text.split("\n"))))
+
+
+def read_topics(text, root):
+    """The ticked boxes of "Argomenti", in the order of data/topics.json. Returns (names, errors)."""
+    known = ce.topic_names(root) or []
+    ticked, errors = set(), []
+    for line in filter(None, (one_line(l) for l in text.split("\n"))):
+        found = TOPIC_RE.fullmatch(line)
+        if not found:
+            errors.append("Argomenti: riga non riconosciuta, spunta solo le caselle dell'elenco, "
+                          "trovato: %s" % ce.code(line))
+        elif found.group(1):
+            if found.group(2) in known:
+                ticked.add(found.group(2))
+            else:
+                errors.append("Argomenti: %s non è un argomento del sito, i nomi validi sono quelli "
+                              "di data/topics.json" % ce.code(found.group(2)))
+    return [name for name in known if name in ticked], errors
 
 
 def read_fields(form, root, probe):
@@ -163,6 +184,9 @@ def read_fields(form, root, probe):
     categories = [one_line(c.strip().lstrip("-*")) for c in re.split(r"[,\n]", form["categories"])]
     values["categories"] = [c for c in categories if c] or ["Podcast"]
 
+    values["topics"], problems = read_topics(form["topics"], root)
+    errors += problems
+
     text = form["guests"]
     if text.startswith("["):
         pairs = ce.GUEST_RE.findall(text)
@@ -217,6 +241,8 @@ def render(values, number):
               "duration: " + values["duration"]]
     if values.get("youtube"):
         lines.append("youtube: " + quote(values["youtube"]))
+    if values.get("topics"):
+        lines.append("tags: " + json.dumps(values["topics"], ensure_ascii=False))
     if values["guests"]:
         lines.append("guests: [%s]" % ", ".join("{%s: %s}" % (quote(s), quote(i)) for s, i in values["guests"]))
 

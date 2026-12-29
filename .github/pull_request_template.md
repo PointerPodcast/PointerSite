@@ -50,6 +50,33 @@ Qui lascia vuoto se hai caricato una sola immagine, altrimenti scrivi il nome de
 ## Categorie
 <!-- Lascia vuoto per "Podcast". Più categorie separate da virgole. -->
 
+## Argomenti
+<!-- Spunta gli argomenti della puntata: metti una x tra le quadre, [x], oppure clicca la casella dopo
+     aver creato la PR. Sul sito la puntata compare nella pagina di ogni argomento scelto.
+     Non rinominare le voci e non aggiungerne altre. -->
+- [ ] LLM e AI generativa
+- [ ] Agenti AI
+- [ ] Machine Learning e Data Science
+- [ ] Etica e regolamentazione
+- [ ] Privacy
+- [ ] Cybersecurity
+- [ ] Quantum Computing
+- [ ] Blockchain e criptovalute
+- [ ] Open source
+- [ ] Linguaggi di programmazione
+- [ ] Sviluppo web e mobile
+- [ ] Strumenti e produttività
+- [ ] Linux e self-hosting
+- [ ] Hardware e dispositivi
+- [ ] Gaming
+- [ ] Big tech
+- [ ] Startup e imprenditoria
+- [ ] Carriera e lavoro
+- [ ] Università e ricerca
+- [ ] Community ed eventi
+- [ ] Scienza e innovazione
+- [ ] Serie TV, libri e musica
+
 ## Ospiti
 <!-- Uno per riga, nomecognome: nome_cognome.jpg
      La pagina e la foto dell'ospite vanno aggiunte a questa PR (vedi readme). -->

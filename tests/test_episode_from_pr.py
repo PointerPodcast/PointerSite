@@ -35,6 +35,20 @@ def form(**over):
     return body.replace("\n", "\r\n")  # as GitHub sends it
 
 
+def tick(body, *names, mark="x"):
+    for name in names:
+        line = "- [ ] %s\r\n" % name
+        assert line in body, name
+        body = body.replace(line, "- [%s] %s\r\n" % (mark, name))
+    return body
+
+
+def without_topics(body):
+    """The form of a pull request opened before "Argomenti" existed."""
+    start, end = body.index("## Argomenti"), body.index("## Ospiti")
+    return body[:start] + body[end:]
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
@@ -48,6 +62,8 @@ class Base(unittest.TestCase):
         self.git("remote", "add", "origin", remote)
         os.makedirs(os.path.join(self.root, "archetypes"))
         shutil.copy(os.path.join(ROOT, "archetypes", "episode.md"), os.path.join(self.root, "archetypes"))
+        os.makedirs(os.path.join(self.root, "data"))
+        shutil.copy(os.path.join(ROOT, "data", "topics.json"), os.path.join(self.root, "data"))
         self.write("config.toml", '[params.podcast]\nhosting = "https://audio.example/"\n')
         self.write("static/artworks/pp314.png", "old cover")
         self.write("content/post/314/index.md", "published")
@@ -214,6 +230,59 @@ class Writing(Base):
         self.assertIn("content/page/guests/nessuno", self.comments[-1])
 
 
+class Topics(Base):
+    def tags(self):
+        return ce.tag_list(ce.parse(self.read())[0].get("tags", ""))
+
+    def test_the_ticked_topics_become_tags_in_the_order_of_the_list(self):
+        body = tick(form(), "Serie TV, libri e musica")
+        body = tick(body, "Privacy", mark="X")
+        self.assertEqual(self.run_form(body), 0, self.comments)
+        self.assertIn('\ntags: ["Privacy", "Serie TV, libri e musica"]\n', self.read())
+        self.assertEqual(self.tags(), ["Privacy", "Serie TV, libri e musica"])
+        self.assertNotIn("argomento", self.comments[-1])
+
+    def test_no_tick_or_no_section_writes_no_tags_and_warns(self):
+        for body in (form(), without_topics(form())):
+            with self.subTest(body=body):
+                self.assertEqual(self.run_form(body), 0, self.comments)
+                self.assertNotIn("tags", ce.parse(self.read())[0])
+                self.assertIn("nessun argomento", self.comments[-1])
+
+    def test_the_checklist_is_not_read_as_topics(self):
+        for number, body in enumerate((form(), without_topics(form()))):
+            body = tick(body, "File mp3 caricato su Cloudflare R2",
+                        "I controlli automatici sono verdi e gli avvisi sono stati letti")
+            with self.subTest(number):
+                self.assertEqual(self.run_form(body), 0, self.comments)
+                self.assertNotIn("tags", ce.parse(self.read())[0])
+
+    def test_editing_the_description_updates_the_tags(self):
+        self.run_form(tick(form(), "Privacy"))
+        self.assertEqual(self.run_form(tick(form(), "Gaming", "Open source")), 0, self.comments)
+        self.assertEqual(self.tags(), ["Open source", "Gaming"])
+        self.assertEqual(self.run_form(form()), 0, self.comments)
+        self.assertNotIn("tags", ce.parse(self.read())[0])
+        self.assertEqual(self.pushed(), self.git("rev-parse", "HEAD"))
+
+    def test_tags_added_by_hand_are_kept(self):
+        self.run_form(form())
+        self.write("content/post/315/index.md",
+                   self.read().replace("type: episode\n", 'type: episode\ntags: ["Privacy"]\n'))
+        self.commit("tags by hand")
+        for body in (without_topics(form()), tick(form(), "Gaming")):
+            self.assert_refused(body, "modificato a mano")
+            self.assertEqual(self.tags(), ["Privacy"])
+
+    def test_an_unknown_topic_is_refused(self):
+        body = tick(form(), "Privacy").replace("- [x] Privacy", "- [x] Cucina")
+        self.assert_refused(body, "Argomenti: `Cucina` non è un argomento del sito")
+
+    def test_a_line_that_is_not_a_box_is_refused(self):
+        body = form().replace("- [ ] Privacy\r\n", "- [ ] Privacy\r\nGaming\r\n")
+        self.assert_refused(body, "Argomenti: riga non riconosciuta")
+
+
 class Safety(Base):
     def test_never_overwrites_a_published_episode(self):
         self.assert_refused(form(Numero_episodio="314"), "esiste già")
@@ -378,7 +447,7 @@ class Template(unittest.TestCase):
         self.assertEqual(headings, list(ef.HEADINGS))
         parsed = ef.parse_form(TEMPLATE)
         self.assertFalse(ef.is_filled(parsed))
-        self.assertEqual({k: v for k, v in parsed.items() if v and k != "checklist"}, {})
+        self.assertEqual({k: v for k, v in parsed.items() if v and k not in ("topics", "checklist")}, {})
 
 
 if __name__ == "__main__":
