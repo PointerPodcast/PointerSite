@@ -194,3 +194,7 @@ python3 scripts/check_contrast.py /tmp/pointer-site   # leggibilità del tema ch
 ```
 
 Il `lastmod` della sitemap è la data dell'ultimo commit git di ogni pagina (o della sua trascrizione, se più recente): serve la storia completa del repository, non un clone parziale (`--depth`).
+
+# Licenza
+
+Il codice del sito è distribuito con licenza GPL-3.0 (file [LICENSE](LICENSE)). La licenza non riguarda i contenuti del podcast: testi e trascrizioni delle puntate, audio, copertine, logo e foto degli ospiti.
