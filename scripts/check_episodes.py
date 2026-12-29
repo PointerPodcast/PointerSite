@@ -362,7 +362,7 @@ def changed_episodes(root, base):
             continue
         if len(parts) > 3:
             found.update(all_episodes(root, parts[2]))
-        elif len(parts) == 3:
+        elif len(parts) == 3 and parts[2] != "_index.md":  # the list page is not an episode
             path = os.path.join(root, *parts)
             if os.path.lexists(path):
                 found.add(path)
