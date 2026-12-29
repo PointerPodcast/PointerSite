@@ -1,5 +1,5 @@
 ---
-title: "Posts"
+title: "Post"
 description: "I nostri post"
 #slug: "test"
 image: "green-chameleon-s9CC2SKySJM-unsplash.jpg"

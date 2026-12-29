@@ -60,7 +60,7 @@ class BuiltHeadings(unittest.TestCase):
     def test_site_name_is_the_h1_of_the_home_only(self):
         self.assertEqual(self.headings("", 1), ["PointerPodcast"])
         self.assertEqual(self.headings("page/2", 1), ["PointerPodcast"])
-        for page, title in (("chi-siamo", None), ("search", "Search"), ("archives", "Archives"), ("guests", "Guests")):
+        for page, title in (("chi-siamo", None), ("search", "Cerca"), ("archives", "Archivio"), ("guests", "Guests")):
             with self.subTest(page=page):
                 found = self.headings(page, 1)
                 self.assertEqual(len(found), 1, found)
