@@ -18,6 +18,7 @@ type: episode
 artwork: pp84.jpeg
 tags: ["Carriera e lavoro", "Linux e self-hosting", "Hardware e dispositivi"]
 duration: 01:02:02
+guests: [{"riccardopalombo": "riccardo_palombo.jpg"}]
 ---
 
 - [Pressappoco](https://pressappoco.it/)

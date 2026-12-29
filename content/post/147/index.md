@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=OYwhmsjm8H4
 artwork: pp147.jpeg
 tags: ["Università e ricerca", "Scienza e innovazione", "Carriera e lavoro"]
 duration: 01:03:42
+guests: [{"giacomomelani": "giacomo_melani.jpg"}]
 ---
 
 ### Promozioni

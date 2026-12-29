@@ -12,6 +12,7 @@ youtube: https://www.youtube.com/watch?v=DZetososKWk
 artwork: pp108.jpeg
 tags: ["Open source", "Sviluppo web e mobile", "Linguaggi di programmazione", "Community ed eventi"]
 duration: 00:43:56
+guests: [{"paolomelchiorre": "paolo_melchiorre.jpg"}]
 ---
 
 - [Django](https://github.com/django/django)

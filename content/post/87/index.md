@@ -18,6 +18,7 @@ type: episode
 artwork: pp87.jpeg
 tags: ["Machine Learning e Data Science", "Open source", "Startup e imprenditoria"]
 duration: 00:48:32
+guests: [{"pieromolino": "piero_molino.jpg"}]
 ---
 
 - [Declarative Machine Learning Systems](https://arxiv.org/abs/2107.08148)

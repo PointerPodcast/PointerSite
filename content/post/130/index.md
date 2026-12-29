@@ -15,6 +15,7 @@ youtube: https://www.youtube.com/watch?v=HLWrSHYBAhY
 artwork: pp130.jpeg
 tags: ["Machine Learning e Data Science", "LLM e AI generativa", "Community ed eventi"]
 duration: 00:59:12
+guests: [{"pierosavastano": "piero_savastano.jpg"}]
 ---
 
 - [Il canale YouTube di Piero](https://www.youtube.com/@PieroSavastano)

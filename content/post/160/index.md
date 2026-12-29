@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=9ip2hALAcP4
 artwork: pp160.jpeg
 tags: ["Quantum Computing", "Carriera e lavoro"]
 duration: 01:00:54
+guests: [{"davidecorbelletto": "davide_corbelletto.jpg"}]
 ---
 
 -   [A More General Quantum Credit Risk Analysis Framework ](https://www.mdpi.com/1099-4300/25/4/593)

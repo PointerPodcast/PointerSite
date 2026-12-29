@@ -21,6 +21,7 @@ youtube: https://www.youtube.com/watch?v=9a3GmI7DUjk
 artwork: pp244.png
 tags: ["Hardware e dispositivi", "Università e ricerca"]
 duration: 00:46:23
+guests: [{"mauriziodavini": "maurizio_davini.jpg"}]
 ---
 
 - [L’infrastruttura del data center](https://start.unipi.it/computing/infrastructure/)

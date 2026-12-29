@@ -20,6 +20,7 @@ duration: 00:45:56
 product:
   - name: "Samsung Odyssey OLED G9"
     url: "https://amzn.to/4hdJsB5"
+guests: [{"marcogaido": "marco_gaido.jpg"}]
 ---
 
 - [When Good and Reproducible Results are a Giant with Feet of Clay: The Importance of Software Quality in NLP](https://aclanthology.org/2024.acl-long.200/)

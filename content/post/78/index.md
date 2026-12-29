@@ -18,6 +18,7 @@ type: episode
 artwork: pp78.png
 tags: ["Carriera e lavoro", "Community ed eventi", "Startup e imprenditoria"]
 duration: 00:57:23
+guests: [{"francescosciuti": "francesco_sciuti.jpg"}]
 ---
 
 - [Devmy](https://devmy.it/)

@@ -16,6 +16,7 @@ type: episode
 artwork: pp124.jpeg
 tags: ["Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 00:55:24
+guests: [{"enricozimuel": "enrico_zimuel.jpg"}]
 ---
 
 - [Il sito di Enrico](https://www.zimuel.it/)

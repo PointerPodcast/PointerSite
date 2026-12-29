@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=B34eaXQID8M
 artwork: pp107.jpeg
 tags: ["LLM e AI generativa", "Università e ricerca", "Big tech"]
 duration: 00:38:18
+guests: [{"marcobasaldella": "marco_basaldella.jpg"}]
 ---
 
 - [Parla l'ingegnere di Google convinto di aver trovato un'intelligenza artificiale senziente](https://www.wired.it/article/intelligenza-artificiale-senziente-lamda-google-blake-lemoine-intervista//)

@@ -14,6 +14,7 @@ youtube: https://www.youtube.com/watch?v=hKCV6juWH2g
 artwork: pp97.jpeg
 tags: ["Community ed eventi", "Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 01:33:24
+guests: [{"andreasaltarello": "andrea_saltarello.jpg"}]
 ---
 
 - [CloudChampions](https://www.youtube.com/c/CloudChampions/videos)

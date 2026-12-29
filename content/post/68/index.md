@@ -13,6 +13,7 @@ type: episode
 artwork: pp68.png
 tags: ["Startup e imprenditoria", "Machine Learning e Data Science"]
 duration: 00:43:45
+guests: [{"jacopotagliabue": "jacopo_tagliabue.jpg"}]
 ---
 
 - [Il seminario di Jacopo a Stanford](https://www.youtube.com/watch?v=Ndxpo4PeEms)

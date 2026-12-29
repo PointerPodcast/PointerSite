@@ -11,6 +11,7 @@ type: episode
 artwork: pp109.jpeg
 tags: ["Community ed eventi", "Carriera e lavoro", "Etica e regolamentazione"]
 duration: 00:59:38
+guests: [{"maramarzocchi": "mara_marzocchi.jpg"}]
 ---
 
 - [Codemotion Milano 2022](https://www.eventbrite.it/e/biglietti-codemotion-conference-milan-2022-337268468067?discount=COMMUNITY_SuperHeroesValley&utm_medium=referral&utm_campaign=CONFC_ITA_CODEMOTION_2022_MILAN&utm_source=community&utm_content=SuperHeroesValley#tickets)

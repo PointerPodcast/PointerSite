@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=DfJMK_ARWA4
 artwork: pp103.jpeg
 tags: ["Linux e self-hosting", "Carriera e lavoro", "Machine Learning e Data Science", "Big tech"]
 duration: 01:08:26
+guests: [{"albertomassidda": "alberto_massidda.jpg"}]
 ---
 
 - [Source Graph](https://about.sourcegraph.com/)

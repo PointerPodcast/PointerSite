@@ -22,6 +22,7 @@ type: episode
 artwork: pp243.png
 tags: ["LLM e AI generativa", "Machine Learning e Data Science", "Etica e regolamentazione", "Università e ricerca"]
 duration: 01:08:55
+guests: [{"simoneconia": "simone_conia.jpg"}]
 ---
 
 - [Sapienza NLP](https://nlp.uniroma1.it/)

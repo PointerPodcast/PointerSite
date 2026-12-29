@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=p2hr7bt7xiU
 artwork: pp131.jpeg
 tags: ["Sviluppo web e mobile", "Community ed eventi"]
 duration: 00:58:39
+guests: [{"carlolucera": "carlo_lucera.jpg"}]
 ---
 
 -   [Carlo su Twitter](https://twitter.com/hat_droid)

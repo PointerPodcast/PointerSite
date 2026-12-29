@@ -12,6 +12,7 @@ youtube: https://www.youtube.com/watch?v=oo-jDhgLBR0
 artwork: pp111.jpeg
 tags: ["Open source", "Linux e self-hosting", "Carriera e lavoro"]
 duration: 00:43:03
+guests: [{"niccolovenerandi": "niccolo_venerandi.jpg"}]
 ---
 
 - [Veggero su Twitter](https://twitter.com/veggero)

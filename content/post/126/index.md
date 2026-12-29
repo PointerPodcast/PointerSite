@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=7b-GhsrVV_E
 artwork: pp126.jpeg
 tags: ["Etica e regolamentazione", "Machine Learning e Data Science"]
 duration: 01:16:11
+guests: [{"maurobennici": "mauro_bennici.jpg"}]
 ---
 
 - [Il blog di Mauro](https://www.intelligenzaetica.it/)

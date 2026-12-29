@@ -18,6 +18,7 @@ type: episode
 artwork: pp75.png
 tags: ["Machine Learning e Data Science", "Community ed eventi"]
 duration: 00:51:40
+guests: [{"pierpaolododorico": "pierpaolo_dodorico.jpg"}, {"alessandrorisaro": "alessandro_risaro.jpg"}]
 ---
 
 - [DataPizza su Instagram](https://www.instagram.com/datapizza)

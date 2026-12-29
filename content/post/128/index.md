@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=vZUfJFZb4Z8
 artwork: pp128.jpeg
 tags: ["Sviluppo web e mobile", "Linguaggi di programmazione", "Carriera e lavoro"]
 duration: 00:57:22
+guests: [{"marcoieni": "marco_ieni.jpg"}]
 ---
 
 - [Prisma](https://www.prisma.io/)

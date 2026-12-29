@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=HELfWHfNtnQ
 artwork: pp118.png
 tags: ["Linguaggi di programmazione", "Sviluppo web e mobile", "Carriera e lavoro"]
 duration: 00:59:21
+guests: [{"lucapalmieri": "luca_palmieri.jpg"}]
 ---
 
 - [Zero To Production In Rust](https://www.zero2prod.com/index.html?country=Italy&discount_code=VAT20)

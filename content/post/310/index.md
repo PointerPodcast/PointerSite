@@ -22,6 +22,7 @@ duration: 00:53:36
 product:
   - name: "Samsung Odyssey OLED G9"
     url: "https://amzn.to/4hdJsB5"
+guests: [{"giuliostarace": "giulio_starace.jpg"}]
 ---
 
 - [Paradigma](https://paradigma.inc/)

@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=UNsu8b4oUSs
 artwork: pp115.png
 tags: ["Quantum Computing", "Hardware e dispositivi", "Carriera e lavoro"]
 duration: 00:56:50
+guests: [{"riccardomanenti": "riccardo_manenti.jpg"}]
 ---
 
 -   [Rigetti](https://www.rigetti.com/)

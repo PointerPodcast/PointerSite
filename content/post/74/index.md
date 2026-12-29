@@ -18,6 +18,7 @@ type: episode
 artwork: pp74.png
 tags: ["Open source", "Community ed eventi", "Strumenti e produttività", "Linux e self-hosting"]
 duration: 01:12:52
+guests: [{"mikilombardi": "miki_lombardi.jpg"}, {"gabrielepuliti": "gabriele_puliti.jpg"}]
 ---
 
 - [Il sito di Schrödinger Hat](https://www.schrodinger-hat.it/)

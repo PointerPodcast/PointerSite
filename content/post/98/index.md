@@ -14,6 +14,7 @@ youtube: https://www.youtube.com/watch?v=tw0P3x9mJXM
 artwork: pp98.jpeg
 tags: ["Sviluppo web e mobile", "Community ed eventi", "Etica e regolamentazione"]
 duration: 01:26:41
+guests: [{"saurocesaretti": "sauro_cesaretti.jpg"}, {"stefanoottaviani": "stefano_ottaviani.jpg"}]
 ---
 
 - [Accessibility Days 2022](https://accessibilitydays.it/2022/it/)

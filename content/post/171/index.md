@@ -16,6 +16,7 @@ type: episode
 artwork: pp171.jpeg
 tags: ["Sviluppo web e mobile", "Linguaggi di programmazione"]
 duration: 00:54:35
+guests: [{"antoniopitasi": "antonio_pitasi.jpg"}]
 ---
 
 - [Il sito di Antonio realizzato con Rust Server Components](https://anto.pt/)

@@ -19,6 +19,7 @@ youtube: https://www.youtube.com/watch?v=IOb64uS-vJg
 artwork: pp173.jpeg
 tags: ["Carriera e lavoro"]
 duration: 01:15:15
+guests: [{"lorenzosciandra": "lorenzo_sciandra.jpg"}, {"robertoclapis": "roberto_clapis.jpg"}]
 ---
 
 - [Mental health - WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response)

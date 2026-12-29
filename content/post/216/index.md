@@ -16,6 +16,7 @@ type: episode
 artwork: pp216.png
 tags: ["Startup e imprenditoria", "Open source", "LLM e AI generativa"]
 duration: 01:02:23
+guests: [{"gabrieleventuri": "gabriele_venturi.jpg"}]
 ---
 
 - [Pandas AI](https://pandas-ai.com/)

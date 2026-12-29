@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=uEvl2LBh6eU
 artwork: pp222.jpeg
 tags: ["Università e ricerca", "Carriera e lavoro", "Scienza e innovazione"]
 duration: 01:25:13
+guests: [{"fabrizioluccio": "fabrizio_luccio.jpg"}]
 ---
 
 - [Fabrizio Luccio](https://pages.di.unipi.it/luccio/)

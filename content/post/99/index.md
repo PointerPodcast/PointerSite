@@ -19,6 +19,7 @@ youtube: https://www.youtube.com/watch?v=w7tiB_zYD5k
 artwork: pp99.png
 tags: ["Machine Learning e Data Science", "Università e ricerca", "Open source"]
 duration: 01:05:21
+guests: [{"vincenzolomonaco": "vincenzo_lomonaco.jpg"}]
 ---
 
 - [Vincenzo Lomonaco](https://www.vincenzolomonaco.com/)

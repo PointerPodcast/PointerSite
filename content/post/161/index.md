@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=ZBbOu4Ejay0
 artwork: pp161.png
 tags: ["Open source", "Big tech", "Linguaggi di programmazione"]
 duration: 01:32:59
+guests: [{"lucapalmieri": "luca_palmieri.jpg"}, {"vincenzopalazzo": "vincenzo_palazzo.jpg"}, {"lorenzosciandra": "lorenzo_sciandra.jpg"}]
 ---
 
 -   [Rust Foundation](https://foundation.rust-lang.org/info/become-a-member/)
