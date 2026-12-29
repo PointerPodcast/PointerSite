@@ -37,6 +37,7 @@ Da sapere:
 
 - Nel campo **Descrizione** si può andare a capo: separare i paragrafi con una riga vuota, sul sito e nel feed restano separati.
 - Nel campo **Video YouTube** (facoltativo) va il link del video della puntata.
+- In **Argomenti** spuntare uno o più argomenti (`[x]`, oppure con un clic sulla casella a PR creata): diventano i `tags` della puntata, che compare nella pagina di ogni argomento. Senza argomenti il controllo episodi dà un avviso. L'elenco viene da `data/topics.json`: chi lo modifica aggiorna anche `.github/pull_request_template.md` (un test controlla che coincidano).
 - Funziona per chi ha accesso in scrittura al repository, con un branch di questo repository (non da un fork). Una puntata per PR.
 - Se si lascia vuota la dimensione in byte, viene letta dal server audio: l'mp3 deve essere già caricato.
 - Un file di puntata scritto o modificato a mano non viene mai sovrascritto. Per tornare a generarlo dalla descrizione, cancellare il file.
@@ -83,6 +84,7 @@ podcast_bytes: 12345678
 type: episode
 artwork: pp315.png
 duration: 00:45:00
+tags: ["LLM e AI generativa", "Open source"]
 youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO
 product:
   - name: "Nome del prodotto"
@@ -100,6 +102,7 @@ product:
 - Ogni link Amazon deve avere `?tag=pointerpodc09-21` (o `&tag=...` se l'indirizzo ha già un `?`). I link brevi (`amzn.to`, `link.amazon`) nascondono il codice: si accettano solo quelli elencati in `scripts/amazon_short_links.txt`. Per controllare: `python3 scripts/check_amazon.py`.
 - Sotto il front matter vanno solo le note della puntata. Il titolo "Note Puntata", i link per ascoltare, il blocco "Supporta il PointerPodcast" e i contatti li aggiunge il sito: copiarli nel file fa fallire il controllo episodi.
 - `product` (il prodotto della settimana) è facoltativo: toglierlo se non c'è. Ogni voce ha `name`, `url` e, se serve, `note`.
+- `tags` sono gli argomenti della puntata, con i nomi scritti come in `data/topics.json` (un nome diverso fa fallire il controllo episodi). Senza `tags` il controllo dà solo un avviso.
 - `youtube` è facoltativo: toglierlo se la puntata non è su YouTube. Sono accettati i link `watch?v=`, `youtu.be/` e `/live/`. Il video compare nella pagina della puntata; con un link di altro tipo i controlli falliscono. I link presenti nelle note della puntata non vengono usati.
 - `date` non deve essere nel futuro, altrimenti Hugo non pubblica la puntata.
 - `duration` è nel formato `HH:MM:SS`.

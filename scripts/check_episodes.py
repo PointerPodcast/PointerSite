@@ -12,6 +12,7 @@ the people publishing episodes read them.
 import argparse
 import datetime
 import glob
+import json
 import os
 import re
 import subprocess
@@ -50,6 +51,8 @@ STANDARD_LINE_RE = re.compile(r"^\W*Unisciti al nostro gruppo Telegram per discu
                               r"|\[Iscriviti ad Audible dal nostro link"
                               r"|dalla nostra vetrina Amazon\]", re.I)
 PRODUCT_KEYS = ("name", "url", "note")
+# One tag of a list: "quoted", 'quoted' or bare. Commas inside quotes belong to the name.
+TAG_RE = re.compile(r'''"([^"]*)"|'([^']*)'|([^\s,\[\]"'][^,\[\]"']*)''')
 
 
 def read(path):
@@ -239,6 +242,32 @@ def audio_url(name, root):
     return found.group(1) + urllib.parse.quote(name) if found else None
 
 
+def topic_names(root):
+    """The names in data/topics.json, or None when there is no such file."""
+    path = os.path.join(root, "data", "topics.json")
+    return [topic["name"] for topic in json.loads(read(path))] if os.path.isfile(path) else None
+
+
+def tag_list(value):
+    """The names in `tags`, written as ["One", "Two"] or one "- One" per line."""
+    if value.startswith("["):
+        return ["".join(found).strip() for found in TAG_RE.findall(value)]
+    items = (strip_comment(line.lstrip("-").strip()) for line in value.split("\n"))
+    return [item.strip("\"'") for item in items if item]
+
+
+def topic_problems(fields, root):
+    """Returns (errors, warnings) about `tags`, the topics of the episode."""
+    known = topic_names(root)
+    if known is None:
+        return [], []
+    tags = tag_list(next((v for k, v in fields.items() if k.lower() == "tags"), ""))
+    errors = ["tags: argomento che non è in data/topics.json: %s" % tag for tag in tags if tag not in known]
+    warnings = [] if tags else ["nessun argomento: spuntane almeno uno in \"Argomenti\" nel modulo della PR "
+                                "o scrivi tags nel file (nomi in data/topics.json)"]
+    return errors, warnings
+
+
 def same_episode(path, root, number):
     """Other episode files with this number: they would share the short link /<number>/."""
     found = []
@@ -334,6 +363,10 @@ def check_file(path, root=REPO_ROOT, probe=None):
             warnings.append("audio non raggiungibile: %s (%s)" % (url, problem))
         elif valid_size and remote_size and valid_size != remote_size:
             warnings.append("podcast_bytes è %d ma il file online è di %d byte" % (valid_size, remote_size))
+
+    topic_errors, topic_warnings = topic_problems(fields, root)
+    errors += topic_errors
+    warnings += topic_warnings
 
     guest_errors, guest_warnings = guest_problems(fields.get("guests", ""), root)
     errors += guest_errors + product_problems(fields.get("product", ""))
