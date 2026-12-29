@@ -14,6 +14,7 @@ podcast: pointer220.mp3
 podcast_bytes: 25976754
 type: episode
 artwork: pp220.png
+tags: ["LLM e AI generativa", "Privacy", "Scienza e innovazione", "Etica e regolamentazione"]
 duration: 00:53:28
 ---
 

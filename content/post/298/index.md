@@ -16,6 +16,7 @@ podcast: pointer298.mp3
 podcast_bytes: 64188388
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Big tech", "Cybersecurity"]
 duration: 01:06:50
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

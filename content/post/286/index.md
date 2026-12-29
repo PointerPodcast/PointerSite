@@ -14,6 +14,7 @@ podcast: pointer286.mp3
 podcast_bytes: 20680533
 type: episode
 artwork: pp286.png
+tags: ["Cybersecurity", "Gaming", "Open source"]
 duration: 00:42:00
 product:
   - name: "Pokemon Pokopia"

@@ -20,6 +20,7 @@ podcast: pointer242.mp3
 podcast_bytes: 29430977
 type: episode
 artwork: pp242.png
+tags: ["LLM e AI generativa", "Community ed eventi", "Serie TV, libri e musica", "Etica e regolamentazione"]
 duration: 01:00:15
 ---
 

@@ -15,6 +15,7 @@ podcast_bytes: 51136685
 type: episode
 youtube: https://www.youtube.com/watch?v=qGz9v5NQE8U
 artwork: pp159.png
+tags: ["Privacy", "Etica e regolamentazione", "LLM e AI generativa"]
 duration: 00:52:49
 ---
 

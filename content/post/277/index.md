@@ -15,6 +15,7 @@ podcast_bytes: 29209812
 type: episode
 youtube: https://www.youtube.com/watch?v=mSbp0TWRguo
 artwork: pp277.png
+tags: ["Agenti AI", "Cybersecurity", "Serie TV, libri e musica"]
 duration: 00:59:52
 product:
   - name: "Build a Large Language Model from Scratch"

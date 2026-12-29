@@ -16,6 +16,7 @@ podcast: pointer92.mp3
 podcast_bytes: 22045965
 type: episode
 artwork: pp92.jpeg
+tags: ["Carriera e lavoro", "Startup e imprenditoria"]
 duration: 00:45:39
 ---
 

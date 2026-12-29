@@ -13,6 +13,7 @@ podcast_bytes: 164743293
 type: episode
 guests: [{"nicolacorti": "nicola_corti.jpg"}]
 artwork: nicolacorti.jpg
+tags: ["Linguaggi di programmazione", "Community ed eventi", "Open source", "Carriera e lavoro"]
 duration: 01:54:04
 ---
 

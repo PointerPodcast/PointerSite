@@ -14,6 +14,7 @@ podcast: pointer121.mp3
 podcast_bytes: 18737809
 type: episode
 artwork: pp121.jpeg
+tags: ["Hardware e dispositivi", "Privacy", "Open source"]
 duration: 00:38:45
 ---
 

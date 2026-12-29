@@ -14,6 +14,7 @@ podcast: pointer285.mp3
 podcast_bytes: 21723329
 type: episode
 artwork: pp285.jpeg
+tags: ["LLM e AI generativa", "Hardware e dispositivi", "Etica e regolamentazione"]
 duration: 00:44:10
 product:
   - name: "Build a Large Language Model from Scratch"

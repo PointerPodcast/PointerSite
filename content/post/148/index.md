@@ -15,6 +15,7 @@ podcast_bytes: 28551349
 type: episode
 youtube: https://www.youtube.com/watch?v=OCWfZBV4gCg
 artwork: pp148.png
+tags: ["Blockchain e criptovalute", "Big tech", "Hardware e dispositivi"]
 duration: 00:58:45
 ---
 

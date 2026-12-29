@@ -16,6 +16,7 @@ podcast: pointer273.mp3
 podcast_bytes: 33144887
 type: episode
 artwork: pp273.jpeg
+tags: ["LLM e AI generativa", "Quantum Computing", "Machine Learning e Data Science"]
 duration: 01:08:00
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"

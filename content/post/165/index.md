@@ -14,6 +14,7 @@ podcast: pointer165.mp3
 podcast_bytes: 30043513
 type: episode
 artwork: pp165.jpeg
+tags: ["Linux e self-hosting", "Carriera e lavoro", "Hardware e dispositivi"]
 duration: 01:02:21
 ---
 

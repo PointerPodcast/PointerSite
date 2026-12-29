@@ -11,6 +11,7 @@ podcast: pointer64.mp3
 podcast_bytes: 37307180
 type: episode
 artwork: pp64.png
+tags: ["Strumenti e produttività", "Università e ricerca"]
 duration: 01:16:39
 ---
 

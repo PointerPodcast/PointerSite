@@ -14,6 +14,7 @@ podcast: pointer113.mp3
 podcast_bytes: 19049204
 type: episode
 artwork: pp113.jpeg
+tags: ["Serie TV, libri e musica", "Strumenti e produttività", "LLM e AI generativa"]
 duration: 00:39:23
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer253.mp3
 podcast_bytes: 30053441
 type: episode
 artwork: pp253.png
+tags: ["Blockchain e criptovalute", "LLM e AI generativa", "Big tech"]
 duration: 01:01:33
 ---
 

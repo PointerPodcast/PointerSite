@@ -15,6 +15,7 @@ podcast_bytes: 41271940
 type: episode
 youtube: https://www.youtube.com/watch?v=uEvl2LBh6eU
 artwork: pp222.jpeg
+tags: ["Università e ricerca", "Carriera e lavoro", "Scienza e innovazione"]
 duration: 01:25:13
 ---
 

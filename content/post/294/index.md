@@ -14,6 +14,7 @@ podcast: pointer294.mp3
 podcast_bytes: 14553477
 type: episode
 artwork: pp294.jpeg
+tags: ["LLM e AI generativa", "Etica e regolamentazione"]
 duration: 00:29:14
 product:
   - name: "MacBook Neo"

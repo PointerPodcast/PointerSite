@@ -16,6 +16,7 @@ podcast: pointer234.mp3
 podcast_bytes: 28710401
 type: episode
 artwork: pp234.png
+tags: ["Linguaggi di programmazione", "Community ed eventi"]
 duration: 00:58:45
 ---
 

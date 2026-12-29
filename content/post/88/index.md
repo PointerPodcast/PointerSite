@@ -11,6 +11,7 @@ podcast: pointer88.mp3
 podcast_bytes: 25023739
 type: episode
 artwork: pp88.jpeg
+tags: ["Blockchain e criptovalute", "Open source"]
 duration: 00:52:01
 ---
 

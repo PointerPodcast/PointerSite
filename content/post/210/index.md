@@ -15,6 +15,7 @@ podcast_bytes: 27732265
 type: episode
 youtube: https://www.youtube.com/watch?v=5GJQDDRg5PU
 artwork: pp210.jpeg
+tags: ["Big tech", "LLM e AI generativa", "Hardware e dispositivi", "Serie TV, libri e musica"]
 duration: 00:57:30
 product:
   - name: "Pearls of Algorithm Engineering"

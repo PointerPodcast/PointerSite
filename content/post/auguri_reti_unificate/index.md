@@ -9,6 +9,7 @@ categories:
 
 podcast: auguri2020.mp3
 podcast_bytes: 4823697
+tags: ["Community ed eventi"]
 duration: 00:09:04
 type: episode
 artwork: retiunificate.jpg

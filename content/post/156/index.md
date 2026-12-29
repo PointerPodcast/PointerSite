@@ -17,6 +17,7 @@ podcast_bytes: 19763480
 type: episode
 youtube: https://www.youtube.com/watch?v=QfVqkxaG3Ew
 artwork: pp156.png
+tags: ["LLM e AI generativa", "Machine Learning e Data Science", "Open source"]
 duration: 00:40:35
 ---
 

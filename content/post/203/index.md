@@ -17,6 +17,7 @@ podcast_bytes: 15694806
 type: episode
 youtube: https://www.youtube.com/watch?v=najiUH_2tpw
 artwork: pp203.jpeg
+tags: ["Machine Learning e Data Science", "Università e ricerca", "LLM e AI generativa"]
 duration: 00:32:23
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -13,6 +13,7 @@ podcast_bytes: 26656254
 type: episode
 guests: [{"jagasantagostino": "jaga_santagostino.jpg"}]
 artwork: jaga.png
+tags: ["Carriera e lavoro", "Startup e imprenditoria"]
 duration: 00:54:54
 ---
 

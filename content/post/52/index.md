@@ -20,5 +20,6 @@ podcast_bytes: 23751802
 type: episode
 guests: [{"diegocolombo": "diego_colombo.jpg"}]
 artwork: pp52.jpg
+tags: ["Carriera e lavoro", "Università e ricerca", "Big tech"]
 duration: 00:48:27
 ---

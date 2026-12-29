@@ -14,6 +14,7 @@ podcast: pointer289.mp3
 podcast_bytes: 27129042
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Agenti AI", "Cybersecurity", "Carriera e lavoro"]
 duration: 00:56:30
 product:
   - name: "MacBook Neo"

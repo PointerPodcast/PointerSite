@@ -16,6 +16,7 @@ podcast: pointer226.mp3
 podcast_bytes: 30245126
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Linguaggi di programmazione", "Strumenti e produttività", "Etica e regolamentazione"]
 duration: 01:02:52
 ---
 

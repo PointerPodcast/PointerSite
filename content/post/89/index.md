@@ -16,6 +16,7 @@ podcast: pointer89.mp3
 podcast_bytes: 34094812
 type: episode
 artwork: pp89.jpeg
+tags: ["Scienza e innovazione", "Università e ricerca", "Serie TV, libri e musica"]
 duration: 01:10:37
 ---
 

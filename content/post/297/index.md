@@ -16,6 +16,7 @@ podcast: pointer297.mp3
 podcast_bytes: 45176798
 type: episode
 artwork: pp297.jpeg
+tags: ["LLM e AI generativa", "Hardware e dispositivi"]
 duration: 00:47:09
 product:
   - name: "La struttura delle rivoluzioni scientifiche"

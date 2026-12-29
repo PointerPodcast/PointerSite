@@ -14,6 +14,7 @@ podcast: pointer249.mp3
 podcast_bytes: 26627118
 type: episode
 artwork: pp249.jpeg
+tags: ["Machine Learning e Data Science", "Etica e regolamentazione", "LLM e AI generativa", "Community ed eventi"]
 duration: 00:55:28
 ---
 

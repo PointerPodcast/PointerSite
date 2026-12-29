@@ -15,6 +15,7 @@ podcast_bytes: 32906640
 type: episode
 youtube: https://www.youtube.com/watch?v=SMYkXrUzBsg
 artwork: pp145.png
+tags: ["Community ed eventi"]
 duration: 01:07:54
 ---
 

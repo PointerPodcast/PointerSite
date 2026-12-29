@@ -14,6 +14,7 @@ podcast: pointer171.mp3
 podcast_bytes: 26498578
 type: episode
 artwork: pp171.jpeg
+tags: ["Sviluppo web e mobile", "Linguaggi di programmazione"]
 duration: 00:54:35
 ---
 

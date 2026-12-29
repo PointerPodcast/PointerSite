@@ -14,6 +14,7 @@ type: episode
 guests: [{"lucapappalardo": "luca_pappalardo.jpg"}]
 artwork: lucapappalardo.jpg
 
+tags: ["Machine Learning e Data Science", "Scienza e innovazione"]
 duration: 00:50:27
 ---
 

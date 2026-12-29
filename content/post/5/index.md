@@ -12,6 +12,7 @@ podcast: Pointer05.mp3
 podcast_bytes: 67938017
 type: episode
 artwork: default.jpg
+tags: ["Quantum Computing", "Privacy", "Linguaggi di programmazione"]
 duration: 00:47:14
 ---
 

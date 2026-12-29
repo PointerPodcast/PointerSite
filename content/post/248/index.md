@@ -18,6 +18,7 @@ podcast: pointer248.mp3
 podcast_bytes: 27881348
 type: episode
 artwork: pp248.png
+tags: ["Hardware e dispositivi", "Open source", "LLM e AI generativa"]
 duration: 00:58:05
 ---
 

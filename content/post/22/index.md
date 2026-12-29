@@ -12,6 +12,7 @@ podcast: Pointer22.mp3
 podcast_bytes: 105288818
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Scienza e innovazione", "Big tech"]
 duration: 01:13:13
 ---
 

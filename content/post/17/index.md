@@ -13,6 +13,7 @@ podcast_bytes: 112628489
 type: episode
 guests: [{"antoniopitasi": "antonio_pitasi.jpg"}]
 artwork: default.jpg
+tags: ["Strumenti e produttività", "Linguaggi di programmazione", "Carriera e lavoro"]
 duration: 01:18:19
 ---
 

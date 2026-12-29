@@ -11,6 +11,7 @@ podcast: Pointer09.mp3
 podcast_bytes: 90939543
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Cybersecurity"]
 duration: 01:03:14
 ---
 

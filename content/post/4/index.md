@@ -14,6 +14,7 @@ podcast_bytes: 48403097
 type: episode
 guests: [{"carloalessi": "carlo_alessi.jpg"}]
 artwork: default.jpg
+tags: ["Carriera e lavoro", "Università e ricerca", "Blockchain e criptovalute", "Privacy"]
 duration: 00:33:39
 ---
 

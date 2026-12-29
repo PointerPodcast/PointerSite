@@ -17,6 +17,7 @@ podcast_bytes: 31907424
 type: episode
 youtube: https://www.youtube.com/watch?v=SGaaBPfTuj8
 artwork: pp200.png
+tags: ["Carriera e lavoro", "Università e ricerca", "Community ed eventi"]
 duration: 01:05:33
 product:
   - name: "Pearls of Algorithm Engineering"

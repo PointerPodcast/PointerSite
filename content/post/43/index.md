@@ -13,7 +13,7 @@ podcast_bytes: 60815839
 type: episode
 guests: [{ "davideventurelli": "davide_venturelli.jpg" }]
 artwork: pp43.png
-tags: ["Quantum Computing"]
+tags: ["Quantum Computing", "Startup e imprenditoria"]
 duration: 00:41:52
 ---
 

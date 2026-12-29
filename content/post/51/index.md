@@ -19,6 +19,7 @@ podcast: pointer51.mp3
 podcast_bytes: 66282767
 type: episode
 artwork: default.jpg
+tags: ["Community ed eventi", "Hardware e dispositivi", "Sviluppo web e mobile"]
 duration: 00:46:01
 ---
 

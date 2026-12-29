@@ -14,6 +14,7 @@ podcast: pointer191.mp3
 podcast_bytes: 27043804
 type: episode
 artwork: pp191.png
+tags: ["Community ed eventi", "Hardware e dispositivi", "Open source"]
 duration: 00:55:42
 product:
   - name: "Pearls of Algorithm Engineering"

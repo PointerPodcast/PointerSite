@@ -14,6 +14,7 @@ podcast: pointer311.mp3
 podcast_bytes: 18530674
 type: episode
 artwork: default.jpg
+tags: ["Agenti AI", "LLM e AI generativa"]
 duration: 00:38:28
 product:
   - name: "Samsung Odyssey OLED G9"

@@ -12,6 +12,7 @@ podcast: Pointer21.mp3
 podcast_bytes: 82554823
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Cybersecurity", "Big tech", "Privacy"]
 duration: 00:57:24
 ---
 

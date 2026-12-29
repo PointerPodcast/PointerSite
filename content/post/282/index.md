@@ -9,6 +9,7 @@ podcast: pointer282.mp3
 podcast_bytes: 13687176
 type: episode
 artwork: default.jpg
+tags: ["Linux e self-hosting", "Strumenti e produttività", "Sviluppo web e mobile"]
 duration: 00:28:28
 product:
   - name: "Build a Large Language Model from Scratch"

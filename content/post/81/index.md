@@ -16,6 +16,7 @@ podcast: pointer81.mp3
 podcast_bytes: 18887603
 type: episode
 artwork: pp81.jpeg
+tags: ["Strumenti e produttività", "Hardware e dispositivi"]
 duration: 00:39:07
 ---
 

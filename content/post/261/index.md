@@ -14,5 +14,6 @@ podcast: pointer261.mp3
 podcast_bytes: 23038526
 type: episode
 artwork: pp261.jpeg
+tags: ["Gaming", "Agenti AI", "Strumenti e produttività"]
 duration: 00:47:02
 ---

@@ -13,6 +13,7 @@ podcast_bytes: 28576250
 type: episode
 youtube: https://www.youtube.com/watch?v=HLWrSHYBAhY
 artwork: pp130.jpeg
+tags: ["Machine Learning e Data Science", "LLM e AI generativa", "Community ed eventi"]
 duration: 00:59:12
 ---
 

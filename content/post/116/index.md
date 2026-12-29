@@ -15,6 +15,7 @@ podcast_bytes: 23257084
 type: episode
 youtube: https://www.youtube.com/watch?v=89g_GEx_ACE
 artwork: pp116.jpeg
+tags: ["Carriera e lavoro", "Community ed eventi"]
 duration: 00:48:11
 ---
 

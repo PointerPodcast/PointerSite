@@ -11,6 +11,7 @@ podcast: pointer70.mp3
 podcast_bytes: 13050538
 type: episode
 artwork: pp70.png
+tags: ["Community ed eventi", "Linguaggi di programmazione", "Carriera e lavoro"]
 duration: 00:26:06
 ---
 

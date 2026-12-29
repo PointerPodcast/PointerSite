@@ -16,6 +16,7 @@ podcast: pointer270.mp3
 podcast_bytes: 26607398
 type: episode
 artwork: pp270.jpeg
+tags: ["Linux e self-hosting", "Agenti AI", "Community ed eventi", "Quantum Computing"]
 duration: 00:55:04
 product:
   - name: "Mac Mini M4"

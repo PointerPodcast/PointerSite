@@ -16,6 +16,7 @@ podcast: pointer93.mp3
 podcast_bytes: 21046324
 type: episode
 artwork: pp93.png
+tags: ["Strumenti e produttività", "Hardware e dispositivi"]
 duration: 00:42:45
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer211.mp3
 podcast_bytes: 27320744
 type: episode
 artwork: pp211.jpeg
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Big tech"]
 duration: 00:56:23
 product:
   - name: "Pearls of Algorithm Engineering"

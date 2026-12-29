@@ -13,6 +13,7 @@ podcast_bytes: 94368464
 type: episode
 artwork: default.jpg
 
+tags: ["Hardware e dispositivi", "Strumenti e produttività"]
 duration: 01:05:31
 ---
 

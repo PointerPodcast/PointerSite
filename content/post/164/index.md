@@ -9,6 +9,7 @@ podcast: pointer164.mp3
 podcast_bytes: 41091591
 type: episode
 artwork: pp164.png
+tags: ["Blockchain e criptovalute"]
 duration: 01:24:46
 ---
 

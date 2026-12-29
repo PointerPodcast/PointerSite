@@ -14,6 +14,7 @@ podcast: pointer233.mp3
 podcast_bytes: 26318081
 type: episode
 artwork: pp233.png
+tags: ["LLM e AI generativa", "Privacy", "Agenti AI", "Strumenti e produttività"]
 duration: 00:53:46
 ---
 

@@ -16,6 +16,7 @@ podcast: pointer175.mp3
 podcast_bytes: 22873219
 type: episode
 artwork: pp175.png
+tags: ["Strumenti e produttività", "Machine Learning e Data Science", "Serie TV, libri e musica"]
 duration: 00:46:58
 product:
   - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"

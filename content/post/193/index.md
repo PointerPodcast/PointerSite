@@ -14,6 +14,7 @@ podcast: pointer193.mp3
 podcast_bytes: 22648152
 type: episode
 artwork: pp193.jpeg
+tags: ["LLM e AI generativa", "Quantum Computing", "Hardware e dispositivi"]
 duration: 00:46:40
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -16,6 +16,7 @@ podcast: pointer84.mp3
 podcast_bytes: 29926665
 type: episode
 artwork: pp84.jpeg
+tags: ["Carriera e lavoro", "Linux e self-hosting", "Hardware e dispositivi"]
 duration: 01:02:02
 ---
 

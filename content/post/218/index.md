@@ -16,6 +16,7 @@ podcast: pointer218.mp3
 podcast_bytes: 19215804
 type: episode
 artwork: pp218.jpeg
+tags: ["Strumenti e produttività", "Linguaggi di programmazione", "Università e ricerca", "Serie TV, libri e musica"]
 duration: 00:36:22
 ---
 

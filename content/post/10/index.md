@@ -12,6 +12,7 @@ podcast: Pointer10.mp3
 podcast_bytes: 60077554
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Gaming", "Privacy"]
 duration: 00:41:46
 ---
 

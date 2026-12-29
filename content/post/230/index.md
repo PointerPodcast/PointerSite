@@ -14,6 +14,7 @@ podcast: pointer230.mp3
 podcast_bytes: 24270999
 type: episode
 artwork: pp230.png
+tags: ["Big tech", "Hardware e dispositivi", "LLM e AI generativa"]
 duration: 00:49:30
 ---
 

@@ -22,6 +22,7 @@ guests: [{"javierignacio": "javier_ignacio.jpg"},
         {"davidmarzi": "david_marzi.jpg"},
         {"giuseppechecchia": "giuseppe_checchia.jpg"}]
 artwork: pp60.jpg
+tags: ["Carriera e lavoro", "Università e ricerca", "Strumenti e produttività"]
 duration: 01:11:03
 ---
 

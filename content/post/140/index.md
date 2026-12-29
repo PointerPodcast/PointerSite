@@ -15,6 +15,7 @@ podcast_bytes: 27271371
 type: episode
 youtube: https://www.youtube.com/watch?v=dGxCn-EAzDY
 artwork: pp140.png
+tags: ["Community ed eventi", "Open source", "Serie TV, libri e musica"]
 duration: 00:56:12
 ---
 

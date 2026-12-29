@@ -16,6 +16,7 @@ type: episode
 youtube: https://www.youtube.com/watch?v=kPmw3OndQsg
 guests: [{"carlotursi": "carlo_tursi.jpg"}]
 artwork: pp228.jpeg
+tags: ["Scienza e innovazione", "Startup e imprenditoria"]
 duration: 00:48:56
 ---
 

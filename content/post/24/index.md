@@ -12,6 +12,7 @@ podcast: Pointer24.mp3
 podcast_bytes: 78728192
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Big tech", "Blockchain e criptovalute"]
 duration: 00:54:44
 ---
 

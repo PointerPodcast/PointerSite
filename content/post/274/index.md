@@ -14,6 +14,7 @@ podcast: pointer274.mp3
 podcast_bytes: 29393271
 type: episode
 artwork: pp274.jpeg
+tags: ["LLM e AI generativa", "Agenti AI"]
 duration: 01:00:51
 product:
   - name: "Slow horses. Le indagini di Jackson Lamb (Vol. 1)"

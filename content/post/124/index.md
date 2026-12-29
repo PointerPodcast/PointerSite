@@ -14,6 +14,7 @@ podcast: pointer124.mp3
 podcast_bytes: 26735071
 type: episode
 artwork: pp124.jpeg
+tags: ["Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 00:55:24
 ---
 

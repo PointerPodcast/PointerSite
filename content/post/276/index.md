@@ -16,6 +16,7 @@ podcast: pointer276.mp3
 podcast_bytes: 33593907
 type: episode
 artwork: pp276.jpeg
+tags: ["Agenti AI", "Strumenti e produttività"]
 duration: 01:08:55
 product:
   - name: "Build a Large Language Model from Scratch"

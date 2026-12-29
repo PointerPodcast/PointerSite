@@ -15,6 +15,7 @@ podcast_bytes: 22482499
 type: episode
 youtube: https://www.youtube.com/watch?v=jerZwcC-WoE
 artwork: pp279.jpeg
+tags: ["Agenti AI", "LLM e AI generativa", "Open source"]
 duration: 00:45:47
 product:
   - name: "Build a Large Language Model from Scratch"

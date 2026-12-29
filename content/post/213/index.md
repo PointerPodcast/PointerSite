@@ -14,6 +14,7 @@ podcast: pointer213.mp3
 podcast_bytes: 18897973
 type: episode
 artwork: pp213.png
+tags: ["Hardware e dispositivi", "LLM e AI generativa"]
 duration: 00:38:18
 ---
 
