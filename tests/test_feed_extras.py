@@ -98,6 +98,8 @@ class FeedTest(unittest.TestCase):
             cls.found = {item.findtext("title").lower(): item.findtext("description").split(SUPPORT)[0].strip()
                          for item in ET.parse(os.path.join(out, "index.xml")).iter("item")}
             cls.problems = check_site.feed_extras(out)
+            cls.robots = ET.parse(os.path.join(out, "index.xml")).findall(
+                "channel/{http://www.w3.org/1999/xhtml}meta")
 
     def test_extras_are_removed_without_leftovers(self):
         for name, (_, expected) in REMOVED.items():
@@ -117,6 +119,9 @@ class FeedTest(unittest.TestCase):
 
     def test_the_result_passes_the_site_check(self):
         self.assertEqual(self.problems, [])
+
+    def test_the_feed_asks_not_to_be_indexed(self):
+        self.assertEqual([meta.attrib for meta in self.robots], [{"name": "robots", "content": "noindex"}])
 
 
 class FeedExtrasCheckTest(unittest.TestCase):

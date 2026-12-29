@@ -2,6 +2,10 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 
     <channel>
+        {{- /* Asks search engines not to list the raw feed. GitHub Pages cannot send an
+               X-Robots-Tag header, and podcast apps ignore this element. Google does not
+               document it for feeds, so check Search Console to see if it works. */}}
+        <xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
         <title>{{ .Site.Params.podcast.podcastTitle }}</title>
         <description>{{ .Site.Params.podcast.podcastDescription }}</description>
         <itunes:image href="{{ .Site.Params.podcast.podcast_image }}" />
