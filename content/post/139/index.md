@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=HgyISed5G3E
 artwork: pp139.png
 tags: ["Strumenti e produttività", "Linguaggi di programmazione"]
 duration: 00:59:41
+guests: [{"antonioscandurra": "antonio_scandurra.jpg"}]
 ---
 
 -   [Il sito web di Zed](https://zed.dev/)

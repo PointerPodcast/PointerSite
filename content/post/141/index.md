@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=C6HiKyT6Q8U
 artwork: pp141.png
 tags: ["Open source", "Linguaggi di programmazione", "Community ed eventi", "Carriera e lavoro"]
 duration: 00:48:00
+guests: [{"patrickarminio": "patrick_arminio.jpg"}]
 ---
 
 -   [Strawberry Graph QL - Sito Web](https://strawberry.rocks/)

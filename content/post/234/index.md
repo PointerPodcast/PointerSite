@@ -18,6 +18,7 @@ type: episode
 artwork: pp234.png
 tags: ["Linguaggi di programmazione", "Community ed eventi"]
 duration: 00:58:45
+guests: [{"andreamanzini": "andrea_manzini.jpg"}]
 ---
 
 Per unirti alla nostra leaderboard dell'Advent of Code usa il seguente codice: 283614-5723d02b

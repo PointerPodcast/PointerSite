@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=B7b4H2h7sNQ
 artwork: pp114.png
 tags: ["Machine Learning e Data Science", "Università e ricerca", "Big tech", "LLM e AI generativa"]
 duration: 00:41:29
+guests: [{"fabiopetroni": "fabio_petroni.jpg"}]
 ---
 
 - [How AI could help make Wikipedia entries more accurate](https://tech.fb.com/artificial-intelligence/2022/07/how-ai-could-help-make-wikipedia-entries-more-accurate/)

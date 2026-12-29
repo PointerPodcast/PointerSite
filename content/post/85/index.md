@@ -18,6 +18,7 @@ type: episode
 artwork: pp85.jpeg
 tags: ["Carriera e lavoro", "Blockchain e criptovalute", "Big tech"]
 duration: 00:53:31
+guests: [{"mrrip": "mr_rip.jpg"}]
 ---
 
 - [Il canale Youtube di Mr.Rip](https://www.youtube.com/c/MrRipYT)

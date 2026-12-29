@@ -20,6 +20,7 @@ type: episode
 artwork: pp72.png
 tags: ["Startup e imprenditoria"]
 duration: 00:47:44
+guests: [{"raffaelemauro": "raffaele_mauro.jpg"}]
 ---
 
 - [Il profilo Linkedin di Raffaele](https://www.linkedin.com/in/raffaelemauro/)

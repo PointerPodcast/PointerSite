@@ -11,6 +11,7 @@ type: episode
 artwork: pp110.png
 tags: ["Linguaggi di programmazione", "Cybersecurity", "Carriera e lavoro", "Big tech"]
 duration: 00:50:58
+guests: [{"robertoclapis": "roberto_clapis.jpg"}]
 ---
 
 - [Il sito di Roberto](https://empijei.science/)

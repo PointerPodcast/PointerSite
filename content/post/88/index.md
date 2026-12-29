@@ -13,6 +13,7 @@ type: episode
 artwork: pp88.jpeg
 tags: ["Blockchain e criptovalute", "Open source"]
 duration: 00:52:01
+guests: [{"lucavaccaro": "luca_vaccaro.jpg"}]
 ---
 
 - [OpenTimestamps](https://github.com/opentimestamps)

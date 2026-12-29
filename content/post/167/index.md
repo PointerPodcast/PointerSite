@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=7jVURr0bixk
 artwork: pp167.jpeg
 tags: ["Startup e imprenditoria", "Strumenti e produttività", "LLM e AI generativa"]
 duration: 01:22:34
+guests: [{"emanuelebartolesi": "emanuele_bartolesi.jpg"}]
 ---
 
 - [Il corso di Emanuele su Linkedin Learning](https://www.linkedin.com/learning/learning-github-18719601)

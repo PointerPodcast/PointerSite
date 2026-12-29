@@ -14,6 +14,7 @@ type: episode
 artwork: maurocoletto.jpg
 tags: ["Machine Learning e Data Science", "Carriera e lavoro", "Università e ricerca"]
 duration: 00:55:28
+guests: [{"maurocoletto": "mauro_coletto.jpg"}]
 ---
 
 <!-- wp:list -->

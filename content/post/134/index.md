@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=zUwz_kTew08
 artwork: pp134.png
 tags: ["Carriera e lavoro", "Machine Learning e Data Science", "Università e ricerca"]
 duration: 01:05:41
+guests: [{"francescalazzeri": "francesca_lazzeri.jpg"}]
 ---
 
 -   [Il profilo Linkedin di Francesca](https://www.linkedin.com/in/francescalazzeri/)

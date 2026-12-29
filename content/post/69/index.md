@@ -13,6 +13,7 @@ type: episode
 artwork: pp69.png
 tags: ["Blockchain e criptovalute", "Open source", "Carriera e lavoro"]
 duration: 00:51:59
+guests: [{"vincenzopalazzo": "vincenzo_palazzo.jpg"}]
 ---
 
 - [Le repo di Vincenzo che supportano l'hacktoberfest](https://gist.github.com/vincenzopalazzo/113f1057153b2910545135fb31adbc61)

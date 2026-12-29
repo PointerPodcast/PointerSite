@@ -13,6 +13,7 @@ type: episode
 artwork: pp70.png
 tags: ["Community ed eventi", "Linguaggi di programmazione", "Carriera e lavoro"]
 duration: 00:26:06
+guests: [{"junasalviati": "juna_salviati.jpg"}]
 ---
 
 - [Juna su Medium](https://1littleendian.medium.com/)

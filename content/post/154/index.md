@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=I4qpxvUDnb0
 artwork: pp154.png
 tags: ["Open source", "Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 01:10:04
+guests: [{"federicopaolinelli": "federico_paolinelli.jpg"}]
 ---
 
 -   [Federico su Linkedin](https://www.linkedin.com/in/federico-paolinelli-2374954/)

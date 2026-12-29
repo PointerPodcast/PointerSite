@@ -53,6 +53,85 @@
     font-weight: normal;
 }
 
+// Episode page: guests and topics above the description (partials/episode/about.html).
+.article-content .pp-about {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: var(--paragraph-spacing, 1.5em);
+
+    // Small labels, not the accent-bar headings of the sections below.
+    .pp-about__label {
+        margin: 0 0 8px;
+        padding: 0;
+        border: 0;
+        font-size: 1.3rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--card-text-color-secondary);
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    a {
+        box-shadow: none;
+    }
+}
+
+.article-content .pp-about .pp-guests {
+    gap: 12px 24px;
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 44px;
+        color: var(--card-text-color-main);
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    img {
+        flex: none;
+        width: 44px;
+        height: 44px;
+        margin: 0;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    span {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+    }
+}
+
+// The same badge as the theme's category and tag labels.
+.article-content .pp-about .pp-topics {
+    gap: 8px;
+
+    a {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: var(--tag-border-radius);
+        background: var(--accent-color);
+        color: var(--accent-color-text);
+        font-size: 1.4rem;
+        line-height: 1.5;
+        text-decoration: none;
+
+        &:hover {
+            background: var(--accent-color-darker);
+        }
+    }
+}
+
 // Episode page: the Telegram button and "Ascoltaci anche su" above the notes.
 .pp-listen {
     margin: var(--paragraph-spacing, 1.5em) 0;

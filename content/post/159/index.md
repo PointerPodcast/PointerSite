@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=qGz9v5NQE8U
 artwork: pp159.png
 tags: ["Privacy", "Etica e regolamentazione", "LLM e AI generativa"]
 duration: 00:52:49
+guests: [{"christianbernieri": "christian_bernieri.jpg"}]
 ---
 
 -   [Il profilo Twitter di Christian](https://twitter.com/prevenzione?s=21&t=ckjics41SgljbdjcjXY5PA)

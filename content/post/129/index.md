@@ -17,4 +17,5 @@ youtube: https://www.youtube.com/watch?v=z1cdDlXQ2AU
 artwork: pp129.jpeg
 tags: ["Startup e imprenditoria", "Carriera e lavoro", "Scienza e innovazione"]
 duration: 00:36:03
+guests: [{"lucafoschini": "luca_foschini.jpg"}]
 ---

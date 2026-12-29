@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=Cw_rlXENxfo
 artwork: pp153.png
 tags: ["Università e ricerca", "Scienza e innovazione", "Quantum Computing"]
 duration: 00:22:00
+guests: [{"antoniozoccoli": "antonio_zoccoli.jpg"}]
 ---
 
 ### PointerPicks

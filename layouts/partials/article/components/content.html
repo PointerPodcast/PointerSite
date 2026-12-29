@@ -2,6 +2,7 @@
 {{- /* Every episode page, in this order. The episode file holds only the description, the
        notes, `product` and `youtube`; the rest comes from data/links.yaml. */ -}}
 <section class="article-content pp-episode">
+    {{- partial "episode/about.html" . }}
     {{- with partial "description/paragraphs.html" .Params.description }}
     <h2 id="descrizione">Descrizione</h2>
     <div class="pp-description">

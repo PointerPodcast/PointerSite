@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=zUuJy5eaBoo
 artwork: pp151.jpeg
 tags: ["Community ed eventi", "Open source"]
 duration: 01:04:09
+guests: [{"nicolacorti": "nicola_corti.jpg"}]
 ---
 
 -   [Il podcast di Nicola](https://thebakery.dev/)

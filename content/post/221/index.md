@@ -18,6 +18,7 @@ type: episode
 artwork: pp221.png
 tags: ["Linux e self-hosting", "Strumenti e produttività"]
 duration: 01:15:24
+guests: [{"dariosalvati": "dario_salvati.jpg"}, {"lucabaggi": "luca_baggi.jpg"}]
 ---
 
 - [fzf](https://github.com/junegunn/fzf)

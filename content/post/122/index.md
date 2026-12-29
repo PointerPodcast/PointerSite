@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=hD7skftmRPs
 artwork: pp122.png
 tags: ["Sviluppo web e mobile", "Open source"]
 duration: 00:58:53
+guests: [{"lorenzosciandra": "lorenzo_sciandra.jpg"}]
 ---
 
 - [Il sito di Lorenzo](https://kelset.dev/)

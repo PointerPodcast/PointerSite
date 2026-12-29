@@ -12,6 +12,7 @@ youtube: https://www.youtube.com/watch?v=1912iy4hrWI
 artwork: pp104.jpeg
 tags: ["Startup e imprenditoria", "Blockchain e criptovalute"]
 duration: 00:24:12
+guests: [{"andreaferrero": "andrea_ferrero.jpg"}]
 ---
 
 - [Young Platform](https://youngplatform.com)

@@ -18,6 +18,7 @@ type: episode
 artwork: pp77.png
 tags: ["Linguaggi di programmazione", "Sviluppo web e mobile", "Open source"]
 duration: 01:13:36
+guests: [{"micheleriva": "michele_riva.jpg"}]
 ---
 
 - [Krabs](https://github.com/micheleriva/krabs)

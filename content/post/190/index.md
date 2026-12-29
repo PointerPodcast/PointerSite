@@ -25,6 +25,7 @@ product:
   - name: "Quantum Information Science - Il libro di Riccardo"
     url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
     note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
+guests: [{"francescovisin": "francesco_visin.jpg"}]
 ---
 
 - [Mediterranean Machine Learning (M2L) Summer School](https://www.m2lschool.org/)

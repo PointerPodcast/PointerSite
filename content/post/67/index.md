@@ -13,6 +13,7 @@ type: episode
 artwork: pp67.jpg
 tags: ["Linguaggi di programmazione", "Blockchain e criptovalute"]
 duration: 00:35:39
+guests: [{"filippocosta": "filippo_costa.jpg"}]
 ---
 
 - [Il profilo Github di Filippo](https://github.com/neysofu)

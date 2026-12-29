@@ -18,6 +18,7 @@ type: episode
 artwork: pp79.png
 tags: ["Serie TV, libri e musica", "Carriera e lavoro", "Blockchain e criptovalute"]
 duration: 00:57:15
+guests: [{"federicofavot": "federico_favot.jpg"}, {"edoardoscognamiglio": "edoardo_scognamiglio.jpg"}]
 ---
 
 - [Hacking Creativity](https://www.hacking-creativity.com/)

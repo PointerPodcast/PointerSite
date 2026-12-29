@@ -16,6 +16,7 @@ type: episode
 artwork: pp138.png
 tags: ["Etica e regolamentazione", "LLM e AI generativa", "Machine Learning e Data Science"]
 duration: 00:36:54
+guests: [{"federicobianchi": "federico_bianchi.jpg"}]
 ---
 
 -   [Il paper di Federico - Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large Scale](https://arxiv.org/abs/2211.03759)

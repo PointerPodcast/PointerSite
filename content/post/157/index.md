@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=eLvDwXF4DXg
 artwork: pp157.jpeg
 tags: ["Carriera e lavoro"]
 duration: 00:36:16
+guests: [{"michaeldiprisco": "michael_di_prisco.jpg"}]
 ---
 
 -   [Michael su Linkedin](https://www.linkedin.com/in/mdiprisco)

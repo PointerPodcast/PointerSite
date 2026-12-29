@@ -13,6 +13,7 @@ type: episode
 artwork: pp66.png
 tags: ["Hardware e dispositivi", "Startup e imprenditoria"]
 duration: 00:51:01
+guests: [{"pizzakeyboards": "pizza_keyboards.jpg"}]
 ---
 
 - [Pizza Keyboards su Instagram](https://www.instagram.com/pizzakeyboards/)

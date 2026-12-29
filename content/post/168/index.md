@@ -19,6 +19,7 @@ youtube: https://www.youtube.com/watch?v=S9nTopvkTGQ
 artwork: pp168.jpeg
 tags: ["Quantum Computing", "Università e ricerca", "Serie TV, libri e musica"]
 duration: 00:42:54
+guests: [{"riccardomanenti": "riccardo_manenti.jpg"}]
 ---
 
 - [Quantum Information Science - Il libro di Riccardo](https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&) e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8.

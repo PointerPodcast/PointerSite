@@ -13,6 +13,7 @@ type: episode
 artwork: pp71.png
 tags: ["Hardware e dispositivi", "Scienza e innovazione", "Startup e imprenditoria"]
 duration: 00:58:12
+guests: [{"federicofaggin": "federico_faggin.jpg"}]
 ---
 
 - [Silicio - il libro di Federico Faggin](https://www.amazon.it/dp/8804712589?tag=pointerpodc09-21)

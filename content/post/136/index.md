@@ -17,6 +17,7 @@ youtube: https://www.youtube.com/watch?v=NiJDlq8Sl5s
 artwork: pp136.jpeg
 tags: ["Open source", "Carriera e lavoro", "Etica e regolamentazione"]
 duration: 01:16:56
+guests: [{"lorenzopieri": "lorenzo_pieri.jpg"}]
 ---
 
 -   [Il sito di Lorenzo](https://404answernotfound.eu/)

@@ -12,6 +12,7 @@ youtube: https://www.youtube.com/watch?v=qvXy6a8SoBI
 artwork: pp105.png
 tags: ["Carriera e lavoro", "Università e ricerca", "Community ed eventi"]
 duration: 00:24:13
+guests: [{"matildepadovano": "matilde_padovano.jpg"}]
 ---
 
 - [Lead the Future](https://leadthefuture.tech/)

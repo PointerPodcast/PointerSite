@@ -25,6 +25,7 @@ product:
   - name: "Quantum Information Science - Il libro di Riccardo"
     url: "https://global.oup.com/academic/product/quantum-information-science-9780198787488?cc=it&lang=en&"
     note: "e il codice sconto per acquistarlo ad un prezzo scontato: ASPROMP8."
+guests: [{"alessandroromano": "alessandro_romano.jpg"}]
 ---
 
 - [Alessandro su Linkedin](https://www.linkedin.com/in/alessandro-romano-1990/)

@@ -18,6 +18,7 @@ type: episode
 artwork: pp76.png
 tags: ["LLM e AI generativa", "Università e ricerca", "Machine Learning e Data Science"]
 duration: 00:38:38
+guests: [{"andreamadotto": "andrea_madotto.jpg"}]
 ---
 
 - [Language Models are Few-shot Multilingual Learners](https://arxiv.org/abs/2109.07684)

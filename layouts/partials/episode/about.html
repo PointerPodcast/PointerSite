@@ -1,0 +1,41 @@
+{{- /* Who is in the episode and what it is about, above the description: each guest by name,
+       linked to their page, and each topic, linked to /tags/<slug>/. A guest without a photo
+       (no image named, or no such file) is shown by name only. Styles: static/scss/custom.scss. */ -}}
+{{- $guests := slice -}}
+{{- range .Params.guests -}}
+  {{- range $key, $file := . -}}
+    {{- with trim $key " " -}}
+      {{- $name := . -}}
+      {{- with site.GetPage (printf "/page/guests/%s/%s.md" . .) -}}{{- $name = .Title -}}{{- end -}}
+      {{- with index hugo.Data.guests . -}}{{- $name = .Name -}}{{- end -}}
+      {{- $photo := false -}}
+      {{- if $file -}}{{- $photo = resources.Get (print "guest_images/" $file) -}}{{- end -}}
+      {{- $guests = $guests | append (dict "slug" . "name" $name "photo" $photo) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $topics := .GetTerms "tags" -}}
+{{- if or $guests $topics }}
+<div class="pp-about">
+  {{- with $guests }}
+  <div class="pp-about__group">
+    <h2 class="pp-about__label" id="ospiti">{{ cond (eq (len .) 1) "Ospite" "Ospiti" }}</h2>
+    <ul class="pp-guests">
+      {{- range . }}
+      <li><a href="/guests/{{ .slug }}">{{ with .photo }}<img src="{{ .RelPermalink }}" alt="" width="44" height="44">{{ end }}<span>{{ .name }}</span></a></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+  {{- with $topics }}
+  <div class="pp-about__group">
+    <h2 class="pp-about__label" id="argomenti">{{ cond (eq (len .) 1) "Argomento" "Argomenti" }}</h2>
+    <ul class="pp-topics">
+      {{- range . }}
+      <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+</div>
+{{- end }}
