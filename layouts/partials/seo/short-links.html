@@ -1,0 +1,51 @@
+{{- /* Short episode links: pointerpodcast.it/315 opens episode 315. GitHub Pages cannot
+       redirect, so every page with a whole number in `episode` gets a redirect page at
+       /<number>/. No robots noindex: it would contradict the canonical link to the episode.
+       No <body>, so the site checks treat it as a redirect and not as a page.
+       A number used twice, or an address already taken, stops the build.
+       Call it with partialCached and no variant, so that it runs once per build. */ -}}
+
+{{- /* Every address already taken by a page or by one of its aliases. */ -}}
+{{- $taken := dict -}}
+{{- range $page := site.Pages -}}
+  {{- $name := $page.Title -}}
+  {{- with $page.File }}{{ $name = .Path }}{{ end -}}
+  {{- with $page.RelPermalink -}}
+    {{- $taken = merge $taken (dict (strings.TrimPrefix ("/" | relURL) . | strings.TrimSuffix "/") $name) -}}
+  {{- end -}}
+  {{- range $alias := $page.Aliases -}}
+    {{- if not (hasPrefix $alias "/") }}{{ $alias = path.Join $page.RelPermalink ".." $alias }}{{ end -}}
+    {{- $taken = merge $taken (dict (strings.Trim $alias "/") $name) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $used := dict -}}
+{{- range $page := site.RegularPages -}}
+  {{- $number := printf "%v" $page.Params.episode -}}
+  {{- if findRE `^[0-9]+$` $number -}}
+    {{- $number = replaceRE `^0+([0-9])` "$1" $number -}}
+    {{- $name := $page.Title -}}
+    {{- with $page.File }}{{ $name = .Path }}{{ end -}}
+    {{- if isset $used $number -}}
+      {{- errorf "Link brevi: il numero di episodio %s è usato da due puntate (%s e %s): correggi il campo episode." $number (index $used $number) $name -}}
+    {{- else if isset $taken $number -}}
+      {{- errorf "Link brevi: l'indirizzo /%s/ è già usato dalla pagina %s, quindi la puntata %s non può avere il link breve." $number (index $taken $number) $name -}}
+    {{- else if fileExists (printf "static/%s" $number) -}}
+      {{- errorf "Link brevi: l'indirizzo /%s/ è già usato da static/%s, quindi la puntata %s non può avere il link breve." $number $number $name -}}
+    {{- else -}}
+      {{- $html := printf `<!DOCTYPE html>
+<html lang="it-it">
+<head>
+<meta charset="utf-8">
+<title>Puntata %[2]s</title>
+<link rel="canonical" href="%[1]s">
+<meta http-equiv="refresh" content="0; url=%[1]s">
+</head>
+<a href="%[1]s">Vai alla puntata %[2]s</a>
+</html>
+` $page.Permalink $number -}}
+      {{- (resources.FromString (printf "%s/index.html" $number) $html).Publish -}}
+    {{- end -}}
+    {{- $used = merge $used (dict $number $name) -}}
+  {{- end -}}
+{{- end -}}

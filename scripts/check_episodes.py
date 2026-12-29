@@ -239,6 +239,17 @@ def audio_url(name, root):
     return found.group(1) + urllib.parse.quote(name) if found else None
 
 
+def same_episode(path, root, number):
+    """Other episode files with this number: they would share the short link /<number>/."""
+    found = []
+    for other in all_episodes(root):
+        if os.path.abspath(other) != os.path.abspath(path):
+            fields = parse(read(other))[0] or {}
+            if re.fullmatch(r"\d+", fields.get("episode", "")) and int(fields["episode"]) == number:
+                found.append(os.path.relpath(other, root).replace(os.sep, "/"))
+    return found
+
+
 def check_file(path, root=REPO_ROOT, probe=None):
     """Returns (errors, warnings) for one Markdown file under content/post."""
     if os.path.islink(path):
@@ -276,8 +287,12 @@ def check_file(path, root=REPO_ROOT, probe=None):
     if episode:
         if not re.fullmatch(r"\d+", episode):
             errors.append("episode deve essere un numero intero, trovato: %s" % episode)
-        elif numbered and int(episode) != int(folder):
-            warnings.append("episode è %s ma la cartella è %s" % (episode, folder))
+        else:
+            if numbered and int(episode) != int(folder):
+                warnings.append("episode è %s ma la cartella è %s" % (episode, folder))
+            for other in same_episode(path, root, int(episode)):
+                errors.append("episode %d è già usato da %s: il link breve /%d/ può portare a una sola puntata"
+                              % (int(episode), other, int(episode)))
 
     if fields.get("type") not in (None, "", "episode"):
         errors.append("type deve essere episode, trovato: %s" % fields["type"])
