@@ -1,6 +1,6 @@
 /* In-site navigation: fetch the next page and swap its content, so the <audio> element survives.
    Anything unexpected falls back to a normal page load.
-   Plausible and Umami count a page view on pushState and popstate, so each navigation changes the URL once. */
+   Umami counts a page view on pushState and popstate, so each navigation changes the URL once. */
 (function () {
   'use strict';
   const TIMEOUT = 15000;
