@@ -2,7 +2,8 @@
 {{- $number := partial "seo/page-number.html" . -}}
 {{- $title := strings.FirstUpper .Title -}}
 {{- if eq .Kind "term" -}}
-  {{- $title = printf "%s: %s" (title .Data.Singular) $title -}}
+  {{- $kind := cond (eq .Data.Singular "category") "Categoria" (title .Data.Singular) -}}
+  {{- $title = printf "%s: %s" $kind $title -}}
 {{- end -}}
 {{- if .IsHome -}}
   {{- $title = site.Params.seo.title -}}

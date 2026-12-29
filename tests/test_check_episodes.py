@@ -338,6 +338,7 @@ class CommandLine(Base):
         write(self.root, "content/post/4/transcript.json", "[]")
         os.remove(os.path.join(self.root, "content/post/3/index.md"))
         write(self.root, "content/post/città/index.md", "---\n---\n")
+        write(self.root, "content/post/_index.md", "---\ntitle: Post\n---\n")
         git("add", "-A")
         git("commit", "-qm", "change")
         found = [os.path.relpath(p, self.root) for p in ce.changed_episodes(self.root, "HEAD^1")]

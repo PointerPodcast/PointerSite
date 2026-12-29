@@ -85,7 +85,7 @@
   }
 
   function renderMeta(scope, ep) {
-    $$('[data-pp="art"]', scope).forEach(img => { if (img.getAttribute('src') !== ep.art) img.src = ep.art; });
+    $$('[data-pp="art"]', scope).forEach(img => { if (img.getAttribute('src') !== ep.art) img.src = ep.art; img.alt = `Copertina della puntata ${ep.title}`; });
     $$('[data-pp="title"]', scope).forEach(a => { a.textContent = ep.title; a.setAttribute('href', ep.url); });
   }
 
