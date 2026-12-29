@@ -1,0 +1,40 @@
+{{- /* All episodes in number order, built once for the whole site (partialCached), so each page
+       does not have to scan every other one. An episode without a number goes right after the
+       last numbered one published before it. */ -}}
+{{- $unsorted := slice -}}
+{{- $last := 0.0 -}}
+{{- range (where (where site.RegularPages "Section" "post") "Type" "episode").ByDate -}}
+  {{- $number := add $last 0.5 -}}
+  {{- with .Params.episode -}}
+    {{- $number = float . -}}
+    {{- $last = $number -}}
+  {{- end -}}
+
+  {{- /* What this episode can share with another one. Empty guest slugs and tags do not count. */ -}}
+  {{- $terms := slice -}}
+  {{- range .Params.guests -}}
+    {{- range $slug, $image := . -}}
+      {{- with trim $slug " " -}}{{- $terms = $terms | append (printf "guest:%s" (lower .)) -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range .Params.tags -}}
+    {{- with trim . " " -}}{{- $terms = $terms | append (printf "tag:%s" (lower .)) -}}{{- end -}}
+  {{- end -}}
+
+  {{- $unsorted = $unsorted | append (dict
+        "key" (printf "%09.1f|%s|%s" $number (.Date.Format "20060102150405") .Path)
+        "page" . "terms" (uniq $terms) "hidden" (eq .Params.hidden true)) -}}
+{{- end -}}
+
+{{- $episodes := sort $unsorted "key" -}}
+{{- $positions := dict -}}
+{{- $sharing := dict -}}
+{{- range $i, $episode := $episodes -}}
+  {{- $positions = merge $positions (dict $episode.page.Path $i) -}}
+  {{- if not $episode.hidden -}}
+    {{- range $term := $episode.terms -}}
+      {{- $sharing = merge $sharing (dict $term ((index $sharing $term | default slice) | append $i)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "episodes" $episodes "positions" $positions "sharing" $sharing -}}
