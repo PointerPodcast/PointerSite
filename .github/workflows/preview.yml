@@ -69,8 +69,8 @@ jobs:
       # Done on the built files: some old pages in static/ carry the script too.
       - name: Remove analytics, so preview visits don't count in the site statistics
         run: |
-          find public -name '*.html' -exec sed -i -E 's#<script[^>]*(plausible\.pointerpodcast\.it|cloud\.umami\.is)[^>]*></script>##g' {} +
-          ! grep -rqE 'plausible\.pointerpodcast\.it|cloud\.umami\.is' public --include='*.html'
+          find public -name '*.html' -exec sed -i -E 's#<script[^>]*cloud\.umami\.is[^>]*></script>##g' {} +
+          ! grep -rqE 'cloud\.umami\.is' public --include='*.html'
       - name: Publish preview
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

@@ -468,8 +468,8 @@ def c7(site):
             probs.append("%s: extra <audio> element" % rel)
         if html.count('id="pp-audio"') != 1:
             probs.append("%s: expected one shared player" % rel)
-        if html.count("plausible.js") != 1:
-            probs.append("%s: expected the analytics script once" % rel)
+        if "plausible.js" in html:
+            probs.append("%s: old Plausible script still present" % rel)
         if html.count("cloud.umami.is/script.js") != 1:
             probs.append("%s: expected the Umami script once" % rel)
     if cards != episode_count():

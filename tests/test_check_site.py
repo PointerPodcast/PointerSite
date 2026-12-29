@@ -121,7 +121,7 @@ class HomePlayerCheckTest(unittest.TestCase):
         path = self.site / folder
         path.mkdir(parents=True, exist_ok=True)
         (path / "index.html").write_text(
-            '<body><script src="plausible.js"></script><script src="https://cloud.umami.is/script.js"></script>'
+            '<body><script src="https://cloud.umami.is/script.js"></script>'
             '%s<audio id="pp-audio"></audio></body>' % content,
             encoding="utf-8")
 
@@ -130,6 +130,10 @@ class HomePlayerCheckTest(unittest.TestCase):
         self.page("page/2", "")
         self.assertEqual(check_site.c7(str(self.site)), [])
         self.assertEqual(check_site.c8(str(self.site)), [])
+
+    def test_the_old_plausible_script_fails(self):
+        self.page("", card("/p/uno/", transcript=True) + '<script src="plausible.js"></script>')
+        self.assertIn("index.html: old Plausible script still present", check_site.c7(str(self.site)))
 
     def test_the_home_needs_its_featured_player(self):
         self.page("", "")
