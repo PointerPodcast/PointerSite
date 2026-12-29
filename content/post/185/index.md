@@ -14,6 +14,7 @@ podcast: pointer185.mp3
 podcast_bytes: 35684232
 type: episode
 artwork: pp185.png
+tags: ["Carriera e lavoro", "Open source", "Strumenti e produttività"]
 duration: 01:13:46
 product:
   - name: "Pearls of Algorithm Engineering"

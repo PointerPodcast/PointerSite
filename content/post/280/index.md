@@ -14,6 +14,7 @@ podcast: pointer280.mp3
 podcast_bytes: 25127063
 type: episode
 artwork: pp280.png
+tags: ["LLM e AI generativa"]
 duration: 00:51:16
 product:
   - name: "Build a Large Language Model from Scratch"

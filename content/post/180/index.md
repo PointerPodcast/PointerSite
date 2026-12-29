@@ -16,6 +16,7 @@ podcast: pointer180.mp3
 podcast_bytes: 31171374
 type: episode
 artwork: pp180.png
+tags: ["Big tech", "LLM e AI generativa", "Etica e regolamentazione"]
 duration: 01:04:21
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -19,6 +19,7 @@ podcast_bytes: 48639737
 type: episode
 guests: [{"remoandreoli": "remo_andreoli.jpg"}]
 artwork: remo.jpg
+tags: ["Università e ricerca", "Sviluppo web e mobile"]
 duration: 00:33:26
 ---
 

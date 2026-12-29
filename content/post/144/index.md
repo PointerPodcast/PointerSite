@@ -15,6 +15,7 @@ podcast_bytes: 22922568
 type: episode
 youtube: https://www.youtube.com/watch?v=w_k8_p43U98
 artwork: pp144.jpeg
+tags: ["Linux e self-hosting", "Strumenti e produttività"]
 duration: 00:47:31
 ---
 

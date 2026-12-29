@@ -14,6 +14,7 @@ podcast: pointer189.mp3
 podcast_bytes: 20361502
 type: episode
 artwork: pp189.png
+tags: ["LLM e AI generativa", "Quantum Computing", "Etica e regolamentazione"]
 duration: 00:41:47
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -15,6 +15,7 @@ podcast_bytes: 25925693
 type: episode
 youtube: https://www.youtube.com/watch?v=uLOy-O2OiRE
 artwork: pp179.png
+tags: ["Università e ricerca", "Scienza e innovazione"]
 duration: 00:53:25
 product:
   - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"

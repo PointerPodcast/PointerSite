@@ -14,6 +14,7 @@ type: episode
 guests: [{"federicopoloni": "federico_poloni.jpg"}]
 artwork: default.jpg
 
+tags: ["Università e ricerca", "Scienza e innovazione", "Hardware e dispositivi"]
 duration: 00:49:03
 ---
 

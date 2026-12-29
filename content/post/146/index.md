@@ -17,6 +17,7 @@ podcast_bytes: 34849748
 type: episode
 youtube: https://www.youtube.com/watch?v=d7dQsPVNvRk
 artwork: pp146.jpeg
+tags: ["Serie TV, libri e musica", "Big tech"]
 duration: 01:11:58
 ---
 

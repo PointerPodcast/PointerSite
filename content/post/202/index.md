@@ -15,6 +15,7 @@ podcast_bytes: 29027331
 type: episode
 youtube: https://www.youtube.com/watch?v=HoopnM2gCIA
 artwork: pp202.jpeg
+tags: ["Etica e regolamentazione", "LLM e AI generativa"]
 duration: 01:00:10
 product:
   - name: "Pearls of Algorithm Engineering"

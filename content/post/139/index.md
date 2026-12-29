@@ -15,6 +15,7 @@ podcast_bytes: 28899690
 type: episode
 youtube: https://www.youtube.com/watch?v=HgyISed5G3E
 artwork: pp139.png
+tags: ["Strumenti e produttività", "Linguaggi di programmazione"]
 duration: 00:59:41
 ---
 

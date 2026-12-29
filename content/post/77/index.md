@@ -16,6 +16,7 @@ podcast: pointer77.mp3
 podcast_bytes: 35606934
 type: episode
 artwork: pp77.png
+tags: ["Linguaggi di programmazione", "Sviluppo web e mobile", "Open source"]
 duration: 01:13:36
 ---
 

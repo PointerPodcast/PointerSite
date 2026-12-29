@@ -14,6 +14,7 @@ podcast: pointer208.mp3
 podcast_bytes: 23870490
 type: episode
 artwork: pp208.jpeg
+tags: ["LLM e AI generativa", "Community ed eventi", "Strumenti e produttività", "Serie TV, libri e musica"]
 duration: 00:49:36
 product:
   - name: "Pearls of Algorithm Engineering"

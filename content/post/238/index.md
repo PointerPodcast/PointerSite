@@ -14,6 +14,7 @@ podcast: pointer238.mp3
 podcast_bytes: 31755329
 type: episode
 artwork: pp238.png
+tags: ["Etica e regolamentazione", "Big tech", "Hardware e dispositivi"]
 duration: 01:05:06
 ---
 

@@ -13,6 +13,7 @@ podcast_bytes: 94499949
 type: episode
 guests: [{"priscillaraucci": "priscilla_raucci.jpg"}]
 artwork: prisci.jpg
+tags: ["Università e ricerca", "Carriera e lavoro"]
 duration: 01:05:17
 ---
 

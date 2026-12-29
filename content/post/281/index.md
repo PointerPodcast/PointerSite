@@ -14,6 +14,7 @@ podcast: pointer281.mp3
 podcast_bytes: 26228896
 type: episode
 artwork: pp281.jpeg
+tags: ["LLM e AI generativa", "Agenti AI", "Etica e regolamentazione"]
 duration: 00:54:21
 product:
   - name: "Build a Large Language Model from Scratch"

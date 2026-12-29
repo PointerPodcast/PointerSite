@@ -14,6 +14,7 @@ podcast: pointer258.mp3
 podcast_bytes: 24074724
 type: episode
 artwork: pp258.jpeg
+tags: ["LLM e AI generativa", "Agenti AI", "Strumenti e produttività"]
 duration: 00:49:48
 ---
 

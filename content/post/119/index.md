@@ -15,6 +15,7 @@ podcast_bytes: 35409993
 type: episode
 youtube: https://www.youtube.com/watch?v=idP-COgoi9A
 artwork: pp119.png
+tags: ["Sviluppo web e mobile", "Open source", "Carriera e lavoro"]
 duration: 01:12:41
 ---
 

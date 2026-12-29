@@ -14,6 +14,7 @@ podcast: pointer239.mp3
 podcast_bytes: 27029633
 type: episode
 artwork: pp239.jpeg
+tags: ["Agenti AI", "Big tech", "Gaming"]
 duration: 00:55:15
 ---
 

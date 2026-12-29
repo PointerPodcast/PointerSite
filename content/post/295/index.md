@@ -14,6 +14,7 @@ podcast: pointer295.mp3
 podcast_bytes: 21842945
 type: episode
 artwork: pp295.jpeg
+tags: ["Strumenti e produttività", "Quantum Computing", "Agenti AI"]
 duration: 00:44:26
 product:
   - name: "MacBook Neo"

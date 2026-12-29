@@ -17,6 +17,7 @@ podcast_bytes: 46862769
 type: episode
 youtube: https://www.youtube.com/watch?v=v6_jbgowF4A
 artwork: pp163.png
+tags: ["Linguaggi di programmazione", "Open source", "Sviluppo web e mobile"]
 duration: 01:37:04
 ---
 

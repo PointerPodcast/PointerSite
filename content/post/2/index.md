@@ -12,6 +12,7 @@ podcast: Pointer2.mp3
 podcast_bytes: 51201617
 type: episode
 artwork: default.jpg
+tags: ["Quantum Computing", "Blockchain e criptovalute", "Big tech", "Cybersecurity"]
 duration: 00:35:35
 ---
 

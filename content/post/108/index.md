@@ -10,6 +10,7 @@ podcast_bytes: 21252471
 type: episode
 youtube: https://www.youtube.com/watch?v=DZetososKWk
 artwork: pp108.jpeg
+tags: ["Open source", "Sviluppo web e mobile", "Linguaggi di programmazione", "Community ed eventi"]
 duration: 00:43:56
 ---
 

@@ -12,6 +12,7 @@ podcast: Pointer11.mp3
 podcast_bytes: 66252395
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Quantum Computing", "Strumenti e produttività"]
 duration: 00:46:04
 ---
 

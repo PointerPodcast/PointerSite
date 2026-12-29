@@ -12,6 +12,7 @@ podcast: Pointer14.mp3
 podcast_bytes: 100832915
 type: episode
 artwork: default.jpg
+tags: ["Privacy", "Hardware e dispositivi", "Cybersecurity"]
 duration: 01:10:07
 ---
 

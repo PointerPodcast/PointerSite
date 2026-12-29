@@ -15,6 +15,7 @@ podcast_bytes: 44833116
 type: episode
 youtube: https://www.youtube.com/watch?v=UifeNZaf3YU
 artwork: pp127.jpeg
+tags: ["Big tech", "Linguaggi di programmazione"]
 duration: 01:33:10
 ---
 

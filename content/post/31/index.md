@@ -14,6 +14,7 @@ type: episode
 guests: [{"mauromurru": "mauro_murru.jpg"}]
 artwork: default.jpg
 
+tags: ["Carriera e lavoro", "Linguaggi di programmazione", "Community ed eventi", "Open source"]
 duration: 01:52:39
 ---
 

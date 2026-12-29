@@ -11,6 +11,7 @@ podcast: pointer86.mp3
 podcast_bytes: 23690404
 type: episode
 artwork: pp86.png
+tags: ["Strumenti e produttività", "Quantum Computing", "Hardware e dispositivi", "Gaming"]
 duration: 00:48:49
 ---
 

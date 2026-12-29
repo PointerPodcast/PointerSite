@@ -14,6 +14,7 @@ podcast: pointer237.mp3
 podcast_bytes: 21813621
 type: episode
 artwork: pp237.png
+tags: ["LLM e AI generativa", "Big tech", "Quantum Computing"]
 duration: 00:44:42
 ---
 

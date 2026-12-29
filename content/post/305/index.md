@@ -14,6 +14,7 @@ podcast: pointer305.mp3
 podcast_bytes: 20044271
 type: episode
 artwork: default.jpg
+tags: ["Agenti AI", "Cybersecurity"]
 duration: 00:41:37
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

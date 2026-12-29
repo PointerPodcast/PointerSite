@@ -15,6 +15,7 @@ podcast_bytes: 62390852
 type: episode
 youtube: https://www.youtube.com/watch?v=lc1P1s0hBOo
 artwork: pp133.png
+tags: ["Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 02:09:27
 ---
 

@@ -15,6 +15,7 @@ podcast_bytes: 30015619
 type: episode
 youtube: https://www.youtube.com/watch?v=pM5lF3Yuuz4
 artwork: pp209.png
+tags: ["Machine Learning e Data Science", "Linguaggi di programmazione", "Open source"]
 duration: 01:01:32
 product:
   - name: "Pearls of Algorithm Engineering"

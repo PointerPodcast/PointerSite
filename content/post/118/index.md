@@ -15,6 +15,7 @@ podcast_bytes: 29016171
 type: episode
 youtube: https://www.youtube.com/watch?v=HELfWHfNtnQ
 artwork: pp118.png
+tags: ["Linguaggi di programmazione", "Sviluppo web e mobile", "Carriera e lavoro"]
 duration: 00:59:21
 ---
 

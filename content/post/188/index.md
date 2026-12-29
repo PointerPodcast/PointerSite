@@ -14,6 +14,7 @@ podcast: pointer188.mp3
 podcast_bytes: 25452421
 type: episode
 artwork: pp188.png
+tags: ["Machine Learning e Data Science", "LLM e AI generativa", "Blockchain e criptovalute", "Serie TV, libri e musica"]
 duration: 00:52:17
 product:
   - name: "Pearls of Algorithm Engineering"

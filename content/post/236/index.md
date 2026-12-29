@@ -16,6 +16,7 @@ podcast: pointer236.mp3
 podcast_bytes: 28371523
 type: episode
 artwork: pp236.png
+tags: ["Serie TV, libri e musica", "Gaming", "Hardware e dispositivi"]
 duration: 00:58:03
 ---
 

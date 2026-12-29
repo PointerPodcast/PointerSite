@@ -16,6 +16,7 @@ podcast: pointer217.mp3
 podcast_bytes: 23205534
 type: episode
 artwork: pp217.png
+tags: ["LLM e AI generativa", "Startup e imprenditoria", "Hardware e dispositivi"]
 duration: 00:44:23
 ---
 

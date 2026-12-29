@@ -14,6 +14,7 @@ podcast: pointer257.mp3
 podcast_bytes: 29509592
 type: episode
 artwork: pp257.jpeg
+tags: ["Agenti AI", "Università e ricerca", "Strumenti e produttività"]
 duration: 01:00:25
 ---
 

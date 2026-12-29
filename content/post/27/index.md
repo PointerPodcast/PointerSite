@@ -13,6 +13,7 @@ podcast_bytes: 107400956
 type: episode
 guests: [{"emanueltesoriello": "emanuel_tesoriello.jpg"}]
 artwork: default.jpg
+tags: ["Sviluppo web e mobile", "Startup e imprenditoria"]
 duration: 01:14:27
 ---
 

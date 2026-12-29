@@ -14,6 +14,7 @@ podcast: pointer251.mp3
 podcast_bytes: 37416257
 type: episode
 artwork: default.jpg
+tags: ["Agenti AI", "Cybersecurity", "Hardware e dispositivi", "LLM e AI generativa"]
 duration: 01:16:53
 ---
 

@@ -17,6 +17,7 @@ podcast_bytes: 15769478
 type: episode
 youtube: https://www.youtube.com/watch?v=JSgSxgaai8g
 artwork: pp94.jpeg
+tags: ["Etica e regolamentazione", "Machine Learning e Data Science", "Università e ricerca"]
 duration: 00:32:32
 ---
 

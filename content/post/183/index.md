@@ -15,6 +15,7 @@ podcast_bytes: 35406463
 type: episode
 youtube: https://www.youtube.com/watch?v=vrf4_XMSlE0
 artwork: pp183.png
+tags: ["LLM e AI generativa", "Open source"]
 duration: 01:13:12
 product:
   - name: "Pearls of Algorithm Engineering"

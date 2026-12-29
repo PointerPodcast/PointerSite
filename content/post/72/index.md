@@ -18,6 +18,7 @@ podcast: pointer72.mp3
 podcast_bytes: 23430280
 type: episode
 artwork: pp72.png
+tags: ["Startup e imprenditoria"]
 duration: 00:47:44
 ---
 

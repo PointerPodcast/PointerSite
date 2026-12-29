@@ -21,5 +21,6 @@ podcast_bytes: 84855824
 type: episode
 guests: [{"ceciliapanigutti": "cecilia_panigutti.jpg"}, {"mattiasetzu": "mattia_setzu.jpg"}]
 artwork: pp56.jpg
+tags: ["Machine Learning e Data Science", "Etica e regolamentazione", "Università e ricerca"]
 duration: 00:58:35
 ---

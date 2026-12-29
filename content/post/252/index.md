@@ -18,6 +18,7 @@ podcast: pointer252.mp3
 podcast_bytes: 25774623
 type: episode
 artwork: pp252.png
+tags: ["LLM e AI generativa", "Carriera e lavoro", "Etica e regolamentazione", "Hardware e dispositivi"]
 duration: 00:52:45
 ---
 

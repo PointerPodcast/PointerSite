@@ -14,6 +14,7 @@ podcast: pointer186.mp3
 podcast_bytes: 23277317
 type: episode
 artwork: pp186.png
+tags: ["Etica e regolamentazione", "Gaming", "LLM e AI generativa", "Serie TV, libri e musica"]
 duration: 00:47:52
 product:
   - name: "Pearls of Algorithm Engineering"

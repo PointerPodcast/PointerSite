@@ -11,6 +11,7 @@ podcast: pointer65.mp3
 podcast_bytes: 30852819
 type: episode
 artwork: pp65.png
+tags: ["Quantum Computing", "Privacy", "Blockchain e criptovalute", "Scienza e innovazione"]
 duration: 01:03:15
 ---
 

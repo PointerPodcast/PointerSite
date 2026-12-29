@@ -12,6 +12,7 @@ podcast: Pointer08.mp3
 podcast_bytes: 95815894
 type: episode
 artwork: default.jpg
+tags: ["Cybersecurity", "Hardware e dispositivi", "Serie TV, libri e musica", "Blockchain e criptovalute"]
 duration: 01:06:37
 ---
 

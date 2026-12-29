@@ -20,6 +20,7 @@ podcast_bytes: 56980285
 type: episode
 guests: [{"riccardocipolleschi": "riccardo_cipolleschi.jpg"}]
 artwork: pp57.jpg
+tags: ["Sviluppo web e mobile", "Linguaggi di programmazione", "Carriera e lavoro"]
 duration: 00:39:12
 ---
 

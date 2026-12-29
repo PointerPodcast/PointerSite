@@ -14,6 +14,7 @@ podcast: pointer178.mp3
 podcast_bytes: 26315535
 type: episode
 artwork: pp178.jpeg
+tags: ["LLM e AI generativa", "Blockchain e criptovalute", "Serie TV, libri e musica"]
 duration: 00:54:02
 product:
   - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"

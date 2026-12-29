@@ -15,6 +15,7 @@ podcast_bytes: 37045872
 type: episode
 youtube: https://www.youtube.com/watch?v=NiJDlq8Sl5s
 artwork: pp136.jpeg
+tags: ["Open source", "Carriera e lavoro", "Etica e regolamentazione"]
 duration: 01:16:56
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer287.mp3
 podcast_bytes: 31006385
 type: episode
 artwork: pp287.png
+tags: ["Cybersecurity", "Quantum Computing", "LLM e AI generativa"]
 duration: 01:03:31
 product:
   - name: "MacBook Neo"

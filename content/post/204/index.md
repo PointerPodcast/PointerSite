@@ -15,6 +15,7 @@ podcast_bytes: 27540157
 type: episode
 youtube: https://www.youtube.com/watch?v=x_P-0quauc4
 artwork: pp204.png
+tags: ["Big tech", "Privacy", "Carriera e lavoro"]
 duration: 00:57:14
 product:
   - name: "Pearls of Algorithm Engineering"

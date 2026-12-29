@@ -14,6 +14,7 @@ podcast: pointer269.mp3
 podcast_bytes: 17571405
 type: episode
 artwork: pp268.jpeg
+tags: ["Blockchain e criptovalute"]
 duration: 00:36:30
 product:
   - name: "iPhone 17 Pro"

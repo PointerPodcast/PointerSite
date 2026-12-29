@@ -11,5 +11,6 @@ podcast: Pointer20.mp3
 podcast_bytes: 85960274
 type: episode
 artwork: default.jpg
+tags: ["Strumenti e produttività", "Hardware e dispositivi"]
 duration: 00:59:46
 ---

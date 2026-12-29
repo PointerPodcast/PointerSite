@@ -21,6 +21,7 @@ podcast_bytes: 41238684
 type: episode
 youtube: https://www.youtube.com/watch?v=lVueNu5Gah4
 artwork: pp162.png
+tags: ["Machine Learning e Data Science", "Privacy", "Big tech"]
 duration: 01:25:24
 ---
 

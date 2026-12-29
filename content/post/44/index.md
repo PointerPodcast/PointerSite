@@ -12,6 +12,7 @@ podcast: pointer44.mp3
 podcast_bytes: 47328422
 type: episode
 artwork: pp44.jpg
+tags: ["Community ed eventi", "Carriera e lavoro"]
 duration: 00:32:30
 ---
 
