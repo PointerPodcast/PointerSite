@@ -16,6 +16,7 @@ podcast: pointer223.mp3
 podcast_bytes: 23552587
 type: episode
 artwork: default.jpg
+tags: ["Etica e regolamentazione", "Hardware e dispositivi", "LLM e AI generativa", "Big tech"]
 duration: 00:48:55
 ---
 

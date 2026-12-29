@@ -12,6 +12,7 @@ podcast_bytes: 41767691
 type: episode
 youtube: https://www.youtube.com/watch?v=tw0P3x9mJXM
 artwork: pp98.jpeg
+tags: ["Sviluppo web e mobile", "Community ed eventi", "Etica e regolamentazione"]
 duration: 01:26:41
 ---
 

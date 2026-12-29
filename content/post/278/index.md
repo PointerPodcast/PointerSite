@@ -15,6 +15,7 @@ podcast_bytes: 20856954
 type: episode
 youtube: https://www.youtube.com/watch?v=B2WdPyyC57k
 artwork: pp278.jpeg
+tags: ["LLM e AI generativa", "Cybersecurity", "Agenti AI", "Strumenti e produttività"]
 duration: 00:42:58
 product:
   - name: "Build a Large Language Model from Scratch"

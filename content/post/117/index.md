@@ -14,6 +14,7 @@ podcast: pointer117.mp3
 podcast_bytes: 27985803
 type: episode
 artwork: pp117.png
+tags: ["Blockchain e criptovalute", "LLM e AI generativa", "Serie TV, libri e musica", "Etica e regolamentazione"]
 duration: 00:57:13
 ---
 

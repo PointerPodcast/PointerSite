@@ -10,6 +10,7 @@ podcast: pointer299_bis.mp3
 podcast_bytes: 24408889
 type: episode
 artwork: pp299_bis.png
+tags: ["Privacy", "Etica e regolamentazione", "Big tech"]
 duration: 00:49:45
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

@@ -9,6 +9,7 @@ categories:
 
 podcast: trailer.mp3
 podcast_bytes: 4575667
+tags: ["Community ed eventi"]
 duration: 00:01:54
 type: episode
 artwork: default.jpg

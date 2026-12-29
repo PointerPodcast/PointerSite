@@ -14,6 +14,7 @@ podcast: pointer192.mp3
 podcast_bytes: 28942777
 type: episode
 artwork: pp192.jpeg
+tags: ["Big tech", "Hardware e dispositivi", "Scienza e innovazione"]
 duration: 00:59:43
 product:
   - name: "Pearls of Algorithm Engineering"

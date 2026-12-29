@@ -16,6 +16,7 @@ podcast: pointer205.mp3
 podcast_bytes: 21267571
 type: episode
 artwork: pp205.png
+tags: ["Strumenti e produttività", "LLM e AI generativa", "Big tech"]
 duration: 00:43:14
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -17,7 +17,7 @@ guests:
         { "michelegrossi": "michele_grossi.jpg" },
     ]
 artwork: default.jpg
-tags: ["Quantum Computing"]
+tags: ["Quantum Computing", "Scienza e innovazione"]
 duration: 00:57:28
 ---
 

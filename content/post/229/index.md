@@ -14,6 +14,7 @@ podcast: pointer229.mp3
 podcast_bytes: 23567903
 type: episode
 artwork: default.jpg
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Strumenti e produttività"]
 duration: 00:48:02
 ---
 

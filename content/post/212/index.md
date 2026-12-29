@@ -14,6 +14,7 @@ podcast: pointer212.mp3
 podcast_bytes: 25665703
 type: episode
 artwork: default.jpg
+tags: ["Università e ricerca", "LLM e AI generativa", "Hardware e dispositivi"]
 duration: 00:52:24
 ---
 

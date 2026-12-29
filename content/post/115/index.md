@@ -15,7 +15,7 @@ podcast_bytes: 27807484
 type: episode
 youtube: https://www.youtube.com/watch?v=UNsu8b4oUSs
 artwork: pp115.png
-tags: ["Quantum Computing"]
+tags: ["Quantum Computing", "Hardware e dispositivi", "Carriera e lavoro"]
 duration: 00:56:50
 ---
 

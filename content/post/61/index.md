@@ -14,6 +14,7 @@ podcast: pointer61.mp3
 podcast_bytes: 27494830
 type: episode
 artwork: artwork_pp61.jpg
+tags: ["Strumenti e produttività", "Blockchain e criptovalute", "Quantum Computing", "Hardware e dispositivi"]
 duration: 00:56:11
 ---
 

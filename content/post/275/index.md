@@ -16,6 +16,7 @@ podcast: pointer275.mp3
 podcast_bytes: 20641502
 type: episode
 artwork: pp275.jpeg
+tags: ["LLM e AI generativa", "Machine Learning e Data Science"]
 duration: 00:42:51
 product:
   - name: "Build a Large Language Model from Scratch"

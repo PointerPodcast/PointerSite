@@ -14,6 +14,7 @@ type: episode
 guests: [{"vincenzodinicola": "vincenzo_dinicola.jpg"}]
 artwork: default.jpg
 
+tags: ["Blockchain e criptovalute", "Startup e imprenditoria", "Etica e regolamentazione", "Carriera e lavoro"]
 duration: 00:54:08
 ---
 

@@ -15,6 +15,7 @@ podcast_bytes: 23153656
 type: episode
 youtube: https://www.youtube.com/watch?v=2KqW3WAAuhs
 artwork: pp125.png
+tags: ["Community ed eventi", "Carriera e lavoro", "Università e ricerca"]
 duration: 00:47:13
 ---
 

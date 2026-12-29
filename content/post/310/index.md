@@ -17,6 +17,7 @@ podcast_bytes: 79179638
 type: episode
 youtube: https://www.youtube.com/watch?v=PW3bL_j6SRY
 artwork: pp310.jpg
+tags: ["Startup e imprenditoria", "Università e ricerca", "Agenti AI", "Scienza e innovazione"]
 duration: 00:53:36
 product:
   - name: "Samsung Odyssey OLED G9"

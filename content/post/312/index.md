@@ -10,6 +10,7 @@ podcast_bytes: 81034599
 type: episode
 youtube: https://www.youtube.com/watch?v=UcSaMzgIYvU
 artwork: pp312.jpeg
+tags: ["Agenti AI", "Strumenti e produttività"]
 duration: 00:56:16
 product:
   - name: "Samsung Odyssey OLED G9"

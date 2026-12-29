@@ -16,6 +16,7 @@ podcast: pointer82.mp3
 podcast_bytes: 24202925
 type: episode
 artwork: pp82.png
+tags: ["Blockchain e criptovalute"]
 duration: 00:49:51
 ---
 

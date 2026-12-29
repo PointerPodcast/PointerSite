@@ -16,6 +16,7 @@ podcast: pointer78.mp3
 podcast_bytes: 27842220
 type: episode
 artwork: pp78.png
+tags: ["Carriera e lavoro", "Community ed eventi", "Startup e imprenditoria"]
 duration: 00:57:23
 ---
 

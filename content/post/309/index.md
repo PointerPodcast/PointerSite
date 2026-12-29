@@ -14,6 +14,7 @@ podcast: pointer309.mp3
 podcast_bytes: 31290497
 type: episode
 artwork: pp309.jpeg
+tags: ["Agenti AI", "Sviluppo web e mobile", "Cybersecurity", "Serie TV, libri e musica"]
 duration: 01:04:08
 product:
   - name: "Samsung Odyssey OLED G9"

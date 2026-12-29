@@ -16,6 +16,7 @@ podcast: pointer79.mp3
 podcast_bytes: 27849425
 type: episode
 artwork: pp79.png
+tags: ["Serie TV, libri e musica", "Carriera e lavoro", "Blockchain e criptovalute"]
 duration: 00:57:15
 ---
 

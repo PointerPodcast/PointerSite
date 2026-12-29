@@ -12,6 +12,7 @@ podcast: pointer36.mp3
 podcast_bytes: 89588085
 type: episode
 artwork: pp36.jpg
+tags: ["Privacy", "Cybersecurity", "Big tech"]
 duration: 01:01:51
 ---
 

@@ -11,6 +11,7 @@ podcast: pointer66.mp3
 podcast_bytes: 25017694
 type: episode
 artwork: pp66.png
+tags: ["Hardware e dispositivi", "Startup e imprenditoria"]
 duration: 00:51:01
 ---
 

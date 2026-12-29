@@ -15,6 +15,7 @@ podcast_bytes: 28122950
 type: episode
 youtube: https://www.youtube.com/watch?v=Q91lKqbTSGg
 artwork: pp135.jpeg
+tags: ["LLM e AI generativa", "Machine Learning e Data Science", "Big tech"]
 duration: 00:58:15
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer216.mp3
 podcast_bytes: 30419797
 type: episode
 artwork: pp216.png
+tags: ["Startup e imprenditoria", "Open source", "LLM e AI generativa"]
 duration: 01:02:23
 ---
 

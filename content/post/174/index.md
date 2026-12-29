@@ -17,6 +17,7 @@ podcast_bytes: 19856851
 type: episode
 youtube: https://www.youtube.com/watch?v=IGBZSq9OL2Q
 artwork: pp174.jpeg
+tags: ["Carriera e lavoro"]
 duration: 00:40:46
 ---
 

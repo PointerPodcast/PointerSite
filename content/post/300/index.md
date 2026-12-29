@@ -14,6 +14,7 @@ podcast: pointer300.mp3
 podcast_bytes: 33181350
 type: episode
 artwork: pp300.png
+tags: ["Carriera e lavoro", "Università e ricerca", "Quantum Computing"]
 duration: 01:08:17
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

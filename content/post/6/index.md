@@ -12,6 +12,7 @@ podcast: Pointer06.mp3
 podcast_bytes: 67469639
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Big tech", "Cybersecurity", "Blockchain e criptovalute"]
 duration: 00:46:54
 ---
 

@@ -15,6 +15,7 @@ podcast_bytes: 22163417
 type: episode
 youtube: https://www.youtube.com/watch?v=h639IcJ3swc
 artwork: pp201.jpeg
+tags: ["Università e ricerca", "Carriera e lavoro", "LLM e AI generativa"]
 duration: 00:45:53
 product:
   - name: "Pearls of Algorithm Engineering"

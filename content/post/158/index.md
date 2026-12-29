@@ -14,6 +14,7 @@ podcast: pointer158.mp3
 podcast_bytes: 32911341
 type: episode
 artwork: pp158.jpeg
+tags: ["Hardware e dispositivi", "Big tech", "Serie TV, libri e musica"]
 duration: 01:07:46
 ---
 

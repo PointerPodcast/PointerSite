@@ -16,6 +16,7 @@ podcast: pointer83.mp3
 podcast_bytes: 20141668
 type: episode
 artwork: pp83.jpeg
+tags: ["Strumenti e produttività", "Cybersecurity", "Hardware e dispositivi"]
 duration: 00:41:51
 ---
 

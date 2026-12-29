@@ -14,6 +14,7 @@ podcast: pointer260.mp3
 podcast_bytes: 22889902
 type: episode
 artwork: pp260.jpeg
+tags: ["Sviluppo web e mobile", "Gaming", "LLM e AI generativa", "Cybersecurity"]
 duration: 00:47:29
 ---
 

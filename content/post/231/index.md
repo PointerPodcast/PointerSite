@@ -14,6 +14,7 @@ podcast: pointer231.mp3
 podcast_bytes: 32643137
 type: episode
 artwork: default.jpg
+tags: ["Scienza e innovazione", "Sviluppo web e mobile", "Serie TV, libri e musica"]
 duration: 01:06:56
 ---
 

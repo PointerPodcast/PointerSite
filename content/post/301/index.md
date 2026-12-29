@@ -14,6 +14,7 @@ podcast: pointer301.mp3
 podcast_bytes: 30757121
 type: episode
 artwork: pp301.png
+tags: ["Agenti AI"]
 duration: 01:03:01
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

@@ -14,6 +14,7 @@ podcast: pointer176.mp3
 podcast_bytes: 23282977
 type: episode
 artwork: pp176.jpeg
+tags: ["Gaming", "Linguaggi di programmazione", "Hardware e dispositivi"]
 duration: 00:48:14
 product:
   - name: "EMOTIV Insight 2.0 - Acquistalo su Amazon per supportare il PointerPodcast"

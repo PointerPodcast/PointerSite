@@ -15,6 +15,7 @@ podcast_bytes: 23358084
 type: episode
 youtube: https://www.youtube.com/watch?v=C6HiKyT6Q8U
 artwork: pp141.png
+tags: ["Open source", "Linguaggi di programmazione", "Community ed eventi", "Carriera e lavoro"]
 duration: 00:48:00
 ---
 

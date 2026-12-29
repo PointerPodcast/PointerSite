@@ -16,6 +16,7 @@ podcast: pointer199.mp3
 podcast_bytes: 16033445
 type: episode
 artwork: pp199.jpeg
+tags: ["Scienza e innovazione", "Machine Learning e Data Science", "Università e ricerca"]
 duration: 00:33:03
 product:
   - name: "Pearls of Algorithm Engineering"

@@ -20,6 +20,7 @@ podcast: pointer247.mp3
 podcast_bytes: 29191169
 type: episode
 artwork: pp247.png
+tags: ["Cybersecurity", "Privacy", "LLM e AI generativa", "Sviluppo web e mobile"]
 duration: 00:59:45
 ---
 

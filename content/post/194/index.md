@@ -14,6 +14,7 @@ podcast: pointer194.mp3
 podcast_bytes: 25809191
 type: episode
 artwork: pp194.jpeg
+tags: ["Hardware e dispositivi", "LLM e AI generativa", "Strumenti e produttività"]
 duration: 00:53:32
 product:
   - name: "Pearls of Algorithm Engineering"

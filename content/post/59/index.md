@@ -16,6 +16,7 @@ podcast_bytes: 47869223
 type: episode
 guests: [{"lucarestagno": "luca_restagno.jpg"}]
 artwork: lucarestagno.jpg
+tags: ["Startup e imprenditoria", "Sviluppo web e mobile", "Carriera e lavoro"]
 duration: 00:32:54
 ---
 

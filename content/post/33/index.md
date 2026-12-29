@@ -12,6 +12,7 @@ podcast: pointer33.mp3
 podcast_bytes: 79979644
 type: episode
 artwork: default.jpg
+tags: ["Hardware e dispositivi", "Strumenti e produttività", "Scienza e innovazione", "Big tech"]
 duration: 00:55:12
 ---
 

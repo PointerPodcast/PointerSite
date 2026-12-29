@@ -16,6 +16,7 @@ podcast: pointer265.mp3
 podcast_bytes: 29233935
 type: episode
 artwork: pp265.jpeg
+tags: ["LLM e AI generativa", "Gaming", "Strumenti e produttività", "Big tech"]
 duration: 01:00:45
 product:
   - name: "Nintendo Switch 2"

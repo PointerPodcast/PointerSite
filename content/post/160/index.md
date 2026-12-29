@@ -15,6 +15,7 @@ podcast_bytes: 59388064
 type: episode
 youtube: https://www.youtube.com/watch?v=9ip2hALAcP4
 artwork: pp160.jpeg
+tags: ["Quantum Computing", "Carriera e lavoro"]
 duration: 01:00:54
 ---
 

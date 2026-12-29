@@ -12,6 +12,7 @@ podcast: Pointer0.mp3
 podcast_bytes: 36619915
 type: episode
 artwork: default.jpg
+tags: ["Big tech", "Hardware e dispositivi", "Cybersecurity", "Sviluppo web e mobile"]
 duration: 00:25:25
 ---
 

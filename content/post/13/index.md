@@ -13,6 +13,7 @@ podcast_bytes: 105836269
 type: episode
 guests: [{"aldodaquino": "aldo_daquino.jpg"}]
 artwork: default.jpg
+tags: ["Sviluppo web e mobile", "Linux e self-hosting"]
 duration: 01:13:35
 ---
 

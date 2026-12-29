@@ -17,6 +17,7 @@ podcast_bytes: 27559367
 type: episode
 youtube: https://www.youtube.com/watch?v=2gSxJQf2deA
 artwork: pp132.jpeg
+tags: ["LLM e AI generativa", "Privacy", "Strumenti e produttività"]
 duration: 00:57:06
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer315.mp3
 podcast_bytes: 33363365
 type: episode
 artwork: pp315.png
+tags: ["LLM e AI generativa", "Agenti AI", "Startup e imprenditoria"]
 duration: 01:05:43
 youtube: https://www.youtube.com/watch?v=rspKwghvhlY
 product:

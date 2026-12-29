@@ -14,6 +14,7 @@ podcast: pointer284.mp3
 podcast_bytes: 18370944
 type: episode
 artwork: default.jpg
+tags: ["Agenti AI", "Carriera e lavoro", "LLM e AI generativa"]
 duration: 00:38:15
 product:
   - name: "Build a Large Language Model from Scratch"

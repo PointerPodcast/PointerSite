@@ -12,6 +12,7 @@ podcast_bytes: 44969186
 type: episode
 youtube: https://www.youtube.com/watch?v=hKCV6juWH2g
 artwork: pp97.jpeg
+tags: ["Community ed eventi", "Carriera e lavoro", "Linguaggi di programmazione"]
 duration: 01:33:24
 ---
 

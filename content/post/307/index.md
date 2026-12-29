@@ -14,6 +14,7 @@ podcast: pointer307.mp3
 podcast_bytes: 33771407
 type: episode
 artwork: pp307.png
+tags: ["Etica e regolamentazione", "Università e ricerca", "LLM e AI generativa"]
 duration: 01:09:18
 product:
   - name: "Samsung Odyssey OLED G9"

@@ -19,6 +19,7 @@ podcast_bytes: 22682036
 type: episode
 youtube: https://www.youtube.com/watch?v=9a3GmI7DUjk
 artwork: pp244.png
+tags: ["Hardware e dispositivi", "Università e ricerca"]
 duration: 00:46:23
 ---
 

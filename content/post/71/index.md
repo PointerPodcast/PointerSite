@@ -11,6 +11,7 @@ podcast: pointer71.mp3
 podcast_bytes: 28438796
 type: episode
 artwork: pp71.png
+tags: ["Hardware e dispositivi", "Scienza e innovazione", "Startup e imprenditoria"]
 duration: 00:58:12
 ---
 

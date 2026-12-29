@@ -16,6 +16,7 @@ podcast: pointer254.mp3
 podcast_bytes: 25260490
 type: episode
 artwork: pp254.jpeg
+tags: ["LLM e AI generativa", "Etica e regolamentazione", "Big tech"]
 duration: 00:52:11
 ---
 

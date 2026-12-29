@@ -7,6 +7,7 @@ categories:
   - Posts
 type: post
 artwork: xmas22.png
+tags: ["Community ed eventi"]
 ---
 
 ![Copertina: Pointer Podcast 2021 Wrapped](stats_0.png "nocaption")

@@ -18,6 +18,7 @@ podcast: pointer54.mp3
 podcast_bytes: 20594529
 type: episode
 artwork: pp54.jpg
+tags: ["Big tech", "Hardware e dispositivi", "Sviluppo web e mobile"]
 duration: 00:41:51
 ---
 

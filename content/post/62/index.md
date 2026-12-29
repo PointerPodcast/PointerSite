@@ -12,6 +12,7 @@ podcast_bytes: 31389375
 type: episode
 artwork: C38DF23A-203D-4B8F-A283-0263A245D9AE.jpeg
 guests: [{"michmurabito": "mich_murabito.jpeg"}]
+tags: ["Community ed eventi", "Carriera e lavoro"]
 duration: 01:04:20
 ---
 

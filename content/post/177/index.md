@@ -14,6 +14,7 @@ podcast: pointer177.mp3
 podcast_bytes: 26035918
 type: episode
 artwork: pp177.jpeg
+tags: ["Quantum Computing", "Etica e regolamentazione", "LLM e AI generativa"]
 duration: 00:53:36
 product:
   - name: "Tomorrow, and Tomorrow, and Tomorrow: The #1 smash-hit Sunday Times bestseller - Edizione Inglese"

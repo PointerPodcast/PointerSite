@@ -13,6 +13,7 @@ podcast_bytes: 118503084
 type: episode
 guests: [{"andreadraghetti": "andrea_draghetti.jpg"}]
 artwork: default.jpg
+tags: ["Cybersecurity", "Hardware e dispositivi"]
 duration: 01:21:57
 ---
 

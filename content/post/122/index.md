@@ -15,6 +15,7 @@ podcast_bytes: 28753229
 type: episode
 youtube: https://www.youtube.com/watch?v=hD7skftmRPs
 artwork: pp122.png
+tags: ["Sviluppo web e mobile", "Open source"]
 duration: 00:58:53
 ---
 

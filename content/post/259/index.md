@@ -9,6 +9,7 @@ podcast: pointer259.mp3
 podcast_bytes: 19228097
 type: episode
 artwork: pp259.jpeg
+tags: ["Agenti AI", "LLM e AI generativa", "Big tech"]
 duration: 00:39:00
 ---
 

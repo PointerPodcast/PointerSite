@@ -12,6 +12,7 @@ podcast: Pointer23.mp3
 podcast_bytes: 92992522
 type: episode
 artwork: default.jpg
+tags: ["Blockchain e criptovalute", "Quantum Computing", "Scienza e innovazione", "Strumenti e produttività"]
 duration: 01:04:40
 ---
 

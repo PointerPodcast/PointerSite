@@ -19,6 +19,7 @@ podcast_bytes: 41961468
 type: episode
 artwork: pp73.png
 guests: [{"emanuelebartolesi": "emanuele_bartolesi.jpg"}]
+tags: ["Carriera e lavoro", "Community ed eventi", "Big tech"]
 duration: 01:26:21
 ---
 

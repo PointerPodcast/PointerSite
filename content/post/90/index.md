@@ -16,6 +16,7 @@ podcast: pointer90.mp3
 podcast_bytes: 28285101
 type: episode
 artwork: pp90.jpeg
+tags: ["Startup e imprenditoria", "Carriera e lavoro", "Blockchain e criptovalute"]
 duration: 00:58:37
 ---
 

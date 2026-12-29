@@ -205,10 +205,11 @@ class EasyReach(unittest.TestCase):
         for path, target in (("page/17/", "page/5/"), ("page/64/", "page/16/"),
                              ("post/page/40/", "post/page/10/"),
                              ("categories/podcast/page/21/", "categories/podcast/page/6/"),
-                             ("page/page/25/", "page/page/7/"),
-                             ("tags/quantum-computing/page/2/", "tags/quantum-computing/")):
+                             ("page/page/25/", "page/page/7/")):
             with self.subTest(path=path):
                 self.assertEqual(self.pages[path].refresh, BASE + target)
+        # The topic now has more than 20 episodes: its old second page is a page again.
+        self.assertTrue(self.pages["tags/quantum-computing/page/2/"].body)
 
 
 if __name__ == "__main__":

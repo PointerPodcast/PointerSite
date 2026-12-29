@@ -16,6 +16,7 @@ podcast: pointer288.mp3
 podcast_bytes: 27369473
 type: episode
 artwork: pp288.jpeg
+tags: ["LLM e AI generativa", "Cybersecurity"]
 duration: 00:55:56
 product:
   - name: "MacBook Neo"

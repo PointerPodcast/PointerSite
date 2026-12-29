@@ -14,6 +14,7 @@ podcast: pointer293.mp3
 podcast_bytes: 32170394
 type: episode
 artwork: default.jpg
+tags: ["Agenti AI", "Cybersecurity", "Strumenti e produttività"]
 duration: 00:44:42
 product:
   - name: "MacBook Neo"

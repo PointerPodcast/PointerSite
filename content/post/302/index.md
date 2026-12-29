@@ -14,6 +14,7 @@ podcast: pointer302.mp3
 podcast_bytes: 24910206
 type: episode
 artwork: pp302.png
+tags: ["Agenti AI", "Strumenti e produttività"]
 duration: 00:50:58
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

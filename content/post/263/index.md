@@ -17,6 +17,7 @@ podcast_bytes: 34196114
 type: episode
 youtube: https://www.youtube.com/watch?v=7LPYJTPS_qg
 artwork: pp263.jpeg
+tags: ["LLM e AI generativa", "Sviluppo web e mobile", "Strumenti e produttività"]
 duration: 01:10:47
 ---
 

@@ -14,6 +14,7 @@ podcast: pointer224.mp3
 podcast_bytes: 32292393
 type: episode
 artwork: pp224.jpeg
+tags: ["Hardware e dispositivi", "Strumenti e produttività"]
 duration: 01:06:13
 ---
 

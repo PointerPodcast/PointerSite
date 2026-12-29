@@ -14,6 +14,7 @@ podcast: pointer303.mp3
 podcast_bytes: 25947905
 type: episode
 artwork: pp303.jpeg
+tags: ["Agenti AI", "LLM e AI generativa"]
 duration: 00:52:59
 product:
   - name: "Dungeon Crawler Carl: 1 - Libro"

@@ -16,6 +16,7 @@ guests: [{"emanueltesoriello": "emanuel_tesoriello.jpg"},
         {"giacomocerquone": "giacomo_cerquone.jpg"},
         {"giorgioboa": "giorgio_boa.jpg"}]
 artwork: italiancoders.jpg
+tags: ["Community ed eventi", "Carriera e lavoro"]
 duration: 00:47:39
 ---
 

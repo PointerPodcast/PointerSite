@@ -12,6 +12,7 @@ podcast: pointer34.mp3
 podcast_bytes: 61848274
 type: episode
 artwork: pp34.png
+tags: ["Carriera e lavoro", "Community ed eventi"]
 duration: 00:42:35
 ---
 

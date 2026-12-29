@@ -19,6 +19,7 @@ podcast: pointer166.mp3
 podcast_bytes: 19263733
 type: episode
 artwork: pp166.png
+tags: ["Serie TV, libri e musica", "Community ed eventi"]
 duration: 00:39:53
 ---
 

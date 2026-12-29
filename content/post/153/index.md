@@ -15,7 +15,7 @@ podcast_bytes: 10863524
 type: episode
 youtube: https://www.youtube.com/watch?v=Cw_rlXENxfo
 artwork: pp153.png
-tags: ["Quantum Computing"]
+tags: ["Università e ricerca", "Scienza e innovazione", "Quantum Computing"]
 duration: 00:22:00
 ---
 
