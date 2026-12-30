@@ -1,5 +1,6 @@
 ---
-title: "Pointer[198]: Educare all'informatica - con il Prof. Alberto Montresor"
+title: "Pointer[198]: Educare all'informatica - Prof. Alberto Montresor (Università di Trento)"
+slug: "pointer198-educare-allinformatica-con-il-prof.-alberto-montresor"
 description: |
   🧑‍🔬 Questa settimana , nell'ambito della nostra serie 'A lezione di Ricerca', vi proponiamo l'intervista al Prof. Alberto Montresor, professore ordinario presso il dipartimento di Informatica dell'Università di Trento.
 
