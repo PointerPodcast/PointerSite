@@ -1,0 +1,27 @@
+# Le modifiche a questi file cambiano il feed RSS (index.xml) che leggono
+# Spotify, Apple Podcasts e gli altri lettori di podcast. Chi apre la PR non
+# può approvarla da solo: serve l'approvazione di un'altra persona di questa
+# lista (regola attiva su master: "Require review from Code Owners").
+# Le puntate nuove (content/ e static/) non passano da qui.
+
+# Il feed e le parti usate nelle sue voci
+/layouts/rss.xml                         @lucacorbucci @eugypalu @Brotherhood94
+/layouts/partials/description/           @lucacorbucci @eugypalu @Brotherhood94
+/layouts/partials/episode/support.html   @lucacorbucci @eugypalu @Brotherhood94
+/layouts/partials/episode/contacts.html  @lucacorbucci @eugypalu @Brotherhood94
+
+# Impostazioni del podcast (titolo, copertina, hosting, categorie, link del feed)
+/config.toml                             @lucacorbucci @eugypalu @Brotherhood94
+
+# Come nascono le nuove puntate (campi del feed)
+/archetypes/episode.md                   @lucacorbucci @eugypalu @Brotherhood94
+/scripts/episode_from_pr.py              @lucacorbucci @eugypalu @Brotherhood94
+
+# Test del feed
+/tests/test_rss_channel.py               @lucacorbucci @eugypalu @Brotherhood94
+/tests/test_rss_titles.py                @lucacorbucci @eugypalu @Brotherhood94
+/tests/test_feed_extras.py               @lucacorbucci @eugypalu @Brotherhood94
+/tests/test_check_feed.py                @lucacorbucci @eugypalu @Brotherhood94
+
+# Questo file: chi lo cambia non deve potersi togliere il controllo da solo
+/.github/CODEOWNERS                      @lucacorbucci @eugypalu @Brotherhood94
