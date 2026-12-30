@@ -1,5 +1,6 @@
 ---
-title: "Pointer[250]: Switchiamo"
+title: "Pointer[250]: Switchiamo - Nintendo Switch 2 e server MCP"
+slug: "pointer250-switchiamo"
 description: |
   Puntata 250 in cui tentiamo un esperimento, alcuni di voi infatti hanno già avuto la possibilità di ascoltarla live su Twitch!
 

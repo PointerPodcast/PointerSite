@@ -1,5 +1,6 @@
 ---
-title: "Pointer[234]: Advent of Code Grandmaster - con Andrea Manzini"
+title: "Pointer[234]: Advent of Code Grandmaster - Andrea Manzini"
+slug: "pointer234-advent-of-code-grandmaster-con-andrea-manzini"
 description: |
   🎄 E' tempo di calendari dell'Avvento! Ce ne sono per tutti i gusti, anche uno per gli amanti dell'informatica: l'Advent of Code. Si tratta di un calendario speciale ideato per metterci alla prova con un puzzle al giorno, dal 1 al 25 dicembre. Ne abbiamo già parlato al PointerPodcast ma oggi ne discutiamo con un vero e proprio professionista.
 

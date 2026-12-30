@@ -1,5 +1,6 @@
 ---
-title: "Pointer[310]: Automatizzare la ricerca - con Giulio Starace (Paradigma)"
+title: "Pointer[310]: Automatizzare la ricerca - Giulio Starace, da OpenAI a Paradigma"
+slug: "pointer310-automatizzare-la-ricerca-con-giulio-starace-paradigma"
 description: |
   💡Per cominciare abbiamo parlato del percorso di Giulio, dall'università al periodo trascorso in OpenAI, fino alla nascita di Paradigma.
 

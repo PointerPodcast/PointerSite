@@ -1,5 +1,6 @@
 ---
-title: "Pointer[190]: Organizzare una Summer School - con Francesco Visin (Google Deepmind)"
+title: "Pointer[190]: Organizzare una Summer School - Francesco Visin (Google DeepMind)"
+slug: "pointer190-organizzare-una-summer-school-con-francesco-visin-google-deepmind"
 description: |
   🌴 Abbiamo già parlato di cosa siano le Summer School e di cosa significhi frequentarne una. Si tratta, secondo noi, di una esperienza formativa che consente di conoscere realtà diverse e creare nuovi contatti.
 
