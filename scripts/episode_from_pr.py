@@ -238,6 +238,7 @@ def render(values, number):
               "podcast_bytes: " + values["podcast_bytes"],
               "type: episode",
               "artwork: " + quote(values["artwork"]),
+              "rss_artwork: true",
               "duration: " + values["duration"]]
     if values.get("youtube"):
         lines.append("youtube: " + quote(values["youtube"]))

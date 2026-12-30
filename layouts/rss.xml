@@ -48,6 +48,13 @@
             <description>{{ partial "description/paragraphs.html" .Description }}{{ $notes | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
+            {{- if eq .Params.rss_artwork true }}
+                {{- $cover := .Params.artwork | default "" }}
+                {{- if or (not $cover) (ne (path.Base $cover) $cover) (not (fileExists (printf "static/artworks/%s" $cover))) }}
+                    {{- errorf "Copertina RSS mancante o non valida per %s" .RelPermalink }}
+                {{- end }}
+            <itunes:image href="{{ printf "artworks/%s" $cover | absURL }}" />
+            {{- end }}
             {{ with .Params.episode }}<itunes:episode>{{ . }}</itunes:episode>{{ end }}
             <itunes:author>{{ .Site.Params.podcast.episodeAuthor | default .Site.Params.podcast.podcastAuthor }}</itunes:author>
             {{ with .Params.duration }}<itunes:duration>{{ . }}</itunes:duration>{{ end }}

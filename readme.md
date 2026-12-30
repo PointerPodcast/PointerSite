@@ -61,6 +61,14 @@ wc -c < pointer315.mp3
 
 ### 2. Creare i file della puntata
 
+Per le nuove puntate il modulo e il modello Hugo impostano `rss_artwork: true`.
+Il feed include così un elemento `itunes:image` con l’URL assoluto della
+copertina di ciascun episodio. Se il file indicato in `artwork` manca da
+`static/artworks/`, la compilazione si ferma. Lasciare lo storico senza
+questo campo conserva la copertina del programma e gli elementi già distribuiti.
+Dopo la pubblicazione verificare l’immagine nell’elemento della nuova puntata
+in [index.xml](https://pointerpodcast.it/index.xml) e, separatamente, su Spotify.
+
 In un nuovo branch:
 
 - Creare `content/post/<numero>/index.md`. Con Hugo installato si usa `hugo new --kind episode post/<numero>/index.md`, altrimenti si copia `archetypes/episode.md` e si sostituiscono a mano le parti tra doppie graffe.
@@ -83,6 +91,7 @@ podcast: pointer315.mp3
 podcast_bytes: 12345678
 type: episode
 artwork: pp315.png
+rss_artwork: true
 duration: 00:45:00
 tags: ["LLM e AI generativa", "Open source"]
 youtube: https://www.youtube.com/watch?v=ID_DEL_VIDEO

@@ -39,11 +39,38 @@ class ChannelTagsTest(unittest.TestCase):
             for name in DURATIONS:
                 shutil.copytree(os.path.join(ROOT, "content", "post", name),
                                 os.path.join(d, "content", "post", name))
+            # Same artwork, one new episode opts in and one legacy episode does not.
+            os.makedirs(os.path.join(d, "static", "artworks"))
+            with open(os.path.join(d, "static", "artworks", "pp901.png"), "wb") as f:
+                f.write(b"fixture")
+            for number in (900, 901):
+                folder = os.path.join(d, "content", "post", str(number))
+                os.makedirs(folder)
+                with open(os.path.join(folder, "index.md"), "w", encoding="utf-8") as f:
+                    f.write(f"---\ntitle: Test {number}\ntype: episode\nartwork: pp901.png\n")
+                    if number == 901:
+                        f.write("rss_artwork: true\n")
+                    f.write("---\n")
             out = os.path.join(d, "public")
             subprocess.run(
                 ["hugo", "--source", d, "--destination", out, "--cacheDir", os.path.join(d, "cache")],
                 check=True, capture_output=True)
             cls.channel = ET.parse(os.path.join(out, "index.xml")).find("channel")
+            os.unlink(os.path.join(d, "static", "artworks", "pp901.png"))
+            cls.missing = subprocess.run(
+                ["hugo", "--source", d, "--destination", out, "--cacheDir", os.path.join(d, "cache")],
+                capture_output=True, text=True)
+
+    def test_artwork_is_opt_in_and_does_not_replace_the_channel_logo(self):
+        items = {item.findtext("title"): item for item in self.channel.findall("item")}
+        self.assertIsNone(items["Test 900"].find(ITUNES + "image"))
+        url = "https://pointerpodcast.it/artworks/pp901.png"
+        self.assertEqual(items["Test 901"].find(ITUNES + "image").get("href"), url)
+        self.assertNotEqual(self.channel.find(ITUNES + "image").get("href"), url)
+
+    def test_missing_episode_cover_fails_build(self):
+        self.assertNotEqual(self.missing.returncode, 0)
+        self.assertIn("Copertina RSS", self.missing.stdout + self.missing.stderr)
 
     def test_podcast_guid_is_derived_from_the_feed_url(self):
         expected = str(uuid.uuid5(GUID_NAMESPACE, "pointerpodcast.it/index.xml"))
@@ -58,7 +85,7 @@ class ChannelTagsTest(unittest.TestCase):
 
     def test_episodes_have_their_duration(self):
         found = {item.findtext("link").rstrip("/").rsplit("/", 1)[-1]: item.findtext(ITUNES + "duration")
-                 for item in self.channel.findall("item")}
+                 for item in self.channel.findall("item") if item.findtext("title") not in ("Test 900", "Test 901")}
         self.assertCountEqual(found.values(), DURATIONS.values(), found)
 
 
