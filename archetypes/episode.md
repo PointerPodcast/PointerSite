@@ -20,6 +20,7 @@ type: episode
 # youtube: https://www.youtube.com/watch?v=
 # Nome del file in static/artworks/.
 artwork: pp{{ .File.ContentBaseName }}.png
+rss_artwork: true
 # Formato HH:MM:SS.
 duration:
 # Solo con ospiti, togliere il # e compilare:
