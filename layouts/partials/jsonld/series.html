@@ -3,6 +3,7 @@
 {{- return (dict
   "@type" "PodcastSeries"
   "name" $podcast.podcastTitle
+  "alternateName" "Pointer Podcast"
   "description" $podcast.podcastDescription
   "url" site.Home.Permalink
   "webFeed" (printf "%s%s" site.Params.url $podcast.rssLink)

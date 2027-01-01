@@ -21,7 +21,7 @@ HOSTING = "https://pub-da006a9d0ee0431aa1c63a049ea51ab1.r2.dev/"
 
 # Property names used here, each checked against the vocabulary published by schema.org
 # (schemaorg-current-https.jsonld): the type or one of its parents is in domainIncludes.
-THING = {"name", "description", "url", "image"}
+THING = {"name", "alternateName", "description", "url", "image"}
 PROPERTIES = {
     "PodcastSeries": THING | {"webFeed"},
     "PodcastEpisode": THING | {"datePublished", "duration", "episodeNumber", "partOfSeries",
