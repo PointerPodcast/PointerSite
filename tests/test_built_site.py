@@ -84,7 +84,9 @@ class BuiltSite(unittest.TestCase):
         self.assertIn("User-agent: *", lines)
         self.assertIn("Allow: /", lines)
         self.assertIn("Sitemap: %ssitemap.xml" % BASE, lines)
-        self.assertFalse([l for l in lines if l.startswith("Disallow: /")])
+        # The only rule that blocks anything: Googlebot skips the podcast feed, which is not a page.
+        self.assertEqual([l for l in lines if l.startswith("Disallow: /")], ["Disallow: /index.xml"])
+        self.assertEqual(lines[lines.index("Disallow: /index.xml") - 1], "User-agent: Googlebot")
         self.assertTrue(os.path.isfile(os.path.join(self.site, "sitemap.xml")))
 
     def test_every_page_has_one_social_image_that_exists(self):
