@@ -1,6 +1,7 @@
 """Video embeds and links to listen to our show elsewhere stay on the website and out of the feed."""
 import html
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -18,6 +19,9 @@ SPOTIFY = "https://open.spotify.com/show/3XmDzcZv4rCIx1VpWrbrkh"
 APPLE = "https://podcasts.apple.com/it/podcast/pointerpodcast/id1465505870"
 AMAZON = "https://music.amazon.it/podcasts/1f42f647-0aca-4c67-95d8-ac7bd5a87fe2"
 SUPPORT = '<h2 id="supporta-il-pointerpodcast">'
+# The paragraph with the link to the episode page, tagged so that visits from the feed can be told apart.
+LINK = re.compile(r'<p>Note e link della puntata sul sito: <a href="(https://example\.org/episode/\d+/)'
+                  r'\?utm_source=podcast-feed&amp;utm_medium=rss">\1</a></p>\n?')
 VIDEO = '<iframe src="https://www.youtube.com/embed/abc" allowfullscreen=""></iframe>'
 
 # name: (Markdown of the episode, HTML expected in the feed)
@@ -95,8 +99,11 @@ class FeedTest(unittest.TestCase):
                 ["hugo", "--source", d, "--destination", out, "--cacheDir", os.path.join(d, "cache")],
                 check=True, capture_output=True)
             # The support section and the contacts follow the notes on every item.
-            cls.found = {item.findtext("title").lower(): item.findtext("description").split(SUPPORT)[0].strip()
-                         for item in ET.parse(os.path.join(out, "index.xml")).iter("item")}
+            items = list(ET.parse(os.path.join(out, "index.xml")).iter("item"))
+            # Every item starts its notes with a link to the episode page: kept apart from the rest.
+            cls.links = {item.findtext("title").lower(): LINK.search(item.findtext("description")) for item in items}
+            cls.found = {item.findtext("title").lower():
+                         LINK.sub("", item.findtext("description")).split(SUPPORT)[0].strip() for item in items}
             cls.problems = check_site.feed_extras(out)
 
     def test_extras_are_removed_without_leftovers(self):
@@ -114,6 +121,11 @@ class FeedTest(unittest.TestCase):
             with self.subTest(name):
                 self.assertEqual(self.found[name.lower()],
                                  f'<ul>\n<li><a href="{html.escape(url)}">Link</a></li>\n</ul>')
+
+    def test_every_item_links_to_its_episode_page(self):
+        for name, match in self.links.items():
+            with self.subTest(name):
+                self.assertIsNotNone(match)
 
     def test_the_result_passes_the_site_check(self):
         self.assertEqual(self.problems, [])
