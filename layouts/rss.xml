@@ -45,7 +45,11 @@
             {{- $notes := printf "%s" (partial "description/feed.html" .Content) }}
             {{- if and .Params.podcast (trim $notes " \r\n\t") }}{{ $notes = printf "<h2 id=\"note-puntata\">Note Puntata</h2>\n%s" $notes }}{{ end }}
             {{- $notes = printf "%s\n%s\n%s" $notes (partial "episode/support.html" .) (partial "episode/contacts.html" (dict "icons" false)) }}
-            <description>{{ partial "description/paragraphs.html" .Description }}{{ $notes | html }}</description>
+            {{- /* A link to the episode page, so listeners and Google find the website from the podcast apps.
+                   The feed is the same for every app, so the tag says "feed", not the app's name. */ -}}
+            {{- $label := "Note e link della puntata sul sito" }}{{ if .Resources.Match "transcript.json" }}{{ $label = "Note, link e trascrizione della puntata sul sito" }}{{ end }}
+            {{- $page := printf "<p>%s: <a href=\"%s?utm_source=podcast-feed&amp;utm_medium=rss\">%s</a></p>\n" $label .Permalink .Permalink }}
+            <description>{{ partial "description/paragraphs.html" .Description }}{{ printf "%s%s" $page $notes | html }}</description>
             <link>{{ .Permalink }}</link>
             <itunes:explicit>false</itunes:explicit>
             {{- if eq .Params.rss_artwork true }}
