@@ -15,7 +15,7 @@ spec = importlib.util.spec_from_file_location("check_site", os.path.join(ROOT, "
 check_site = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(check_site)
 
-HOME_TITLE = "PointerPodcast | Podcast italiano di tecnologia, informatica e AI"
+HOME_TITLE = "PointerPodcast | Pointer Podcast: podcast italiano di tecnologia e AI"
 
 
 def write(path, text):
@@ -179,7 +179,7 @@ class TemplateTest(unittest.TestCase):
     def test_home(self):
         home = self.page()
         self.assertEqual(home.title, HOME_TITLE)
-        self.assertIn("Podcast italiano", home.description)
+        self.assertIn("Pointer Podcast", home.description)
         self.assertLessEqual(len(home.description), 160)
         for key in ("og:title", "twitter:title"):
             self.assertEqual(home.meta[key], home.title)
